@@ -1,0 +1,48 @@
+---
+title: "Bức tường Berlin: dựng lên trong một đêm, sụp đổ sau 28 năm"
+description: "Năm 1961, Bức tường Berlin chia cắt thành phố làm hai. Đêm 9/11/1989, bức tường mở cửa, mở đường cho nước Đức thống nhất."
+date: 2026-11-28
+category: lich-su
+imageQuery: "Berlin Wall 1989 fall"
+tags:
+  - "bức tường berlin"
+  - "chiến tranh lạnh"
+  - "nước đức"
+sources:
+  - name: "Wikipedia (English) – Berlin Wall"
+    url: "https://en.wikipedia.org/wiki/Berlin_Wall"
+  - name: "Wikipedia (English) – Fall of the Berlin Wall"
+    url: "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall"
+  - name: "Wikipedia (English) – German reunification"
+    url: "https://en.wikipedia.org/wiki/German_reunification"
+---
+
+Sáng ngày 13/8/1961, người dân Berlin thức dậy và thấy thành phố của mình bị chia đôi bởi hàng rào dây thép gai. Trong những ngày sau đó, hàng rào được thay bằng tường bê tông. **Bức tường Berlin** trở thành biểu tượng của thời kỳ Chiến tranh Lạnh.
+
+## Một thành phố bị chia đôi
+
+Sau Chiến tranh thế giới thứ hai, nước Đức bị chia thành bốn vùng chiếm đóng của Mỹ, Anh, Pháp và Liên Xô. Năm 1949, hai nhà nước Đức ra đời: Cộng hòa Liên bang Đức (Tây Đức) và Cộng hòa Dân chủ Đức (Đông Đức).
+
+Thủ đô Berlin nằm sâu trong lãnh thổ Đông Đức nhưng cũng bị chia làm hai: Đông Berlin và Tây Berlin. Trong những năm 1950, hàng triệu người đã rời Đông Đức sang phía tây, nhiều người qua ngả Berlin.
+
+## Bức tường dài hơn 150 km
+
+Bức tường không chỉ là một bức tường đơn lẻ, mà là cả một hệ thống phòng tuyến bao quanh Tây Berlin, dài khoảng **155 km**, gồm:
+
+- Tường bê tông cao khoảng 3,6 m.
+- "Dải tử thần" phủ cát, có tháp canh, đèn pha, chó nghiệp vụ.
+- Hàng rào cảnh báo, chướng ngại vật chống xe.
+
+Trong 28 năm tồn tại, hàng nghìn người đã tìm cách vượt tường bằng nhiều cách sáng tạo: đào đường hầm, bay khinh khí cầu tự chế, giấu mình trong xe ô tô. Theo các nghiên cứu, ít nhất khoảng 140 người đã thiệt mạng liên quan tới bức tường.
+
+## Đêm 9/11/1989
+
+Cuối những năm 1980, làn sóng thay đổi lan khắp Đông Âu. Người dân Đông Đức biểu tình đòi tự do đi lại. Tối ngày 9/11/1989, tại một cuộc họp báo, phát ngôn viên Günter Schabowski thông báo các quy định đi lại mới, và khi được hỏi bao giờ có hiệu lực, ông lúng túng trả lời: "Ngay lập tức, không chậm trễ".
+
+Tin tức lan nhanh. Hàng nghìn người dân Đông Berlin đổ về các trạm kiểm soát. Trước đám đông quá lớn, lính gác tại trạm Bornholmer Straße đã mở cổng. Người dân hai bên ôm nhau, leo lên tường ăn mừng, dùng búa đục những mảnh tường làm kỷ niệm.
+
+## Nước Đức thống nhất
+
+Chưa đầy một năm sau, ngày **3/10/1990**, nước Đức chính thức thống nhất. Ngày này trở thành Ngày Thống nhất nước Đức.
+
+Ngày nay, chỉ còn một số đoạn tường được giữ lại làm di tích. Đoạn dài nhất là **East Side Gallery**, khoảng 1,3 km, được các họa sĩ từ nhiều nước vẽ tranh, trở thành phòng trưng bày ngoài trời. Một hàng gạch kép được lát trên đường phố Berlin đánh dấu vị trí bức tường xưa.

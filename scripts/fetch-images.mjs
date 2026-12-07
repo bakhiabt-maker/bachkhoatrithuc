@@ -135,7 +135,7 @@ async function download(url, file) {
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 function figureHtml(img) {
   const lic = img.licenseUrl ? `<a href="${esc(img.licenseUrl)}" rel="nofollow noopener" target="_blank">${esc(img.license)}</a>` : esc(img.license);
-  return `<!-- auto-img -->\n<figure><img src="${esc(img.src)}" alt="${esc(img.alt)}" loading="lazy" /><figcaption>${esc(img.alt)}. <span class="credit">Ảnh: ${esc(img.author)} / <a href="${esc(img.sourceUrl)}" rel="nofollow noopener" target="_blank">${esc(img.source)}</a>, ${lic}</span></figcaption></figure>\n<!-- /auto-img -->\n`;
+  return `<!-- auto-img -->\n<figure><img src="${esc(img.src)}" alt="${esc(img.alt)}" loading="lazy" /><figcaption>${esc(img.alt.replace(/[.\s]+$/, ""))}. <span class="credit">Ảnh: ${esc(img.author)} / <a href="${esc(img.sourceUrl)}" rel="nofollow noopener" target="_blank">${esc(img.source)}</a>, ${lic}</span></figcaption></figure>\n<!-- /auto-img -->\n`;
 }
 
 // Chèn ảnh 2 và 3 vào trước tiêu đề "## " thứ 2 và thứ 3 của bài
@@ -163,7 +163,7 @@ async function processFile(file) {
   let found = [];
   if (!FIXTURE) await sleep(700); // tránh bị Wikimedia giới hạn tốc độ
   try { found = await searchCommons(query, COUNT); } catch (e) { console.warn('Commons lỗi:', e.message); }
-  if (found.length < COUNT && !FIXTURE) {
+  if (found.length < COUNT && !FIXTURE && fm.category === 'vu-tru') { // NASA chỉ hợp với bài vũ trụ
     try { found.push(...(await searchNASA(query, COUNT - found.length))); } catch (e) { console.warn('NASA lỗi:', e.message); }
   }
   if (!found.length) return console.warn(`⚠ Không tìm được ảnh phù hợp cho "${slug}" (từ khóa: ${query}). Hãy thêm imageQuery.`);
