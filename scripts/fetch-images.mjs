@@ -25,7 +25,10 @@ const FIXTURE = process.env.BKTT_FIXTURE; // dùng file JSON mẫu khi kiểm th
 
 const OK_LICENSE = /^(cc0|cc-zero|public domain|pd\b|pd-|cc by(-sa)? \d|cc-by(-sa)?-\d|attribution)/i;
 const BAD_TITLE = /(logo|flag|icon|coat of arms|signature|seal of|map of|locator|\.svg|stamp)/i;
-const strip = (h = '') => h.replace(/<[^>]*>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ').trim();
+const strip = (h = '') => h.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&')
+  .replace(/<[^>]*>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ').trim();
+// Chú thích ảnh: lấy câu đầu, tối đa 140 ký tự
+const firstSentence = (t) => { const m = t.match(/^(.{20,140}?[.!?])(\s|$)/); return (m ? m[1] : t.slice(0, 140)).trim(); };
 
 async function getJSON(url) {
   const r = await fetch(url, { headers: { 'User-Agent': UA } });
@@ -52,7 +55,7 @@ export async function searchCommons(query, want) {
     if (/^(true|yes)$/i.test(strip(m.Restrictions?.value)) ) continue;
     out.push({
       download: ii.thumburl || ii.url,
-      alt: strip(m.ImageDescription?.value || m.ObjectName?.value || p.title.replace(/^File:|\.\w+$/g, '')).slice(0, 140),
+      alt: firstSentence(strip(m.ImageDescription?.value || m.ObjectName?.value || p.title.replace(/^File:|\.\w+$/g, ''))),
       author: strip(m.Artist?.value).slice(0, 80) || 'Không rõ',
       license,
       licenseUrl: strip(m.LicenseUrl?.value) || undefined,

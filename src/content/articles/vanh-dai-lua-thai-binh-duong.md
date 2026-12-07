@@ -13,14 +13,14 @@ sources:
     url: https://education.nationalgeographic.org/resource/ring-fire/
 images:
   - src: /images/vanh-dai-lua-thai-binh-duong/1.jpg
-    alt: Contains modified Copernicus Sentinel data [2019], processed by a href=" https://twitter.com/Pierre_Markuse " rel="noreferrer nofollow" Pier
+    alt: Cột tro núi lửa nhìn từ vệ tinh Sentinel (2019)
     author: Pierre Markuse from Hamm, Germany
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ubinas_stratovolcano_activity,_Moquegua,_Peru_-_June_24th,_2019_(48137238116).jpg
   - src: /images/vanh-dai-lua-thai-binh-duong/3.jpg
-    alt: Tuvurvur volcano - part of Rabaul Caldera –– Papua New Guinea
+    alt: Núi lửa Tavurvur phun tro ở Papua New Guinea, một điểm trên Vành đai lửa
     author: Taro Taylor edit by Richard Bartz
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -39,7 +39,7 @@ Vỏ Trái Đất được chia thành nhiều **mảng kiến tạo** di chuy�
 - Có thể gây **sóng thần** khi đáy biển bị dịch chuyển mạnh.
 
 <!-- auto-img -->
-<figure><img src="/images/vanh-dai-lua-thai-binh-duong/3.jpg" alt="Tuvurvur volcano - part of Rabaul Caldera –– Papua New Guinea" loading="lazy" /><figcaption>Tuvurvur volcano - part of Rabaul Caldera –– Papua New Guinea. <span class="credit">Ảnh: Taro Taylor edit by Richard Bartz / <a href="https://commons.wikimedia.org/wiki/File:Tavurvur_volcano_edit.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vanh-dai-lua-thai-binh-duong/3.jpg" alt="Núi lửa Tavurvur phun tro ở Papua New Guinea, một điểm trên Vành đai lửa" loading="lazy" /><figcaption>Núi lửa Tavurvur phun tro ở Papua New Guinea, một điểm trên Vành đai lửa. <span class="credit">Ảnh: Taro Taylor edit by Richard Bartz / <a href="https://commons.wikimedia.org/wiki/File:Tavurvur_volcano_edit.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những sự kiện nổi tiếng

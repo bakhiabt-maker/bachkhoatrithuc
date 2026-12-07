@@ -13,20 +13,20 @@ sources:
     url: https://www.nrel.gov/pv/perovskite-solar-cells.html
 images:
   - src: /images/pin-mat-troi-perovskite/1.jpg
-    alt: '"The U.S. Department of Energy Solar Energy Technologies Office (SETO) supports research and development projects that increase the efficien'
+    alt: Một tấm pin mặt trời perovskite trong phòng thí nghiệm
     author: Dennis Schroeder / National Renewable Energy Laboratory
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Perovskite_solar_cell.jpg
   - src: /images/pin-mat-troi-perovskite/2.png
-    alt: a) Schematic of a sensitized perovskite solar cell in which the active layer consist of a layer of mesoporous TiO 2 which is coated with the
+    alt: Sơ đồ cấu tạo hai loại pin mặt trời perovskite
     author: Sevhab
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Perovskite_solar_cell_architectures_1.png
   - src: /images/pin-mat-troi-perovskite/3.jpg
-    alt: Perovskite tin solar cell
+    alt: Các mẫu pin mặt trời perovskite gốc thiếc
     author: University of Oxford Press Office
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -41,7 +41,7 @@ Hầu hết tấm pin mặt trời hiện nay được làm từ **silic**. Như
 Perovskite là tên gọi một nhóm vật liệu có cấu trúc tinh thể đặc trưng, đặt theo tên nhà khoáng vật học người Nga Lev Perovski. Một số perovskite hấp thụ ánh sáng rất tốt, chỉ cần một lớp mỏng hơn sợi tóc hàng trăm lần.
 
 <!-- auto-img -->
-<figure><img src="/images/pin-mat-troi-perovskite/2.png" alt="a) Schematic of a sensitized perovskite solar cell in which the active layer consist of a layer of mesoporous TiO 2 which is coated with the" loading="lazy" /><figcaption>a) Schematic of a sensitized perovskite solar cell in which the active layer consist of a layer of mesoporous TiO 2 which is coated with the. <span class="credit">Ảnh: Sevhab / <a href="https://commons.wikimedia.org/wiki/File:Perovskite_solar_cell_architectures_1.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/pin-mat-troi-perovskite/2.png" alt="Sơ đồ cấu tạo hai loại pin mặt trời perovskite" loading="lazy" /><figcaption>Sơ đồ cấu tạo hai loại pin mặt trời perovskite. <span class="credit">Ảnh: Sevhab / <a href="https://commons.wikimedia.org/wiki/File:Perovskite_solar_cell_architectures_1.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ưu điểm nổi bật
@@ -51,7 +51,7 @@ Perovskite là tên gọi một nhóm vật liệu có cấu trúc tinh thể đ
 - **Pin xếp chồng (tandem):** đặt lớp perovskite lên trên pin silic giúp tận dụng nhiều dải ánh sáng hơn, đạt hiệu suất vượt giới hạn của silic đơn thuần.
 
 <!-- auto-img -->
-<figure><img src="/images/pin-mat-troi-perovskite/3.jpg" alt="Perovskite tin solar cell" loading="lazy" /><figcaption>Perovskite tin solar cell. <span class="credit">Ảnh: University of Oxford Press Office / <a href="https://commons.wikimedia.org/wiki/File:Perovskite_tin_solar_cell_(13893069777).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/pin-mat-troi-perovskite/3.jpg" alt="Các mẫu pin mặt trời perovskite gốc thiếc" loading="lazy" /><figcaption>Các mẫu pin mặt trời perovskite gốc thiếc. <span class="credit">Ảnh: University of Oxford Press Office / <a href="https://commons.wikimedia.org/wiki/File:Perovskite_tin_solar_cell_(13893069777).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thách thức

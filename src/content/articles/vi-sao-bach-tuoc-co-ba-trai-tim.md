@@ -13,21 +13,21 @@ sources:
     url: https://ocean.si.edu/ocean-life/invertebrates/octopuses
 images:
   - src: /images/vi-sao-bach-tuoc-co-ba-trai-tim/1.jpg
-    alt: Common octopus ( Octopus vulgaris ), Teno-Rasca marine strip, Tenerife, Spain. This mollusc is the most studied of all octopus species. It i
+    alt: Bạch tuộc thường (Octopus vulgaris) ngụy trang dưới đáy biển Tenerife, Tây Ban Nha
     author: Diego Delso
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Pulpo_com%C3%BAn_(Octopus_vulgaris),_franja_marina_Teno-Rasca,_Tenerife,_Espa%C3%B1a,_2022-01-08,_DD_53.jpg
   - src: /images/vi-sao-bach-tuoc-co-ba-trai-tim/2.jpg
-    alt: Common octopus ( Octopus vulgaris ), Arrábida Natural Park , Portugal. This mollusc is the most studied of all octopus species. It is cosmop
+    alt: Bạch tuộc thường (Octopus vulgaris) ở Công viên tự nhiên Arrábida, Bồ Đào Nha
     author: Diego Delso
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Pulpo_com%C3%BAn_(Octopus_vulgaris),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-21,_DD_33.jpg
   - src: /images/vi-sao-bach-tuoc-co-ba-trai-tim/3.jpg
-    alt: Common octopus ( Octopus vulgaris ), Arrábida Natural Park , Portugal. This mollusc is the most studied of all octopus species. It is cosmop
+    alt: Bạch tuộc thường (Octopus vulgaris) ở Công viên tự nhiên Arrábida, Bồ Đào Nha
     author: Diego Delso
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -45,7 +45,7 @@ Bạch tuộc là một trong những sinh vật kỳ lạ nhất đại dương
 Điều thú vị là tim hệ thống gần như ngừng đập khi bạch tuộc bơi, đó là lý do chúng nhanh mệt và thường thích bò hơn là bơi.
 
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-bach-tuoc-co-ba-trai-tim/2.jpg" alt="Common octopus ( Octopus vulgaris ), Arrábida Natural Park , Portugal. This mollusc is the most studied of all octopus species. It is cosmop" loading="lazy" /><figcaption>Common octopus ( Octopus vulgaris ), Arrábida Natural Park , Portugal. This mollusc is the most studied of all octopus species. It is cosmop. <span class="credit">Ảnh: Diego Delso / <a href="https://commons.wikimedia.org/wiki/File:Pulpo_com%C3%BAn_(Octopus_vulgaris),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-21,_DD_33.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-bach-tuoc-co-ba-trai-tim/2.jpg" alt="Bạch tuộc thường (Octopus vulgaris) ở Công viên tự nhiên Arrábida, Bồ Đào Nha" loading="lazy" /><figcaption>Bạch tuộc thường (Octopus vulgaris) ở Công viên tự nhiên Arrábida, Bồ Đào Nha. <span class="credit">Ảnh: Diego Delso / <a href="https://commons.wikimedia.org/wiki/File:Pulpo_com%C3%BAn_(Octopus_vulgaris),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-21,_DD_33.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Máu xanh nhờ đồng
@@ -53,7 +53,7 @@ Bạch tuộc là một trong những sinh vật kỳ lạ nhất đại dương
 Máu người có màu đỏ nhờ **hemoglobin** chứa sắt. Còn bạch tuộc dùng **hemocyanin**, một protein chứa đồng, khiến máu có màu xanh lam khi gắn với oxy. Hemocyanin vận chuyển oxy hiệu quả hơn trong nước lạnh và nghèo oxy, phù hợp với môi trường sống dưới biển sâu.
 
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-bach-tuoc-co-ba-trai-tim/3.jpg" alt="Common octopus ( Octopus vulgaris ), Arrábida Natural Park , Portugal. This mollusc is the most studied of all octopus species. It is cosmop" loading="lazy" /><figcaption>Common octopus ( Octopus vulgaris ), Arrábida Natural Park , Portugal. This mollusc is the most studied of all octopus species. It is cosmop. <span class="credit">Ảnh: Diego Delso / <a href="https://commons.wikimedia.org/wiki/File:Pulpo_com%C3%BAn_(Octopus_vulgaris),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-21,_DD_46.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-bach-tuoc-co-ba-trai-tim/3.jpg" alt="Bạch tuộc thường (Octopus vulgaris) ở Công viên tự nhiên Arrábida, Bồ Đào Nha" loading="lazy" /><figcaption>Bạch tuộc thường (Octopus vulgaris) ở Công viên tự nhiên Arrábida, Bồ Đào Nha. <span class="credit">Ảnh: Diego Delso / <a href="https://commons.wikimedia.org/wiki/File:Pulpo_com%C3%BAn_(Octopus_vulgaris),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-21,_DD_46.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## "Bộ não" phân tán

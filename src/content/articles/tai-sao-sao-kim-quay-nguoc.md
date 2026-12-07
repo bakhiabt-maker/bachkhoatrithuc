@@ -14,19 +14,19 @@ sources:
     url: https://science.nasa.gov/venus/venus-facts/
 images:
   - src: /images/tai-sao-sao-kim-quay-nguoc/1.jpg
-    alt: "PIA23791: Venus from Mariner 10 https://photojournal.jpl.nasa.gov/catalog/PIA23791 Click here for the combined view for PIA23791 Click on an"
+    alt: Sao Kim chụp từ tàu thăm dò Mariner 10 của NASA
     author: NASA/JPL-Caltech
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:PIA23791-Venus-RealAndEnhancedContrastViews-20200608_(cropped).jpg
   - src: /images/tai-sao-sao-kim-quay-nguoc/2.jpg
-    alt: This global view of the surface of Venus is centered at 180 degrees east longitude. Magellan synthetic aperture radar mosaics from the first
+    alt: Bề mặt Sao Kim dựng từ dữ liệu radar của tàu Magellan
     author: NASA/JPL
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Venus_globe.jpg
   - src: /images/tai-sao-sao-kim-quay-nguoc/3.jpg
-    alt: The northern hemisphere is displayed in this global view of the surface of Venus. The north pole is at the center of the image, with 0 degre
+    alt: Bắc bán cầu Sao Kim nhìn từ dữ liệu radar của tàu Magellan
     author: NASA/JPL
     license: Public domain
     source: Wikimedia Commons
@@ -40,7 +40,7 @@ Nếu bạn đứng được trên bề mặt Sao Kim (điều gần như bất 
 Sao Kim cần khoảng **243 ngày Trái Đất** để tự quay một vòng, nhưng chỉ mất khoảng **225 ngày** để quay hết một vòng quanh Mặt Trời. Nói cách khác, "ngày thiên văn" ở đây còn dài hơn cả "năm". Tuy vậy, do kết hợp giữa hai chuyển động ngược chiều nhau, khoảng thời gian từ lúc Mặt Trời mọc đến lần mọc tiếp theo chỉ vào khoảng 117 ngày Trái Đất.
 
 <!-- auto-img -->
-<figure><img src="/images/tai-sao-sao-kim-quay-nguoc/2.jpg" alt="This global view of the surface of Venus is centered at 180 degrees east longitude. Magellan synthetic aperture radar mosaics from the first" loading="lazy" /><figcaption>This global view of the surface of Venus is centered at 180 degrees east longitude. Magellan synthetic aperture radar mosaics from the first. <span class="credit">Ảnh: NASA/JPL / <a href="https://commons.wikimedia.org/wiki/File:Venus_globe.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/tai-sao-sao-kim-quay-nguoc/2.jpg" alt="Bề mặt Sao Kim dựng từ dữ liệu radar của tàu Magellan" loading="lazy" /><figcaption>Bề mặt Sao Kim dựng từ dữ liệu radar của tàu Magellan. <span class="credit">Ảnh: NASA/JPL / <a href="https://commons.wikimedia.org/wiki/File:Venus_globe.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những giả thuyết chính
@@ -52,7 +52,7 @@ Sao Kim cần khoảng **243 ngày Trái Đất** để tự quay một vòng, n
 > Sao Kim không phải trường hợp duy nhất: Sao Thiên Vương cũng có trục quay nghiêng tới khoảng 98°, gần như "nằm nghiêng" khi quay quanh Mặt Trời.
 
 <!-- auto-img -->
-<figure><img src="/images/tai-sao-sao-kim-quay-nguoc/3.jpg" alt="The northern hemisphere is displayed in this global view of the surface of Venus. The north pole is at the center of the image, with 0 degre" loading="lazy" /><figcaption>The northern hemisphere is displayed in this global view of the surface of Venus. The north pole is at the center of the image, with 0 degre. <span class="credit">Ảnh: NASA/JPL / <a href="https://commons.wikimedia.org/wiki/File:PIA00271_Venus_(Computer_Simulated_Global_View_of_the_Northern_Hemisphere).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/tai-sao-sao-kim-quay-nguoc/3.jpg" alt="Bắc bán cầu Sao Kim nhìn từ dữ liệu radar của tàu Magellan" loading="lazy" /><figcaption>Bắc bán cầu Sao Kim nhìn từ dữ liệu radar của tàu Magellan. <span class="credit">Ảnh: NASA/JPL / <a href="https://commons.wikimedia.org/wiki/File:PIA00271_Venus_(Computer_Simulated_Global_View_of_the_Northern_Hemisphere).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao điều này quan trọng?

@@ -13,21 +13,21 @@ sources:
     url: https://spaceplace.nasa.gov/blue-sky/
 images:
   - src: /images/vi-sao-bau-troi-mau-xanh/1.jpg
-    alt: Pirogue running on the Mekong in front of an island hosting a Samanea saman (rain tree) and other trees, at sunset with pink clouds, seen fr
+    alt: Thuyền trên sông Mê Kông lúc hoàng hôn, mây ửng hồng
     author: Basile Morin
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Pirogue_running_on_the_Mekong_at_sunset_with_pink_clouds_in_Don_Det_Laos.jpg
   - src: /images/vi-sao-bau-troi-mau-xanh/2.jpg
-    alt: Colorful sky with luminous orange and gray clouds reflecting in the water of a paddy field , at sunset, during the monsoon , and mountains o
+    alt: Bầu trời hoàng hôn rực cam phản chiếu trên ruộng lúa mùa mưa
     author: Basile Morin
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Colorful_sky_with_orange_clouds_reflecting_in_the_water_of_a_paddy_field,_at_sunset,_Vang_Vieng,_Laos.jpg
   - src: /images/vi-sao-bau-troi-mau-xanh/3.jpg
-    alt: Water reflection of sunset with gray and orange clouds over the Xe Don River, and three boats moored to the bank in Pakse , Laos .
+    alt: Hoàng hôn trên sông Xe Don ở Pakse, Lào
     author: Basile Morin
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -42,7 +42,7 @@ images:
 Khi đi vào khí quyển, ánh sáng va chạm với các phân tử nitơ và oxy rất nhỏ. Những phân tử này **tán xạ ánh sáng bước sóng ngắn mạnh hơn nhiều** so với bước sóng dài. Kết quả là ánh sáng xanh bị "rải" đi khắp bầu trời, và dù nhìn về hướng nào ta cũng thấy màu xanh.
 
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-bau-troi-mau-xanh/2.jpg" alt="Colorful sky with luminous orange and gray clouds reflecting in the water of a paddy field , at sunset, during the monsoon , and mountains o" loading="lazy" /><figcaption>Colorful sky with luminous orange and gray clouds reflecting in the water of a paddy field , at sunset, during the monsoon , and mountains o. <span class="credit">Ảnh: Basile Morin / <a href="https://commons.wikimedia.org/wiki/File:Colorful_sky_with_orange_clouds_reflecting_in_the_water_of_a_paddy_field,_at_sunset,_Vang_Vieng,_Laos.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-bau-troi-mau-xanh/2.jpg" alt="Bầu trời hoàng hôn rực cam phản chiếu trên ruộng lúa mùa mưa" loading="lazy" /><figcaption>Bầu trời hoàng hôn rực cam phản chiếu trên ruộng lúa mùa mưa. <span class="credit">Ảnh: Basile Morin / <a href="https://commons.wikimedia.org/wiki/File:Colorful_sky_with_orange_clouds_reflecting_in_the_water_of_a_paddy_field,_at_sunset,_Vang_Vieng,_Laos.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Sao không phải màu tím?
@@ -54,7 +54,7 @@ Khi đi vào khí quyển, ánh sáng va chạm với các phân tử nitơ và 
 - Mắt người nhạy với màu xanh hơn nhiều so với màu tím.
 
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-bau-troi-mau-xanh/3.jpg" alt="Water reflection of sunset with gray and orange clouds over the Xe Don River, and three boats moored to the bank in Pakse , Laos ." loading="lazy" /><figcaption>Water reflection of sunset with gray and orange clouds over the Xe Don River, and three boats moored to the bank in Pakse , Laos .. <span class="credit">Ảnh: Basile Morin / <a href="https://commons.wikimedia.org/wiki/File:Water_reflection_of_sunset_with_gray_and_orange_clouds_and_boats_moored_to_the_bank_in_Pakse_Laos.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-bau-troi-mau-xanh/3.jpg" alt="Hoàng hôn trên sông Xe Don ở Pakse, Lào" loading="lazy" /><figcaption>Hoàng hôn trên sông Xe Don ở Pakse, Lào. <span class="credit">Ảnh: Basile Morin / <a href="https://commons.wikimedia.org/wiki/File:Water_reflection_of_sunset_with_gray_and_orange_clouds_and_boats_moored_to_the_bank_in_Pakse_Laos.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hoàng hôn đỏ rực
