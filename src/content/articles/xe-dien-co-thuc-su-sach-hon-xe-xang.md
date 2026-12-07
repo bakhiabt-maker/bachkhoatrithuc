@@ -1,18 +1,26 @@
 ---
-title: "Xe điện có thực sự sạch hơn xe xăng?"
-description: "Xe điện không thải khí khi chạy, nhưng việc sản xuất pin và nguồn điện để sạc cũng tạo phát thải. Các phân tích vòng đời cho thấy bức tranh tổng thể."
+title: Xe điện có thực sự sạch hơn xe xăng?
+description: Xe điện không thải khí khi chạy, nhưng việc sản xuất pin và nguồn điện để sạc cũng tạo phát thải. Các phân tích vòng đời cho thấy bức tranh tổng thể.
 date: 2026-11-28
 category: cong-nghe
-imageQuery: "electric car charging station"
+imageQuery: electric car charging station
 tags:
-  - "xe điện"
-  - "môi trường"
-  - "năng lượng"
+  - xe điện
+  - môi trường
+  - năng lượng
 sources:
-  - name: "Wikipedia (English) – Electric vehicle"
-    url: "https://en.wikipedia.org/wiki/Electric_vehicle"
-  - name: "IEA – Global EV Outlook"
-    url: "https://www.iea.org/reports/global-ev-outlook-2024"
+  - name: Wikipedia (English) – Electric vehicle
+    url: https://en.wikipedia.org/wiki/Electric_vehicle
+  - name: IEA – Global EV Outlook
+    url: https://www.iea.org/reports/global-ev-outlook-2024
+images:
+  - src: /images/xe-dien-co-thuc-su-sach-hon-xe-xang/1.jpg
+    alt: David Norris with Ford Focus electric cars
+    author: Fred Deaton
+    license: Public domain (NASA)
+    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
+    source: NASA Image Library
+    sourceUrl: https://images.nasa.gov/details/MSFC-1701311
 ---
 
 Xe điện đang xuất hiện ngày càng nhiều trên đường phố Việt Nam. Một câu hỏi hay được đặt ra: nếu điện vẫn phát từ than đá, xe điện có thật sự "xanh"?

@@ -1,18 +1,26 @@
 ---
-title: "Vì sao nước đá lại nổi trên mặt nước?"
-description: "Hầu hết chất rắn nặng hơn dạng lỏng của chính nó, nhưng nước đá thì ngược lại. Đặc điểm kỳ lạ này giúp sự sống dưới nước tồn tại qua mùa đông."
+title: Vì sao nước đá lại nổi trên mặt nước?
+description: Hầu hết chất rắn nặng hơn dạng lỏng của chính nó, nhưng nước đá thì ngược lại. Đặc điểm kỳ lạ này giúp sự sống dưới nước tồn tại qua mùa đông.
 date: 2026-11-30
 category: khoa-hoc
-imageQuery: "ice cubes floating water"
+imageQuery: ice cubes floating water
 tags:
-  - "nước"
-  - "liên kết hydro"
-  - "vật lý"
+  - nước
+  - liên kết hydro
+  - vật lý
 sources:
-  - name: "Wikipedia (English) – Ice"
-    url: "https://en.wikipedia.org/wiki/Ice"
-  - name: "Wikipedia (English) – Properties of water"
-    url: "https://en.wikipedia.org/wiki/Properties_of_water"
+  - name: Wikipedia (English) – Ice
+    url: https://en.wikipedia.org/wiki/Ice
+  - name: Wikipedia (English) – Properties of water
+    url: https://en.wikipedia.org/wiki/Properties_of_water
+images:
+  - src: /images/vi-sao-nuoc-da-lai-noi-tren-mat-nuoc/1.jpg
+    alt: Earth Observations taken by the Expedition 13 crew
+    author: JSC
+    license: Public domain (NASA)
+    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
+    source: NASA Image Library
+    sourceUrl: https://images.nasa.gov/details/iss013e06947
 ---
 
 Thả viên đá vào cốc nước, nó nổi lên. Điều này quen thuộc đến mức ít ai thắc mắc. Thế nhưng với hầu hết các chất, dạng rắn đặc hơn dạng lỏng và sẽ chìm xuống. Nước là một ngoại lệ hiếm hoi.

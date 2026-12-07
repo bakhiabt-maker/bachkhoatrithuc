@@ -1,18 +1,26 @@
 ---
-title: "Vì sao chúng ta có vân tay?"
-description: "Vân tay hình thành từ trong bụng mẹ và mỗi người một khác, kể cả cặp song sinh cùng trứng. Vậy những đường vân này để làm gì?"
+title: Vì sao chúng ta có vân tay?
+description: Vân tay hình thành từ trong bụng mẹ và mỗi người một khác, kể cả cặp song sinh cùng trứng. Vậy những đường vân này để làm gì?
 date: 2026-11-29
 category: kham-pha
-imageQuery: "fingerprint close up"
+imageQuery: fingerprint close up
 tags:
-  - "vân tay"
-  - "cơ thể người"
-  - "hỏi đáp vì sao"
+  - vân tay
+  - cơ thể người
+  - hỏi đáp vì sao
 sources:
-  - name: "Wikipedia (English) – Fingerprint"
-    url: "https://en.wikipedia.org/wiki/Fingerprint"
-  - name: "Wikipedia (English) – Dermatoglyphics"
-    url: "https://en.wikipedia.org/wiki/Dermatoglyphics"
+  - name: Wikipedia (English) – Fingerprint
+    url: https://en.wikipedia.org/wiki/Fingerprint
+  - name: Wikipedia (English) – Dermatoglyphics
+    url: https://en.wikipedia.org/wiki/Dermatoglyphics
+images:
+  - src: /images/vi-sao-chung-ta-co-van-tay/1.jpg
+    alt: Close-up of a Mars Meteorite
+    author: NASA/JPL-Caltech
+    license: Public domain (NASA)
+    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
+    source: NASA Image Library
+    sourceUrl: https://images.nasa.gov/details/PIA22246
 ---
 
 Trên đầu mỗi ngón tay có những đường vân nhỏ uốn lượn thành vòng, xoáy hay hình cung. Chúng là "chữ ký sinh học" đã được dùng để nhận dạng người từ hơn một thế kỷ nay.

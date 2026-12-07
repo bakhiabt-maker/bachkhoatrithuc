@@ -1,18 +1,33 @@
 ---
-title: "Nơi nóng nhất và lạnh nhất trên Trái Đất là đâu?"
-description: "Thung lũng Chết ở Mỹ giữ kỷ lục nhiệt độ không khí cao nhất 56,7°C, còn trạm Vostok ở Nam Cực từng ghi nhận −89,2°C."
+title: Nơi nóng nhất và lạnh nhất trên Trái Đất là đâu?
+description: Thung lũng Chết ở Mỹ giữ kỷ lục nhiệt độ không khí cao nhất 56,7°C, còn trạm Vostok ở Nam Cực từng ghi nhận −89,2°C.
 date: 2026-11-28
 category: kham-pha
-imageQuery: "Death Valley Furnace Creek"
+imageQuery: Death Valley Furnace Creek
 tags:
-  - "kỷ lục"
-  - "thời tiết"
-  - "khí hậu"
+  - kỷ lục
+  - thời tiết
+  - khí hậu
 sources:
-  - name: "Wikipedia (English) – Highest temperature recorded on Earth"
-    url: "https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth"
-  - name: "Wikipedia (English) – Lowest temperature recorded on Earth"
-    url: "https://en.wikipedia.org/wiki/Lowest_temperature_recorded_on_Earth"
+  - name: Wikipedia (English) – Highest temperature recorded on Earth
+    url: https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth
+  - name: Wikipedia (English) – Lowest temperature recorded on Earth
+    url: https://en.wikipedia.org/wiki/Lowest_temperature_recorded_on_Earth
+images:
+  - src: /images/noi-nong-nhat-va-lanh-nhat-tren-trai-dat-la-dau/1.jpg
+    alt: Death Valley, California
+    author: JSC
+    license: Public domain (NASA)
+    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
+    source: NASA Image Library
+    sourceUrl: https://images.nasa.gov/details/sts059-s-026
+  - src: /images/noi-nong-nhat-va-lanh-nhat-tren-trai-dat-la-dau/2.jpg
+    alt: Death Valley Heats Up
+    author: NASA/JPL-Caltech
+    license: Public domain (NASA)
+    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
+    source: NASA Image Library
+    sourceUrl: https://images.nasa.gov/details/PIA23787
 ---
 
 Trái Đất có những nơi khắc nghiệt đến mức khó tin. Dưới đây là những kỷ lục nhiệt độ được Tổ chức Khí tượng Thế giới (WMO) ghi nhận.
@@ -24,6 +39,10 @@ Ngày 10/7/1913, trạm Furnace Creek ở Thung lũng Chết (California) ghi nh
 Thung lũng Chết nóng như vậy vì nằm thấp hơn mực nước biển (điểm thấp nhất khoảng −86 m), bao quanh bởi núi cao chắn hơi ẩm, không khí khô và nóng bị giữ lại trong lòng chảo.
 
 Kỷ lục 58°C ở El Azizia (Libya) năm 1922 từng được công nhận suốt 90 năm, nhưng năm 2012 WMO đã hủy bỏ sau khi điều tra phát hiện sai sót trong cách đo.
+
+<!-- auto-img -->
+<figure><img src="/images/noi-nong-nhat-va-lanh-nhat-tren-trai-dat-la-dau/2.jpg" alt="Death Valley Heats Up" loading="lazy" /><figcaption>Death Valley Heats Up. <span class="credit">Ảnh: NASA/JPL-Caltech / <a href="https://images.nasa.gov/details/PIA23787" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Mặt đất còn nóng hơn
 
