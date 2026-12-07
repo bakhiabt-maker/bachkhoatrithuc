@@ -1,20 +1,42 @@
 ---
-title: "Rãnh Mariana sâu đến mức nào?"
-description: "Điểm sâu nhất đại dương ở rãnh Mariana sâu gần 11 km. Nếu đặt đỉnh Everest xuống đó, đỉnh núi vẫn còn cách mặt nước hơn 2 km."
+title: Rãnh Mariana sâu đến mức nào?
+description: Điểm sâu nhất đại dương ở rãnh Mariana sâu gần 11 km. Nếu đặt đỉnh Everest xuống đó, đỉnh núi vẫn còn cách mặt nước hơn 2 km.
 date: 2026-11-28
 category: kham-pha
-imageQuery: "Mariana Trench Challenger Deep"
+imageQuery: Mariana Trench Challenger Deep
 tags:
-  - "rãnh mariana"
-  - "đại dương"
-  - "kỷ lục"
+  - rãnh mariana
+  - đại dương
+  - kỷ lục
 sources:
-  - name: "Wikipedia (English) – Mariana Trench"
-    url: "https://en.wikipedia.org/wiki/Mariana_Trench"
-  - name: "Wikipedia (English) – Challenger Deep"
-    url: "https://en.wikipedia.org/wiki/Challenger_Deep"
-  - name: "Wikipedia (English) – Trieste (bathyscaphe)"
-    url: "https://en.wikipedia.org/wiki/Trieste_(bathyscaphe)"
+  - name: Wikipedia (English) – Mariana Trench
+    url: https://en.wikipedia.org/wiki/Mariana_Trench
+  - name: Wikipedia (English) – Challenger Deep
+    url: https://en.wikipedia.org/wiki/Challenger_Deep
+  - name: Wikipedia (English) – Trieste (bathyscaphe)
+    url: https://en.wikipedia.org/wiki/Trieste_(bathyscaphe)
+images:
+  - src: /images/ranh-mariana-sau-den-muc-nao/1.jpg
+    alt: This map was created by the DSSV Pressure Drop's Kngsberg EM124 sonar system over the course of two weeks to map the Challenger Deep in the
+    author: Vlvescovo
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Challenger_Deep_EM124_Sonar_Map_and_Diving_History_101119.jpg
+  - src: /images/ranh-mariana-sau-den-muc-nao/2.jpg
+    alt: GEBCO 2019 bathymetry of the Challenger Deep and the Sirena Deep.
+    author: Cassandra Bongiovanni, Heather A. Stewart and Alan J. Jamieson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:GEBCO_2019_bathymetry_Challenger_Deep_and_Sirena_Deep.jpg
+  - src: /images/ranh-mariana-sau-den-muc-nao/3.jpg
+    alt: This photograph was taken by submersible pilot and explorer Victor L.
+    author: Vlvescovo
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Photo_of_Dr._Dawn_Wright_with_Snoopy_at_Challenger_Deep_071222_in_the_submersible_DSV_Limiting_Factor.jpg
 ---
 
 Con người đã lên tới Mặt Trăng, nhưng nơi sâu nhất trên chính hành tinh của mình lại có ít người đặt chân tới hơn. Đó là **vực Challenger** ở đáy rãnh Mariana.
@@ -25,9 +47,17 @@ Rãnh Mariana nằm ở tây Thái Bình Dương, phía đông quần đảo Mar
 
 Nếu đặt đỉnh Everest (8.849 m) xuống đáy vực, đỉnh núi vẫn còn chìm dưới mặt nước khoảng 2 km.
 
+<!-- auto-img -->
+<figure><img src="/images/ranh-mariana-sau-den-muc-nao/2.jpg" alt="GEBCO 2019 bathymetry of the Challenger Deep and the Sirena Deep." loading="lazy" /><figcaption>GEBCO 2019 bathymetry of the Challenger Deep and the Sirena Deep.. <span class="credit">Ảnh: Cassandra Bongiovanni, Heather A. Stewart and Alan J. Jamieson / <a href="https://commons.wikimedia.org/wiki/File:GEBCO_2019_bathymetry_Challenger_Deep_and_Sirena_Deep.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vì sao lại sâu như vậy?
 
 Rãnh Mariana là nơi **mảng Thái Bình Dương** chìm xuống dưới **mảng Philippines** (và mảng Mariana nhỏ). Mảng Thái Bình Dương rất cổ, nặng và đặc, nên lún xuống dốc đứng, tạo ra rãnh sâu nhất hành tinh. Hoạt động hút chìm này cũng tạo ra chuỗi đảo núi lửa Mariana.
+
+<!-- auto-img -->
+<figure><img src="/images/ranh-mariana-sau-den-muc-nao/3.jpg" alt="This photograph was taken by submersible pilot and explorer Victor L." loading="lazy" /><figcaption>This photograph was taken by submersible pilot and explorer Victor L.. <span class="credit">Ảnh: Vlvescovo / <a href="https://commons.wikimedia.org/wiki/File:Photo_of_Dr._Dawn_Wright_with_Snoopy_at_Challenger_Deep_071222_in_the_submersible_DSV_Limiting_Factor.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Áp suất khổng lồ
 

@@ -1,20 +1,42 @@
 ---
-title: "Blockchain là gì? Giải thích dễ hiểu cho người mới"
-description: "Blockchain là một cuốn sổ cái được chép ra hàng nghìn bản và khóa bằng mật mã, khiến việc sửa đổi lịch sử gần như không thể."
+title: Blockchain là gì? Giải thích dễ hiểu cho người mới
+description: Blockchain là một cuốn sổ cái được chép ra hàng nghìn bản và khóa bằng mật mã, khiến việc sửa đổi lịch sử gần như không thể.
 date: 2026-11-28
 category: cong-nghe
-imageQuery: "blockchain concept"
+imageQuery: blockchain concept
 tags:
-  - "blockchain"
-  - "tiền mã hóa"
-  - "mật mã học"
+  - blockchain
+  - tiền mã hóa
+  - mật mã học
 sources:
-  - name: "Wikipedia (English) – Blockchain"
-    url: "https://en.wikipedia.org/wiki/Blockchain"
-  - name: "Wikipedia (English) – Bitcoin"
-    url: "https://en.wikipedia.org/wiki/Bitcoin"
-  - name: "Satoshi Nakamoto – Bitcoin whitepaper (2008)"
-    url: "https://bitcoin.org/bitcoin.pdf"
+  - name: Wikipedia (English) – Blockchain
+    url: https://en.wikipedia.org/wiki/Blockchain
+  - name: Wikipedia (English) – Bitcoin
+    url: https://en.wikipedia.org/wiki/Bitcoin
+  - name: Satoshi Nakamoto – Bitcoin whitepaper (2008)
+    url: https://bitcoin.org/bitcoin.pdf
+images:
+  - src: /images/blockchain-la-gi-giai-thich-de-hieu-cho-nguoi-moi/1.jpg
+    alt: Books about Bitcoin, cryptocurrency and blockchain at Donner Rotterdam, 22 December 2017
+    author: Someone Not Awful
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Blockchain_books_Donner_Rotterdam_22_Dec_2017.jpg
+  - src: /images/blockchain-la-gi-giai-thich-de-hieu-cho-nguoi-moi/2.png
+    alt: Non Fungible Technology - Sale
+    author: NonFungibleTechnology
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:NFT-Consulting-Blockchain-Background-Decentralized-Finance-112.png
+  - src: /images/blockchain-la-gi-giai-thich-de-hieu-cho-nguoi-moi/3.png
+    alt: NFT Liquidity Protocol - Overview
+    author: NonFungibleTechnology
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:NFT-Consulting-Blockchain-Background-Decentralized-Finance-Defi-Protocol2.png
 ---
 
 Blockchain thường được nhắc tới cùng Bitcoin và tiền mã hóa. Nhưng bản thân công nghệ này là một ý tưởng khá đơn giản về cách ghi chép dữ liệu.
@@ -25,6 +47,10 @@ Hãy tưởng tượng một lớp học có quỹ lớp. Thay vì chỉ thủ q
 
 Blockchain chính là một cuốn sổ cái như vậy, được sao chép trên hàng nghìn máy tính khắp thế giới.
 
+<!-- auto-img -->
+<figure><img src="/images/blockchain-la-gi-giai-thich-de-hieu-cho-nguoi-moi/2.png" alt="Non Fungible Technology - Sale" loading="lazy" /><figcaption>Non Fungible Technology - Sale. <span class="credit">Ảnh: NonFungibleTechnology / <a href="https://commons.wikimedia.org/wiki/File:NFT-Consulting-Blockchain-Background-Decentralized-Finance-112.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## "Khối" và "chuỗi"
 
 - Dữ liệu (ví dụ các giao dịch) được gom thành từng **khối** (block).
@@ -32,6 +58,10 @@ Blockchain chính là một cuốn sổ cái như vậy, được sao chép trê
 - Các khối nối với nhau thành **chuỗi** (chain).
 
 Mã băm có đặc điểm: chỉ cần thay đổi một ký tự trong dữ liệu, mã băm sẽ thay đổi hoàn toàn. Vì vậy, nếu ai đó sửa một khối cũ, mọi khối phía sau đều bị "gãy", phải tính lại toàn bộ, điều gần như bất khả thi trên mạng lưới lớn.
+
+<!-- auto-img -->
+<figure><img src="/images/blockchain-la-gi-giai-thich-de-hieu-cho-nguoi-moi/3.png" alt="NFT Liquidity Protocol - Overview" loading="lazy" /><figcaption>NFT Liquidity Protocol - Overview. <span class="credit">Ảnh: NonFungibleTechnology / <a href="https://commons.wikimedia.org/wiki/File:NFT-Consulting-Blockchain-Background-Decentralized-Finance-Defi-Protocol2.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Ai được ghi khối mới?
 

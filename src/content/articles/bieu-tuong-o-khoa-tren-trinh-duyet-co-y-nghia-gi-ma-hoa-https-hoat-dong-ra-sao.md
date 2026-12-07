@@ -1,18 +1,26 @@
 ---
-title: "Biểu tượng ổ khóa trên trình duyệt có ý nghĩa gì? Mã hóa HTTPS hoạt động ra sao"
-description: "HTTPS mã hóa dữ liệu giữa bạn và trang web, để người ở giữa không đọc trộm được. Nhưng ổ khóa không có nghĩa trang web đó đáng tin."
+title: Biểu tượng ổ khóa trên trình duyệt có ý nghĩa gì? Mã hóa HTTPS hoạt động ra sao
+description: HTTPS mã hóa dữ liệu giữa bạn và trang web, để người ở giữa không đọc trộm được. Nhưng ổ khóa không có nghĩa trang web đó đáng tin.
 date: 2026-11-30
 category: cong-nghe
-imageQuery: "padlock browser HTTPS"
+imageQuery: padlock browser HTTPS
 tags:
-  - "https"
-  - "mã hóa"
-  - "an toàn mạng"
+  - https
+  - mã hóa
+  - an toàn mạng
 sources:
-  - name: "Wikipedia (English) – HTTPS"
-    url: "https://en.wikipedia.org/wiki/HTTPS"
-  - name: "Wikipedia (English) – Public-key cryptography"
-    url: "https://en.wikipedia.org/wiki/Public-key_cryptography"
+  - name: Wikipedia (English) – HTTPS
+    url: https://en.wikipedia.org/wiki/HTTPS
+  - name: Wikipedia (English) – Public-key cryptography
+    url: https://en.wikipedia.org/wiki/Public-key_cryptography
+images:
+  - src: /images/bieu-tuong-o-khoa-tren-trinh-duyet-co-y-nghia-gi-ma-hoa-https-hoat-dong-ra-sao/1.jpg
+    alt: Spring mechanism end-cap from a medieval copper alloy cylindrical padlock for a slide key with a spring strip riveted to the centre.
+    author: Norfolk County Council, Andrew Williams, 2020-05-13 17:02:35
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Spring_mechanism_end-cap_from_a_medieval_padlock_(FindID_970363).jpg
 ---
 
 Khi truy cập ngân hàng trực tuyến hay trang mua sắm, bạn thường thấy chữ **https://** và một biểu tượng ổ khóa (hoặc biểu tượng cài đặt) ở thanh địa chỉ. Điều đó có nghĩa là kết nối của bạn đang được mã hóa.

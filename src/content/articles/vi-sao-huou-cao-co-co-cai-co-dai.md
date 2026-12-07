@@ -1,18 +1,40 @@
 ---
-title: "Vì sao hươu cao cổ có cái cổ dài?"
-description: "Cổ hươu cao cổ dài tới gần 2 mét nhưng chỉ có 7 đốt sống, giống con người. Các nhà khoa học vẫn tranh luận vì sao nó tiến hóa dài như vậy."
+title: Vì sao hươu cao cổ có cái cổ dài?
+description: Cổ hươu cao cổ dài tới gần 2 mét nhưng chỉ có 7 đốt sống, giống con người. Các nhà khoa học vẫn tranh luận vì sao nó tiến hóa dài như vậy.
 date: 2026-11-29
 category: sinh-hoc
-imageQuery: "giraffe neck"
+imageQuery: giraffe neck
 tags:
-  - "hươu cao cổ"
-  - "tiến hóa"
-  - "động vật"
+  - hươu cao cổ
+  - tiến hóa
+  - động vật
 sources:
-  - name: "Wikipedia (English) – Giraffe"
-    url: "https://en.wikipedia.org/wiki/Giraffe"
-  - name: "Wikipedia (English) – Evolution of the giraffe"
-    url: "https://en.wikipedia.org/wiki/Evolution_of_the_giraffe"
+  - name: Wikipedia (English) – Giraffe
+    url: https://en.wikipedia.org/wiki/Giraffe
+  - name: Wikipedia (English) – Evolution of the giraffe
+    url: https://en.wikipedia.org/wiki/Evolution_of_the_giraffe
+images:
+  - src: /images/vi-sao-huou-cao-co-co-cai-co-dai/1.jpg
+    alt: Fighting giraffes in Ithala Game Reserve, northern KwaZulu-Natal, South Africa
+    author: Luca Galuzzi ( Lucag )
+    license: CC BY-SA 2.5
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.5
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Giraffe_Ithala_KZN_South_Africa_Luca_Galuzzi_2004.JPG
+  - src: /images/vi-sao-huou-cao-co-co-cai-co-dai/2.jpg
+    alt: Giraffe With Neck Bowed
+    author: Eric Kilby
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Giraffe_With_Neck_Bowed.jpg
+  - src: /images/vi-sao-huou-cao-co-co-cai-co-dai/3.jpg
+    alt: Two giraffes fighting for whatever reason by swinging their necks together.
+    author: Bjørn Christian Tørrissen
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Giraffe-Necking-Etosha.JPG
 ---
 
 Hươu cao cổ là động vật cao nhất trên cạn, con đực có thể cao gần 6 mét. Riêng phần cổ đã dài khoảng 1,8–2 mét. Cái cổ ấy từng là ví dụ kinh điển trong các cuộc tranh luận về tiến hóa.
@@ -23,6 +45,10 @@ Hươu cao cổ là động vật cao nhất trên cạn, con đực có thể c
 
 Theo thuyết **chọn lọc tự nhiên** của Charles Darwin, trong quần thể luôn có những cá thể cổ dài hơn một chút do biến dị di truyền. Nếu cổ dài mang lại lợi thế sinh tồn hoặc sinh sản, những cá thể đó để lại nhiều con hơn, và qua nhiều thế hệ, cổ dài dần.
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-huou-cao-co-co-cai-co-dai/2.jpg" alt="Giraffe With Neck Bowed" loading="lazy" /><figcaption>Giraffe With Neck Bowed. <span class="credit">Ảnh: Eric Kilby / <a href="https://commons.wikimedia.org/wiki/File:Giraffe_With_Neck_Bowed.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Lợi thế là gì? Hai giả thuyết chính
 
 **1. Với lá trên cao.** Ở thảo nguyên châu Phi, cổ dài giúp hươu cao cổ ăn được lá keo trên cao mà các loài ăn cỏ khác không với tới, nhất là vào mùa khô khan hiếm thức ăn.
@@ -30,6 +56,10 @@ Theo thuyết **chọn lọc tự nhiên** của Charles Darwin, trong quần th
 **2. Cạnh tranh bạn tình.** Hươu cao cổ đực đánh nhau bằng cách vung cổ như cây búa, quật đầu vào đối thủ. Con đực có cổ dài và đầu nặng thường thắng thế và có nhiều cơ hội giao phối hơn.
 
 Thực tế, có thể cả hai yếu tố cùng góp phần.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-huou-cao-co-co-cai-co-dai/3.jpg" alt="Two giraffes fighting for whatever reason by swinging their necks together." loading="lazy" /><figcaption>Two giraffes fighting for whatever reason by swinging their necks together.. <span class="credit">Ảnh: Bjørn Christian Tørrissen / <a href="https://commons.wikimedia.org/wiki/File:Giraffe-Necking-Etosha.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Chỉ 7 đốt sống cổ
 

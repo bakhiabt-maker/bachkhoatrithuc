@@ -1,20 +1,28 @@
 ---
-title: "Thạch sùng bám trên trần nhà bằng cách nào?"
-description: "Bàn chân thạch sùng, tắc kè có hàng triệu sợi lông siêu nhỏ, tạo lực hút giữa các phân tử đủ để giữ chúng dính chặt vào trần nhà."
+title: Thạch sùng bám trên trần nhà bằng cách nào?
+description: Bàn chân thạch sùng, tắc kè có hàng triệu sợi lông siêu nhỏ, tạo lực hút giữa các phân tử đủ để giữ chúng dính chặt vào trần nhà.
 date: 2026-11-27
 category: sinh-hoc
-imageQuery: "gecko foot setae"
+imageQuery: gecko foot setae
 tags:
-  - "thạch sùng"
-  - "tắc kè"
-  - "lực van der waals"
+  - thạch sùng
+  - tắc kè
+  - lực van der waals
 sources:
-  - name: "Wikipedia (English) – Gecko"
-    url: "https://en.wikipedia.org/wiki/Gecko"
-  - name: "Wikipedia (English) – Synthetic setae"
-    url: "https://en.wikipedia.org/wiki/Synthetic_setae"
-  - name: "Wikipedia (English) – Van der Waals force"
-    url: "https://en.wikipedia.org/wiki/Van_der_Waals_force"
+  - name: Wikipedia (English) – Gecko
+    url: https://en.wikipedia.org/wiki/Gecko
+  - name: Wikipedia (English) – Synthetic setae
+    url: https://en.wikipedia.org/wiki/Synthetic_setae
+  - name: Wikipedia (English) – Van der Waals force
+    url: https://en.wikipedia.org/wiki/Van_der_Waals_force
+images:
+  - src: /images/thach-sung-bam-tren-tran-nha-bang-cach-nao/1.jpg
+    alt: The drawing represent a Gecko (Tarentola mauretanica Linnaeus, 1758).
+    author: Matteo Gabaglio
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Gecko%27s_secret_power_-_Matteo_Gabaglio.jpg
 ---
 
 Trên trần nhà của nhiều gia đình Việt, những chú thạch sùng (thằn lằn nhà) chạy thoăn thoắt, lộn ngược mà không hề rơi. Bí mật nằm ở đôi bàn chân có cấu tạo kỳ diệu, khiến các kỹ sư khắp thế giới phải học hỏi.

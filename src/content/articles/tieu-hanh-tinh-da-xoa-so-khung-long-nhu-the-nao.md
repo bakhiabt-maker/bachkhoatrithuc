@@ -1,20 +1,41 @@
 ---
-title: "Tiểu hành tinh đã xóa sổ khủng long như thế nào?"
-description: "66 triệu năm trước, một tiểu hành tinh rộng khoảng 10 km lao xuống bán đảo Yucatán, gây ra thảm họa khiến khoảng 3/4 các loài trên Trái Đất biến mất."
+title: Tiểu hành tinh đã xóa sổ khủng long như thế nào?
+description: 66 triệu năm trước, một tiểu hành tinh rộng khoảng 10 km lao xuống bán đảo Yucatán, gây ra thảm họa khiến khoảng 3/4 các loài trên Trái Đất biến mất.
 date: 2026-11-29
 category: vu-tru
-imageQuery: "Chicxulub crater asteroid impact"
+imageQuery: Chicxulub crater asteroid impact
 tags:
-  - "khủng long"
-  - "tiểu hành tinh"
-  - "tuyệt chủng"
+  - khủng long
+  - tiểu hành tinh
+  - tuyệt chủng
 sources:
-  - name: "Wikipedia (English) – Chicxulub crater"
-    url: "https://en.wikipedia.org/wiki/Chicxulub_crater"
-  - name: "Wikipedia (English) – Cretaceous–Paleogene extinction event"
-    url: "https://en.wikipedia.org/wiki/Cretaceous–Paleogene_extinction_event"
-  - name: "Wikipedia (English) – Alvarez hypothesis"
-    url: "https://en.wikipedia.org/wiki/Alvarez_hypothesis"
+  - name: Wikipedia (English) – Chicxulub crater
+    url: https://en.wikipedia.org/wiki/Chicxulub_crater
+  - name: Wikipedia (English) – Cretaceous–Paleogene extinction event
+    url: https://en.wikipedia.org/wiki/Cretaceous–Paleogene_extinction_event
+  - name: Wikipedia (English) – Alvarez hypothesis
+    url: https://en.wikipedia.org/wiki/Alvarez_hypothesis
+images:
+  - src: /images/tieu-hanh-tinh-da-xoa-so-khung-long-nhu-the-nao/1.jpg
+    alt: "http://www2.jpl.nasa.gov/files/images/captions/p45062.txt : Chicxulub impact site December 28, 1994 This painting by Donald E."
+    author: Donald E. Davis
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Chicxulub_impact_-_artist_impression.jpg
+  - src: /images/tieu-hanh-tinh-da-xoa-so-khung-long-nhu-the-nao/2.png
+    alt: Illustration of the Chicxulub crater impact event including just before and after the collision
+    author: Anynobody
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Chicxulub_crater.png
+  - src: /images/tieu-hanh-tinh-da-xoa-so-khung-long-nhu-the-nao/3.png
+    alt: Map showing the location of offshore seismic profiles (acquired in 1996 and 2005) and boreholes drilled around the Chicxulub impact structur
+    author: Mikenorton
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Chicxulub_seismic_%26_borehole_map.png
 ---
 
 Khủng long đã thống trị Trái Đất hơn 160 triệu năm. Rồi khoảng **66 triệu năm trước**, chúng đột ngột biến mất, cùng với khoảng 75% các loài sinh vật khác. Thủ phạm đến từ không gian.
@@ -25,9 +46,17 @@ Năm 1980, nhà vật lý Luis Alvarez và con trai, nhà địa chất Walter A
 
 Lớp đất giàu iridi được tìm thấy ở nhiều nơi trên thế giới. Cha con Alvarez đề xuất: một tiểu hành tinh khổng lồ đã va vào Trái Đất.
 
+<!-- auto-img -->
+<figure><img src="/images/tieu-hanh-tinh-da-xoa-so-khung-long-nhu-the-nao/2.png" alt="Illustration of the Chicxulub crater impact event including just before and after the collision" loading="lazy" /><figcaption>Illustration of the Chicxulub crater impact event including just before and after the collision. <span class="credit">Ảnh: Anynobody / <a href="https://commons.wikimedia.org/wiki/File:Chicxulub_crater.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Tìm thấy hố va chạm
 
 Đầu những năm 1990, các nhà khoa học xác nhận một hố va chạm khổng lồ rộng khoảng **180 km** bị chôn vùi dưới bán đảo Yucatán (Mexico), được đặt tên là **hố Chicxulub**. Niên đại của hố trùng khớp với thời điểm khủng long tuyệt chủng.
+
+<!-- auto-img -->
+<figure><img src="/images/tieu-hanh-tinh-da-xoa-so-khung-long-nhu-the-nao/3.png" alt="Map showing the location of offshore seismic profiles (acquired in 1996 and 2005) and boreholes drilled around the Chicxulub impact structur" loading="lazy" /><figcaption>Map showing the location of offshore seismic profiles (acquired in 1996 and 2005) and boreholes drilled around the Chicxulub impact structur. <span class="credit">Ảnh: Mikenorton / <a href="https://commons.wikimedia.org/wiki/File:Chicxulub_seismic_%26_borehole_map.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Thảm họa diễn ra thế nào?
 

@@ -1,20 +1,41 @@
 ---
 title: "Rác vũ trụ: hàng triệu mảnh vỡ bay quanh Trái Đất"
-description: "Có hơn 30.000 mảnh rác vũ trụ lớn được theo dõi và hàng triệu mảnh nhỏ hơn đang bay với tốc độ nhanh gấp nhiều lần viên đạn."
+description: Có hơn 30.000 mảnh rác vũ trụ lớn được theo dõi và hàng triệu mảnh nhỏ hơn đang bay với tốc độ nhanh gấp nhiều lần viên đạn.
 date: 2026-11-28
 category: vu-tru
-imageQuery: "space debris orbit"
+imageQuery: space debris orbit
 tags:
-  - "rác vũ trụ"
-  - "vệ tinh"
-  - "hội chứng kessler"
+  - rác vũ trụ
+  - vệ tinh
+  - hội chứng kessler
 sources:
-  - name: "Wikipedia (English) – Space debris"
-    url: "https://en.wikipedia.org/wiki/Space_debris"
-  - name: "Wikipedia (English) – Kessler syndrome"
-    url: "https://en.wikipedia.org/wiki/Kessler_syndrome"
-  - name: "ESA – Space debris by the numbers"
-    url: "https://www.esa.int/Space_Safety/Space_Debris/Space_debris_by_the_numbers"
+  - name: Wikipedia (English) – Space debris
+    url: https://en.wikipedia.org/wiki/Space_debris
+  - name: Wikipedia (English) – Kessler syndrome
+    url: https://en.wikipedia.org/wiki/Kessler_syndrome
+  - name: ESA – Space debris by the numbers
+    url: https://www.esa.int/Space_Safety/Space_Debris/Space_debris_by_the_numbers
+images:
+  - src: /images/rac-vu-tru-hang-trieu-manh-vo-bay-quanh-trai-dat/1.jpg
+    alt: Debris plot by NASA. A computer-generated image of objects in Earth orbit that are currently being tracked.
+    author: NASA image
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Debris-GEO1280.jpg
+  - src: /images/rac-vu-tru-hang-trieu-manh-vo-bay-quanh-trai-dat/2.png
+    alt: Overview of the key space sustainability issues being considered in the 2020s decade.
+    author: Pablo Carlos Budassi
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Space_sustainability_overview.png
+  - src: /images/rac-vu-tru-hang-trieu-manh-vo-bay-quanh-trai-dat/3.png
+    alt: An axonometric view displays various Earth orbits, illustrating space debris and active satellites.
+    author: Pablo Carlos Budassi
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Space_sustainability_urgency_in_earth_orbits_black.png
 ---
 
 Kể từ khi vệ tinh Sputnik 1 được phóng năm 1957, con người đã đưa lên quỹ đạo hàng chục nghìn vệ tinh. Cùng với chúng là vô số mảnh vỡ, tầng tên lửa bỏ đi, vệ tinh hỏng. Không gian quanh Trái Đất đang ngày càng "chật chội".
@@ -27,11 +48,19 @@ Theo ước tính của Cơ quan Vũ trụ châu Âu (ESA), quanh Trái Đất c
 - Khoảng **1 triệu** mảnh từ 1–10 cm.
 - Hơn **100 triệu** mảnh nhỏ hơn 1 cm.
 
+<!-- auto-img -->
+<figure><img src="/images/rac-vu-tru-hang-trieu-manh-vo-bay-quanh-trai-dat/2.png" alt="Overview of the key space sustainability issues being considered in the 2020s decade." loading="lazy" /><figcaption>Overview of the key space sustainability issues being considered in the 2020s decade.. <span class="credit">Ảnh: Pablo Carlos Budassi / <a href="https://commons.wikimedia.org/wiki/File:Space_sustainability_overview.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Nhỏ nhưng chết người
 
 Ở quỹ đạo thấp, rác vũ trụ di chuyển với tốc độ khoảng **7–8 km/giây**, nhanh gấp khoảng 10 lần viên đạn súng trường. Ở tốc độ đó, một mảnh sơn nhỏ cũng có thể làm nứt kính cửa sổ của tàu vũ trụ. Một mảnh cỡ quả táo có thể phá hủy hoàn toàn một vệ tinh.
 
 Trạm Vũ trụ Quốc tế đã nhiều lần phải điều chỉnh quỹ đạo để tránh các mảnh rác, và có lớp giáp bảo vệ đặc biệt ở những khu vực quan trọng.
+
+<!-- auto-img -->
+<figure><img src="/images/rac-vu-tru-hang-trieu-manh-vo-bay-quanh-trai-dat/3.png" alt="An axonometric view displays various Earth orbits, illustrating space debris and active satellites." loading="lazy" /><figcaption>An axonometric view displays various Earth orbits, illustrating space debris and active satellites.. <span class="credit">Ảnh: Pablo Carlos Budassi / <a href="https://commons.wikimedia.org/wiki/File:Space_sustainability_urgency_in_earth_orbits_black.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Rác từ đâu ra?
 

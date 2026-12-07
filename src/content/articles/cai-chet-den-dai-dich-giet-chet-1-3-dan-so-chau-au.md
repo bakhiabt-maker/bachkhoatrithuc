@@ -1,18 +1,25 @@
 ---
 title: "Cái Chết Đen: đại dịch giết chết 1/3 dân số châu Âu"
-description: "Giữa thế kỷ 14, dịch hạch lan khắp châu Âu, châu Á và Bắc Phi, giết chết hàng chục triệu người và làm thay đổi xã hội châu Âu."
+description: Giữa thế kỷ 14, dịch hạch lan khắp châu Âu, châu Á và Bắc Phi, giết chết hàng chục triệu người và làm thay đổi xã hội châu Âu.
 date: 2026-11-28
 category: lich-su
-imageQuery: "Black Death plague Tournai"
+imageQuery: Black Death plague Tournai
 tags:
-  - "cái chết đen"
-  - "dịch hạch"
-  - "trung cổ"
+  - cái chết đen
+  - dịch hạch
+  - trung cổ
 sources:
-  - name: "Wikipedia (English) – Black Death"
-    url: "https://en.wikipedia.org/wiki/Black_Death"
-  - name: "Wikipedia (English) – Yersinia pestis"
-    url: "https://en.wikipedia.org/wiki/Yersinia_pestis"
+  - name: Wikipedia (English) – Black Death
+    url: https://en.wikipedia.org/wiki/Black_Death
+  - name: Wikipedia (English) – Yersinia pestis
+    url: https://en.wikipedia.org/wiki/Yersinia_pestis
+images:
+  - src: /images/cai-chet-den-dai-dich-giet-chet-1-3-dan-so-chau-au/1.jpg
+    alt: Miniature by Pierart dou Tielt illustrating the Tractatus quartus by Gilles li Muisit (Tournai, c.
+    author: Pierart dou Tielt (fl. 1340-1360)
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Doutielt1.jpg
 ---
 
 Từ năm 1346 đến 1353, một đại dịch khủng khiếp đã quét qua châu Âu, Trung Đông và Bắc Phi. Người ta gọi nó là **Cái Chết Đen**. Ước tính ở châu Âu, khoảng **30–50% dân số** đã thiệt mạng, có thể lên tới 25–50 triệu người.

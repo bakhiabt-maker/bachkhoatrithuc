@@ -1,18 +1,39 @@
 ---
-title: "Thành Cổ Loa – tòa thành hình xoắn ốc cổ nhất Việt Nam"
-description: "Thành Cổ Loa gắn với An Dương Vương và truyền thuyết nỏ thần. Khảo cổ học cho thấy đây là một công trình phòng thủ đồ sộ có từ khoảng thế kỷ 3 TCN."
+title: Thành Cổ Loa – tòa thành hình xoắn ốc cổ nhất Việt Nam
+description: Thành Cổ Loa gắn với An Dương Vương và truyền thuyết nỏ thần. Khảo cổ học cho thấy đây là một công trình phòng thủ đồ sộ có từ khoảng thế kỷ 3 TCN.
 date: 2026-11-30
 category: lich-su
-imageQuery: "Co Loa citadel"
+imageQuery: Co Loa citadel
 tags:
-  - "cổ loa"
-  - "an dương vương"
-  - "lịch sử việt nam"
+  - cổ loa
+  - an dương vương
+  - lịch sử việt nam
 sources:
-  - name: "Wikipedia (English) – Cổ Loa Citadel"
-    url: "https://en.wikipedia.org/wiki/Cổ_Loa_Citadel"
-  - name: "Wikipedia (English) – An Dương Vương"
-    url: "https://en.wikipedia.org/wiki/An_Dương_Vương"
+  - name: Wikipedia (English) – Cổ Loa Citadel
+    url: https://en.wikipedia.org/wiki/Cổ_Loa_Citadel
+  - name: Wikipedia (English) – An Dương Vương
+    url: https://en.wikipedia.org/wiki/An_Dương_Vương
+images:
+  - src: /images/thanh-co-loa-toa-thanh-hinh-xoan-oc-co-nhat-viet-nam/1.jpg
+    alt: Co Loa bronze drum at the Hanoi Museum
+    author: Daaé
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Co_Loa_drums.JPG
+  - src: /images/thanh-co-loa-toa-thanh-hinh-xoan-oc-co-nhat-viet-nam/2.jpg
+    alt: Ngự Triều Di Quy communal house inside Cổ Loa Citadel
+    author: ZiYouXunLu
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Citadelle_de_C%E1%BB%95_Loa.jpg
+  - src: /images/thanh-co-loa-toa-thanh-hinh-xoan-oc-co-nhat-viet-nam/3.jpg
+    alt: Am thờ công chúa Mỵ Châu tại xã Cổ Loa, huyện Đông Anh, Hà Nội
+    author: VuThiAnh
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Am_tho_cong_chua_My_Chau.jpg
 ---
 
 Cách trung tâm Hà Nội khoảng 20 km về phía bắc, ở huyện Đông Anh, vẫn còn những đoạn tường đất cao lớn chạy uốn lượn giữa làng mạc và ruộng đồng. Đó là dấu tích của **thành Cổ Loa**, kinh đô của nhà nước Âu Lạc.
@@ -23,6 +44,10 @@ Theo sử cũ và truyền thuyết, An Dương Vương (Thục Phán) xây thà
 
 Truyền thuyết có nhiều yếu tố huyền thoại, nhưng khảo cổ học cho thấy Cổ Loa là một công trình có thật và rất quy mô.
 
+<!-- auto-img -->
+<figure><img src="/images/thanh-co-loa-toa-thanh-hinh-xoan-oc-co-nhat-viet-nam/2.jpg" alt="Ngự Triều Di Quy communal house inside Cổ Loa Citadel" loading="lazy" /><figcaption>Ngự Triều Di Quy communal house inside Cổ Loa Citadel. <span class="credit">Ảnh: ZiYouXunLu / <a href="https://commons.wikimedia.org/wiki/File:Citadelle_de_C%E1%BB%95_Loa.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## "Thành ốc"
 
 Cổ Loa còn được gọi là "Loa thành" vì có hình xoắn ốc. Thành có ba vòng chính:
@@ -32,6 +57,10 @@ Cổ Loa còn được gọi là "Loa thành" vì có hình xoắn ốc. Thành 
 - **Thành nội** hình chữ nhật, chu vi khoảng 1,6 km.
 
 Bên ngoài mỗi vòng thành là hào nước nối với sông Hoàng, vừa để phòng thủ vừa để đi lại bằng thuyền. Tổng khối lượng đất đắp ước tính lên tới hàng triệu mét khối, đòi hỏi huy động sức lao động rất lớn.
+
+<!-- auto-img -->
+<figure><img src="/images/thanh-co-loa-toa-thanh-hinh-xoan-oc-co-nhat-viet-nam/3.jpg" alt="Am thờ công chúa Mỵ Châu tại xã Cổ Loa, huyện Đông Anh, Hà Nội" loading="lazy" /><figcaption>Am thờ công chúa Mỵ Châu tại xã Cổ Loa, huyện Đông Anh, Hà Nội. <span class="credit">Ảnh: VuThiAnh / <a href="https://commons.wikimedia.org/wiki/File:Am_tho_cong_chua_My_Chau.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Những phát hiện khảo cổ
 

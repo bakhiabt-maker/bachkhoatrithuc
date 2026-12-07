@@ -1,20 +1,42 @@
 ---
-title: "Vịnh Hạ Long được hình thành như thế nào?"
-description: "Gần 2.000 hòn đảo đá vôi của vịnh Hạ Long là kết quả của hàng trăm triệu năm trầm tích, nâng lên, mưa bào mòn và nước biển dâng."
+title: Vịnh Hạ Long được hình thành như thế nào?
+description: Gần 2.000 hòn đảo đá vôi của vịnh Hạ Long là kết quả của hàng trăm triệu năm trầm tích, nâng lên, mưa bào mòn và nước biển dâng.
 date: 2026-11-29
 category: trai-dat
-imageQuery: "Ha Long Bay karst"
+imageQuery: Ha Long Bay karst
 tags:
-  - "vịnh hạ long"
-  - "karst"
-  - "di sản unesco"
+  - vịnh hạ long
+  - karst
+  - di sản unesco
 sources:
-  - name: "Wikipedia (English) – Hạ Long Bay"
-    url: "https://en.wikipedia.org/wiki/Hạ_Long_Bay"
-  - name: "Wikipedia (English) – Karst"
-    url: "https://en.wikipedia.org/wiki/Karst"
-  - name: "UNESCO – Ha Long Bay - Cat Ba Archipelago"
-    url: "https://whc.unesco.org/en/list/672"
+  - name: Wikipedia (English) – Hạ Long Bay
+    url: https://en.wikipedia.org/wiki/Hạ_Long_Bay
+  - name: Wikipedia (English) – Karst
+    url: https://en.wikipedia.org/wiki/Karst
+  - name: UNESCO – Ha Long Bay - Cat Ba Archipelago
+    url: https://whc.unesco.org/en/list/672
+images:
+  - src: /images/vinh-ha-long-duoc-hinh-thanh-nhu-the-nao/1.jpg
+    alt: Ha Long Bay (Halong Bay) in North Vietnam.
+    author: Vyacheslav Argenberg
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ha_Long_Bay,_Tower_karsts.jpg
+  - src: /images/vinh-ha-long-duoc-hinh-thanh-nhu-the-nao/2.jpg
+    alt: Karst limestone islands rising from the waters of Ha Long Bay
+    author: lumoplank
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_-_Halong1419.jpg
+  - src: /images/vinh-ha-long-duoc-hinh-thanh-nhu-the-nao/3.jpg
+    alt: Cruise and tour boats anchored among karst limestone islands in Ha Long Bay at dusk.
+    author: lumoplank
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_-_Halong1407.jpg
 ---
 
 Truyền thuyết kể rằng khi người Việt bị giặc ngoại xâm, Ngọc Hoàng sai Rồng Mẹ cùng đàn rồng con xuống giúp. Rồng nhả ngọc, ngọc biến thành muôn vàn hòn đảo chặn đứng thuyền giặc. Nơi Rồng Mẹ đáp xuống gọi là Hạ Long. Còn theo khoa học, câu chuyện về vịnh Hạ Long kéo dài hàng trăm triệu năm.
@@ -25,11 +47,19 @@ Phần lớn các đảo ở vịnh Hạ Long được tạo thành từ **đá 
 
 Về sau, các chuyển động kiến tạo nâng khối đá vôi này lên khỏi mặt nước, tạo thành một vùng núi đá vôi rộng lớn.
 
+<!-- auto-img -->
+<figure><img src="/images/vinh-ha-long-duoc-hinh-thanh-nhu-the-nao/2.jpg" alt="Karst limestone islands rising from the waters of Ha Long Bay" loading="lazy" /><figcaption>Karst limestone islands rising from the waters of Ha Long Bay. <span class="credit">Ảnh: lumoplank / <a href="https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_-_Halong1419.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Mưa "điêu khắc" đá
 
 Nước mưa hòa tan CO₂ trở thành axit yếu, có thể hòa tan đá vôi. Suốt hàng triệu năm, nước mưa và nước ngầm đã bào mòn, khoét sâu khối đá theo các khe nứt, tạo nên dạng địa hình đặc trưng gọi là **karst**: những ngọn núi hình nón, hình tháp, xen giữa là các thung lũng, hang động.
 
 Vịnh Hạ Long là ví dụ tiêu biểu nhất thế giới về **karst dạng tháp** đã bị nước biển nhấn chìm một phần.
+
+<!-- auto-img -->
+<figure><img src="/images/vinh-ha-long-duoc-hinh-thanh-nhu-the-nao/3.jpg" alt="Cruise and tour boats anchored among karst limestone islands in Ha Long Bay at dusk." loading="lazy" /><figcaption>Cruise and tour boats anchored among karst limestone islands in Ha Long Bay at dusk.. <span class="credit">Ảnh: lumoplank / <a href="https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_-_Halong1407.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Biển tiến vào
 

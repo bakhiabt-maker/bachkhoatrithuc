@@ -1,20 +1,39 @@
 ---
-title: "Tàu Voyager – vật thể nhân tạo xa nhất từ Trái Đất"
-description: "Phóng năm 1977, hai tàu Voyager đã rời khỏi vùng ảnh hưởng của gió Mặt Trời và vẫn gửi tín hiệu về Trái Đất sau gần nửa thế kỷ."
+title: Tàu Voyager – vật thể nhân tạo xa nhất từ Trái Đất
+description: Phóng năm 1977, hai tàu Voyager đã rời khỏi vùng ảnh hưởng của gió Mặt Trời và vẫn gửi tín hiệu về Trái Đất sau gần nửa thế kỷ.
 date: 2026-11-29
 category: vu-tru
-imageQuery: "Voyager spacecraft Golden Record"
+imageQuery: Voyager spacecraft Golden Record
 tags:
-  - "voyager"
-  - "thám hiểm vũ trụ"
-  - "nasa"
+  - voyager
+  - thám hiểm vũ trụ
+  - nasa
 sources:
-  - name: "Wikipedia (English) – Voyager program"
-    url: "https://en.wikipedia.org/wiki/Voyager_program"
-  - name: "Wikipedia (English) – Voyager 1"
-    url: "https://en.wikipedia.org/wiki/Voyager_1"
-  - name: "Wikipedia (English) – Voyager Golden Record"
-    url: "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
+  - name: Wikipedia (English) – Voyager program
+    url: https://en.wikipedia.org/wiki/Voyager_program
+  - name: Wikipedia (English) – Voyager 1
+    url: https://en.wikipedia.org/wiki/Voyager_1
+  - name: Wikipedia (English) – Voyager Golden Record
+    url: https://en.wikipedia.org/wiki/Voyager_Golden_Record
+images:
+  - src: /images/tau-voyager-vat-the-nhan-tao-xa-nhat-tu-trai-dat/1.jpg
+    alt: NASA image of Pioneer 10's famed Pioneer plaque features a design engraved into a gold-anodized aluminum plate, 152 by 229 millimeters (6 by
+    author: Designed by Carl Sagan and Frank Drake . Artwork prepared by Linda Salzman Sagan
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Pioneer10-plaque.jpg
+  - src: /images/tau-voyager-vat-the-nhan-tao-xa-nhat-tu-trai-dat/2.png
+    alt: Pioneer plaque P10 Closeup
+    author: NASA
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Pioneer_plaque_P10_Closeup.png
+  - src: /images/tau-voyager-vat-the-nhan-tao-xa-nhat-tu-trai-dat/3.jpg
+    alt: "Pioneer F/G Plaque: Pioneer 10 the first spacecraft to leave our solar system carries a message to other worlds."
+    author: NASA Ames Research Center
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Pioneer_F-G_Plaque-_Pioneer_10_the_first_spacecraft_to_leave_our_solar_system_carries_a_message_to_other_worlds_(ARC-1972-AC72-1338).jpg
 ---
 
 Năm 1977, NASA phóng hai tàu thăm dò giống hệt nhau: **Voyager 1** và **Voyager 2**. Gần 50 năm sau, chúng vẫn đang bay và vẫn gửi dữ liệu về Trái Đất, trở thành những vật thể nhân tạo xa nhất mà con người từng tạo ra.
@@ -28,9 +47,17 @@ Cuối thập niên 1970, các hành tinh ngoài cùng xếp thẳng hàng theo 
 
 Hai tàu đã phát hiện núi lửa đang hoạt động trên vệ tinh Io của Sao Mộc, những vành đai mới, và gửi về những hình ảnh cận cảnh đầu tiên của Thiên Vương, Hải Vương.
 
+<!-- auto-img -->
+<figure><img src="/images/tau-voyager-vat-the-nhan-tao-xa-nhat-tu-trai-dat/2.png" alt="Pioneer plaque P10 Closeup" loading="lazy" /><figcaption>Pioneer plaque P10 Closeup. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:Pioneer_plaque_P10_Closeup.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## "Chấm xanh nhạt"
 
 Năm 1990, theo đề nghị của nhà thiên văn Carl Sagan, Voyager 1 quay lại chụp ảnh Hệ Mặt Trời từ khoảng cách khoảng 6 tỷ km. Trong bức ảnh, Trái Đất chỉ là một chấm sáng nhỏ xíu, chưa bằng một điểm ảnh. Bức ảnh có tên **"Pale Blue Dot"** (Chấm xanh nhạt) trở thành một trong những bức ảnh nổi tiếng nhất lịch sử, nhắc nhở con người về sự nhỏ bé và quý giá của hành tinh mình.
+
+<!-- auto-img -->
+<figure><img src="/images/tau-voyager-vat-the-nhan-tao-xa-nhat-tu-trai-dat/3.jpg" alt="Pioneer F/G Plaque: Pioneer 10 the first spacecraft to leave our solar system carries a message to other worlds." loading="lazy" /><figcaption>Pioneer F/G Plaque: Pioneer 10 the first spacecraft to leave our solar system carries a message to other worlds.. <span class="credit">Ảnh: NASA Ames Research Center / <a href="https://commons.wikimedia.org/wiki/File:Pioneer_F-G_Plaque-_Pioneer_10_the_first_spacecraft_to_leave_our_solar_system_carries_a_message_to_other_worlds_(ARC-1972-AC72-1338).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Rời khỏi "bong bóng" Mặt Trời
 

@@ -1,20 +1,42 @@
 ---
-title: "Cà phê làm ta tỉnh táo bằng cách nào?"
-description: "Caffeine không \"tạo ra\" năng lượng. Nó chiếm chỗ của adenosine, phân tử báo hiệu mệt mỏi trong não."
+title: Cà phê làm ta tỉnh táo bằng cách nào?
+description: Caffeine không "tạo ra" năng lượng. Nó chiếm chỗ của adenosine, phân tử báo hiệu mệt mỏi trong não.
 date: 2026-11-29
 category: suc-khoe
-imageQuery: "coffee cup beans"
+imageQuery: coffee cup beans
 tags:
-  - "cà phê"
-  - "caffeine"
-  - "giấc ngủ"
+  - cà phê
+  - caffeine
+  - giấc ngủ
 sources:
-  - name: "Wikipedia (English) – Caffeine"
-    url: "https://en.wikipedia.org/wiki/Caffeine"
-  - name: "Wikipedia (English) – Adenosine receptor"
-    url: "https://en.wikipedia.org/wiki/Adenosine_receptor"
+  - name: Wikipedia (English) – Caffeine
+    url: https://en.wikipedia.org/wiki/Caffeine
+  - name: Wikipedia (English) – Adenosine receptor
+    url: https://en.wikipedia.org/wiki/Adenosine_receptor
   - name: "FDA – Spilling the beans: how much caffeine is too much?"
-    url: "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much"
+    url: https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much
+images:
+  - src: /images/ca-phe-lam-ta-tinh-tao-bang-cach-nao/1.jpg
+    alt: Coffee cup and coffee beans
+    author: mcfoodie
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Coffee_cup_and_coffee_bean.jpg
+  - src: /images/ca-phe-lam-ta-tinh-tao-bang-cach-nao/2.jpg
+    alt: Coffee cup with beans
+    author: Christoph
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Coffee_beans_spilling_out_of_a_cup.jpg
+  - src: /images/ca-phe-lam-ta-tinh-tao-bang-cach-nao/3.jpg
+    alt: An oversized cup of coffee filled with coffee beans, that is located in the Haaglander city of Delft, South Holland.
+    author: "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern"
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Coffee_beans_in_a_large_coffee_cup,_Delft_(2020)_02.jpg
 ---
 
 Việt Nam là một trong những nước sản xuất cà phê lớn nhất thế giới, và ly cà phê sáng đã thành thói quen của rất nhiều người. Nhưng điều gì xảy ra trong não khi bạn uống cà phê?
@@ -23,11 +45,19 @@ Việt Nam là một trong những nước sản xuất cà phê lớn nhất th
 
 Trong suốt thời gian thức, não liên tục tạo ra một phân tử tên là **adenosine**. Adenosine bám vào các thụ thể của nó trên tế bào thần kinh, làm hoạt động thần kinh chậm lại và tạo cảm giác buồn ngủ. Càng thức lâu, adenosine tích tụ càng nhiều, ta càng thấy mệt. Khi ngủ, adenosine được dọn dẹp.
 
+<!-- auto-img -->
+<figure><img src="/images/ca-phe-lam-ta-tinh-tao-bang-cach-nao/2.jpg" alt="Coffee cup with beans" loading="lazy" /><figcaption>Coffee cup with beans. <span class="credit">Ảnh: Christoph / <a href="https://commons.wikimedia.org/wiki/File:Coffee_beans_spilling_out_of_a_cup.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Caffeine – "kẻ chiếm chỗ"
 
 Phân tử caffeine có hình dạng khá giống adenosine. Nó bám vào các thụ thể adenosine nhưng **không kích hoạt** chúng, giống như chiếc chìa khóa giả cắm vào ổ khóa mà không mở được, nhưng chặn chìa thật. Kết quả là tín hiệu "mệt mỏi" bị chặn, và ta thấy tỉnh táo.
 
 Caffeine cũng gián tiếp làm tăng hoạt động của dopamine và adrenaline, góp phần làm ta thấy hưng phấn, tim đập nhanh hơn.
+
+<!-- auto-img -->
+<figure><img src="/images/ca-phe-lam-ta-tinh-tao-bang-cach-nao/3.jpg" alt="An oversized cup of coffee filled with coffee beans, that is located in the Haaglander city of Delft, South Holland." loading="lazy" /><figcaption>An oversized cup of coffee filled with coffee beans, that is located in the Haaglander city of Delft, South Holland.. <span class="credit">Ảnh: Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern / <a href="https://commons.wikimedia.org/wiki/File:Coffee_beans_in_a_large_coffee_cup,_Delft_(2020)_02.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Bao lâu thì có tác dụng?
 

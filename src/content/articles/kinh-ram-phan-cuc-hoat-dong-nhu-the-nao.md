@@ -1,20 +1,28 @@
 ---
-title: "Kính râm phân cực hoạt động như thế nào?"
-description: "Ánh sáng phản chiếu từ mặt nước, mặt đường thường dao động theo phương ngang. Kính phân cực có \"hàng rào\" chỉ cho ánh sáng dao động dọc đi qua."
+title: Kính râm phân cực hoạt động như thế nào?
+description: Ánh sáng phản chiếu từ mặt nước, mặt đường thường dao động theo phương ngang. Kính phân cực có "hàng rào" chỉ cho ánh sáng dao động dọc đi qua.
 date: 2026-11-28
 category: khoa-hoc
-imageQuery: "polarized sunglasses glare water"
+imageQuery: polarized sunglasses glare water
 tags:
-  - "kính phân cực"
-  - "ánh sáng"
-  - "quang học"
+  - kính phân cực
+  - ánh sáng
+  - quang học
 sources:
-  - name: "Wikipedia (English) – Polarizer"
-    url: "https://en.wikipedia.org/wiki/Polarizer"
-  - name: "Wikipedia (English) – Polarization (waves)"
-    url: "https://en.wikipedia.org/wiki/Polarization_(waves)"
-  - name: "Wikipedia (English) – Edwin H. Land"
-    url: "https://en.wikipedia.org/wiki/Edwin_H._Land"
+  - name: Wikipedia (English) – Polarizer
+    url: https://en.wikipedia.org/wiki/Polarizer
+  - name: Wikipedia (English) – Polarization (waves)
+    url: https://en.wikipedia.org/wiki/Polarization_(waves)
+  - name: Wikipedia (English) – Edwin H. Land
+    url: https://en.wikipedia.org/wiki/Edwin_H._Land
+images:
+  - src: /images/kinh-ram-phan-cuc-hoat-dong-nhu-the-nao/1.jpg
+    alt: Travel Tuesday with BLM Wilderness Specialist Bob Wick to Jupiter Inlet Lighthouse Outstanding Natural Area– A Quiet Oasis in Urban Southern
+    author: mypubliclands
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:-TravelTuesday_with_My_Public_Lands_-_25565801725.jpg
 ---
 
 Đeo kính râm phân cực khi đi câu cá hay lái xe, bạn sẽ thấy ánh chói lóa trên mặt nước, mặt đường biến mất, có thể nhìn rõ cả đá cuội dưới đáy suối. Đây là một ứng dụng thú vị của tính chất ánh sáng mà mắt thường không nhận ra: **sự phân cực**.

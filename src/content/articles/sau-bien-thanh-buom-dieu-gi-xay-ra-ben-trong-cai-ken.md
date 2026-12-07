@@ -1,20 +1,34 @@
 ---
 title: "Sâu biến thành bướm: điều gì xảy ra bên trong cái kén?"
-description: "Trong nhộng, cơ thể sâu bị phân giải phần lớn thành một \"món súp\" tế bào, rồi những nhóm tế bào đặc biệt xây dựng lại thành con bướm."
+description: Trong nhộng, cơ thể sâu bị phân giải phần lớn thành một "món súp" tế bào, rồi những nhóm tế bào đặc biệt xây dựng lại thành con bướm.
 date: 2026-11-30
 category: sinh-hoc
-imageQuery: "monarch butterfly chrysalis emerging"
+imageQuery: monarch butterfly chrysalis emerging
 tags:
-  - "bướm"
-  - "biến thái"
-  - "côn trùng"
+  - bướm
+  - biến thái
+  - côn trùng
 sources:
-  - name: "Wikipedia (English) – Metamorphosis"
-    url: "https://en.wikipedia.org/wiki/Metamorphosis"
-  - name: "Wikipedia (English) – Pupa"
-    url: "https://en.wikipedia.org/wiki/Pupa"
-  - name: "Wikipedia (English) – Imaginal disc"
-    url: "https://en.wikipedia.org/wiki/Imaginal_disc"
+  - name: Wikipedia (English) – Metamorphosis
+    url: https://en.wikipedia.org/wiki/Metamorphosis
+  - name: Wikipedia (English) – Pupa
+    url: https://en.wikipedia.org/wiki/Pupa
+  - name: Wikipedia (English) – Imaginal disc
+    url: https://en.wikipedia.org/wiki/Imaginal_disc
+images:
+  - src: /images/sau-bien-thanh-buom-dieu-gi-xay-ra-ben-trong-cai-ken/1.jpg
+    alt: Photo by Joanna Gilkeson/USFWS.
+    author: USFWSmidwest
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Monarch_butterfly_after_emerging_from_chrysalis_(27850956870).jpg
+  - src: /images/sau-bien-thanh-buom-dieu-gi-xay-ra-ben-trong-cai-ken/2.jpg
+    alt: Monarch Butterfly emerges from chrysalis (found in backyard on 10/17/14) and is released 10/28/14.
+    author: Andy Reago & Chrissy McClarren
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Monarch_chrysalis_10-22-14_(15041577004).jpg
 ---
 
 Một con sâu béo tròn, bò chậm chạp và chỉ biết ăn lá, vài tuần sau lại trở thành con bướm có đôi cánh rực rỡ bay lượn giữa vườn hoa. Đây là một trong những biến đổi ngoạn mục nhất của tự nhiên: **biến thái hoàn toàn**.
@@ -25,6 +39,10 @@ Một con sâu béo tròn, bò chậm chạp và chỉ biết ăn lá, vài tu�
 2. **Sâu (ấu trùng)**: giai đoạn ăn và lớn. Sâu có thể tăng kích thước lên hàng nghìn lần, lột xác nhiều lần.
 3. **Nhộng**: sâu ngừng ăn, tạo vỏ bọc cứng (ở bướm ngày) hoặc kén tơ (ở nhiều loài bướm đêm).
 4. **Bướm trưởng thành**: chui ra khỏi nhộng, giao phối và đẻ trứng.
+
+<!-- auto-img -->
+<figure><img src="/images/sau-bien-thanh-buom-dieu-gi-xay-ra-ben-trong-cai-ken/2.jpg" alt="Monarch Butterfly emerges from chrysalis (found in backyard on 10/17/14) and is released 10/28/14." loading="lazy" /><figcaption>Monarch Butterfly emerges from chrysalis (found in backyard on 10/17/14) and is released 10/28/14.. <span class="credit">Ảnh: Andy Reago &amp; Chrissy McClarren / <a href="https://commons.wikimedia.org/wiki/File:Monarch_chrysalis_10-22-14_(15041577004).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## "Món súp" trong nhộng
 

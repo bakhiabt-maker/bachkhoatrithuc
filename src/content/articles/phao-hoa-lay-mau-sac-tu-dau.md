@@ -1,18 +1,39 @@
 ---
-title: "Pháo hoa lấy màu sắc từ đâu?"
+title: Pháo hoa lấy màu sắc từ đâu?
 description: "Mỗi màu pháo hoa đến từ một nguyên tố kim loại: stronti cho màu đỏ, bari cho màu xanh lục, đồng cho màu xanh lam."
 date: 2026-11-28
 category: khoa-hoc
-imageQuery: "fireworks colors"
+imageQuery: fireworks colors
 tags:
-  - "pháo hoa"
-  - "hóa học"
-  - "màu sắc"
+  - pháo hoa
+  - hóa học
+  - màu sắc
 sources:
-  - name: "Wikipedia (English) – Fireworks"
-    url: "https://en.wikipedia.org/wiki/Fireworks"
-  - name: "Wikipedia (English) – Flame test"
-    url: "https://en.wikipedia.org/wiki/Flame_test"
+  - name: Wikipedia (English) – Fireworks
+    url: https://en.wikipedia.org/wiki/Fireworks
+  - name: Wikipedia (English) – Flame test
+    url: https://en.wikipedia.org/wiki/Flame_test
+images:
+  - src: /images/phao-hoa-lay-mau-sac-tu-dau/1.jpg
+    alt: Utilizzo di composti chimici per dare colore alle fiamme in pirotecnica
+    author: Albarubescens
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Colors_in_pyrotechnics.jpg
+  - src: /images/phao-hoa-lay-mau-sac-tu-dau/2.jpg
+    alt: Turning fireworks with different colors
+    author: Peter van der Sluijs
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Different_colors_fireworks.jpg
+  - src: /images/phao-hoa-lay-mau-sac-tu-dau/3.jpg
+    alt: The star cluster Westerlund 2 in the Milky Way galaxy, with an estimated age of about one or two million years.
+    author: NASA , ESA , the Hubble Heritage Team ( STScI / AURA ), A. Nota ( ESA / STScI ),
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:NASA_Unveils_Celestial_Fireworks_as_Official_Hubble_25th_Anniversary_Image.jpg
 ---
 
 Mỗi dịp Tết hay lễ lớn, bầu trời rực rỡ những chùm pháo hoa đủ màu. Đằng sau màn trình diễn ấy là một bài học hóa học thú vị mà học sinh có thể thấy trong phòng thí nghiệm: **phép thử màu ngọn lửa**.
@@ -23,6 +44,10 @@ Khi một nguyên tử kim loại bị nung nóng, các electron của nó nhậ
 
 Mỗi nguyên tố có các mức năng lượng riêng, nên phát ra ánh sáng với những màu đặc trưng, giống như "dấu vân tay" ánh sáng.
 
+<!-- auto-img -->
+<figure><img src="/images/phao-hoa-lay-mau-sac-tu-dau/2.jpg" alt="Turning fireworks with different colors" loading="lazy" /><figcaption>Turning fireworks with different colors. <span class="credit">Ảnh: Peter van der Sluijs / <a href="https://commons.wikimedia.org/wiki/File:Different_colors_fireworks.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Bảng màu của pháo hoa
 
 - **Đỏ**: hợp chất của stronti.
@@ -32,6 +57,10 @@ Mỗi nguyên tố có các mức năng lượng riêng, nên phát ra ánh sán
 - **Xanh lam**: đồng. Đây là màu khó tạo nhất, vì hợp chất đồng dễ bị phân hủy nếu ngọn lửa quá nóng.
 - **Tím**: kết hợp stronti (đỏ) và đồng (xanh lam).
 - **Trắng bạc, lấp lánh**: bột nhôm, magie hoặc titan cháy rất nóng và sáng.
+
+<!-- auto-img -->
+<figure><img src="/images/phao-hoa-lay-mau-sac-tu-dau/3.jpg" alt="The star cluster Westerlund 2 in the Milky Way galaxy, with an estimated age of about one or two million years." loading="lazy" /><figcaption>The star cluster Westerlund 2 in the Milky Way galaxy, with an estimated age of about one or two million years.. <span class="credit">Ảnh: NASA , ESA , the Hubble Heritage Team ( STScI / AURA ), A. Nota ( ESA / STScI ), / <a href="https://commons.wikimedia.org/wiki/File:NASA_Unveils_Celestial_Fireworks_as_Official_Hubble_25th_Anniversary_Image.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Bên trong một quả pháo hoa
 

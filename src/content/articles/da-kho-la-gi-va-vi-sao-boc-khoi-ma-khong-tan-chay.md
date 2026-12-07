@@ -1,18 +1,40 @@
 ---
-title: "Đá khô là gì và vì sao \"bốc khói\" mà không tan chảy?"
-description: "Đá khô là CO₂ ở thể rắn, lạnh khoảng −78,5°C. Nó chuyển thẳng từ rắn sang khí, tạo hiệu ứng sương mù trên sân khấu."
+title: Đá khô là gì và vì sao "bốc khói" mà không tan chảy?
+description: Đá khô là CO₂ ở thể rắn, lạnh khoảng −78,5°C. Nó chuyển thẳng từ rắn sang khí, tạo hiệu ứng sương mù trên sân khấu.
 date: 2026-11-28
 category: khoa-hoc
-imageQuery: "dry ice fog"
+imageQuery: dry ice fog
 tags:
-  - "đá khô"
-  - "co2"
-  - "thăng hoa"
+  - đá khô
+  - co2
+  - thăng hoa
 sources:
-  - name: "Wikipedia (English) – Dry ice"
-    url: "https://en.wikipedia.org/wiki/Dry_ice"
-  - name: "Wikipedia (English) – Sublimation (phase transition)"
-    url: "https://en.wikipedia.org/wiki/Sublimation_(phase_transition)"
+  - name: Wikipedia (English) – Dry ice
+    url: https://en.wikipedia.org/wiki/Dry_ice
+  - name: Wikipedia (English) – Sublimation (phase transition)
+    url: https://en.wikipedia.org/wiki/Sublimation_(phase_transition)
+images:
+  - src: /images/da-kho-la-gi-va-vi-sao-boc-khoi-ma-khong-tan-chay/1.jpg
+    alt: My organic food delivery sometimes used dry ice to cool perishables.
+    author: Shawn Henning
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Dry_ice_in_cup.jpg
+  - src: /images/da-kho-la-gi-va-vi-sao-boc-khoi-ma-khong-tan-chay/2.jpg
+    alt: Dry ice in a pot of water, in the grass.
+    author: Ghukill
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Dry_Ice_in_Water.jpg
+  - src: /images/da-kho-la-gi-va-vi-sao-boc-khoi-ma-khong-tan-chay/3.jpg
+    alt: Flasks in the washbasin.
+    author: Dr. Vikas Agarwal
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Dry_Ice_and_Water.jpg
 ---
 
 Trên sân khấu ca nhạc, những làn sương trắng bồng bềnh lan tỏa dưới chân ca sĩ. Trong các bữa tiệc, ly nước "bốc khói" đầy bí ẩn. Đằng sau là **đá khô**, một chất có tên gọi rất đúng: nó là "đá" nhưng không bao giờ làm ướt.
@@ -23,9 +45,17 @@ Trên sân khấu ca nhạc, những làn sương trắng bồng bềnh lan tỏ
 
 Ở áp suất khí quyển, đá khô có nhiệt độ khoảng **−78,5°C**, lạnh hơn nhiều so với đá thường (0°C).
 
+<!-- auto-img -->
+<figure><img src="/images/da-kho-la-gi-va-vi-sao-boc-khoi-ma-khong-tan-chay/2.jpg" alt="Dry ice in a pot of water, in the grass." loading="lazy" /><figcaption>Dry ice in a pot of water, in the grass.. <span class="credit">Ảnh: Ghukill / <a href="https://commons.wikimedia.org/wiki/File:Dry_Ice_in_Water.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Thăng hoa: bỏ qua thể lỏng
 
 Ở áp suất bình thường, CO₂ không thể tồn tại ở dạng lỏng. Khi ấm lên, đá khô chuyển trực tiếp từ thể rắn sang thể khí, quá trình gọi là **thăng hoa**. Vì vậy, nó không để lại vũng nước nào, và được gọi là "đá khô".
+
+<!-- auto-img -->
+<figure><img src="/images/da-kho-la-gi-va-vi-sao-boc-khoi-ma-khong-tan-chay/3.jpg" alt="Flasks in the washbasin." loading="lazy" /><figcaption>Flasks in the washbasin.. <span class="credit">Ảnh: Dr. Vikas Agarwal / <a href="https://commons.wikimedia.org/wiki/File:Dry_Ice_and_Water.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## "Khói" thực ra là gì?
 

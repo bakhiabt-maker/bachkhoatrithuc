@@ -1,18 +1,26 @@
 ---
-title: "Cú mèo xoay đầu gần 270 độ mà không bị đứt mạch máu"
-description: "Mắt cú mèo hình ống, không đảo được trong hốc mắt. Để bù lại, chúng có cổ siêu linh hoạt và hệ thống mạch máu đặc biệt."
+title: Cú mèo xoay đầu gần 270 độ mà không bị đứt mạch máu
+description: Mắt cú mèo hình ống, không đảo được trong hốc mắt. Để bù lại, chúng có cổ siêu linh hoạt và hệ thống mạch máu đặc biệt.
 date: 2026-11-29
 category: sinh-hoc
-imageQuery: "owl head rotation"
+imageQuery: owl head rotation
 tags:
-  - "cú mèo"
-  - "chim"
-  - "giải phẫu"
+  - cú mèo
+  - chim
+  - giải phẫu
 sources:
-  - name: "Wikipedia (English) – Owl"
-    url: "https://en.wikipedia.org/wiki/Owl"
-  - name: "de Kok-Mercado et al., Science (2013) – Adaptations in the owl head"
-    url: "https://doi.org/10.1126/science.1230677"
+  - name: Wikipedia (English) – Owl
+    url: https://en.wikipedia.org/wiki/Owl
+  - name: de Kok-Mercado et al., Science (2013) – Adaptations in the owl head
+    url: https://doi.org/10.1126/science.1230677
+images:
+  - src: /images/cu-meo-xoay-dau-gan-270-do-ma-khong-bi-dut-mach-mau/1.jpg
+    alt: A en:little owl with its head turned around completely towards the back.
+    author: Tyw7
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Littleowl360head.jpg
 ---
 
 Cú mèo có thể quay đầu ra phía sau lưng, thậm chí xoay tới khoảng **270 độ** mà không cần di chuyển cơ thể. Nếu con người cố làm điều tương tự, mạch máu ở cổ có thể bị tổn thương nghiêm trọng. Cú mèo làm được nhờ những thích nghi đặc biệt.

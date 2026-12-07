@@ -1,18 +1,26 @@
 ---
-title: "Tủ lạnh làm lạnh bằng cách nào?"
-description: "Tủ lạnh không \"tạo ra\" hơi lạnh, mà bơm nhiệt từ bên trong ra ngoài nhờ một chất làm lạnh liên tục bay hơi rồi ngưng tụ."
+title: Tủ lạnh làm lạnh bằng cách nào?
+description: Tủ lạnh không "tạo ra" hơi lạnh, mà bơm nhiệt từ bên trong ra ngoài nhờ một chất làm lạnh liên tục bay hơi rồi ngưng tụ.
 date: 2026-11-29
 category: cong-nghe
-imageQuery: "refrigerator compressor coils"
+imageQuery: refrigerator compressor coils
 tags:
-  - "tủ lạnh"
-  - "nhiệt động lực học"
-  - "đồ gia dụng"
+  - tủ lạnh
+  - nhiệt động lực học
+  - đồ gia dụng
 sources:
-  - name: "Wikipedia (English) – Refrigerator"
-    url: "https://en.wikipedia.org/wiki/Refrigerator"
-  - name: "Wikipedia (English) – Vapor-compression refrigeration"
-    url: "https://en.wikipedia.org/wiki/Vapor-compression_refrigeration"
+  - name: Wikipedia (English) – Refrigerator
+    url: https://en.wikipedia.org/wiki/Refrigerator
+  - name: Wikipedia (English) – Vapor-compression refrigeration
+    url: https://en.wikipedia.org/wiki/Vapor-compression_refrigeration
+images:
+  - src: /images/tu-lanh-lam-lanh-bang-cach-nao/1.jpg
+    alt: Refrigeration Compressors for the Altitude Wind Tunnel
+    author: GRC
+    license: Public domain (NASA)
+    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
+    source: NASA Image Library
+    sourceUrl: https://images.nasa.gov/details/GRC-1944-C-06715
 ---
 
 Nếu sờ vào mặt sau hoặc hai bên hông tủ lạnh, bạn sẽ thấy nó ấm. Đó là manh mối quan trọng: tủ lạnh không tạo ra hơi lạnh, mà **chuyển nhiệt** từ bên trong ra ngoài căn phòng.

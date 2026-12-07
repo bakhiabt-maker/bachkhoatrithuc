@@ -1,18 +1,31 @@
 ---
 title: "Độ không tuyệt đối: nhiệt độ thấp nhất có thể là bao nhiêu?"
-description: "Không thể có gì lạnh hơn −273,15°C. Ở gần nhiệt độ ấy, vật chất bắt đầu thể hiện những tính chất kỳ lạ."
+description: Không thể có gì lạnh hơn −273,15°C. Ở gần nhiệt độ ấy, vật chất bắt đầu thể hiện những tính chất kỳ lạ.
 date: 2026-11-29
 category: khoa-hoc
-imageQuery: "Bose-Einstein condensate"
+imageQuery: Bose-Einstein condensate
 tags:
-  - "độ không tuyệt đối"
-  - "nhiệt độ"
-  - "vật lý"
+  - độ không tuyệt đối
+  - nhiệt độ
+  - vật lý
 sources:
-  - name: "Wikipedia (English) – Absolute zero"
-    url: "https://en.wikipedia.org/wiki/Absolute_zero"
-  - name: "Wikipedia (English) – Bose–Einstein condensate"
-    url: "https://en.wikipedia.org/wiki/Bose–Einstein_condensate"
+  - name: Wikipedia (English) – Absolute zero
+    url: https://en.wikipedia.org/wiki/Absolute_zero
+  - name: Wikipedia (English) – Bose–Einstein condensate
+    url: https://en.wikipedia.org/wiki/Bose–Einstein_condensate
+images:
+  - src: /images/do-khong-tuyet-doi-nhiet-do-thap-nhat-co-the-la-bao-nhieu/1.jpg
+    alt: This artist's conception shows atoms in a Bose-Einstein Condensate (BEC) being pushed by laser light.
+    author: National Institute of Standards and Technology
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Bose-Einstein_Condensate_(BEC)_(9026745391).jpg
+  - src: /images/do-khong-tuyet-doi-nhiet-do-thap-nhat-co-the-la-bao-nhieu/3.jpg
+    alt: In the July 14, 1995 issue of Science magazine, researchers from JILA reported achieving a temperature far lower than had ever been produced
+    author: National Institute of Standards and Technology
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Quantum_Physics;_Bose_Einstein_condensate_(5940505475).jpg
 ---
 
 Nhiệt độ có thể tăng lên hàng triệu, hàng tỷ độ như trong lõi các ngôi sao. Nhưng theo chiều ngược lại, có một giới hạn không thể vượt qua: **độ không tuyệt đối**, bằng −273,15°C, hay 0 kelvin (0 K).
@@ -22,6 +35,10 @@ Nhiệt độ có thể tăng lên hàng triệu, hàng tỷ độ như trong l�
 Mọi vật chất được tạo từ nguyên tử và phân tử luôn chuyển động: rung, quay, bay lung tung. Nhiệt độ là thước đo mức độ chuyển động hỗn loạn ấy. Vật càng nóng, các hạt chuyển động càng mạnh.
 
 Khi làm lạnh, chuyển động chậm dần. Độ không tuyệt đối là trạng thái mà vật chất có năng lượng thấp nhất có thể. Theo cơ học lượng tử, các hạt vẫn còn một chút dao động tối thiểu, nhưng không thể lấy thêm năng lượng nào ra được nữa.
+
+<!-- auto-img -->
+<figure><img src="/images/do-khong-tuyet-doi-nhiet-do-thap-nhat-co-the-la-bao-nhieu/3.jpg" alt="In the July 14, 1995 issue of Science magazine, researchers from JILA reported achieving a temperature far lower than had ever been produced" loading="lazy" /><figcaption>In the July 14, 1995 issue of Science magazine, researchers from JILA reported achieving a temperature far lower than had ever been produced. <span class="credit">Ảnh: National Institute of Standards and Technology / <a href="https://commons.wikimedia.org/wiki/File:Quantum_Physics;_Bose_Einstein_condensate_(5940505475).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Thang nhiệt độ kelvin
 

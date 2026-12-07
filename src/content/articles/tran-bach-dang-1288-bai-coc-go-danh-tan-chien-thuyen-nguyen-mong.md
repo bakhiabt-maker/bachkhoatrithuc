@@ -1,18 +1,26 @@
 ---
 title: "Trận Bạch Đằng 1288: bãi cọc gỗ đánh tan chiến thuyền Nguyên Mông"
-description: "Lợi dụng thủy triều, quân Trần dưới sự chỉ huy của Trần Hưng Đạo đóng cọc gỗ dưới lòng sông, nhử thuyền giặc vào trận địa và tiêu diệt."
+description: Lợi dụng thủy triều, quân Trần dưới sự chỉ huy của Trần Hưng Đạo đóng cọc gỗ dưới lòng sông, nhử thuyền giặc vào trận địa và tiêu diệt.
 date: 2026-11-30
 category: lich-su
-imageQuery: "Bach Dang wooden stakes"
+imageQuery: Bach Dang wooden stakes
 tags:
-  - "bạch đằng"
-  - "trần hưng đạo"
-  - "nhà trần"
+  - bạch đằng
+  - trần hưng đạo
+  - nhà trần
 sources:
-  - name: "Wikipedia (English) – Battle of Bạch Đằng (1288)"
-    url: "https://en.wikipedia.org/wiki/Battle_of_Bạch_Đằng_(1288)"
-  - name: "Wikipedia (English) – Trần Hưng Đạo"
-    url: "https://en.wikipedia.org/wiki/Trần_Hưng_Đạo"
+  - name: Wikipedia (English) – Battle of Bạch Đằng (1288)
+    url: https://en.wikipedia.org/wiki/Battle_of_Bạch_Đằng_(1288)
+  - name: Wikipedia (English) – Trần Hưng Đạo
+    url: https://en.wikipedia.org/wiki/Trần_Hưng_Đạo
+images:
+  - src: /images/tran-bach-dang-1288-bai-coc-go-danh-tan-chien-thuyen-nguyen-mong/1.jpg
+    alt: Various items include Vietnam-China border markers, wooden stakes used in Battle of Bạch Đằng 1288, ancient pottery were displayed on 2nd fl
+    author: Hoangkid
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Quang_Ninh_Museum_second_floor_exhibition.jpg
 ---
 
 Sông Bạch Đằng đã ba lần đi vào lịch sử với những chiến thắng vang dội: năm 938 của Ngô Quyền, năm 981 thời Tiền Lê, và năm 1288 dưới sự chỉ huy của **Hưng Đạo Đại vương Trần Quốc Tuấn**.

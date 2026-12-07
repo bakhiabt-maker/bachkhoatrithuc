@@ -1,20 +1,42 @@
 ---
-title: "Sao la – \"kỳ lân châu Á\" bí ẩn của Việt Nam"
-description: "Sao la được giới khoa học phát hiện năm 1992 ở Vũ Quang (Hà Tĩnh). Đến nay, chưa nhà khoa học nào nhìn thấy sao la trong tự nhiên."
+title: Sao la – "kỳ lân châu Á" bí ẩn của Việt Nam
+description: Sao la được giới khoa học phát hiện năm 1992 ở Vũ Quang (Hà Tĩnh). Đến nay, chưa nhà khoa học nào nhìn thấy sao la trong tự nhiên.
 date: 2026-11-28
 category: sinh-hoc
-imageQuery: "saola Pseudoryx nghetinhensis"
+imageQuery: saola Pseudoryx nghetinhensis
 tags:
-  - "sao la"
-  - "động vật hoang dã"
-  - "bảo tồn"
+  - sao la
+  - động vật hoang dã
+  - bảo tồn
 sources:
-  - name: "Wikipedia (English) – Saola"
-    url: "https://en.wikipedia.org/wiki/Saola"
-  - name: "IUCN Red List – Saola"
-    url: "https://www.iucnredlist.org/species/18597/166485696"
-  - name: "Saola Working Group"
-    url: "https://www.savethesaola.org/"
+  - name: Wikipedia (English) – Saola
+    url: https://en.wikipedia.org/wiki/Saola
+  - name: IUCN Red List – Saola
+    url: https://www.iucnredlist.org/species/18597/166485696
+  - name: Saola Working Group
+    url: https://www.savethesaola.org/
+images:
+  - src: /images/sao-la-ky-lan-chau-a-bi-an-cua-viet-nam/1.jpg
+    alt: Saola ( Pseudoryx nghetinhensis )
+    author: Dao Nguyen and James Hardcastle
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Pseudoryx_nghetinhensis_318200.jpg
+  - src: /images/sao-la-ky-lan-chau-a-bi-an-cua-viet-nam/2.jpg
+    alt: Saola skull fragments, Zoological Museum, Copenhagen.
+    author: FunkMonk
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Saola_skull.jpg
+  - src: /images/sao-la-ky-lan-chau-a-bi-an-cua-viet-nam/3.jpg
+    alt: Saola skin and horns, some of the first known evidence of the existence of this species.
+    author: FunkMonk
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Saola_skin.jpg
 ---
 
 Năm 1992, một nhóm khảo sát của Bộ Lâm nghiệp Việt Nam và Quỹ Quốc tế Bảo vệ Thiên nhiên (WWF) tìm thấy trong nhà một thợ săn ở Vũ Quang (Hà Tĩnh) bộ sừng dài, thẳng, lạ lùng. Đó là bằng chứng đầu tiên về một loài thú lớn hoàn toàn mới với khoa học: **sao la**.
@@ -25,6 +47,10 @@ Việc tìm ra một loài thú lớn mới vào cuối thế kỷ 20 là sự k
 
 Tên "sao la" theo tiếng địa phương được cho là ví cặp sừng thẳng của nó với hai thanh gỗ của chiếc xa quay sợi.
 
+<!-- auto-img -->
+<figure><img src="/images/sao-la-ky-lan-chau-a-bi-an-cua-viet-nam/2.jpg" alt="Saola skull fragments, Zoological Museum, Copenhagen." loading="lazy" /><figcaption>Saola skull fragments, Zoological Museum, Copenhagen.. <span class="credit">Ảnh: FunkMonk / <a href="https://commons.wikimedia.org/wiki/File:Saola_skull.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Trông như thế nào?
 
 - Cao khoảng 80–90 cm đến vai, nặng khoảng 80–100 kg.
@@ -33,6 +59,10 @@ Tên "sao la" theo tiếng địa phương được cho là ví cặp sừng th�
 - Có tuyến mùi rất lớn ở hai bên mõm.
 
 Vì vẻ ngoài lạ lùng và cực kỳ hiếm gặp, sao la được mệnh danh là **"kỳ lân châu Á"**.
+
+<!-- auto-img -->
+<figure><img src="/images/sao-la-ky-lan-chau-a-bi-an-cua-viet-nam/3.jpg" alt="Saola skin and horns, some of the first known evidence of the existence of this species." loading="lazy" /><figcaption>Saola skin and horns, some of the first known evidence of the existence of this species.. <span class="credit">Ảnh: FunkMonk / <a href="https://commons.wikimedia.org/wiki/File:Saola_skin.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Bóng ma của dãy Trường Sơn
 

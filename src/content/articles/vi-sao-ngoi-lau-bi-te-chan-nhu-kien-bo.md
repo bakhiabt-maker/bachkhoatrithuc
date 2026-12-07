@@ -1,16 +1,38 @@
 ---
-title: "Vì sao ngồi lâu bị tê chân như \"kiến bò\"?"
-description: "Cảm giác tê rần như kiến bò xuất hiện khi dây thần kinh bị đè ép, tín hiệu bị gián đoạn rồi \"khởi động lại\" lộn xộn."
+title: Vì sao ngồi lâu bị tê chân như "kiến bò"?
+description: Cảm giác tê rần như kiến bò xuất hiện khi dây thần kinh bị đè ép, tín hiệu bị gián đoạn rồi "khởi động lại" lộn xộn.
 date: 2026-11-30
 category: kham-pha
-imageQuery: "sitting cross-legged floor"
+imageQuery: sitting cross-legged floor
 tags:
-  - "tê chân"
-  - "dây thần kinh"
-  - "hỏi đáp vì sao"
+  - tê chân
+  - dây thần kinh
+  - hỏi đáp vì sao
 sources:
-  - name: "Wikipedia (English) – Paresthesia"
-    url: "https://en.wikipedia.org/wiki/Paresthesia"
+  - name: Wikipedia (English) – Paresthesia
+    url: https://en.wikipedia.org/wiki/Paresthesia
+images:
+  - src: /images/vi-sao-ngoi-lau-bi-te-chan-nhu-kien-bo/1.jpg
+    alt: Praying women in Nepal
+    author: "Original: Anton Gutmann Derivative work: Radomianin"
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Evening_pray_(edited).jpg
+  - src: /images/vi-sao-ngoi-lau-bi-te-chan-nhu-kien-bo/2.jpg
+    alt: Cross-Legged in the Corner
+    author: Michael Coghlan from Adelaide, Australia
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Cross-Legged_in_the_Corner_(5960604869).jpg
+  - src: /images/vi-sao-ngoi-lau-bi-te-chan-nhu-kien-bo/3.jpg
+    alt: "object type: portrait statue - description: portrait of Gebu, an old master of the royal treasury, sitting cross-legged on the floor, restin"
+    author: ArchaiOptix
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Portrait_statue_of_Gebu_sitting_cross-legged_08.jpg
 ---
 
 Ngồi xếp bằng ăn cơm lâu, ngồi bó gối xem phim hay ngủ gối đầu lên tay, khi đứng dậy hoặc cử động, bạn thấy chân tay tê cứng rồi rần rần như có hàng nghìn con kiến bò. Y học gọi đó là **dị cảm**.
@@ -24,9 +46,17 @@ Khi bạn ngồi đè lên chân trong thời gian dài, dây thần kinh bị *
 - Giai đoạn đầu: chân giảm cảm giác, thấy "tê dại", như không còn là chân mình.
 - Có lúc cử động chân cũng khó khăn vì tín hiệu điều khiển cơ bị ảnh hưởng.
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-ngoi-lau-bi-te-chan-nhu-kien-bo/2.jpg" alt="Cross-Legged in the Corner" loading="lazy" /><figcaption>Cross-Legged in the Corner. <span class="credit">Ảnh: Michael Coghlan from Adelaide, Australia / <a href="https://commons.wikimedia.org/wiki/File:Cross-Legged_in_the_Corner_(5960604869).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## "Kiến bò" khi đứng dậy
 
 Khi bạn thay đổi tư thế, áp lực được giải phóng, máu và oxy quay lại. Các dây thần kinh "thức dậy" nhưng chưa ổn định, chúng bắn ra những tín hiệu lộn xộn, ngẫu nhiên lên não. Não diễn giải những tín hiệu hỗn loạn ấy thành cảm giác châm chích, rần rần, như kiến bò hay kim châm. Sau vài phút, mọi thứ trở lại bình thường.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-ngoi-lau-bi-te-chan-nhu-kien-bo/3.jpg" alt="object type: portrait statue - description: portrait of Gebu, an old master of the royal treasury, sitting cross-legged on the floor, restin" loading="lazy" /><figcaption>object type: portrait statue - description: portrait of Gebu, an old master of the royal treasury, sitting cross-legged on the floor, restin. <span class="credit">Ảnh: ArchaiOptix / <a href="https://commons.wikimedia.org/wiki/File:Portrait_statue_of_Gebu_sitting_cross-legged_08.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Cùi chỏ "điện giật"
 

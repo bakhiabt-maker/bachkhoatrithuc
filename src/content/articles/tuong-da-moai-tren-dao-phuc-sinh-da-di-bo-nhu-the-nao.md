@@ -1,20 +1,42 @@
 ---
-title: "Tượng đá Moai trên đảo Phục Sinh đã \"đi bộ\" như thế nào?"
-description: "Gần 1.000 bức tượng đá khổng lồ nằm rải rác trên hòn đảo xa xôi ở Thái Bình Dương. Thí nghiệm cho thấy người xưa có thể dùng dây thừng để \"dắt\" tượng đi."
+title: Tượng đá Moai trên đảo Phục Sinh đã "đi bộ" như thế nào?
+description: Gần 1.000 bức tượng đá khổng lồ nằm rải rác trên hòn đảo xa xôi ở Thái Bình Dương. Thí nghiệm cho thấy người xưa có thể dùng dây thừng để "dắt" tượng đi.
 date: 2026-11-28
 category: lich-su
-imageQuery: "Moai Easter Island Rapa Nui"
+imageQuery: Moai Easter Island Rapa Nui
 tags:
-  - "đảo phục sinh"
-  - "moai"
-  - "khảo cổ"
+  - đảo phục sinh
+  - moai
+  - khảo cổ
 sources:
-  - name: "Wikipedia (English) – Moai"
-    url: "https://en.wikipedia.org/wiki/Moai"
-  - name: "Wikipedia (English) – Easter Island"
-    url: "https://en.wikipedia.org/wiki/Easter_Island"
-  - name: "Lipo & Hunt – The walking megalithic statues (moai) of Easter Island"
-    url: "https://doi.org/10.1016/j.jas.2012.09.029"
+  - name: Wikipedia (English) – Moai
+    url: https://en.wikipedia.org/wiki/Moai
+  - name: Wikipedia (English) – Easter Island
+    url: https://en.wikipedia.org/wiki/Easter_Island
+  - name: Lipo & Hunt – The walking megalithic statues (moai) of Easter Island
+    url: https://doi.org/10.1016/j.jas.2012.09.029
+images:
+  - src: /images/tuong-da-moai-tren-dao-phuc-sinh-da-di-bo-nhu-the-nao/1.jpg
+    alt: Ahu Nau Nau with 7 moai on Rapa Nui (Easter Island).
+    author: Docrgd
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Rapa_Nui_Moai_(Easter_Island).jpg
+  - src: /images/tuong-da-moai-tren-dao-phuc-sinh-da-di-bo-nhu-the-nao/2.jpg
+    alt: Rapa Nui (Easter Island).
+    author: Joe Ross
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Anakena_Moai_-_Rapa_Nui_-_Easter_Island_-_Isla_de_Pasqua.jpg
+  - src: /images/tuong-da-moai-tren-dao-phuc-sinh-da-di-bo-nhu-the-nao/3.jpg
+    alt: Moai A Vere (the "traveling moai") on Rapa Nui (Easter Island)
+    author: Docrgd
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Moai_on_Rapa_Nui_in_a_field.jpg
 ---
 
 Đảo Phục Sinh (Rapa Nui) là một hòn đảo nhỏ thuộc Chile, nằm giữa Thái Bình Dương mênh mông, cách lục địa Nam Mỹ hơn 3.500 km. Trên đảo có gần 1.000 bức tượng đá khổng lồ gọi là **Moai**.
@@ -25,6 +47,10 @@ sources:
 
 Các bức tượng được cho là hình ảnh tổ tiên được tôn kính, đặt trên những bệ đá gọi là **ahu**, phần lớn quay lưng ra biển, nhìn về phía làng, như để che chở con cháu.
 
+<!-- auto-img -->
+<figure><img src="/images/tuong-da-moai-tren-dao-phuc-sinh-da-di-bo-nhu-the-nao/2.jpg" alt="Rapa Nui (Easter Island)." loading="lazy" /><figcaption>Rapa Nui (Easter Island).. <span class="credit">Ảnh: Joe Ross / <a href="https://commons.wikimedia.org/wiki/File:Anakena_Moai_-_Rapa_Nui_-_Easter_Island_-_Isla_de_Pasqua.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Kích thước đáng nể
 
 - Tượng cao trung bình khoảng 4 m, nặng hơn chục tấn.
@@ -32,6 +58,10 @@ Các bức tượng được cho là hình ảnh tổ tiên được tôn kính,
 - Tại mỏ đá còn một bức tượng chưa hoàn thành dài khoảng 21 m.
 
 Thú vị là nhiều bức tượng chỉ lộ phần đầu trên mặt đất thực ra có **cả thân người** bị đất vùi lấp bên dưới.
+
+<!-- auto-img -->
+<figure><img src="/images/tuong-da-moai-tren-dao-phuc-sinh-da-di-bo-nhu-the-nao/3.jpg" alt="Moai A Vere (the &quot;traveling moai&quot;) on Rapa Nui (Easter Island)" loading="lazy" /><figcaption>Moai A Vere (the &quot;traveling moai&quot;) on Rapa Nui (Easter Island). <span class="credit">Ảnh: Docrgd / <a href="https://commons.wikimedia.org/wiki/File:Moai_on_Rapa_Nui_in_a_field.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## "Tượng tự đi bộ"
 

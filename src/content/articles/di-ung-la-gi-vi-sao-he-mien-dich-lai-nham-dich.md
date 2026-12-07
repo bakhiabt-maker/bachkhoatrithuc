@@ -1,20 +1,41 @@
 ---
-title: "Dị ứng là gì? Vì sao hệ miễn dịch lại \"nhầm địch\"?"
-description: "Dị ứng xảy ra khi hệ miễn dịch phản ứng quá mức với những chất vô hại như phấn hoa, bụi nhà hay một số thực phẩm."
+title: Dị ứng là gì? Vì sao hệ miễn dịch lại "nhầm địch"?
+description: Dị ứng xảy ra khi hệ miễn dịch phản ứng quá mức với những chất vô hại như phấn hoa, bụi nhà hay một số thực phẩm.
 date: 2026-11-28
 category: suc-khoe
-imageQuery: "pollen allergy"
+imageQuery: pollen allergy
 tags:
-  - "dị ứng"
-  - "hệ miễn dịch"
-  - "sốc phản vệ"
+  - dị ứng
+  - hệ miễn dịch
+  - sốc phản vệ
 sources:
-  - name: "Wikipedia (English) – Allergy"
-    url: "https://en.wikipedia.org/wiki/Allergy"
-  - name: "Wikipedia (English) – Anaphylaxis"
-    url: "https://en.wikipedia.org/wiki/Anaphylaxis"
-  - name: "Wikipedia (English) – Hygiene hypothesis"
-    url: "https://en.wikipedia.org/wiki/Hygiene_hypothesis"
+  - name: Wikipedia (English) – Allergy
+    url: https://en.wikipedia.org/wiki/Allergy
+  - name: Wikipedia (English) – Anaphylaxis
+    url: https://en.wikipedia.org/wiki/Anaphylaxis
+  - name: Wikipedia (English) – Hygiene hypothesis
+    url: https://en.wikipedia.org/wiki/Hygiene_hypothesis
+images:
+  - src: /images/di-ung-la-gi-vi-sao-he-mien-dich-lai-nham-dich/1.jpg
+    alt: "Pollen from a variety of common plants: sunflower ( Helianthus annuus , small spiky sphericals, colorized pink), morning glory ( Ipomoea pur"
+    author: Dartmouth Electron Microscope Facility, Dartmouth College
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Misc_pollen_colorized.jpg
+  - src: /images/di-ung-la-gi-vi-sao-he-mien-dich-lai-nham-dich/2.png
+    alt: Depiction of a person suffering from Allergic Rhinitis.
+    author: https://www.myupchar.com/en
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Depiction_of_a_person_suffering_from_Allergic_Rhinitis.png
+  - src: /images/di-ung-la-gi-vi-sao-he-mien-dich-lai-nham-dich/3.png
+    alt: Allergic Rhinitis. See a full animation of this medical topic
+    author: "BruceBlaus . When using this image in external sources it can be cited as: Blaus"
+    license: CC BY 3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Blausen_0015_AllergicRhinitis.png
 ---
 
 Với hầu hết mọi người, phấn hoa, lông mèo hay tôm cua là vô hại. Nhưng với người bị dị ứng, chúng có thể gây hắt hơi liên tục, nổi mẩn ngứa, thậm chí nguy hiểm tới tính mạng.
@@ -23,11 +44,19 @@ Với hầu hết mọi người, phấn hoa, lông mèo hay tôm cua là vô h�
 
 Hệ miễn dịch có nhiệm vụ nhận diện và tiêu diệt những kẻ xâm nhập nguy hiểm như vi khuẩn, virus, ký sinh trùng. Ở người dị ứng, hệ miễn dịch nhầm lẫn và xem một chất vô hại (gọi là **dị nguyên**) là mối đe dọa.
 
+<!-- auto-img -->
+<figure><img src="/images/di-ung-la-gi-vi-sao-he-mien-dich-lai-nham-dich/2.png" alt="Depiction of a person suffering from Allergic Rhinitis." loading="lazy" /><figcaption>Depiction of a person suffering from Allergic Rhinitis.. <span class="credit">Ảnh: https://www.myupchar.com/en / <a href="https://commons.wikimedia.org/wiki/File:Depiction_of_a_person_suffering_from_Allergic_Rhinitis.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Hai bước của phản ứng dị ứng
 
 **Bước 1 – Mẫn cảm:** Lần đầu tiếp xúc với dị nguyên, cơ thể tạo ra một loại kháng thể gọi là **IgE**. Các kháng thể này gắn lên bề mặt **tế bào mast**, loại tế bào có nhiều ở da, mũi, phổi, ruột. Lúc này chưa có triệu chứng.
 
 **Bước 2 – Phản ứng:** Những lần tiếp xúc sau, dị nguyên bám vào IgE trên tế bào mast, kích hoạt tế bào này giải phóng **histamine** và nhiều chất khác. Histamine làm giãn mạch máu, tăng tiết dịch, co thắt phế quản, gây ra các triệu chứng quen thuộc: ngứa, sưng, hắt hơi, chảy nước mũi, nổi mề đay.
+
+<!-- auto-img -->
+<figure><img src="/images/di-ung-la-gi-vi-sao-he-mien-dich-lai-nham-dich/3.png" alt="Allergic Rhinitis. See a full animation of this medical topic" loading="lazy" /><figcaption>Allergic Rhinitis. See a full animation of this medical topic. <span class="credit">Ảnh: BruceBlaus . When using this image in external sources it can be cited as: Blaus / <a href="https://commons.wikimedia.org/wiki/File:Blausen_0015_AllergicRhinitis.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Các dị nguyên thường gặp
 

@@ -1,18 +1,40 @@
 ---
-title: "Hoàng thành Thăng Long – 13 thế kỷ lịch sử dưới lòng đất Hà Nội"
-description: "Khu khảo cổ 18 Hoàng Diệu làm lộ ra các lớp di tích chồng lên nhau từ thời Đại La đến triều Nguyễn, được UNESCO công nhận Di sản thế giới năm 2010."
+title: Hoàng thành Thăng Long – 13 thế kỷ lịch sử dưới lòng đất Hà Nội
+description: Khu khảo cổ 18 Hoàng Diệu làm lộ ra các lớp di tích chồng lên nhau từ thời Đại La đến triều Nguyễn, được UNESCO công nhận Di sản thế giới năm 2010.
 date: 2026-11-30
 category: lich-su
-imageQuery: "Imperial Citadel of Thang Long"
+imageQuery: Imperial Citadel of Thang Long
 tags:
-  - "hoàng thành thăng long"
-  - "hà nội"
-  - "di sản unesco"
+  - hoàng thành thăng long
+  - hà nội
+  - di sản unesco
 sources:
-  - name: "Wikipedia (English) – Imperial Citadel of Thăng Long"
-    url: "https://en.wikipedia.org/wiki/Imperial_Citadel_of_Thăng_Long"
-  - name: "UNESCO – Central Sector of the Imperial Citadel of Thang Long – Hanoi"
-    url: "https://whc.unesco.org/en/list/1328"
+  - name: Wikipedia (English) – Imperial Citadel of Thăng Long
+    url: https://en.wikipedia.org/wiki/Imperial_Citadel_of_Thăng_Long
+  - name: UNESCO – Central Sector of the Imperial Citadel of Thang Long – Hanoi
+    url: https://whc.unesco.org/en/list/1328
+images:
+  - src: /images/hoang-thanh-thang-long-13-the-ky-lich-su-duoi-long-dat-ha-noi/1.jpg
+    alt: Central Sector of the Imperial Citadel of Thang Long - Hanoi
+    author: katiebordner
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Central_Sector_of_the_Imperial_Citadel_of_Thang_Long_-_Hanoi.jpg
+  - src: /images/hoang-thanh-thang-long-13-the-ky-lich-su-duoi-long-dat-ha-noi/2.jpg
+    alt: Imperial Citadel of Thang Long
+    author: Bex Walton from London, England
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Imperial_Citadel_of_Thang_Long_(26910835332).jpg
+  - src: /images/hoang-thanh-thang-long-13-the-ky-lich-su-duoi-long-dat-ha-noi/3.jpg
+    alt: Vietnamese student girls in traditional ao dai dress in Imperial Citadel of Thăng Long
+    author: Viethavvh
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Vietnamese_student_girls_in_Imperial_Citadel_of_Th%C4%83ng_Long.JPG
 ---
 
 Năm 1010, vua Lý Thái Tổ ban Chiếu dời đô từ Hoa Lư về thành Đại La và đặt tên mới là **Thăng Long** – "rồng bay lên". Từ đó, nơi đây trở thành trung tâm quyền lực của nhiều triều đại Việt Nam.
@@ -20,6 +42,10 @@ Năm 1010, vua Lý Thái Tổ ban Chiếu dời đô từ Hoa Lư về thành Đ
 ## Phát hiện bất ngờ năm 2002
 
 Khi chuẩn bị xây dựng Nhà Quốc hội mới tại số 18 Hoàng Diệu (Ba Đình, Hà Nội), các nhà khảo cổ đã tiến hành khai quật. Kết quả vượt xa mong đợi: dưới lòng đất là cả một "bảo tàng" với dấu tích kiến trúc và hàng triệu hiện vật trải dài qua nhiều thời kỳ.
+
+<!-- auto-img -->
+<figure><img src="/images/hoang-thanh-thang-long-13-the-ky-lich-su-duoi-long-dat-ha-noi/2.jpg" alt="Imperial Citadel of Thang Long" loading="lazy" /><figcaption>Imperial Citadel of Thang Long. <span class="credit">Ảnh: Bex Walton from London, England / <a href="https://commons.wikimedia.org/wiki/File:Imperial_Citadel_of_Thang_Long_(26910835332).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Các lớp lịch sử chồng lên nhau
 
@@ -32,6 +58,10 @@ Tại khu khảo cổ, các nhà nghiên cứu xác định được những l�
 - **Thời Nguyễn** (thế kỷ 19).
 
 Những hiện vật tiêu biểu gồm gạch in chữ "Đại Việt quốc quân thành chuyên", đầu rồng, đầu phượng bằng đất nung trang trí mái, gốm sứ cao cấp dùng trong cung đình và đồ gốm nhập khẩu từ Trung Quốc, Nhật Bản, Tây Á.
+
+<!-- auto-img -->
+<figure><img src="/images/hoang-thanh-thang-long-13-the-ky-lich-su-duoi-long-dat-ha-noi/3.jpg" alt="Vietnamese student girls in traditional ao dai dress in Imperial Citadel of Thăng Long" loading="lazy" /><figcaption>Vietnamese student girls in traditional ao dai dress in Imperial Citadel of Thăng Long. <span class="credit">Ảnh: Viethavvh / <a href="https://commons.wikimedia.org/wiki/File:Vietnamese_student_girls_in_Imperial_Citadel_of_Th%C4%83ng_Long.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Di sản thế giới
 

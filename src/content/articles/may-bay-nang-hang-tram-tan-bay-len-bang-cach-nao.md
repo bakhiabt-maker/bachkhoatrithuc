@@ -1,20 +1,39 @@
 ---
-title: "Máy bay nặng hàng trăm tấn bay lên bằng cách nào?"
-description: "Cánh máy bay được thiết kế để làm lệch luồng không khí xuống dưới. Theo định luật Newton, không khí bị đẩy xuống thì cánh được đẩy lên."
+title: Máy bay nặng hàng trăm tấn bay lên bằng cách nào?
+description: Cánh máy bay được thiết kế để làm lệch luồng không khí xuống dưới. Theo định luật Newton, không khí bị đẩy xuống thì cánh được đẩy lên.
 date: 2026-11-29
 category: cong-nghe
-imageQuery: "airplane wing takeoff"
+imageQuery: airplane wing takeoff
 tags:
-  - "máy bay"
-  - "lực nâng"
-  - "khí động học"
+  - máy bay
+  - lực nâng
+  - khí động học
 sources:
-  - name: "Wikipedia (English) – Lift (force)"
-    url: "https://en.wikipedia.org/wiki/Lift_(force)"
-  - name: "Wikipedia (English) – Airfoil"
-    url: "https://en.wikipedia.org/wiki/Airfoil"
-  - name: "NASA Glenn – What is lift?"
-    url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/"
+  - name: Wikipedia (English) – Lift (force)
+    url: https://en.wikipedia.org/wiki/Lift_(force)
+  - name: Wikipedia (English) – Airfoil
+    url: https://en.wikipedia.org/wiki/Airfoil
+  - name: NASA Glenn – What is lift?
+    url: https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/
+images:
+  - src: /images/may-bay-nang-hang-tram-tan-bay-len-bang-cach-nao/1.jpg
+    alt: A scale model of Boeing’s Subsonic Ultra Green Aircraft Research concept undergoes testing in a 5-meter wind tunnel operated by the company
+    author: QinetiQ
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:NASA,_Boeing_Advance_Truss-Braced_Wing_Research_in_Test.jpg
+  - src: /images/may-bay-nang-hang-tram-tan-bay-len-bang-cach-nao/2.jpg
+    alt: Helios unmanned aircraft seen in flight near Lehua Island (with Niihau in the background), Hawaii.
+    author: NASA Armstrong Flight Research Center / NASA/Carla Thomas
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:The_takeoff_set_the_stage_for_a_two-day_Helios_endurance_flight_in_the_stratosphere_planned_for_mid-July_(ED03-0152-60).jpg
+  - src: /images/may-bay-nang-hang-tram-tan-bay-len-bang-cach-nao/3.jpg
+    alt: Helios Prototype with Niihau island in the background.
+    author: NASA Armstrong Flight Research Center / NASA/Carla Thomas
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:The_first_flight_of_a_large_aircraft_to_be_powered_by_electric_fuel_cells_began_with_a_takeoff_at_8-43_a_m_(ED03-0152-4).jpg
 ---
 
 Một chiếc Airbus A350 có thể nặng tới khoảng 280–320 tấn khi cất cánh. Thế nhưng nó vẫn nhẹ nhàng rời đường băng và bay qua đại dương. Lực nào đã nâng khối kim loại khổng lồ ấy lên?
@@ -28,6 +47,10 @@ Một chiếc Airbus A350 có thể nặng tới khoảng 280–320 tấn khi c�
 
 Máy bay bay được khi lực nâng lớn hơn hoặc bằng trọng lực, và lực đẩy thắng lực cản.
 
+<!-- auto-img -->
+<figure><img src="/images/may-bay-nang-hang-tram-tan-bay-len-bang-cach-nao/2.jpg" alt="Helios unmanned aircraft seen in flight near Lehua Island (with Niihau in the background), Hawaii." loading="lazy" /><figcaption>Helios unmanned aircraft seen in flight near Lehua Island (with Niihau in the background), Hawaii.. <span class="credit">Ảnh: NASA Armstrong Flight Research Center / NASA/Carla Thomas / <a href="https://commons.wikimedia.org/wiki/File:The_takeoff_set_the_stage_for_a_two-day_Helios_endurance_flight_in_the_stratosphere_planned_for_mid-July_(ED03-0152-60).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Cánh máy bay tạo lực nâng thế nào?
 
 Mặt cắt của cánh máy bay có hình dạng đặc biệt, gọi là **biên dạng cánh**: mặt trên cong, mặt dưới phẳng hơn, và cánh thường được đặt hơi nghiêng lên một góc so với luồng gió (gọi là **góc tấn**).
@@ -35,6 +58,10 @@ Mặt cắt của cánh máy bay có hình dạng đặc biệt, gọi là **bi�
 Khi máy bay lao về phía trước, cánh làm luồng không khí bị **bẻ cong hướng xuống** phía sau cánh. Theo định luật III Newton, khi cánh đẩy không khí xuống, không khí đẩy ngược cánh lên.
 
 Đồng thời, luồng không khí chảy nhanh hơn ở mặt trên cánh, tạo ra áp suất thấp hơn so với mặt dưới (theo nguyên lý Bernoulli). Chênh lệch áp suất này cũng chính là lực nâng. Hai cách giải thích là hai mặt của cùng một hiện tượng vật lý.
+
+<!-- auto-img -->
+<figure><img src="/images/may-bay-nang-hang-tram-tan-bay-len-bang-cach-nao/3.jpg" alt="Helios Prototype with Niihau island in the background." loading="lazy" /><figcaption>Helios Prototype with Niihau island in the background.. <span class="credit">Ảnh: NASA Armstrong Flight Research Center / NASA/Carla Thomas / <a href="https://commons.wikimedia.org/wiki/File:The_first_flight_of_a_large_aircraft_to_be_powered_by_electric_fuel_cells_began_with_a_takeoff_at_8-43_a_m_(ED03-0152-4).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Một hiểu lầm phổ biến
 

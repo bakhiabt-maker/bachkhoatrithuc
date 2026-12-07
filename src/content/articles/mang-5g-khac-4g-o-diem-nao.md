@@ -1,20 +1,28 @@
 ---
-title: "Mạng 5G khác 4G ở điểm nào?"
-description: "5G không chỉ nhanh hơn mà còn có độ trễ thấp, kết nối được hàng triệu thiết bị trên mỗi km², mở đường cho xe tự lái, nhà máy thông minh."
+title: Mạng 5G khác 4G ở điểm nào?
+description: 5G không chỉ nhanh hơn mà còn có độ trễ thấp, kết nối được hàng triệu thiết bị trên mỗi km², mở đường cho xe tự lái, nhà máy thông minh.
 date: 2026-11-30
 category: cong-nghe
-imageQuery: "5G antenna base station"
+imageQuery: 5G antenna base station
 tags:
-  - "5g"
-  - "mạng di động"
-  - "viễn thông"
+  - 5g
+  - mạng di động
+  - viễn thông
 sources:
-  - name: "Wikipedia (English) – 5G"
-    url: "https://en.wikipedia.org/wiki/5G"
-  - name: "Wikipedia (English) – 4G"
-    url: "https://en.wikipedia.org/wiki/4G"
-  - name: "ITU – IMT-2020 (5G)"
-    url: "https://www.itu.int/en/ITU-R/study-groups/rsg5/rwp5d/imt-2020/Pages/default.aspx"
+  - name: Wikipedia (English) – 5G
+    url: https://en.wikipedia.org/wiki/5G
+  - name: Wikipedia (English) – 4G
+    url: https://en.wikipedia.org/wiki/4G
+  - name: ITU – IMT-2020 (5G)
+    url: https://www.itu.int/en/ITU-R/study-groups/rsg5/rwp5d/imt-2020/Pages/default.aspx
+images:
+  - src: /images/mang-5g-khac-4g-o-diem-nao/1.jpg
+    alt: Un site mobile de l'opérateur o2, dans le quartier de la gare de Munich, installé sur un toit-terrasse et pris de dessous depuis l'escalier
+    author: Yumikember
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Antennes_5G_o2_Munich.jpg
 ---
 
 Mỗi thế hệ mạng di động đều thay đổi cách chúng ta dùng điện thoại: 2G cho tin nhắn SMS, 3G mở ra Internet di động, 4G giúp xem video, livestream mượt mà. Vậy **5G** mang lại điều gì?

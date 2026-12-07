@@ -1,18 +1,26 @@
 ---
-title: "Bẻ khớp ngón tay kêu \"rắc\" có hại không?"
-description: "Tiếng \"rắc\" khi bẻ khớp đến từ bọt khí hình thành trong dịch khớp. Một bác sĩ đã tự thí nghiệm 60 năm để tìm câu trả lời."
+title: Bẻ khớp ngón tay kêu "rắc" có hại không?
+description: Tiếng "rắc" khi bẻ khớp đến từ bọt khí hình thành trong dịch khớp. Một bác sĩ đã tự thí nghiệm 60 năm để tìm câu trả lời.
 date: 2026-11-29
 category: suc-khoe
-imageQuery: "knuckle cracking hands"
+imageQuery: knuckle cracking hands
 tags:
-  - "bẻ khớp"
-  - "xương khớp"
-  - "lời đồn"
+  - bẻ khớp
+  - xương khớp
+  - lời đồn
 sources:
-  - name: "Wikipedia (English) – Cracking joints"
-    url: "https://en.wikipedia.org/wiki/Cracking_joints"
-  - name: "Unger (1998) – Does knuckle cracking lead to arthritis of the fingers?"
-    url: "https://pubmed.ncbi.nlm.nih.gov/9620243/"
+  - name: Wikipedia (English) – Cracking joints
+    url: https://en.wikipedia.org/wiki/Cracking_joints
+  - name: Unger (1998) – Does knuckle cracking lead to arthritis of the fingers?
+    url: https://pubmed.ncbi.nlm.nih.gov/9620243/
+images:
+  - src: /images/be-khop-ngon-tay-keu-rac-co-hai-khong/1.jpg
+    alt: Cracking knuckles
+    author: Jaysin Trevino from Evanston, IL, US
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Cracking_knuckles.jpg
 ---
 
 Nhiều người có thói quen bẻ khớp ngón tay để thấy "đã", trong khi người xung quanh thì nhăn mặt và cảnh báo: "Bẻ khớp nhiều sẽ bị viêm khớp đấy!". Sự thật thì sao?
