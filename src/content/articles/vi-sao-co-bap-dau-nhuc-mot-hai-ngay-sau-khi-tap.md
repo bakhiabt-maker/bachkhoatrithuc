@@ -13,6 +13,26 @@ sources:
     url: https://en.wikipedia.org/wiki/Delayed_onset_muscle_soreness
   - name: Wikipedia (English) – Lactic acid
     url: https://en.wikipedia.org/wiki/Lactic_acid
+images:
+  - src: /images/vi-sao-co-bap-dau-nhuc-mot-hai-ngay-sau-khi-tap/1.jpg
+    alt: U.S. Army 1st Lt. Benjamin Boll conducts physical training in the gym at Drawsko Combat Training Center in Drawsko Pomorskie, Poland, July 1
+    author: U.S. Army photo by Spc. Christopher Antwine
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Drawsko_Combat_Training_Center_Visit_(9813582).jpg
+  - src: /images/vi-sao-co-bap-dau-nhuc-mot-hai-ngay-sau-khi-tap/2.jpg
+    alt: U.S. Army Soldier assigned to Task Force Danger conducts physical training at the gym inside Drawsko Combat Training Center in Drawsko Pomor
+    author: U.S. Army photo by Spc. Christopher Antwine
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Drawsko_Combat_Training_Center_Visit_(9813581).jpg
+  - src: /images/vi-sao-co-bap-dau-nhuc-mot-hai-ngay-sau-khi-tap/3.jpg
+    alt: A photo I made of weight training gear, copyright free :) Feel free to use my photos for any purpose.
+    author: StockyPics
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Weight_training_gear_(23673556034).jpg
 ---
 
 Sau buổi tập đầu tiên ở phòng gym hay một trận bóng đá cuối tuần, hôm sau bạn thấy bình thường, nhưng đến ngày thứ hai thì đùi, bắp chân đau nhức, đi cầu thang cũng khó khăn. Hiện tượng này có tên là **đau cơ khởi phát muộn** (DOMS).
@@ -21,6 +41,10 @@ Sau buổi tập đầu tiên ở phòng gym hay một trận bóng đá cuối 
 
 Trong nhiều năm, người ta cho rằng đau cơ là do axit lactic tích tụ trong cơ. Nhưng lactate được cơ thể xử lý và đào thải chỉ trong vòng khoảng một giờ sau khi tập, trong khi cơn đau thường đạt đỉnh sau **24–72 giờ**. Vì vậy, giả thuyết này không còn được ủng hộ.
 
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-co-bap-dau-nhuc-mot-hai-ngay-sau-khi-tap/2.jpg" alt="U.S. Army Soldier assigned to Task Force Danger conducts physical training at the gym inside Drawsko Combat Training Center in Drawsko Pomor" loading="lazy" /><figcaption>U.S. Army Soldier assigned to Task Force Danger conducts physical training at the gym inside Drawsko Combat Training Center in Drawsko Pomor. <span class="credit">Ảnh: U.S. Army photo by Spc. Christopher Antwine / <a href="https://commons.wikimedia.org/wiki/File:Drawsko_Combat_Training_Center_Visit_(9813581).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Tổn thương nhỏ trong cơ
 
@@ -32,6 +56,10 @@ Khi vận động quá sức hoặc tập kiểu mới, các sợi cơ chịu nh
 - Hạ tạ từ từ.
 - Chạy đổ dốc.
 
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-co-bap-dau-nhuc-mot-hai-ngay-sau-khi-tap/3.jpg" alt="A photo I made of weight training gear, copyright free :) Feel free to use my photos for any purpose." loading="lazy" /><figcaption>A photo I made of weight training gear, copyright free :) Feel free to use my photos for any purpose. <span class="credit">Ảnh: StockyPics / <a href="https://commons.wikimedia.org/wiki/File:Weight_training_gear_(23673556034).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Đau cơ có phải là tập tốt?
 

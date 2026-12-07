@@ -1,22 +1,44 @@
 ---
-title: "Vì sao ăn ớt thấy nóng rát và uống nước không đỡ?"
-description: "Chất capsaicin trong ớt \"đánh lừa\" thụ thể cảm nhận nhiệt trên lưỡi. Nó không tan trong nước nên uống nước lạnh gần như vô ích."
+title: Vì sao ăn ớt thấy nóng rát và uống nước không đỡ?
+description: Chất capsaicin trong ớt "đánh lừa" thụ thể cảm nhận nhiệt trên lưỡi. Nó không tan trong nước nên uống nước lạnh gần như vô ích.
 date: 2026-11-30
 category: suc-khoe
-imageQuery: "red chili peppers"
+imageQuery: red chili peppers
 tags:
-  - "ớt"
-  - "capsaicin"
-  - "vị cay"
+  - ớt
+  - capsaicin
+  - vị cay
 sources:
-  - name: "Wikipedia (English) – Capsaicin"
-    url: "https://en.wikipedia.org/wiki/Capsaicin"
-  - name: "Wikipedia (English) – TRPV1"
-    url: "https://en.wikipedia.org/wiki/TRPV1"
-  - name: "Wikipedia (English) – Scoville scale"
-    url: "https://en.wikipedia.org/wiki/Scoville_scale"
-  - name: "Nobel Prize in Physiology or Medicine 2021"
-    url: "https://www.nobelprize.org/prizes/medicine/2021/summary/"
+  - name: Wikipedia (English) – Capsaicin
+    url: https://en.wikipedia.org/wiki/Capsaicin
+  - name: Wikipedia (English) – TRPV1
+    url: https://en.wikipedia.org/wiki/TRPV1
+  - name: Wikipedia (English) – Scoville scale
+    url: https://en.wikipedia.org/wiki/Scoville_scale
+  - name: Nobel Prize in Physiology or Medicine 2021
+    url: https://www.nobelprize.org/prizes/medicine/2021/summary/
+images:
+  - src: /images/vi-sao-an-ot-thay-nong-rat-va-uong-nuoc-khong-do/1.jpg
+    alt: A man turns chili peppers laid out to dry using the traditional method in Turkey.
+    author: Rotadefterim
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Man_turns_drying_chili_peppers,_Turkey.jpg
+  - src: /images/vi-sao-an-ot-thay-nong-rat-va-uong-nuoc-khong-do/2.jpg
+    alt: Red Hot Chili Peppers in Rock in Rio Madrid 2012.
+    author: Carlos Delgado
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Red_Hot_Chili_Peppers_-_Rock_in_Rio_Madrid_2012_-_16.jpg
+  - src: /images/vi-sao-an-ot-thay-nong-rat-va-uong-nuoc-khong-do/3.jpg
+    alt: Michael Peter Balzary (Flea), Red Hot Chili Peppers in Rock in Rio Madrid 2012.
+    author: Carlos Delgado
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Red_Hot_Chili_Peppers_-_Rock_in_Rio_Madrid_2012_-_14.jpg
 ---
 
 Người Việt có nhiều món ăn không thể thiếu ớt: bún bò Huế, mì Quảng, gỏi, nước chấm. Cảm giác cay xé lưỡi, chảy nước mắt, toát mồ hôi khiến nhiều người "nghiện". Nhưng vì sao ớt lại gây ra cảm giác như đang bị bỏng?
@@ -25,6 +47,10 @@ Người Việt có nhiều món ăn không thể thiếu ớt: bún bò Huế, 
 
 Lưỡi người cảm nhận năm vị cơ bản: ngọt, mặn, chua, đắng và umami (vị ngọt thịt). Cay **không phải là vị**, mà là cảm giác **đau và nóng**.
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-an-ot-thay-nong-rat-va-uong-nuoc-khong-do/2.jpg" alt="Red Hot Chili Peppers in Rock in Rio Madrid 2012." loading="lazy" /><figcaption>Red Hot Chili Peppers in Rock in Rio Madrid 2012. <span class="credit">Ảnh: Carlos Delgado / <a href="https://commons.wikimedia.org/wiki/File:Red_Hot_Chili_Peppers_-_Rock_in_Rio_Madrid_2012_-_16.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Capsaicin đánh lừa thụ thể nhiệt
 
 Hoạt chất gây cay trong ớt là **capsaicin**. Trên lưỡi và khắp cơ thể có các thụ thể tên là **TRPV1**, vốn có nhiệm vụ phát hiện nhiệt độ cao (trên khoảng 43°C) để cảnh báo nguy cơ bỏng.
@@ -32,6 +58,10 @@ Hoạt chất gây cay trong ớt là **capsaicin**. Trên lưỡi và khắp c�
 Capsaicin bám vào thụ thể TRPV1 và kích hoạt nó, dù thực tế chẳng có gì nóng cả. Não nhận được tín hiệu "nóng, nguy hiểm" và phản ứng như thể miệng bạn đang bị bỏng: tim đập nhanh, toát mồ hôi, chảy nước mũi, nước mắt.
 
 Nhà khoa học David Julius đã dùng chính capsaicin để tìm ra thụ thể TRPV1, công trình góp phần mang lại cho ông giải Nobel Sinh lý học hoặc Y học năm 2021.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-an-ot-thay-nong-rat-va-uong-nuoc-khong-do/3.jpg" alt="Michael Peter Balzary (Flea), Red Hot Chili Peppers in Rock in Rio Madrid 2012." loading="lazy" /><figcaption>Michael Peter Balzary (Flea), Red Hot Chili Peppers in Rock in Rio Madrid 2012. <span class="credit">Ảnh: Carlos Delgado / <a href="https://commons.wikimedia.org/wiki/File:Red_Hot_Chili_Peppers_-_Rock_in_Rio_Madrid_2012_-_14.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Vì sao uống nước không đỡ cay?
 

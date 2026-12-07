@@ -1,20 +1,39 @@
 ---
 title: "Apollo 11: hành trình đưa con người lên Mặt Trăng"
-description: "Ngày 20/7/1969, Neil Armstrong và Buzz Aldrin trở thành những người đầu tiên đặt chân lên Mặt Trăng, trong khi hàng trăm triệu người theo dõi trên truyền hình."
+description: Ngày 20/7/1969, Neil Armstrong và Buzz Aldrin trở thành những người đầu tiên đặt chân lên Mặt Trăng, trong khi hàng trăm triệu người theo dõi trên truyền hình.
 date: 2026-11-28
 category: lich-su
-imageQuery: "Apollo 11 Buzz Aldrin Moon"
+imageQuery: Apollo 11 Buzz Aldrin Moon
 tags:
-  - "apollo 11"
-  - "mặt trăng"
-  - "thám hiểm vũ trụ"
+  - apollo 11
+  - mặt trăng
+  - thám hiểm vũ trụ
 sources:
-  - name: "Wikipedia (English) – Apollo 11"
-    url: "https://en.wikipedia.org/wiki/Apollo_11"
-  - name: "Wikipedia (English) – Neil Armstrong"
-    url: "https://en.wikipedia.org/wiki/Neil_Armstrong"
-  - name: "NASA – Apollo 11 Mission Overview"
-    url: "https://www.nasa.gov/mission/apollo-11/"
+  - name: Wikipedia (English) – Apollo 11
+    url: https://en.wikipedia.org/wiki/Apollo_11
+  - name: Wikipedia (English) – Neil Armstrong
+    url: https://en.wikipedia.org/wiki/Neil_Armstrong
+  - name: NASA – Apollo 11 Mission Overview
+    url: https://www.nasa.gov/mission/apollo-11/
+images:
+  - src: /images/apollo-11-hanh-trinh-dua-con-nguoi-len-mat-trang/1.jpg
+    alt: "Short description : Astronaut Buzz Aldrin on the Moon Full description : Astronaut Buzz Aldrin , Lunar Module pilot, walks on the surface of"
+    author: Neil A. Armstrong
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg
+  - src: /images/apollo-11-hanh-trinh-dua-con-nguoi-len-mat-trang/2.jpg
+    alt: The Apollo 11 lunar landing mission crew, pictured from left to right, Neil A.
+    author: NASA
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Apollo_11_Crew.jpg
+  - src: /images/apollo-11-hanh-trinh-dua-con-nguoi-len-mat-trang/3.jpg
+    alt: Astronaut Edwin E."Buzz" Aldrin Jr., Lunar Module pilot, is photographed during the Apollo 11 extravehicular activity on the Moon.
+    author: NASA Neil A. Armstrong
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Aldrin_Looks_Back_at_Tranquility_Base_-_GPN-2000-001102.jpg
 ---
 
 "Đó là một bước nhỏ của một con người, nhưng là bước nhảy vọt khổng lồ của nhân loại." Câu nói của **Neil Armstrong** khi đặt chân lên Mặt Trăng đã đi vào lịch sử.
@@ -25,6 +44,10 @@ Trong Chiến tranh Lạnh, Mỹ và Liên Xô cạnh tranh gay gắt trong lĩn
 
 Năm 1961, Tổng thống Mỹ John F. Kennedy đặt mục tiêu đưa người lên Mặt Trăng và trở về an toàn trước khi thập niên 1960 kết thúc. Chương trình Apollo huy động khoảng 400.000 người làm việc.
 
+<!-- auto-img -->
+<figure><img src="/images/apollo-11-hanh-trinh-dua-con-nguoi-len-mat-trang/2.jpg" alt="The Apollo 11 lunar landing mission crew, pictured from left to right, Neil A." loading="lazy" /><figcaption>The Apollo 11 lunar landing mission crew, pictured from left to right, Neil A. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:Apollo_11_Crew.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Tên lửa khổng lồ Saturn V
 
 Ngày **16/7/1969**, tên lửa **Saturn V** cao khoảng 110 m, khi đó là tên lửa mạnh nhất từng hoạt động, phóng ba phi hành gia từ Trung tâm Vũ trụ Kennedy (Florida):
@@ -32,6 +55,10 @@ Ngày **16/7/1969**, tên lửa **Saturn V** cao khoảng 110 m, khi đó là t�
 - **Neil Armstrong**: chỉ huy.
 - **Buzz Aldrin**: phi công mô-đun Mặt Trăng.
 - **Michael Collins**: phi công mô-đun chỉ huy, ở lại bay quanh quỹ đạo Mặt Trăng.
+
+<!-- auto-img -->
+<figure><img src="/images/apollo-11-hanh-trinh-dua-con-nguoi-len-mat-trang/3.jpg" alt="Astronaut Edwin E.&quot;Buzz&quot; Aldrin Jr., Lunar Module pilot, is photographed during the Apollo 11 extravehicular activity on the Moon." loading="lazy" /><figcaption>Astronaut Edwin E.&quot;Buzz&quot; Aldrin Jr., Lunar Module pilot, is photographed during the Apollo 11 extravehicular activity on the Moon. <span class="credit">Ảnh: NASA Neil A. Armstrong / <a href="https://commons.wikimedia.org/wiki/File:Aldrin_Looks_Back_at_Tranquility_Base_-_GPN-2000-001102.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Hạ cánh căng thẳng
 

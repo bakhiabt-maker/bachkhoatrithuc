@@ -1,18 +1,25 @@
 ---
-title: "Khởi nghĩa Hai Bà Trưng – cuộc khởi nghĩa của những người phụ nữ"
-description: "Năm 40, Trưng Trắc và Trưng Nhị phất cờ khởi nghĩa chống ách đô hộ nhà Hán, giành lại độc lập và xưng vương, mở đầu thời kỳ đấu tranh của dân tộc."
+title: Khởi nghĩa Hai Bà Trưng – cuộc khởi nghĩa của những người phụ nữ
+description: Năm 40, Trưng Trắc và Trưng Nhị phất cờ khởi nghĩa chống ách đô hộ nhà Hán, giành lại độc lập và xưng vương, mở đầu thời kỳ đấu tranh của dân tộc.
 date: 2026-11-30
 category: lich-su
-imageQuery: "Trung Sisters temple Hai Ba Trung"
+imageQuery: Trung Sisters temple Hai Ba Trung
 tags:
-  - "hai bà trưng"
-  - "lịch sử việt nam"
-  - "khởi nghĩa"
+  - hai bà trưng
+  - lịch sử việt nam
+  - khởi nghĩa
 sources:
-  - name: "Wikipedia (English) – Trưng sisters"
-    url: "https://en.wikipedia.org/wiki/Trưng_sisters"
-  - name: "Wikipedia (English) – Trưng sisters' rebellion"
-    url: "https://en.wikipedia.org/wiki/Trưng_sisters%27_rebellion"
+  - name: Wikipedia (English) – Trưng sisters
+    url: https://en.wikipedia.org/wiki/Trưng_sisters
+  - name: Wikipedia (English) – Trưng sisters' rebellion
+    url: https://en.wikipedia.org/wiki/Trưng_sisters%27_rebellion
+images:
+  - src: /images/khoi-nghia-hai-ba-trung-cuoc-khoi-nghia-cua-nhung-nguoi-phu-nu/1.jpg
+    alt: Trưng Sisters Commemoration in Hanoi
+    author: Dan [ECPAD]
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:HA_53-32_R32_La_d%C3%A9l%C3%A9gation_du_lyc%C3%A9e_Trung_Vuong_est_pr%C3%A9sente_pour_c%C3%A9l%C3%A9brer_l%27anniversaire_de_l%27insurrection_des_soeurs_Trung.jpg
 ---
 
 Trong lịch sử Việt Nam, **Hai Bà Trưng** là những nữ anh hùng đầu tiên được ghi danh, biểu tượng cho tinh thần bất khuất và vai trò của người phụ nữ trong công cuộc giữ nước.

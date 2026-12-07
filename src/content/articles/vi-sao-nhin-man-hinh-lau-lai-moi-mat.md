@@ -13,6 +13,26 @@ sources:
     url: https://en.wikipedia.org/wiki/Computer_vision_syndrome
   - name: AAO – Computers, digital devices and eye strain
     url: https://www.aao.org/eye-health/tips-prevention/computer-usage
+images:
+  - src: /images/vi-sao-nhin-man-hinh-lau-lai-moi-mat/1.jpg
+    alt: Greensburg, KS , June 9, 2007 -- New local hires are shown by Disaster Assistance Employees (DAE's) Donna Johnson (third from left) and Jeri
+    author: Greg Henshall
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:FEMA_-_30523_-_New_FEMA_workers_looking_at_a_computer_screen_in_Kansas.jpg
+  - src: /images/vi-sao-nhin-man-hinh-lau-lai-moi-mat/2.jpg
+    alt: The navigation officer on a Boeing 707 aircraft, leaving Rhein Main Air Base, Germany, plots a course using a laptop computer in connection
+    author: SGT Larry Aaron (USA)
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:The_navigation_officer_on_a_Boeing_707_aircraft,_leaving_Rhein_Main_Air_Base,_Germany,_plots_a_course_using_a_laptop_computer_in_connection_with_the_Joint_Surveillance_Target_Attack_Radar_System_(J-STARS)_960219-A-KF633-004.jpg
+  - src: /images/vi-sao-nhin-man-hinh-lau-lai-moi-mat/3.jpg
+    alt: Two boys looking closely at the screen of a Canaima laptop with Kiwix, Margarita Island, Venezuela.
+    author: Wilfredo Rodríguez (Wilfredor)
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Children_using_a_computer_canaima_Kiwix.JPG
 ---
 
 Sau một ngày dài làm việc với máy tính hay lướt điện thoại, mắt cay, khô, nhìn mờ, đầu nặng. Tình trạng này phổ biến tới mức có tên gọi riêng: **hội chứng thị giác màn hình**, hay mỏi mắt kỹ thuật số.
@@ -25,10 +45,18 @@ Sau một ngày dài làm việc với máy tính hay lướt điện thoại, m
 - **Tư thế**: màn hình đặt sai độ cao gây mỏi cổ vai gáy, kéo theo đau đầu.
 
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-nhin-man-hinh-lau-lai-moi-mat/2.jpg" alt="The navigation officer on a Boeing 707 aircraft, leaving Rhein Main Air Base, Germany, plots a course using a laptop computer in connection" loading="lazy" /><figcaption>The navigation officer on a Boeing 707 aircraft, leaving Rhein Main Air Base, Germany, plots a course using a laptop computer in connection. <span class="credit">Ảnh: SGT Larry Aaron (USA) / <a href="https://commons.wikimedia.org/wiki/File:The_navigation_officer_on_a_Boeing_707_aircraft,_leaving_Rhein_Main_Air_Base,_Germany,_plots_a_course_using_a_laptop_computer_in_connection_with_the_Joint_Surveillance_Target_Attack_Radar_System_(J-STARS)_960219-A-KF633-004.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Còn ánh sáng xanh?
 
 Ánh sáng xanh từ màn hình được nhắc đến nhiều. Theo Viện Nhãn khoa Hoa Kỳ (AAO), hiện chưa có bằng chứng ánh sáng xanh từ màn hình gây hại cho mắt. Tuy nhiên, ánh sáng xanh buổi tối có thể ảnh hưởng tới nhịp sinh học và giấc ngủ.
 
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-nhin-man-hinh-lau-lai-moi-mat/3.jpg" alt="Two boys looking closely at the screen of a Canaima laptop with Kiwix, Margarita Island, Venezuela." loading="lazy" /><figcaption>Two boys looking closely at the screen of a Canaima laptop with Kiwix, Margarita Island, Venezuela. <span class="credit">Ảnh: Wilfredo Rodríguez (Wilfredor) / <a href="https://commons.wikimedia.org/wiki/File:Children_using_a_computer_canaima_Kiwix.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Quy tắc 20-20-20
 

@@ -13,6 +13,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Tide
   - name: NOAA – What causes tides?
     url: https://oceanservice.noaa.gov/facts/tides.html
+images:
+  - src: /images/vi-sao-co-thuy-trieu-len-xuong-moi-ngay/1.jpg
+    alt: "Processed by: Helicon Filter; Nikon D90, lens VR 16-35 mm f/4G, focal length 35 mm, single-point autofocus, f/11, 1/160s, ISO 200, white bal"
+    author: Ввласенко
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Low_tide_at_Tenby,_United_Kingdom.jpg
+  - src: /images/vi-sao-co-thuy-trieu-len-xuong-moi-ngay/2.jpg
+    alt: Tenby Harbour at Low Tide
+    author: David Dixon
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Tenby_Harbour_at_Low_Tide_-_geograph.org.uk_-_2598245.jpg
+  - src: /images/vi-sao-co-thuy-trieu-len-xuong-moi-ngay/3.jpg
+    alt: Fishing boats in the outer harbour at low tide
+    author: David Martin
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Fishing_boats_in_the_outer_harbour_at_low_tide_-_geograph.org.uk_-_7802311.jpg
 ---
 
 Ở các bãi biển như Sầm Sơn, Vũng Tàu hay ở các cửa sông miền Tây, người dân biết rõ giờ nước lên, nước ròng. Ngư dân đi biển, người nuôi tôm, người làm muối đều phải theo lịch thủy triều. Vậy điều gì khiến cả đại dương "thở" lên xuống đều đặn như vậy?
@@ -27,10 +49,18 @@ Lực hấp dẫn của Mặt Trăng tác dụng lên mọi vật trên Trái Đ
 Như vậy, Trái Đất có **hai chỗ phình nước** ở hai phía đối diện. Khi Trái Đất tự quay, mỗi điểm trên bờ biển lần lượt đi qua hai chỗ phình và hai chỗ trũng, nên nhiều nơi có hai lần triều lên và hai lần triều xuống mỗi ngày.
 
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-co-thuy-trieu-len-xuong-moi-ngay/2.jpg" alt="Tenby Harbour at Low Tide" loading="lazy" /><figcaption>Tenby Harbour at Low Tide. <span class="credit">Ảnh: David Dixon / <a href="https://commons.wikimedia.org/wiki/File:Tenby_Harbour_at_Low_Tide_-_geograph.org.uk_-_2598245.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vì sao giờ triều thay đổi mỗi ngày?
 
 Mặt Trăng cũng đang di chuyển trên quỹ đạo quanh Trái Đất. Vì vậy, một "ngày Mặt Trăng" dài khoảng **24 giờ 50 phút**. Đó là lý do giờ nước lên mỗi ngày đến muộn hơn khoảng 50 phút so với hôm trước.
 
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-co-thuy-trieu-len-xuong-moi-ngay/3.jpg" alt="Fishing boats in the outer harbour at low tide" loading="lazy" /><figcaption>Fishing boats in the outer harbour at low tide. <span class="credit">Ảnh: David Martin / <a href="https://commons.wikimedia.org/wiki/File:Fishing_boats_in_the_outer_harbour_at_low_tide_-_geograph.org.uk_-_7802311.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Triều cường và triều kém
 

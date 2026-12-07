@@ -13,6 +13,27 @@ sources:
     url: https://en.wikipedia.org/wiki/Fingerprint
   - name: Wikipedia (English) – Dermatoglyphics
     url: https://en.wikipedia.org/wiki/Dermatoglyphics
+images:
+  - src: /images/vi-sao-chung-ta-co-van-tay/1.jpg
+    alt: Fingerprint detail on male finger.
+    author: Frettie
+    license: CC BY 3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Fingerprint_detail_on_male_finger_in_T%C5%99eb%C3%AD%C4%8D,_T%C5%99eb%C3%AD%C4%8D_District.jpg
+  - src: /images/vi-sao-chung-ta-co-van-tay/2.jpg
+    alt: Fingerprint right little finger
+    author: Metrónomo
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Fingerprint_right_little_finger.JPG
+  - src: /images/vi-sao-chung-ta-co-van-tay/3.jpg
+    alt: Fingerprint charting of an unidentified woman found murdered in 1987.
+    author: Daly City, CA Medical Examiner
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:San_Mateo_County_Jane_Doe_fingerprint_chart.jpg
 ---
 
 Trên đầu mỗi ngón tay có những đường vân nhỏ uốn lượn thành vòng, xoáy hay hình cung. Chúng là "chữ ký sinh học" đã được dùng để nhận dạng người từ hơn một thế kỷ nay.
@@ -23,6 +44,10 @@ Vân tay bắt đầu hình thành khi thai nhi khoảng 10 tuần tuổi và ho
 
 Đó là lý do ngay cả cặp **song sinh cùng trứng** có cùng bộ gen cũng có vân tay khác nhau, dù có thể khá giống nhau về kiểu hình.
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-chung-ta-co-van-tay/2.jpg" alt="Fingerprint right little finger" loading="lazy" /><figcaption>Fingerprint right little finger. <span class="credit">Ảnh: Metrónomo / <a href="https://commons.wikimedia.org/wiki/File:Fingerprint_right_little_finger.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vân tay để làm gì?
 
 Các nhà khoa học vẫn đang tìm hiểu, nhưng có một số giả thuyết:
@@ -30,6 +55,10 @@ Các nhà khoa học vẫn đang tìm hiểu, nhưng có một số giả thuy�
 - **Tăng cảm giác xúc giác**: khi ngón tay lướt trên một bề mặt, các đường vân tạo ra rung động nhỏ, giúp các thụ thể dưới da cảm nhận được kết cấu mịn hay nhám tốt hơn.
 - **Cầm nắm tốt hơn**: các đường vân giúp thoát nước và mồ hôi, tăng độ bám trên một số bề mặt.
 - **Bảo vệ da**: các đường vân có thể giúp da chịu ma sát, hạn chế phồng rộp.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-chung-ta-co-van-tay/3.jpg" alt="Fingerprint charting of an unidentified woman found murdered in 1987." loading="lazy" /><figcaption>Fingerprint charting of an unidentified woman found murdered in 1987. <span class="credit">Ảnh: Daly City, CA Medical Examiner / <a href="https://commons.wikimedia.org/wiki/File:San_Mateo_County_Jane_Doe_fingerprint_chart.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Từ hiện trường vụ án tới điện thoại
 

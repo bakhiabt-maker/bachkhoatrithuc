@@ -13,6 +13,27 @@ sources:
     url: https://en.wikipedia.org/wiki/Blushing
   - name: Wikipedia (English) – The Expression of the Emotions in Man and Animals
     url: https://en.wikipedia.org/wiki/The_Expression_of_the_Emotions_in_Man_and_Animals
+images:
+  - src: /images/vi-sao-chung-ta-do-mat-khi-nguong/1.jpg
+    alt: BLUSHING IN SEPIA OIL PAINTING BY RAJASEKHARAN.
+    author: Rajasekharan Parameswaran
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:SHINE_SAINAN_(BLUSHING_IN_SEPIA)_-_OIL_PAINTING_BY_RAJASEKHARAN.jpg
+  - src: /images/vi-sao-chung-ta-do-mat-khi-nguong/2.jpg
+    alt: "Location taken: The United States National Arboretum, Washington DC."
+    author: Photo by David J. Stang
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Rhododendron_Blushing_Maid_1zz.jpg
+  - src: /images/vi-sao-chung-ta-do-mat-khi-nguong/3.jpg
+    alt: Henri Samani riding Blushing Groom
+    author: Phsamani
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:BLUSHING_GROOM.jpg
 ---
 
 Bị khen trước đám đông, nói nhầm một câu, hay bị bắt gặp đang nhìn trộm ai đó, má bạn bỗng nóng ran và đỏ ửng. Dù cố gắng, bạn cũng không thể ngăn được nó.
@@ -24,12 +45,20 @@ Khi cảm thấy ngượng ngùng, hệ thần kinh giao cảm, hệ điều khi
 Điều thú vị là ở hầu hết các vùng khác trên cơ thể, adrenaline lại làm co mạch. Vùng da mặt có những đặc điểm riêng về mạch máu và thần kinh khiến phản ứng diễn ra theo hướng ngược lại. Các nhà khoa học vẫn đang tìm hiểu cơ chế chính xác.
 
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-chung-ta-do-mat-khi-nguong/2.jpg" alt="Location taken: The United States National Arboretum, Washington DC." loading="lazy" /><figcaption>Location taken: The United States National Arboretum, Washington DC. <span class="credit">Ảnh: Photo by David J. Stang / <a href="https://commons.wikimedia.org/wiki/File:Rhododendron_Blushing_Maid_1zz.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## "Biểu hiện mang tính người nhất"
 
 Nhà tự nhiên học Charles Darwin đã dành hẳn một chương trong cuốn sách *Sự biểu lộ cảm xúc ở người và động vật* (1872) để viết về đỏ mặt. Ông gọi đây là biểu hiện "đặc biệt nhất và mang tính người nhất", vì chưa thấy loài vật nào có phản ứng tương tự.
 
 Đỏ mặt gắn liền với việc **ý thức về cách người khác nhìn mình**. Ta đỏ mặt khi nghĩ rằng mình đang bị đánh giá, dù là khen hay chê. Trẻ nhỏ thường chỉ bắt đầu đỏ mặt vì ngượng khi được khoảng vài tuổi, lúc đã có ý thức về bản thân.
 
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-chung-ta-do-mat-khi-nguong/3.jpg" alt="Henri Samani riding Blushing Groom" loading="lazy" /><figcaption>Henri Samani riding Blushing Groom. <span class="credit">Ảnh: Phsamani / <a href="https://commons.wikimedia.org/wiki/File:BLUSHING_GROOM.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Đỏ mặt để làm gì?
 

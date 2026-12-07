@@ -1,16 +1,31 @@
 ---
-title: "Vì sao có người nhìn ra nắng là hắt hơi?"
-description: "Khoảng 1/4 dân số hắt hơi khi đột ngột nhìn ra ánh sáng mạnh. Hiện tượng di truyền này có tên vui là \"hội chứng ACHOO\"."
+title: Vì sao có người nhìn ra nắng là hắt hơi?
+description: Khoảng 1/4 dân số hắt hơi khi đột ngột nhìn ra ánh sáng mạnh. Hiện tượng di truyền này có tên vui là "hội chứng ACHOO".
 date: 2026-11-30
 category: kham-pha
-imageQuery: "sneeze sunlight"
+imageQuery: sneeze sunlight
 tags:
-  - "hắt hơi"
-  - "phản xạ"
-  - "di truyền"
+  - hắt hơi
+  - phản xạ
+  - di truyền
 sources:
-  - name: "Wikipedia (English) – Photic sneeze reflex"
-    url: "https://en.wikipedia.org/wiki/Photic_sneeze_reflex"
+  - name: Wikipedia (English) – Photic sneeze reflex
+    url: https://en.wikipedia.org/wiki/Photic_sneeze_reflex
+images:
+  - src: /images/vi-sao-co-nguoi-nhin-ra-nang-la-hat-hoi/1.jpg
+    alt: influensa-kall-sjukdom-virus
+    author: Sambeetarts
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Flu-1679104_1280.jpg
+  - src: /images/vi-sao-co-nguoi-nhin-ra-nang-la-hat-hoi/2.jpg
+    alt: "Original caption: This photo used a lot of zoom."
+    author: RachelH_
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Masked_in_Tokyo.jpg
 ---
 
 Bước ra khỏi nhà vào buổi trưa nắng chói chang, bạn bỗng hắt hơi một, hai, ba cái liên tiếp. Nếu bạn là người như vậy, bạn không hề đơn độc: các khảo sát ước tính khoảng **18–35%** dân số có phản xạ này.
@@ -20,6 +35,10 @@ Bước ra khỏi nhà vào buổi trưa nắng chói chang, bạn bỗng hắt 
 Hiện tượng có tên khoa học là **phản xạ hắt hơi do ánh sáng** (photic sneeze reflex). Các nhà khoa học còn đặt cho nó một cái tên vui bằng tiếng Anh: **ACHOO syndrome**, vừa là viết tắt của một cụm từ y khoa dài, vừa giống tiếng hắt hơi "hắt xì".
 
 Nhà triết học Hy Lạp Aristotle đã ghi lại hiện tượng này từ hơn 2.000 năm trước. Ông cho rằng sức nóng của Mặt Trời làm mũi hắt hơi. Thế kỷ 17, nhà triết học Francis Bacon thử nhắm mắt khi ra nắng và thấy không hắt hơi, nên kết luận rằng nguyên nhân là ánh sáng đi vào mắt chứ không phải hơi nóng.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-co-nguoi-nhin-ra-nang-la-hat-hoi/2.jpg" alt="Original caption: This photo used a lot of zoom." loading="lazy" /><figcaption>Original caption: This photo used a lot of zoom. <span class="credit">Ảnh: RachelH_ / <a href="https://commons.wikimedia.org/wiki/File:Masked_in_Tokyo.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## "Chập mạch" thần kinh
 

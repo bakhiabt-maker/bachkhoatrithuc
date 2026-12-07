@@ -13,6 +13,27 @@ sources:
     url: https://en.wikipedia.org/wiki/Refrigerator
   - name: Wikipedia (English) – Vapor-compression refrigeration
     url: https://en.wikipedia.org/wiki/Vapor-compression_refrigeration
+images:
+  - src: /images/tu-lanh-lam-lanh-bang-cach-nao/1.jpg
+    alt: Freezer door open on refrigerator in home kitchen in New Orleans, March 2025.
+    author: Infrogmation of New Orleans
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Freezer_door_open_on_refrigerator_in_home_kitchen_in_New_Orleans,_March_2025.jpg
+  - src: /images/tu-lanh-lam-lanh-bang-cach-nao/2.jpg
+    alt: Palm Beach Police Department search at Jeffrey Epstein's mansion in 2005 on El Brillo Way in Palm Beach
+    author: Palm Beach Police Department
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:GX-266_-_Modern_kitchen_with_stainless_steel_appliances_white_cabinets_and_a_black_countertop_featuring_a_clock_above_an_open_doorway.jpg
+  - src: /images/tu-lanh-lam-lanh-bang-cach-nao/3.jpg
+    alt: Scandinavian-style glossy white kitchen cabinets, shown with all doors and drawers open.
+    author: Kotivalo
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:White_kitchen_with_cabinet_doors_and_drawers_opened_or_removed_so_that_real-life_stuff_can_be_seen_in_cabinets.jpg
 ---
 
 Nếu sờ vào mặt sau hoặc hai bên hông tủ lạnh, bạn sẽ thấy nó ấm. Đó là manh mối quan trọng: tủ lạnh không tạo ra hơi lạnh, mà **chuyển nhiệt** từ bên trong ra ngoài căn phòng.
@@ -20,6 +41,10 @@ Nếu sờ vào mặt sau hoặc hai bên hông tủ lạnh, bạn sẽ thấy n
 ## Nguyên lý: bay hơi thì lấy nhiệt
 
 Khi bạn bôi cồn lên tay, tay thấy mát lạnh vì cồn bay hơi và lấy đi nhiệt từ da. Tủ lạnh dùng chính hiện tượng này, nhưng với một chất đặc biệt gọi là **chất làm lạnh** (môi chất lạnh), có điểm sôi rất thấp, và cho nó chạy vòng tuần hoàn khép kín.
+
+<!-- auto-img -->
+<figure><img src="/images/tu-lanh-lam-lanh-bang-cach-nao/2.jpg" alt="Palm Beach Police Department search at Jeffrey Epstein's mansion in 2005 on El Brillo Way in Palm Beach" loading="lazy" /><figcaption>Palm Beach Police Department search at Jeffrey Epstein's mansion in 2005 on El Brillo Way in Palm Beach. <span class="credit">Ảnh: Palm Beach Police Department / <a href="https://commons.wikimedia.org/wiki/File:GX-266_-_Modern_kitchen_with_stainless_steel_appliances_white_cabinets_and_a_black_countertop_featuring_a_clock_above_an_open_doorway.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Bốn bước của một vòng tuần hoàn
 
@@ -29,6 +54,10 @@ Khi bạn bôi cồn lên tay, tay thấy mát lạnh vì cồn bay hơi và l�
 4. Chất lỏng lạnh chảy qua **dàn bay hơi** bên trong tủ, bay hơi và hấp thụ nhiệt từ thực phẩm, không khí trong tủ. Khí lại quay về máy nén.
 
 Vòng tuần hoàn cứ thế lặp lại. Máy điều hòa không khí cũng hoạt động theo cùng nguyên lý, chỉ là dàn nóng đặt ngoài trời.
+
+<!-- auto-img -->
+<figure><img src="/images/tu-lanh-lam-lanh-bang-cach-nao/3.jpg" alt="Scandinavian-style glossy white kitchen cabinets, shown with all doors and drawers open." loading="lazy" /><figcaption>Scandinavian-style glossy white kitchen cabinets, shown with all doors and drawers open. <span class="credit">Ảnh: Kotivalo / <a href="https://commons.wikimedia.org/wiki/File:White_kitchen_with_cabinet_doors_and_drawers_opened_or_removed_so_that_real-life_stuff_can_be_seen_in_cabinets.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Vì sao không nên để tủ sát tường?
 

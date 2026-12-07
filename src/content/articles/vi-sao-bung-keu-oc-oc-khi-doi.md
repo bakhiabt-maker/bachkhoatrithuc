@@ -13,6 +13,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Stomach_rumble
   - name: Wikipedia (English) – Migrating motor complex
     url: https://en.wikipedia.org/wiki/Migrating_motor_complex
+images:
+  - src: /images/vi-sao-bung-keu-oc-oc-khi-doi/1.png
+    alt: The image differs from from the original in that it sections the small intestine into duodenum, jejunum and ileum and a closed epiglottis ha
+    author: Gordon Flynn
+    license: CC BY-SA 2.5
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.5
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Digestive_system_with_liver.png
+  - src: /images/vi-sao-bung-keu-oc-oc-khi-doi/2.png
+    alt: Digestive System. See a full animation of this medical topic.
+    author: "BruceBlaus . When using this image in external sources it can be cited as: Blaus"
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Blausen_0316_DigestiveSystem-ar.png
 ---
 
 Đang ngồi trong phòng họp yên tĩnh hay lớp học, bụng bạn bỗng kêu "ọc ọc" thật to khiến bạn ngượng ngùng. Tiếng kêu ấy có hẳn tên khoa học: **borborygmi**, một từ Hy Lạp mô phỏng chính âm thanh đó.
@@ -23,6 +38,10 @@ Hệ tiêu hóa là một ống dài hàng mét, có lớp cơ trơn liên tục
 
 Thực ra, bụng ta kêu **gần như suốt ngày**, cả lúc no lẫn lúc đói. Chỉ là phần lớn thời gian, tiếng kêu bị thức ăn trong ruột làm giảm âm và ta không để ý.
 
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-bung-keu-oc-oc-khi-doi/2.png" alt="Digestive System. See a full animation of this medical topic." loading="lazy" /><figcaption>Digestive System. See a full animation of this medical topic. <span class="credit">Ảnh: BruceBlaus . When using this image in external sources it can be cited as: Blaus / <a href="https://commons.wikimedia.org/wiki/File:Blausen_0316_DigestiveSystem-ar.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Vì sao đói thì kêu to hơn?
 

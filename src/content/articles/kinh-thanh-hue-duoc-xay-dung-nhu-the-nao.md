@@ -1,18 +1,40 @@
 ---
-title: "Kinh thành Huế được xây dựng như thế nào?"
-description: "Kinh thành Huế là kinh đô của triều Nguyễn (1802–1945), kết hợp kiến trúc phòng thủ kiểu Vauban phương Tây với quan niệm phong thủy phương Đông."
+title: Kinh thành Huế được xây dựng như thế nào?
+description: Kinh thành Huế là kinh đô của triều Nguyễn (1802–1945), kết hợp kiến trúc phòng thủ kiểu Vauban phương Tây với quan niệm phong thủy phương Đông.
 date: 2026-11-30
 category: lich-su
-imageQuery: "Imperial City Hue Ngo Mon"
+imageQuery: Imperial City Hue Ngo Mon
 tags:
-  - "kinh thành huế"
-  - "nhà nguyễn"
-  - "di sản unesco"
+  - kinh thành huế
+  - nhà nguyễn
+  - di sản unesco
 sources:
-  - name: "Wikipedia (English) – Imperial City of Huế"
-    url: "https://en.wikipedia.org/wiki/Imperial_City_of_Huế"
-  - name: "UNESCO – Complex of Hué Monuments"
-    url: "https://whc.unesco.org/en/list/678"
+  - name: Wikipedia (English) – Imperial City of Huế
+    url: https://en.wikipedia.org/wiki/Imperial_City_of_Huế
+  - name: UNESCO – Complex of Hué Monuments
+    url: https://whc.unesco.org/en/list/678
+images:
+  - src: /images/kinh-thanh-hue-duoc-xay-dung-nhu-the-nao/1.jpg
+    alt: "The Meridian Gate (Vietnamese: Ngọ Môn, Chinese character: 午門), also known as the South Gate, is the main gate to the Imperial City, Huế, lo"
+    author: This Photo was taken by Supanut Arunoprayote . Feel free to use any of my images
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Meridian_Gate,_Hue_(I).jpg
+  - src: /images/kinh-thanh-hue-duoc-xay-dung-nhu-the-nao/2.jpg
+    alt: Meridian Gate, Hue Forbidden City
+    author: Chainwit.
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Hu%E1%BA%BF_(2024)_-_Meridian_Gate_-_Ng%E1%BB%8D_M%C3%B4n_(Ho%C3%A0ng_th%C3%A0nh_Hu%E1%BA%BF)_-_img_02.jpg
+  - src: /images/kinh-thanh-hue-duoc-xay-dung-nhu-the-nao/3.jpg
+    alt: Although the Thien Mu Pagoda (see previous pictures) is an important landmark in Hue, the attraction numero uno in that city has got to be t
+    author: shankar s. from Dubai, united arab emirates
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ngo_Mon_Gate_for_entry_to_the_Imperial_Citadel,_Hue_(31654316702).jpg
 ---
 
 Bên bờ sông Hương thơ mộng, Kinh thành Huế là nơi các vua triều Nguyễn trị vì trong gần 150 năm, từ năm 1802 đến 1945. Đây là kinh đô cuối cùng của chế độ quân chủ Việt Nam.
@@ -23,6 +45,10 @@ Năm 1802, sau khi thống nhất đất nước, vua **Gia Long** chọn Phú X
 
 Vị trí Kinh thành được chọn theo thuật **phong thủy**: mặt quay về hướng nam, lấy núi Ngự Bình làm tiền án (bình phong phía trước), sông Hương làm minh đường, hai cồn Dã Viên và Cồn Hến như "rồng chầu hổ phục" hai bên.
 
+<!-- auto-img -->
+<figure><img src="/images/kinh-thanh-hue-duoc-xay-dung-nhu-the-nao/2.jpg" alt="Meridian Gate, Hue Forbidden City" loading="lazy" /><figcaption>Meridian Gate, Hue Forbidden City. <span class="credit">Ảnh: Chainwit. / <a href="https://commons.wikimedia.org/wiki/File:Hu%E1%BA%BF_(2024)_-_Meridian_Gate_-_Ng%E1%BB%8D_M%C3%B4n_(Ho%C3%A0ng_th%C3%A0nh_Hu%E1%BA%BF)_-_img_02.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Ba vòng thành
 
 Quần thể kinh đô gồm ba vòng thành lồng vào nhau:
@@ -30,6 +56,10 @@ Quần thể kinh đô gồm ba vòng thành lồng vào nhau:
 1. **Kinh thành**: vòng ngoài cùng, chu vi gần 10 km, có 10 cửa chính, bao quanh là hệ thống hào nước.
 2. **Hoàng thành**: bên trong Kinh thành, là nơi đặt các cung điện quan trọng, miếu thờ. Cổng chính là **Ngọ Môn** nổi tiếng.
 3. **Tử Cấm Thành**: vòng trong cùng, nơi ở và sinh hoạt của vua và hoàng gia.
+
+<!-- auto-img -->
+<figure><img src="/images/kinh-thanh-hue-duoc-xay-dung-nhu-the-nao/3.jpg" alt="Although the Thien Mu Pagoda (see previous pictures) is an important landmark in Hue, the attraction numero uno in that city has got to be t" loading="lazy" /><figcaption>Although the Thien Mu Pagoda (see previous pictures) is an important landmark in Hue, the attraction numero uno in that city has got to be t. <span class="credit">Ảnh: shankar s. from Dubai, united arab emirates / <a href="https://commons.wikimedia.org/wiki/File:Ngo_Mon_Gate_for_entry_to_the_Imperial_Citadel,_Hue_(31654316702).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Đông Tây kết hợp
 

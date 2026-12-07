@@ -1,20 +1,42 @@
 ---
-title: "Đeo tai nghe nghe nhạc to có làm điếc tai?"
-description: "Âm thanh quá lớn trong thời gian dài làm tổn thương vĩnh viễn các tế bào lông trong tai trong. Hơn 1 tỷ người trẻ có nguy cơ mất thính lực vì thói quen nghe không an toàn."
+title: Đeo tai nghe nghe nhạc to có làm điếc tai?
+description: Âm thanh quá lớn trong thời gian dài làm tổn thương vĩnh viễn các tế bào lông trong tai trong. Hơn 1 tỷ người trẻ có nguy cơ mất thính lực vì thói quen nghe không an toàn.
 date: 2026-11-28
 category: suc-khoe
-imageQuery: "earphones headphones music"
+imageQuery: earphones headphones music
 tags:
-  - "thính lực"
-  - "tai nghe"
-  - "tiếng ồn"
+  - thính lực
+  - tai nghe
+  - tiếng ồn
 sources:
-  - name: "Wikipedia (English) – Noise-induced hearing loss"
-    url: "https://en.wikipedia.org/wiki/Noise-induced_hearing_loss"
-  - name: "WHO – Deafness and hearing loss"
-    url: "https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss"
-  - name: "WHO – Make Listening Safe"
-    url: "https://www.who.int/activities/making-listening-safe"
+  - name: Wikipedia (English) – Noise-induced hearing loss
+    url: https://en.wikipedia.org/wiki/Noise-induced_hearing_loss
+  - name: WHO – Deafness and hearing loss
+    url: https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss
+  - name: WHO – Make Listening Safe
+    url: https://www.who.int/activities/making-listening-safe
+images:
+  - src: /images/deo-tai-nghe-nghe-nhac-to-co-lam-diec-tai/1.jpg
+    alt: White headphones from the 1970's, model "C525".
+    author: No machine-readable author provided. PJ assumed (based on copyright claims).
+    license: CC BY-SA 3.0
+    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Headphones_1.jpg
+  - src: /images/deo-tai-nghe-nghe-nhac-to-co-lam-diec-tai/2.jpg
+    alt: desk-music-headphones-earphones
+    author: www.Pixel.la Free Stock Photos
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Desk-music-headphones-earphones_(24243083451).jpg
+  - src: /images/deo-tai-nghe-nghe-nhac-to-co-lam-diec-tai/3.jpg
+    alt: Cycling in Amsterdam
+    author: Alfredo Borba
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Cycling_Amsterdam_03.jpg
 ---
 
 Tai nghe giúp ta tận hưởng âm nhạc, podcast mọi lúc mọi nơi. Nhưng theo Tổ chức Y tế Thế giới, hơn **1 tỷ người trẻ** từ 12–35 tuổi có nguy cơ bị mất thính lực do thói quen nghe âm thanh lớn, trong đó có việc dùng tai nghe.
@@ -23,11 +45,19 @@ Tai nghe giúp ta tận hưởng âm nhạc, podcast mọi lúc mọi nơi. Như
 
 Sóng âm đi vào ống tai, làm rung màng nhĩ và chuỗi xương con ở tai giữa. Rung động được truyền vào **ốc tai** ở tai trong, một ống xoắn chứa dịch và khoảng **15.000–16.000 tế bào lông** nhỏ xíu. Các tế bào lông chuyển rung động thành tín hiệu điện gửi về não.
 
+<!-- auto-img -->
+<figure><img src="/images/deo-tai-nghe-nghe-nhac-to-co-lam-diec-tai/2.jpg" alt="desk-music-headphones-earphones" loading="lazy" /><figcaption>desk-music-headphones-earphones. <span class="credit">Ảnh: www.Pixel.la Free Stock Photos / <a href="https://commons.wikimedia.org/wiki/File:Desk-music-headphones-earphones_(24243083451).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Tế bào lông không mọc lại
 
 Âm thanh quá lớn khiến các tế bào lông bị rung quá mạnh, có thể bị gãy, tổn thương hoặc chết. Ở người, **tế bào lông bị chết không thể tái tạo**. Mất thính lực do tiếng ồn vì thế là **vĩnh viễn**.
 
 Sau khi nghe nhạc lớn hay đi xem hòa nhạc, nếu bạn thấy ù tai, nghe kém tạm thời, đó là dấu hiệu tai đã bị "quá tải". Lặp lại nhiều lần sẽ dẫn tới tổn thương lâu dài.
+
+<!-- auto-img -->
+<figure><img src="/images/deo-tai-nghe-nghe-nhac-to-co-lam-diec-tai/3.jpg" alt="Cycling in Amsterdam" loading="lazy" /><figcaption>Cycling in Amsterdam. <span class="credit">Ảnh: Alfredo Borba / <a href="https://commons.wikimedia.org/wiki/File:Cycling_Amsterdam_03.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Bao nhiêu là quá to?
 

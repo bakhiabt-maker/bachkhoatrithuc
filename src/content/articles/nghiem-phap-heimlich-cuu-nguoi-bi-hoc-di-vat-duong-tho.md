@@ -1,20 +1,41 @@
 ---
 title: "Nghiệm pháp Heimlich: cứu người bị hóc dị vật đường thở"
-description: "Hóc dị vật có thể gây tử vong chỉ sau vài phút. Biết cách vỗ lưng, ấn bụng đúng kỹ thuật có thể cứu sống người thân."
+description: Hóc dị vật có thể gây tử vong chỉ sau vài phút. Biết cách vỗ lưng, ấn bụng đúng kỹ thuật có thể cứu sống người thân.
 date: 2026-11-28
 category: suc-khoe
-imageQuery: "Heimlich maneuver first aid"
+imageQuery: Heimlich maneuver first aid
 tags:
-  - "sơ cứu"
-  - "hóc dị vật"
-  - "heimlich"
+  - sơ cứu
+  - hóc dị vật
+  - heimlich
 sources:
-  - name: "Wikipedia (English) – Choking"
-    url: "https://en.wikipedia.org/wiki/Choking"
-  - name: "Wikipedia (English) – Abdominal thrusts"
-    url: "https://en.wikipedia.org/wiki/Abdominal_thrusts"
-  - name: "American Red Cross – Choking"
-    url: "https://www.redcross.org/take-a-class/first-aid/performing-first-aid/choking"
+  - name: Wikipedia (English) – Choking
+    url: https://en.wikipedia.org/wiki/Choking
+  - name: Wikipedia (English) – Abdominal thrusts
+    url: https://en.wikipedia.org/wiki/Abdominal_thrusts
+  - name: American Red Cross – Choking
+    url: https://www.redcross.org/take-a-class/first-aid/performing-first-aid/choking
+images:
+  - src: /images/nghiem-phap-heimlich-cuu-nguoi-bi-hoc-di-vat-duong-tho/1.jpg
+    alt: Angeline Sanchez, a newly joined Texas State Guardsman, practices the Heimlich Maneuver on a dummy at Regional Basic Orientation Training I
+    author: Sgt. 1st Class Malcolm McClendon
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Angeline_Sanchez,_a_newly_joined_Texas_State_Guardsman,_practices_the_Heimlich_Maneuver_on_a_dummy.jpg
+  - src: /images/nghiem-phap-heimlich-cuu-nguoi-bi-hoc-di-vat-duong-tho/2.png
+    alt: An illustration depicting the Heimlich maneuver on an infant.
+    author: BruceBlaus
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Heimlich_Infant.png
+  - src: /images/nghiem-phap-heimlich-cuu-nguoi-bi-hoc-di-vat-duong-tho/3.jpg
+    alt: Abdominal Thrust / Heimlich Manoeuvre
+    author: TenarAiuola
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:AbdominalThrust_HeimlichManoeuvre.jpg
 ---
 
 Một miếng thịt, viên kẹo, hạt nhãn, đồng xu, đồ chơi nhỏ có thể chặn đường thở chỉ trong tích tắc. Khi đường thở bị tắc hoàn toàn, não có thể bị tổn thương sau vài phút thiếu oxy. Biết sơ cứu đúng cách là kỹ năng có thể cứu sống người thân.
@@ -27,6 +48,10 @@ Một miếng thịt, viên kẹo, hạt nhãn, đồng xu, đồ chơi nhỏ c�
 - Có thể ngã gục, bất tỉnh.
 
 Nếu người đó vẫn **ho mạnh, nói được**, đường thở chỉ bị tắc một phần: hãy khuyến khích họ tiếp tục ho mạnh để tự đẩy dị vật ra, và theo dõi sát.
+
+<!-- auto-img -->
+<figure><img src="/images/nghiem-phap-heimlich-cuu-nguoi-bi-hoc-di-vat-duong-tho/2.png" alt="An illustration depicting the Heimlich maneuver on an infant." loading="lazy" /><figcaption>An illustration depicting the Heimlich maneuver on an infant. <span class="credit">Ảnh: BruceBlaus / <a href="https://commons.wikimedia.org/wiki/File:Heimlich_Infant.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Với người lớn và trẻ trên 1 tuổi còn tỉnh
 
@@ -42,6 +67,10 @@ Nếu người đó vẫn **ho mạnh, nói được**, đường thở chỉ b�
 **3. Lặp lại** xen kẽ 5 lần vỗ lưng, 5 lần ấn bụng cho tới khi dị vật bật ra hoặc người bị nạn bất tỉnh.
 
 Với phụ nữ mang thai hoặc người quá béo, ấn ở vị trí **ngực** (giữa xương ức) thay vì bụng.
+
+<!-- auto-img -->
+<figure><img src="/images/nghiem-phap-heimlich-cuu-nguoi-bi-hoc-di-vat-duong-tho/3.jpg" alt="Abdominal Thrust / Heimlich Manoeuvre" loading="lazy" /><figcaption>Abdominal Thrust / Heimlich Manoeuvre. <span class="credit">Ảnh: TenarAiuola / <a href="https://commons.wikimedia.org/wiki/File:AbdominalThrust_HeimlichManoeuvre.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Với trẻ dưới 1 tuổi
 

@@ -1,20 +1,42 @@
 ---
-title: "Vì sao chim đậu trên dây điện mà không bị giật?"
-description: "Dòng điện chỉ chạy qua cơ thể khi có chênh lệch điện áp. Chim đậu trên một sợi dây thì hai chân có cùng điện thế nên không có dòng điện đi qua."
+title: Vì sao chim đậu trên dây điện mà không bị giật?
+description: Dòng điện chỉ chạy qua cơ thể khi có chênh lệch điện áp. Chim đậu trên một sợi dây thì hai chân có cùng điện thế nên không có dòng điện đi qua.
 date: 2026-11-28
 category: kham-pha
-imageQuery: "birds on power line"
+imageQuery: birds on power line
 tags:
-  - "điện"
-  - "chim"
-  - "an toàn điện"
+  - điện
+  - chim
+  - an toàn điện
 sources:
-  - name: "Wikipedia (English) – Electric potential"
-    url: "https://en.wikipedia.org/wiki/Electric_potential"
-  - name: "Wikipedia (English) – Voltage"
-    url: "https://en.wikipedia.org/wiki/Voltage"
-  - name: "Wikipedia (English) – Electrocution"
-    url: "https://en.wikipedia.org/wiki/Electrocution"
+  - name: Wikipedia (English) – Electric potential
+    url: https://en.wikipedia.org/wiki/Electric_potential
+  - name: Wikipedia (English) – Voltage
+    url: https://en.wikipedia.org/wiki/Voltage
+  - name: Wikipedia (English) – Electrocution
+    url: https://en.wikipedia.org/wiki/Electrocution
+images:
+  - src: /images/vi-sao-chim-dau-tren-day-dien-ma-khong-bi-giat/1.jpg
+    alt: Power line markers
+    author: Colin Grice
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Power_line_markers_-_geograph.org.uk_-_4512356.jpg
+  - src: /images/vi-sao-chim-dau-tren-day-dien-ma-khong-bi-giat/2.jpg
+    alt: Power line heading north, with birds
+    author: Robin Webster
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Power_line_heading_north,_with_birds_-_geograph.org.uk_-_6434351.jpg
+  - src: /images/vi-sao-chim-dau-tren-day-dien-ma-khong-bi-giat/3.jpg
+    alt: Bird diverters on Sandholt Road in Moss Landing, California.
+    author: Hydrargyrum
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Power_line_bird_diverters_at_Moss_Landing,_California.jpg
 ---
 
 Dọc các con đường, ta thường thấy những đàn chim sẻ, chim én đậu thành hàng trên dây điện. Dây điện có thể mang điện áp hàng trăm, hàng nghìn vôn, nhưng chim vẫn bình thản. Vì sao vậy?
@@ -27,6 +49,10 @@ Khi chim đậu trên **một sợi dây**, hai chân của nó cùng chạm và
 
 Có thể nói, lúc này con chim cũng có điện thế bằng dây điện, nhưng điều đó không gây hại nếu nó không chạm vào thứ gì khác.
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-chim-dau-tren-day-dien-ma-khong-bi-giat/2.jpg" alt="Power line heading north, with birds" loading="lazy" /><figcaption>Power line heading north, with birds. <span class="credit">Ảnh: Robin Webster / <a href="https://commons.wikimedia.org/wiki/File:Power_line_heading_north,_with_birds_-_geograph.org.uk_-_6434351.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Khi nào chim bị điện giật?
 
 Nguy hiểm xảy ra khi chim tạo thành **cầu nối** giữa hai điểm có điện thế khác nhau:
@@ -35,6 +61,10 @@ Nguy hiểm xảy ra khi chim tạo thành **cầu nối** giữa hai điểm c�
 - Chạm vào dây điện và **cột điện hoặc dây tiếp địa** cùng lúc.
 
 Những loài chim lớn với sải cánh rộng như đại bàng, cò, diều hâu dễ gặp nguy hiểm này khi dang cánh cất cánh hoặc hạ cánh trên cột điện. Ở nhiều nước, các công ty điện lực thiết kế cột điện "thân thiện với chim", tăng khoảng cách giữa các dây hoặc bọc cách điện để bảo vệ chim.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-chim-dau-tren-day-dien-ma-khong-bi-giat/3.jpg" alt="Bird diverters on Sandholt Road in Moss Landing, California." loading="lazy" /><figcaption>Bird diverters on Sandholt Road in Moss Landing, California. <span class="credit">Ảnh: Hydrargyrum / <a href="https://commons.wikimedia.org/wiki/File:Power_line_bird_diverters_at_Moss_Landing,_California.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Con người thì khác
 

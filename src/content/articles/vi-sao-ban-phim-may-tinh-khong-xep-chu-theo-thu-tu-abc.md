@@ -1,20 +1,42 @@
 ---
-title: "Vì sao bàn phím máy tính không xếp chữ theo thứ tự ABC?"
-description: "Bố cục QWERTY ra đời từ máy đánh chữ thế kỷ 19. Câu chuyện \"để gõ chậm lại\" phổ biến nhưng chưa chắc đã đúng."
+title: Vì sao bàn phím máy tính không xếp chữ theo thứ tự ABC?
+description: Bố cục QWERTY ra đời từ máy đánh chữ thế kỷ 19. Câu chuyện "để gõ chậm lại" phổ biến nhưng chưa chắc đã đúng.
 date: 2026-11-29
 category: kham-pha
-imageQuery: "QWERTY keyboard typewriter"
+imageQuery: QWERTY keyboard typewriter
 tags:
-  - "bàn phím"
-  - "qwerty"
-  - "lịch sử công nghệ"
+  - bàn phím
+  - qwerty
+  - lịch sử công nghệ
 sources:
-  - name: "Wikipedia (English) – QWERTY"
-    url: "https://en.wikipedia.org/wiki/QWERTY"
-  - name: "Wikipedia (English) – Christopher Latham Sholes"
-    url: "https://en.wikipedia.org/wiki/Christopher_Latham_Sholes"
-  - name: "Wikipedia (English) – Dvorak keyboard layout"
-    url: "https://en.wikipedia.org/wiki/Dvorak_keyboard_layout"
+  - name: Wikipedia (English) – QWERTY
+    url: https://en.wikipedia.org/wiki/QWERTY
+  - name: Wikipedia (English) – Christopher Latham Sholes
+    url: https://en.wikipedia.org/wiki/Christopher_Latham_Sholes
+  - name: Wikipedia (English) – Dvorak keyboard layout
+    url: https://en.wikipedia.org/wiki/Dvorak_keyboard_layout
+images:
+  - src: /images/vi-sao-ban-phim-may-tinh-khong-xep-chu-theo-thu-tu-abc/1.jpg
+    alt: A close-up view of a vintage Adler typewriter keyboard.
+    author: Maksym Kozlenko
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Adler_Typewriter_Keyboard_Close-up.jpg
+  - src: /images/vi-sao-ban-phim-may-tinh-khong-xep-chu-theo-thu-tu-abc/2.jpg
+    alt: Keyboard of a Monarch Pioneer typewriter (a stripped-down version of the Remington Portable)
+    author: Cbaile19
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Monarch_Pioneer_keyboard,_2021-02-09,_01.jpg
+  - src: /images/vi-sao-ban-phim-may-tinh-khong-xep-chu-theo-thu-tu-abc/3.jpg
+    alt: Royal typewriter keyboard
+    author: Maksym Kozlenko
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:2018-09-22_Royal_typewriter_keyboard.jpg
 ---
 
 Nhìn hàng phím trên cùng của bàn phím, bạn sẽ thấy các chữ **Q-W-E-R-T-Y**. Cách sắp xếp có vẻ lộn xộn này đã tồn tại gần 150 năm và được dùng trên hầu hết máy tính, điện thoại ở các nước dùng chữ Latinh, kể cả Việt Nam.
@@ -25,11 +47,19 @@ Bố cục QWERTY bắt nguồn từ máy đánh chữ do nhà phát minh ngư�
 
 Những phiên bản đầu tiên của Sholes có các phím được xếp gần như theo thứ tự bảng chữ cái. Qua nhiều năm thử nghiệm, bố cục dần thay đổi thành QWERTY.
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-ban-phim-may-tinh-khong-xep-chu-theo-thu-tu-abc/2.jpg" alt="Keyboard of a Monarch Pioneer typewriter (a stripped-down version of the Remington Portable)" loading="lazy" /><figcaption>Keyboard of a Monarch Pioneer typewriter (a stripped-down version of the Remington Portable). <span class="credit">Ảnh: Cbaile19 / <a href="https://commons.wikimedia.org/wiki/File:Monarch_Pioneer_keyboard,_2021-02-09,_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Giả thuyết "kẹt cần gõ"
 
 Câu chuyện phổ biến nhất là: máy đánh chữ cơ khí có các **cần chữ** bật lên đập vào giấy. Nếu gõ nhanh hai chữ có cần nằm gần nhau, chúng dễ va vào nhau và bị kẹt. Vì vậy, Sholes xếp các cặp chữ hay đi liền nhau trong tiếng Anh (như "th", "st") ra xa nhau.
 
 Nhiều người tóm tắt thành "QWERTY được thiết kế để làm người gõ **chậm lại**". Thực tế, mục tiêu là giảm kẹt cần để người gõ có thể gõ **nhanh hơn mà không bị gián đoạn**.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-ban-phim-may-tinh-khong-xep-chu-theo-thu-tu-abc/3.jpg" alt="Royal typewriter keyboard" loading="lazy" /><figcaption>Royal typewriter keyboard. <span class="credit">Ảnh: Maksym Kozlenko / <a href="https://commons.wikimedia.org/wiki/File:2018-09-22_Royal_typewriter_keyboard.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Một giả thuyết khác
 

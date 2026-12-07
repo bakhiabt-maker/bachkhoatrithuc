@@ -13,6 +13,27 @@ sources:
     url: https://en.wikipedia.org/wiki/Bamboo
   - name: Wikipedia (English) – Mautam
     url: https://en.wikipedia.org/wiki/Mautam
+images:
+  - src: /images/vi-sao-tre-no-hoa-roi-chet-hang-loat/1.jpg
+    alt: A close view of bamboo flowers (or may be bamboo rice) grown near my home.
+    author: Md. Ashshahril Labib
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Bamboo_Flowers.jpg
+  - src: /images/vi-sao-tre-no-hoa-roi-chet-hang-loat/2.jpg
+    alt: Bamboo Shoots and Irises by Shibata Zeshin from the series Comparing Flowers , Volume 6, woodblock print, c.
+    author: Shibata Zeshin
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Bamboo_Shoots_and_Irises_by_Shibata_Zeshin_from_Comparing_Flowers,_Volume_6.JPG
+  - src: /images/vi-sao-tre-no-hoa-roi-chet-hang-loat/3.jpg
+    alt: Madagascar Giant Bamboo Flower (Cathariostachys madagascariensis)
+    author: Bat
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Madagascar_Giant_Bamboo_Flower.jpg
 ---
 
 Ông bà ta có câu "tre già măng mọc". Nhưng có một hiện tượng hiếm hoi khiến người dân vùng tre lo lắng: khi cả rừng tre đồng loạt **nở hoa**, rồi sau đó khô héo và chết.
@@ -22,10 +43,18 @@ sources:
 Phần lớn loài tre sinh sản bằng thân ngầm, mọc măng mới mỗi năm. Chúng có thể sống hàng chục năm mà không hề ra hoa. Đến một thời điểm nhất định, tùy loài có thể là 30, 60, thậm chí khoảng 120 năm, tre mới ra hoa, kết hạt rồi chết. Kiểu sinh sản này gọi là **ra hoa một lần**.
 
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-tre-no-hoa-roi-chet-hang-loat/2.jpg" alt="Bamboo Shoots and Irises by Shibata Zeshin from the series Comparing Flowers , Volume 6, woodblock print, c." loading="lazy" /><figcaption>Bamboo Shoots and Irises by Shibata Zeshin from the series Comparing Flowers , Volume 6, woodblock print, c. <span class="credit">Ảnh: Shibata Zeshin / <a href="https://commons.wikimedia.org/wiki/File:Bamboo_Shoots_and_Irises_by_Shibata_Zeshin_from_Comparing_Flowers,_Volume_6.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Đồng loạt khắp nơi
 
 Điều kỳ lạ nhất là tất cả cây tre cùng một loài, có cùng nguồn gốc, thường nở hoa **cùng lúc**, dù được trồng ở những vùng cách xa nhau hay ở các quốc gia khác nhau. Các nhà khoa học cho rằng tre có một loại "đồng hồ sinh học" bên trong đếm thời gian, nhưng cơ chế cụ thể đến nay vẫn chưa được hiểu rõ.
 
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-tre-no-hoa-roi-chet-hang-loat/3.jpg" alt="Madagascar Giant Bamboo Flower (Cathariostachys madagascariensis)" loading="lazy" /><figcaption>Madagascar Giant Bamboo Flower (Cathariostachys madagascariensis). <span class="credit">Ảnh: Bat / <a href="https://commons.wikimedia.org/wiki/File:Madagascar_Giant_Bamboo_Flower.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Vì sao lại đồng loạt?
 

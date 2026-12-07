@@ -1,20 +1,41 @@
 ---
-title: "Sâu răng hình thành như thế nào?"
-description: "Vi khuẩn trong mảng bám ăn đường và thải ra axit, hòa tan dần men răng. Men răng không tự mọc lại, nên phòng ngừa là quan trọng nhất."
+title: Sâu răng hình thành như thế nào?
+description: Vi khuẩn trong mảng bám ăn đường và thải ra axit, hòa tan dần men răng. Men răng không tự mọc lại, nên phòng ngừa là quan trọng nhất.
 date: 2026-11-30
 category: suc-khoe
-imageQuery: "tooth decay dental"
+imageQuery: tooth decay dental
 tags:
-  - "sâu răng"
-  - "răng miệng"
-  - "vệ sinh răng"
+  - sâu răng
+  - răng miệng
+  - vệ sinh răng
 sources:
-  - name: "Wikipedia (English) – Tooth decay"
-    url: "https://en.wikipedia.org/wiki/Tooth_decay"
-  - name: "Wikipedia (English) – Streptococcus mutans"
-    url: "https://en.wikipedia.org/wiki/Streptococcus_mutans"
-  - name: "WHO – Oral health"
-    url: "https://www.who.int/news-room/fact-sheets/detail/oral-health"
+  - name: Wikipedia (English) – Tooth decay
+    url: https://en.wikipedia.org/wiki/Tooth_decay
+  - name: Wikipedia (English) – Streptococcus mutans
+    url: https://en.wikipedia.org/wiki/Streptococcus_mutans
+  - name: WHO – Oral health
+    url: https://www.who.int/news-room/fact-sheets/detail/oral-health
+images:
+  - src: /images/sau-rang-hinh-thanh-nhu-the-nao/1.png
+    alt: Dyk Tooth decay poster
+    author: Suyash Dwivedi
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Dyk_Tooth_decay_(1).png
+  - src: /images/sau-rang-hinh-thanh-nhu-the-nao/2.jpg
+    alt: This is a cavity inside a tooth of a 10-year-old boy from India
+    author: Suyash.dwivedi
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Dental_Caries_Cavity_2.JPG
+  - src: /images/sau-rang-hinh-thanh-nhu-the-nao/3.jpg
+    alt: At sea aboard USS Abraham Lincoln (CVN 72) Dec.
+    author: U.S. Navy photo by Photographer's Mate Airman Bernardo Fuller.
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:US_Navy_021201-N-5362F-003_Dental_Technician_inspects_a_patient%27s_dental_x-rays_for_signs_of_tooth_decay.jpg
 ---
 
 Theo Tổ chức Y tế Thế giới, sâu răng là một trong những bệnh phổ biến nhất trên thế giới, ảnh hưởng tới hàng tỷ người. Nhiều người nghĩ sâu răng là do "con sâu" ăn răng. Thực ra, thủ phạm là vi khuẩn và axit.
@@ -23,6 +44,10 @@ Theo Tổ chức Y tế Thế giới, sâu răng là một trong những bệnh 
 
 Lớp ngoài cùng của răng là **men răng**, chất cứng nhất trong cơ thể người, chủ yếu cấu tạo từ khoáng chất **hydroxyapatite** chứa canxi và phốt phát. Tuy cứng, men răng lại rất "sợ" axit.
 
+<!-- auto-img -->
+<figure><img src="/images/sau-rang-hinh-thanh-nhu-the-nao/2.jpg" alt="This is a cavity inside a tooth of a 10-year-old boy from India" loading="lazy" /><figcaption>This is a cavity inside a tooth of a 10-year-old boy from India. <span class="credit">Ảnh: Suyash.dwivedi / <a href="https://commons.wikimedia.org/wiki/File:Dental_Caries_Cavity_2.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Ba yếu tố gây sâu răng
 
 **1. Vi khuẩn.** Trong miệng có hàng trăm loài vi khuẩn. Chúng tạo thành lớp màng dính trên răng gọi là **mảng bám**. Một số loài, đặc biệt là *Streptococcus mutans*, đóng vai trò quan trọng trong sâu răng.
@@ -30,6 +55,10 @@ Lớp ngoài cùng của răng là **men răng**, chất cứng nhất trong cơ
 **2. Đường.** Khi ta ăn đồ ngọt, tinh bột, vi khuẩn trong mảng bám "ăn" đường và thải ra **axit**.
 
 **3. Thời gian.** Sau mỗi lần ăn, độ pH trong mảng bám giảm mạnh trong khoảng 20–30 phút. Axit hòa tan khoáng chất từ men răng, gọi là quá trình **khử khoáng**.
+
+<!-- auto-img -->
+<figure><img src="/images/sau-rang-hinh-thanh-nhu-the-nao/3.jpg" alt="At sea aboard USS Abraham Lincoln (CVN 72) Dec." loading="lazy" /><figcaption>At sea aboard USS Abraham Lincoln (CVN 72) Dec. <span class="credit">Ảnh: U.S. Navy photo by Photographer's Mate Airman Bernardo Fuller. / <a href="https://commons.wikimedia.org/wiki/File:US_Navy_021201-N-5362F-003_Dental_Technician_inspects_a_patient%27s_dental_x-rays_for_signs_of_tooth_decay.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Cuộc giằng co mỗi ngày
 

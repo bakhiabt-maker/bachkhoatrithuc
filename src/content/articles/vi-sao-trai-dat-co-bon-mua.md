@@ -13,6 +13,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Season
   - name: Wikipedia (English) – Axial tilt
     url: https://en.wikipedia.org/wiki/Axial_tilt
+images:
+  - src: /images/vi-sao-trai-dat-co-bon-mua/1.jpg
+    alt: Designed by Danny Hillis, this solid metal prototype cam just arrived from the Long Now Foundation.
+    author: Steve Jurvetson from Los Altos, USA
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:The_Future_Physics_of_Planet_Earth_(40217810733).jpg
 ---
 
 Một quan niệm sai phổ biến là: mùa hè nóng vì Trái Đất ở gần Mặt Trời, mùa đông lạnh vì ở xa. Thực tế, Trái Đất ở gần Mặt Trời nhất vào khoảng **đầu tháng 1**, đúng lúc Bắc bán cầu đang mùa đông.

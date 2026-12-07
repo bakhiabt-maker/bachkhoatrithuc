@@ -13,6 +13,26 @@ sources:
     url: https://en.wikipedia.org/wiki/Mekong_Delta
   - name: Wikipedia (English) – Mekong
     url: https://en.wikipedia.org/wiki/Mekong
+images:
+  - src: /images/dong-bang-song-cuu-long-duoc-boi-dap-ra-sao-va-vi-sao-dang-chim/1.jpg
+    alt: This Envisat image features Vietnam's Mekong Delta where the Mekong, the world's 12th longest river, fans out into tributaries and empties i
+    author: European Space Agency
+    license: CC BY-SA 3.0 igo
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Vietnam%27s_Mekong_Delta_ESA219993.jpg
+  - src: /images/dong-bang-song-cuu-long-duoc-boi-dap-ra-sao-va-vi-sao-dang-chim/2.png
+    alt: The Mekong Delta in southern Vietnam is one of the most productive agricultural zones in Southeast Asia, essential to rice, fruit, and aquac
+    author: European Union, Copernicus Sentinel-2 imagery
+    license: Attribution
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:The_Mekong_Delta,_Vietnam_(Copernicus_2025-08-07).png
+  - src: /images/dong-bang-song-cuu-long-duoc-boi-dap-ra-sao-va-vi-sao-dang-chim/3.jpg
+    alt: This image has been obtained using images acquired by Copernicus Sentinel-1 radar satellites between 1 August 2020 and 1 May 2021 (in descen
+    author: European Union, Copernicus Sentinel-1 imagery
+    license: Attribution
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Mekong_Delta,_Vietnam_(Copernicus).jpg
 ---
 
 Sông Mê Kông dài khoảng 4.800 km, bắt nguồn từ cao nguyên Tây Tạng, chảy qua Trung Quốc, Myanmar, Lào, Thái Lan, Campuchia rồi đổ ra biển ở Việt Nam qua nhiều cửa sông, vì thế mới có tên "Cửu Long" – chín con rồng.
@@ -24,6 +44,10 @@ Sông Mê Kông dài khoảng 4.800 km, bắt nguồn từ cao nguyên Tây Tạ
 Mỗi mùa lũ, nước sông tràn đồng mang theo phù sa màu mỡ và nguồn cá tôm dồi dào. Nhờ vậy, đồng bằng trở thành vựa lúa, vựa trái cây và thủy sản lớn nhất của Việt Nam.
 
 
+<!-- auto-img -->
+<figure><img src="/images/dong-bang-song-cuu-long-duoc-boi-dap-ra-sao-va-vi-sao-dang-chim/2.png" alt="The Mekong Delta in southern Vietnam is one of the most productive agricultural zones in Southeast Asia, essential to rice, fruit, and aquac" loading="lazy" /><figcaption>The Mekong Delta in southern Vietnam is one of the most productive agricultural zones in Southeast Asia, essential to rice, fruit, and aquac. <span class="credit">Ảnh: European Union, Copernicus Sentinel-2 imagery / <a href="https://commons.wikimedia.org/wiki/File:The_Mekong_Delta,_Vietnam_(Copernicus_2025-08-07).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vì sao đồng bằng đang thấp dần?
 
 Phần lớn đồng bằng chỉ cao hơn mực nước biển khoảng 1 mét. Trầm tích trẻ, nhiều nước tự nhiên lún nén xuống theo thời gian. Trước đây, phù sa mới bồi đắp đủ để bù lại. Hiện nay, cán cân này đang bị phá vỡ vì:
@@ -33,6 +57,10 @@ Phần lớn đồng bằng chỉ cao hơn mực nước biển khoảng 1 mét.
 - **Khai thác cát** dưới lòng sông làm lòng sông sâu hơn, gây sạt lở bờ.
 - **Nước biển dâng** do biến đổi khí hậu.
 
+
+<!-- auto-img -->
+<figure><img src="/images/dong-bang-song-cuu-long-duoc-boi-dap-ra-sao-va-vi-sao-dang-chim/3.jpg" alt="This image has been obtained using images acquired by Copernicus Sentinel-1 radar satellites between 1 August 2020 and 1 May 2021 (in descen" loading="lazy" /><figcaption>This image has been obtained using images acquired by Copernicus Sentinel-1 radar satellites between 1 August 2020 and 1 May 2021 (in descen. <span class="credit">Ảnh: European Union, Copernicus Sentinel-1 imagery / <a href="https://commons.wikimedia.org/wiki/File:Mekong_Delta,_Vietnam_(Copernicus).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Hậu quả
 

@@ -1,20 +1,42 @@
 ---
-title: "Hồ Baikal – hồ nước ngọt sâu nhất và cổ nhất thế giới"
-description: "Hồ Baikal ở Siberia sâu hơn 1.600 m, chứa khoảng 20% lượng nước ngọt mặt của Trái Đất và có tuổi khoảng 25 triệu năm."
+title: Hồ Baikal – hồ nước ngọt sâu nhất và cổ nhất thế giới
+description: Hồ Baikal ở Siberia sâu hơn 1.600 m, chứa khoảng 20% lượng nước ngọt mặt của Trái Đất và có tuổi khoảng 25 triệu năm.
 date: 2026-11-30
 category: trai-dat
-imageQuery: "Lake Baikal ice"
+imageQuery: Lake Baikal ice
 tags:
-  - "hồ baikal"
-  - "nước ngọt"
-  - "kỷ lục"
+  - hồ baikal
+  - nước ngọt
+  - kỷ lục
 sources:
-  - name: "Wikipedia (English) – Lake Baikal"
-    url: "https://en.wikipedia.org/wiki/Lake_Baikal"
-  - name: "Wikipedia (English) – Baikal seal"
-    url: "https://en.wikipedia.org/wiki/Baikal_seal"
-  - name: "UNESCO – Lake Baikal"
-    url: "https://whc.unesco.org/en/list/754"
+  - name: Wikipedia (English) – Lake Baikal
+    url: https://en.wikipedia.org/wiki/Lake_Baikal
+  - name: Wikipedia (English) – Baikal seal
+    url: https://en.wikipedia.org/wiki/Baikal_seal
+  - name: UNESCO – Lake Baikal
+    url: https://whc.unesco.org/en/list/754
+images:
+  - src: /images/ho-baikal-ho-nuoc-ngot-sau-nhat-va-co-nhat-the-gioi/1.jpg
+    alt: An ice cave on Olkhon Island , eastern Siberia, Russia
+    author: Sergey Pesterev
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ice_cave_on_Olkhon_island.jpg
+  - src: /images/ho-baikal-ho-nuoc-ngot-sau-nhat-va-co-nhat-the-gioi/2.jpg
+    alt: Frozen lake Baikal near Olkhon island.
+    author: Sergey Pesterev
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Lake_Baikal_in_winter.jpg
+  - src: /images/ho-baikal-ho-nuoc-ngot-sau-nhat-va-co-nhat-the-gioi/3.jpg
+    alt: The first ice on Lake Baikal, seen from Olkhon Island.
+    author: Sergey Pesterev
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Panorama_of_lake_Baikal.jpg
 ---
 
 Ở vùng Siberia (Nga), có một hồ nước dài khoảng 636 km, hình lưỡi liềm, nước trong vắt đến mức có thể nhìn thấy đáy ở độ sâu hàng chục mét. Đó là **hồ Baikal**, hồ nước của những kỷ lục.
@@ -25,9 +47,17 @@ sources:
 - **Lớn nhất theo thể tích nước ngọt**: khoảng 23.600 km³, chiếm khoảng **20%** lượng nước ngọt ở dạng lỏng trên bề mặt Trái Đất (không tính băng). Lượng nước này nhiều hơn toàn bộ Ngũ Đại Hồ ở Bắc Mỹ cộng lại.
 - **Cổ nhất thế giới**: khoảng 25–30 triệu năm tuổi, trong khi phần lớn các hồ chỉ tồn tại vài chục nghìn năm trước khi bị bồi lấp.
 
+<!-- auto-img -->
+<figure><img src="/images/ho-baikal-ho-nuoc-ngot-sau-nhat-va-co-nhat-the-gioi/2.jpg" alt="Frozen lake Baikal near Olkhon island." loading="lazy" /><figcaption>Frozen lake Baikal near Olkhon island. <span class="credit">Ảnh: Sergey Pesterev / <a href="https://commons.wikimedia.org/wiki/File:Lake_Baikal_in_winter.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Một vết nứt trên lục địa
 
 Baikal nằm trong một **đới tách giãn**, nơi lớp vỏ lục địa đang bị kéo căng và tách xa nhau với tốc độ khoảng vài milimet mỗi năm. Vết nứt ngày càng sâu và rộng. Đáy hồ thực sự còn sâu hơn nhiều vì phía dưới là lớp trầm tích dày tới hàng kilômét. Vì vậy, các nhà địa chất cho rằng Baikal là một "đại dương non trẻ" đang hình thành.
+
+<!-- auto-img -->
+<figure><img src="/images/ho-baikal-ho-nuoc-ngot-sau-nhat-va-co-nhat-the-gioi/3.jpg" alt="The first ice on Lake Baikal, seen from Olkhon Island." loading="lazy" /><figcaption>The first ice on Lake Baikal, seen from Olkhon Island. <span class="credit">Ảnh: Sergey Pesterev / <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_lake_Baikal.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Băng trong như thủy tinh
 

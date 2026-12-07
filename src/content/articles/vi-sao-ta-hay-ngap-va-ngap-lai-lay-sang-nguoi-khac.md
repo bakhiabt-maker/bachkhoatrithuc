@@ -13,6 +13,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Yawn
   - name: Wikipedia (English) – Contagious yawning
     url: https://en.wikipedia.org/wiki/Contagious_yawning
+images:
+  - src: /images/vi-sao-ta-hay-ngap-va-ngap-lai-lay-sang-nguoi-khac/1.jpg
+    alt: A female neonate / newborn baby girl, yawning
+    author: Martin Falbisoner
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Yawning_Infant,_August_2018.jpg
+  - src: /images/vi-sao-ta-hay-ngap-va-ngap-lai-lay-sang-nguoi-khac/2.jpg
+    alt: Shiba Inu dog yawning
+    author: Picography
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Picography-dog-yawning-1.jpg
+  - src: /images/vi-sao-ta-hay-ngap-va-ngap-lai-lay-sang-nguoi-khac/3.jpg
+    alt: A captive white tiger yawning poses.
+    author: Nikhilmore nimo
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:White_Tiger_Yawning_1_(2)_01.jpg
 ---
 
 Chỉ cần đọc chữ "ngáp" vài lần, có thể bạn đã muốn ngáp rồi. Đây là một trong những hành vi phổ biến nhất nhưng cũng khó giải thích nhất của cơ thể.
@@ -22,10 +44,18 @@ Chỉ cần đọc chữ "ngáp" vài lần, có thể bạn đã muốn ngáp r
 Thai nhi đã biết ngáp từ khoảng tuần thứ 11–12 của thai kỳ. Không chỉ con người, gần như mọi loài động vật có xương sống đều ngáp: chó, mèo, sư tử, chim, cả cá và rắn.
 
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-ta-hay-ngap-va-ngap-lai-lay-sang-nguoi-khac/2.jpg" alt="Shiba Inu dog yawning" loading="lazy" /><figcaption>Shiba Inu dog yawning. <span class="credit">Ảnh: Picography / <a href="https://commons.wikimedia.org/wiki/File:Picography-dog-yawning-1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Ngáp để lấy thêm oxy? Chưa chắc
 
 Một giả thuyết lâu đời cho rằng ta ngáp vì thiếu oxy. Nhưng các thí nghiệm cho người hít không khí giàu oxy hoặc giàu CO₂ đều không làm thay đổi tần suất ngáp. Giả thuyết này vì vậy không được ủng hộ nhiều.
 
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-ta-hay-ngap-va-ngap-lai-lay-sang-nguoi-khac/3.jpg" alt="A captive white tiger yawning poses." loading="lazy" /><figcaption>A captive white tiger yawning poses. <span class="credit">Ảnh: Nikhilmore nimo / <a href="https://commons.wikimedia.org/wiki/File:White_Tiger_Yawning_1_(2)_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Giả thuyết làm mát não
 
