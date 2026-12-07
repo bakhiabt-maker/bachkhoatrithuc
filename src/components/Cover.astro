@@ -1,0 +1,15 @@
+---
+// Ảnh bìa: dùng ảnh thật đầu tiên nếu có, nếu không thì vẽ bìa theo màu chuyên mục
+import { getCategory } from '../data/categories';
+import Credit from './Credit.astro';
+type Img = { src: string; alt: string; author: string; license: string; licenseUrl?: string; source: string; sourceUrl: string };
+interface Props { images?: Img[]; category: string; size?: 'sm' | 'lg'; credit?: boolean; alt?: string }
+const { images = [], category, size = 'sm', credit = false, alt = '' } = Astro.props;
+const c = getCategory(category);
+const img = images[0];
+---
+{img
+  ? (credit
+      ? <figure class="photo"><img src={img.src} alt={img.alt || alt} loading="eager" /><figcaption>{img.alt && <>{img.alt}. </>}<Credit img={img} /></figcaption></figure>
+      : <img class={`cover cover-${size}`} src={img.src} alt={img.alt || alt} loading="lazy" />)
+  : <div class={`cover cover-${size} cover-gen`} style={`--c:${c.color}`} role="img" aria-label={alt || c.name}><span>{c.icon}</span></div>}

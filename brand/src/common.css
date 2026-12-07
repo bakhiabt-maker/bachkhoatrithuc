@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800&family=Literata:opsz,wght@7..72,600&display=swap');
+*{margin:0;box-sizing:border-box}
+body{font-family:'Be Vietnam Pro',sans-serif;overflow:hidden}
+.c{--cobalt:#1D3FB0;--ink:#0E1B4D;--verm:#F0502F;--sky:#DCE4FF;--paper:#F6F8FF}
+.stars{position:absolute;inset:0;background:
+ radial-gradient(circle at 85% 20%,rgba(240,80,47,.35),transparent 30%),
+ radial-gradient(circle at 10% 90%,rgba(220,228,255,.18),transparent 35%),
+ linear-gradient(135deg,#1D3FB0,#0E1B4D)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:64px 64px}

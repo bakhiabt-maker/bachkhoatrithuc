@@ -1,0 +1,67 @@
+---
+import Base from '../../layouts/Base.astro';
+import Cover from '../../components/Cover.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { render } from 'astro:content';
+import { getArticles, formatDate, readingTime } from '../../lib';
+import { getCategory } from '../../data/categories';
+import { SITE } from '../../data/site';
+
+export async function getStaticPaths() {
+  const all = await getArticles();
+  return all.map((article) => ({ params: { slug: article.id }, props: { article, all } }));
+}
+const { article, all } = Astro.props;
+const { data } = article;
+const { Content } = await render(article);
+const cat = getCategory(data.category);
+const related = all.filter((a) => a.id !== article.id && a.data.category === data.category).slice(0, 3);
+const url = new URL(Astro.url.pathname.replace(/^\//, ''), Astro.site).toString();
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: data.title,
+  description: data.description,
+  datePublished: data.date.toISOString(),
+  author: { '@type': 'Organization', name: data.author },
+  publisher: { '@type': 'Organization', name: SITE.name },
+  mainEntityOfPage: url,
+  ...(data.images[0] ? { image: new URL(data.images[0].src.replace(/^\//, ''), Astro.site).toString() } : {}),
+};
+---
+<Base title={data.title} description={data.description} image={data.images[0]?.src} type="article" publishedTime={data.date.toISOString()} jsonLd={jsonLd}>
+  <div class="article-layout">
+    <article class="article">
+      <nav class="crumbs"><a href="/">Trang chủ</a> › <a href={`/chuyen-muc/${cat.slug}/`}>{cat.name}</a></nav>
+      <h1>{data.title}</h1>
+      <p class="meta">{data.author} · <time datetime={data.date.toISOString()}>{formatDate(data.date)}</time> · {readingTime(article.body)} phút đọc</p>
+      <p class="lead">{data.description}</p>
+      <Cover images={data.images} alt={data.title} category={data.category} size="lg" credit />
+      <div class="prose"><Content /></div>
+      {data.sources.length > 0 && (
+        <aside class="sources">
+          <strong>Nguồn tham khảo:</strong>
+          <ul>{data.sources.map((s) => <li><a href={s.url} rel="nofollow noopener" target="_blank">{s.name}</a></li>)}</ul>
+        </aside>
+      )}
+      {data.tags.length > 0 && <p class="tags">{data.tags.map((t) => <span>#{t}</span>)}</p>}
+      <div class="share">
+        <span>Chia sẻ:</span>
+        <a href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`} target="_blank" rel="noopener">Facebook</a>
+        <a href={`https://zalo.me/share?url=${encodeURIComponent(url)}`} target="_blank" rel="noopener">Zalo</a>
+        <button type="button" data-copy={url}>Sao chép liên kết</button>
+      </div>
+    </article>
+    <aside class="article-side">
+      {related.length > 0 && <h2 class="section-title">Cùng chuyên mục</h2>}
+      {related.map((a) => <ArticleCard article={a} variant="compact" />)}
+      <h2 class="section-title">Mới nhất</h2>
+      {all.filter((a) => a.id !== article.id).slice(0, 5).map((a) => <ArticleCard article={a} variant="compact" />)}
+    </aside>
+  </div>
+  <script>
+    document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((b) =>
+      b.addEventListener('click', async () => { await navigator.clipboard.writeText(b.dataset.copy!); b.textContent = 'Đã sao chép ✓'; })
+    );
+  </script>
+</Base>

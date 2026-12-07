@@ -1,0 +1,19 @@
+---
+import { CATEGORIES } from '../data/categories';
+import { SITE } from '../data/site';
+import Logo from './Logo.astro';
+---
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-logo"><Logo size={40} /><span class="wordmark"><strong>BÁCH KHOA</strong><small>TRI THỨC · MỖI NGÀY</small></span></p>
+      <p>{SITE.description}</p>
+      <p><a href="/gioi-thieu/">Giới thiệu</a> · <a href="/rss.xml">RSS</a> · <a href={SITE.facebook}>Facebook</a> · <a href={SITE.youtube}>YouTube</a></p>
+    </div>
+    <div>
+      <h3>Chuyên mục</h3>
+      <ul class="footer-cats">{CATEGORIES.map((c) => <li><a href={`/chuyen-muc/${c.slug}/`}>{c.icon} {c.name}</a></li>)}</ul>
+    </div>
+  </div>
+  <p class="container copy">© {new Date().getFullYear()} {SITE.name}. Nội dung chỉ mang tính tham khảo. Ảnh minh họa thuộc về tác giả, ghi nguồn và giấy phép dưới mỗi ảnh.</p>
+</footer>

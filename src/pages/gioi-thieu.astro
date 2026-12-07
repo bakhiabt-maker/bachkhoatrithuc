@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site';
+---
+<Base title="Giới thiệu">
+  <article class="article narrow prose">
+    <h1>Về {SITE.name}</h1>
+    <p>{SITE.name} là trang tin kiến thức tổng hợp, mỗi ngày mang đến những điều mới mẻ về vũ trụ, khoa học, công nghệ, thế giới sinh vật, sức khỏe, lịch sử và Trái Đất.</p>
+    <p>Chúng tôi viết lại kiến thức bằng tiếng Việt dễ hiểu, kiểm chứng thông tin và luôn ghi nguồn tham khảo ở cuối mỗi bài.</p>
+    <p>Theo dõi chúng tôi trên <a href={SITE.facebook}>Facebook</a> và <a href={SITE.youtube}>YouTube</a> để nhận kiến thức mới mỗi ngày.</p>
+  </article>
+</Base>

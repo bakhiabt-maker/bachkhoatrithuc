@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bakhiabt-maker.github.io/bachkhoatrithuc/sitemap-index.xml

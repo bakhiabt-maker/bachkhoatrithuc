@@ -1,0 +1,30 @@
+---
+import Logo from './Logo.astro';
+import { CATEGORIES } from '../data/categories';
+import { SITE } from '../data/site';
+const path = Astro.url.pathname;
+const today = new Date().toLocaleDateString('vi-VN', { weekday: 'long', day: '2-digit', month: '2-digit', year: 'numeric' });
+---
+<header class="site-header">
+  <div class="topbar container">
+    <span class="today">{today}</span>
+    <span class="social">
+      <a href={SITE.facebook} rel="noopener" target="_blank">Facebook</a>
+      <a href={SITE.youtube} rel="noopener" target="_blank">YouTube</a>
+    </span>
+  </div>
+  <div class="brand container">
+    <a href="/" class="logo" aria-label="Bách Khoa Tri Thức – Trang chủ"><Logo /><span class="wordmark"><strong>BÁCH KHOA</strong><small>TRI THỨC · MỖI NGÀY</small></span></a>
+    <form action="/tim-kiem" class="search" role="search">
+      <input name="q" type="search" placeholder="Tìm kiến thức..." aria-label="Tìm kiếm" />
+    </form>
+  </div>
+  <nav class="catnav">
+    <div class="container">
+      <a href="/" class:list={[{ active: path === '/' }]}>Trang chủ</a>
+      {CATEGORIES.map((c) => (
+        <a href={`/chuyen-muc/${c.slug}/`} class:list={[{ active: path.startsWith(`/chuyen-muc/${c.slug}`) }]}>{c.name}</a>
+      ))}
+    </div>
+  </nav>
+</header>

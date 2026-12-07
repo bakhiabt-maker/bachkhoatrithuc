@@ -1,0 +1,18 @@
+---
+import Cover from './Cover.astro';
+import { getCategory } from '../data/categories';
+import { formatDate, type Article } from '../lib';
+interface Props { article: Article; variant?: 'default' | 'hero' | 'compact' }
+const { article, variant = 'default' } = Astro.props;
+const { data } = article;
+const cat = getCategory(data.category);
+---
+<article class={`card card-${variant}`}>
+  {variant !== 'compact' && <a href={`/bai-viet/${article.id}/`} tabindex="-1"><Cover images={data.images} alt={data.title} category={data.category} size={variant === 'hero' ? 'lg' : 'sm'} /></a>}
+  <div class="card-body">
+    <a class="cat-label" style={`--c:${cat.color}`} href={`/chuyen-muc/${cat.slug}/`}>{cat.name}</a>
+    <h3><a href={`/bai-viet/${article.id}/`}>{data.title}</a></h3>
+    {variant !== 'compact' && <p>{data.description}</p>}
+    <time datetime={data.date.toISOString()}>{formatDate(data.date)}</time>
+  </div>
+</article>

@@ -1,0 +1,5 @@
+---
+interface Props { img: { author: string; license: string; licenseUrl?: string; source: string; sourceUrl: string } }
+const { img } = Astro.props;
+---
+<span class="credit">Ảnh: {img.author || 'Không rõ tác giả'} / <a href={img.sourceUrl} target="_blank" rel="noopener nofollow">{img.source}</a>{img.license && <>, {img.licenseUrl ? <a href={img.licenseUrl} target="_blank" rel="noopener nofollow">{img.license}</a> : img.license}</>}</span>

@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import { getArticles } from '../lib';
+import { CATEGORIES } from '../data/categories';
+import { SITE } from '../data/site';
+
+const articles = await getArticles();
+const hero = articles.find((a) => a.data.featured) ?? articles[0];
+const rest = articles.filter((a) => a !== hero);
+const side = rest.slice(0, 4);
+const latest = rest.slice(4, 4 + SITE.perPage);
+const byCat = CATEGORIES.map((c) => ({ c, items: articles.filter((a) => a.data.category === c.slug).slice(0, 3) })).filter((x) => x.items.length);
+---
+<Base>
+  {hero && (
+    <section class="hero-grid">
+      <ArticleCard article={hero} variant="hero" />
+      <div class="side-list">
+        <h2 class="section-title">Mới cập nhật</h2>
+        {side.map((a) => <ArticleCard article={a} variant="compact" />)}
+      </div>
+    </section>
+  )}
+
+  {latest.length > 0 && (
+    <section>
+      <h2 class="section-title">Kiến thức mỗi ngày</h2>
+      <div class="grid">{latest.map((a) => <ArticleCard article={a} />)}</div>
+    </section>
+  )}
+
+  {byCat.map(({ c, items }) => (
+    <section class="cat-block">
+      <h2 class="section-title" style={`--c:${c.color}`}>
+        <a href={`/chuyen-muc/${c.slug}/`}>{c.icon} {c.name}</a>
+        <a class="more" href={`/chuyen-muc/${c.slug}/`}>Xem tất cả →</a>
+      </h2>
+      <div class="grid">{items.map((a) => <ArticleCard article={a} />)}</div>
+    </section>
+  ))}
+</Base>

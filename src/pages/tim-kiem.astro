@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Tìm kiếm">
+  <header class="page-head"><h1>🔎 Tìm kiếm</h1></header>
+  <form class="search big" action="/tim-kiem"><input id="q" name="q" type="search" placeholder="Nhập từ khóa, ví dụ: lỗ đen" autofocus /></form>
+  <div id="results" class="search-results"></div>
+  <script>
+    const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd');
+    const q = new URLSearchParams(location.search).get('q') ?? '';
+    const input = document.getElementById('q') as HTMLInputElement;
+    const out = document.getElementById('results')!;
+    input.value = q;
+    const data: { url: string; title: string; description: string; category: string; text: string }[] = await (await fetch('/search.json')).json();
+    function run(term: string) {
+      const t = norm(term.trim());
+      if (!t) { out.innerHTML = ''; return; }
+      const hits = data.filter((d) => norm(d.title + ' ' + d.description + ' ' + d.text).includes(t));
+      out.innerHTML = hits.length
+        ? hits.map((h) => `<a class="hit" href="${h.url}"><small>${h.category}</small><strong>${h.title}</strong><span>${h.description}</span></a>`).join('')
+        : '<p class="empty">Không tìm thấy bài phù hợp.</p>';
+    }
+    run(q);
+    input.addEventListener('input', () => run(input.value));
+  </script>
+</Base>
