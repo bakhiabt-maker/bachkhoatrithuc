@@ -1,7 +1,7 @@
 ---
 title: "Apollo 11: hành trình đưa con người lên Mặt Trăng"
 description: Ngày 20/7/1969, Neil Armstrong và Buzz Aldrin trở thành những người đầu tiên đặt chân lên Mặt Trăng, trong khi hàng trăm triệu người theo dõi trên truyền hình.
-date: 2026-11-28
+date: 2026-11-30
 category: lich-su
 imageQuery: Apollo 11 Buzz Aldrin Moon
 tags:

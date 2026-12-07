@@ -1,7 +1,7 @@
 ---
 title: Tim người đập bao nhiêu lần trong một đời?
 description: Trái tim đập khoảng 100.000 lần mỗi ngày và hơn 2,5 tỷ lần trong một đời người, bơm máu mà không bao giờ nghỉ.
-date: 2026-11-27
+date: 2026-10-24
 category: suc-khoe
 imageQuery: human heart anatomy
 tags:

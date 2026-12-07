@@ -1,7 +1,7 @@
 ---
 title: Vì sao cơ bắp đau nhức một hai ngày sau khi tập?
 description: Cơn đau cơ khởi phát muộn sau khi tập không phải do axit lactic, mà do những tổn thương nhỏ trong sợi cơ và quá trình hồi phục.
-date: 2026-11-30
+date: 2026-10-14
 category: suc-khoe
 imageQuery: weight training gym muscles
 tags:

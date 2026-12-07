@@ -1,7 +1,7 @@
 ---
 title: Những cây cổ thụ già nhất thế giới bao nhiêu tuổi?
 description: Cây thông đuôi chồn ở California có thể hơn 4.800 năm tuổi, sống từ trước khi Kim tự tháp Giza được xây. Có những quần thể cây vô tính còn già hơn nhiều.
-date: 2026-11-28
+date: 2026-10-09
 category: sinh-hoc
 imageQuery: Great Basin bristlecone pine
 tags:

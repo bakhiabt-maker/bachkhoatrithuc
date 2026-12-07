@@ -1,7 +1,7 @@
 ---
 title: Vì sao bánh mì nướng lại có màu vàng nâu thơm phức?
 description: Phản ứng Maillard giữa đường và axit amin tạo nên màu nâu và hàng trăm hợp chất mùi thơm trong bánh mì nướng, thịt nướng, cà phê rang.
-date: 2026-11-29
+date: 2026-11-24
 category: khoa-hoc
 imageQuery: toasted bread slices
 tags:

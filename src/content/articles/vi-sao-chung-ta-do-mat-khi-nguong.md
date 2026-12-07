@@ -1,7 +1,7 @@
 ---
 title: Vì sao chúng ta đỏ mặt khi ngượng?
 description: Đỏ mặt là phản ứng không thể kiểm soát khi mạch máu ở mặt giãn ra. Charles Darwin gọi đó là "biểu hiện đặc biệt nhất và mang tính người nhất".
-date: 2026-11-28
+date: 2026-10-13
 category: kham-pha
 imageQuery: blushing cheeks
 tags:

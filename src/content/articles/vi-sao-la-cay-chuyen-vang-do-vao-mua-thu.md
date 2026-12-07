@@ -1,7 +1,7 @@
 ---
 title: Vì sao lá cây chuyển vàng, đỏ vào mùa thu?
 description: Màu vàng cam vốn đã có sẵn trong lá, chỉ bị màu xanh của diệp lục che lấp. Còn màu đỏ thì được cây tạo ra mới vào mùa thu.
-date: 2026-11-30
+date: 2026-10-25
 category: sinh-hoc
 imageQuery: autumn leaves maple
 tags:

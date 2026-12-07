@@ -1,7 +1,7 @@
 ---
 title: Ong mật giao tiếp bằng điệu nhảy như thế nào?
 description: Ong thợ dùng "điệu nhảy lắc lư" để chỉ cho đồng đội hướng và khoảng cách tới nguồn hoa. Phát hiện này mang về giải Nobel năm 1973.
-date: 2026-11-30
+date: 2026-11-15
 category: sinh-hoc
 imageQuery: honey bees honeycomb hive
 tags:

@@ -1,9 +1,9 @@
 ---
 title: Vì sao trẻ em bị cận thị ngày càng nhiều?
 description: Cận thị ở trẻ em tăng nhanh trên toàn thế giới, đặc biệt ở Đông Á. Nghiên cứu cho thấy thời gian ở ngoài trời có tác dụng phòng ngừa rõ rệt.
-date: 2026-11-30
+date: 2026-10-06
 category: suc-khoe
-imageQuery: child wearing glasses
+imageQuery: myopia eyeglasses
 tags:
   - cận thị
   - trẻ em
@@ -15,27 +15,6 @@ sources:
     url: https://doi.org/10.1016/j.ophtha.2016.01.006
   - name: WHO – World report on vision
     url: https://www.who.int/publications/i/item/9789241516570
-images:
-  - src: /images/vi-sao-tre-em-bi-can-thi-ngay-cang-nhieu/1.jpg
-    alt: HRH Duchess of Cambridge meets a child at Naomi House & Jacksplace during an official visit.
-    author: Bangbangwilson
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:HRH_Duchess_of_Cambridge_meets_child_at_Naomi_House.jpg
-  - src: /images/vi-sao-tre-em-bi-can-thi-ngay-cang-nhieu/2.jpg
-    alt: My daughter. 講師との連弾、Jazzの名曲「Sing Sing Sing」。 (櫻子、9歳2ヶ月)
-    author: MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:SAKURAKO_-_Christmas_Piano_Recital_2017._(25540917658).jpg
-  - src: /images/vi-sao-tre-em-bi-can-thi-ngay-cang-nhieu/3.jpg
-    alt: An Iraqi child tries on U.S.
-    author: U.S. Marine Corps photo by Lance Cpl. Ryan Busse (Released)
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Spc._Taryn_Emery_attached_to_2nd_Battalion,_136th_Infantry_Regiment,_holds_a_local_girl_who_tries_on_Emery%27s_ballistics_glasses_during_a_combined_humanitarian,_medical,_school_and_hygiene_engagement.jpg
 ---
 
 Ở nhiều lớp học tại các thành phố lớn, số học sinh đeo kính cận đã chiếm tỷ lệ đáng kể. Một nghiên cứu công bố năm 2016 dự báo đến năm 2050, khoảng **một nửa dân số thế giới** có thể bị cận thị.
@@ -46,9 +25,6 @@ images:
 
 Nguyên nhân chủ yếu ở trẻ em là **nhãn cầu dài ra** quá mức trong quá trình phát triển. Một khi nhãn cầu đã dài ra, nó không thể ngắn lại, nên cận thị thường tăng dần trong suốt tuổi học sinh rồi ổn định ở tuổi trưởng thành.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-tre-em-bi-can-thi-ngay-cang-nhieu/2.jpg" alt="My daughter. 講師との連弾、Jazzの名曲「Sing Sing Sing」。 (櫻子、9歳2ヶ月)" loading="lazy" /><figcaption>My daughter. 講師との連弾、Jazzの名曲「Sing Sing Sing」。 (櫻子、9歳2ヶ月). <span class="credit">Ảnh: MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN / <a href="https://commons.wikimedia.org/wiki/File:SAKURAKO_-_Christmas_Piano_Recital_2017._(25540917658).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Gen và môi trường
 
@@ -57,9 +33,6 @@ Cha mẹ bị cận thị thì con có nguy cơ cao hơn. Tuy nhiên, gen không
 - **Ít thời gian ở ngoài trời.**
 - Học tập, đọc sách, dùng điện thoại, máy tính bảng ở khoảng cách gần trong thời gian dài.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-tre-em-bi-can-thi-ngay-cang-nhieu/3.jpg" alt="An Iraqi child tries on U.S." loading="lazy" /><figcaption>An Iraqi child tries on U.S. <span class="credit">Ảnh: U.S. Marine Corps photo by Lance Cpl. Ryan Busse (Released) / <a href="https://commons.wikimedia.org/wiki/File:Spc._Taryn_Emery_attached_to_2nd_Battalion,_136th_Infantry_Regiment,_holds_a_local_girl_who_tries_on_Emery%27s_ballistics_glasses_during_a_combined_humanitarian,_medical,_school_and_hygiene_engagement.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Ánh sáng ngoài trời là "thuốc" phòng cận
 

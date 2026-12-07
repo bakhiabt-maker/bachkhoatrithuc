@@ -1,7 +1,7 @@
 ---
 title: Vì sao uống nước đủ lại quan trọng? Một ngày cần bao nhiêu nước?
 description: Nước chiếm khoảng 60% cơ thể người trưởng thành. Nhu cầu nước mỗi người khác nhau, tùy cân nặng, thời tiết và mức vận động.
-date: 2026-11-30
+date: 2026-11-07
 category: suc-khoe
 imageQuery: drinking water glass
 tags:

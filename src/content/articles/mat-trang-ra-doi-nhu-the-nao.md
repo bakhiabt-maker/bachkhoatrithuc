@@ -1,7 +1,7 @@
 ---
 title: Mặt Trăng ra đời như thế nào?
 description: Giả thuyết được nhiều nhà khoa học ủng hộ cho rằng Mặt Trăng hình thành sau một cú va chạm khổng lồ giữa Trái Đất sơ khai và một hành tinh cỡ Sao Hỏa.
-date: 2026-11-27
+date: 2026-11-19
 category: vu-tru
 imageQuery: Moon full Earth view
 tags:

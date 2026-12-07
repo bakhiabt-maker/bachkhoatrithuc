@@ -1,7 +1,7 @@
 ---
 title: Vì sao hươu cao cổ có cái cổ dài?
 description: Cổ hươu cao cổ dài tới gần 2 mét nhưng chỉ có 7 đốt sống, giống con người. Các nhà khoa học vẫn tranh luận vì sao nó tiến hóa dài như vậy.
-date: 2026-11-29
+date: 2026-10-30
 category: sinh-hoc
 imageQuery: giraffe neck
 tags:

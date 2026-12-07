@@ -1,7 +1,7 @@
 ---
 title: Vì sao nhiều người sợ số 13?
 description: Nỗi sợ số 13 phổ biến ở phương Tây tới mức nhiều tòa nhà bỏ qua tầng 13. Nguồn gốc của nó đến từ tôn giáo, văn hóa và cả tâm lý con người.
-date: 2026-11-29
+date: 2026-10-10
 category: kham-pha
 imageQuery: Friday the 13th calendar
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao ăn kem nhanh lại bị "buốt óc"?
 description: Cơn đau đầu nhói khi ăn đồ lạnh nhanh là do mạch máu ở vòm miệng co giãn đột ngột, và não "hiểu nhầm" vị trí cơn đau.
-date: 2026-11-29
+date: 2026-09-27
 category: kham-pha
 imageQuery: ice cream cone
 tags:

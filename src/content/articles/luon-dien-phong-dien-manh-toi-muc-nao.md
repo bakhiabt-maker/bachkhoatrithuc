@@ -1,7 +1,7 @@
 ---
 title: Lươn điện phóng điện mạnh tới mức nào?
 description: Lươn điện có thể phóng ra điện áp tới khoảng 860 vôn, đủ làm choáng con mồi và cả kẻ thù lớn. Thực ra, chúng không phải là lươn.
-date: 2026-11-28
+date: 2026-09-25
 category: sinh-hoc
 imageQuery: electric eel
 tags:

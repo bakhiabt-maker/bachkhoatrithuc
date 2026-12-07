@@ -1,7 +1,7 @@
 ---
 title: "Tầng ozone: tấm khiên của Trái Đất và câu chuyện hồi phục"
 description: Tầng ozone hấp thụ phần lớn tia cực tím nguy hiểm. Lỗ thủng ozone từng gây báo động toàn cầu, và nay đang dần liền lại nhờ hợp tác quốc tế.
-date: 2026-11-30
+date: 2026-11-14
 category: trai-dat
 imageQuery: ozone hole Antarctica NASA
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao đang ngủ lại bị giật mình như rơi xuống vực?
 description: Cú giật mình khi vừa chợp mắt có tên là giật cơ khi ngủ. Hầu hết mọi người đều từng trải qua, và nó thường vô hại.
-date: 2026-11-28
+date: 2026-11-16
 category: kham-pha
 imageQuery: person sleeping in bed
 tags:

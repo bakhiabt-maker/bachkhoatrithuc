@@ -1,7 +1,7 @@
 ---
 title: Voi có trí nhớ tốt thật không?
 description: Voi có bộ não lớn nhất trong các loài động vật trên cạn. Voi đầu đàn có thể nhớ đường tới nguồn nước qua nhiều năm hạn hán.
-date: 2026-11-30
+date: 2026-12-04
 category: sinh-hoc
 imageQuery: African elephant matriarch herd
 tags:

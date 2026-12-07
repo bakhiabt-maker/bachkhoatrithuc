@@ -1,7 +1,7 @@
 ---
 title: 'Đái tháo đường type 2: khi cơ thể "lờn" insulin'
 description: Ở đái tháo đường type 2, tế bào phản ứng kém với insulin nên đường ứ lại trong máu. Lối sống lành mạnh có thể phòng ngừa hoặc làm chậm bệnh.
-date: 2026-11-29
+date: 2026-09-25
 category: suc-khoe
 imageQuery: blood glucose meter
 tags:

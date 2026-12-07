@@ -1,7 +1,7 @@
 ---
 title: Vì sao Sao Diêm Vương không còn là hành tinh?
 description: Năm 2006, Sao Diêm Vương bị "giáng cấp" thành hành tinh lùn. Không phải vì nó nhỏ, mà vì nó không đáp ứng một tiêu chí quan trọng.
-date: 2026-11-30
+date: 2026-10-04
 category: vu-tru
 imageQuery: Pluto New Horizons
 tags:

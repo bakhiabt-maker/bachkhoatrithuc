@@ -1,7 +1,7 @@
 ---
 title: Biểu tượng ổ khóa trên trình duyệt có ý nghĩa gì? Mã hóa HTTPS hoạt động ra sao
 description: HTTPS mã hóa dữ liệu giữa bạn và trang web, để người ở giữa không đọc trộm được. Nhưng ổ khóa không có nghĩa trang web đó đáng tin.
-date: 2026-11-30
+date: 2026-09-23
 category: cong-nghe
 imageQuery: HTTPS padlock address bar
 tags:
@@ -15,18 +15,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Public-key_cryptography
 images:
   - src: /images/bieu-tuong-o-khoa-tren-trinh-duyet-co-y-nghia-gi-ma-hoa-https-hoat-dong-ra-sao/1.jpg
-    alt: HTTPS and padlock in web broser website address bar.
+    alt: Biểu tượng ổ khóa và HTTPS trên thanh địa chỉ trình duyệt
     author: Santeri Viinamäki
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:HTTPS_and_padlock_in_website_address_bar.jpg
-  - src: /images/bieu-tuong-o-khoa-tren-trinh-duyet-co-y-nghia-gi-ma-hoa-https-hoat-dong-ra-sao/2.jpg
-    alt: Caged tiger at the Los Angeles Zoo, ca.1920 Photograph of a caged tiger at the Los Angeles Zoo, ca.1920.
-    author: C. C. Pierce
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Caged_tiger_at_the_Los_Angeles_Zoo,_ca.1920_(CHS-9748).jpg
 ---
 
 Khi truy cập ngân hàng trực tuyến hay trang mua sắm, bạn thường thấy chữ **https://** và một biểu tượng ổ khóa (hoặc biểu tượng cài đặt) ở thanh địa chỉ. Điều đó có nghĩa là kết nối của bạn đang được mã hóa.
@@ -35,9 +29,6 @@ Khi truy cập ngân hàng trực tuyến hay trang mua sắm, bạn thường t
 
 Từ điện thoại tới máy chủ của trang web, dữ liệu đi qua bộ phát Wi-Fi, nhà mạng, nhiều bộ định tuyến trung gian. Nếu không được mã hóa, bất kỳ ai ở giữa, ví dụ kẻ xấu dùng chung mạng Wi-Fi quán cà phê, đều có thể đọc được mật khẩu hay số thẻ của bạn.
 
-<!-- auto-img -->
-<figure><img src="/images/bieu-tuong-o-khoa-tren-trinh-duyet-co-y-nghia-gi-ma-hoa-https-hoat-dong-ra-sao/2.jpg" alt="Caged tiger at the Los Angeles Zoo, ca.1920 Photograph of a caged tiger at the Los Angeles Zoo, ca.1920." loading="lazy" /><figcaption>Caged tiger at the Los Angeles Zoo, ca.1920 Photograph of a caged tiger at the Los Angeles Zoo, ca.1920. <span class="credit">Ảnh: C. C. Pierce / <a href="https://commons.wikimedia.org/wiki/File:Caged_tiger_at_the_Los_Angeles_Zoo,_ca.1920_(CHS-9748).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Hai chiếc chìa khóa
 

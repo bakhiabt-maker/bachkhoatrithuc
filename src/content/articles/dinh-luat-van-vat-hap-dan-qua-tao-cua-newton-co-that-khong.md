@@ -1,7 +1,7 @@
 ---
 title: "Định luật vạn vật hấp dẫn: quả táo của Newton có thật không?"
 description: Newton nhận ra lực kéo quả táo rơi cũng là lực giữ Mặt Trăng trên quỹ đạo. Câu chuyện quả táo có thật, nhưng không phải táo rơi trúng đầu.
-date: 2026-11-28
+date: 2026-10-17
 category: khoa-hoc
 imageQuery: Isaac Newton apple tree Woolsthorpe
 tags:

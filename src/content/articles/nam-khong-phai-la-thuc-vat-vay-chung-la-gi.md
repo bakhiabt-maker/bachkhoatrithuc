@@ -1,7 +1,7 @@
 ---
 title: Nấm không phải là thực vật – vậy chúng là gì?
 description: Nấm thuộc một giới riêng, gần với động vật hơn thực vật. Mạng sợi nấm dưới đất kết nối cây rừng và phân hủy xác sinh vật.
-date: 2026-11-29
+date: 2026-09-23
 category: sinh-hoc
 imageQuery: mushroom mycelium forest
 tags:

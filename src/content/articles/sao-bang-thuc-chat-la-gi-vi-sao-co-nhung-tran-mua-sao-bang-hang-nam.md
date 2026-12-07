@@ -1,7 +1,7 @@
 ---
 title: Sao băng thực chất là gì? Vì sao có những trận mưa sao băng hằng năm?
 description: Sao băng không phải ngôi sao rơi mà là hạt bụi vũ trụ bốc cháy trong khí quyển. Mưa sao băng xảy ra khi Trái Đất đi qua vệt bụi của sao chổi.
-date: 2026-11-29
+date: 2026-11-03
 category: vu-tru
 imageQuery: Perseid meteor shower
 tags:

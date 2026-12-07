@@ -1,7 +1,7 @@
 ---
 title: Sa mạc Sahara từng là đồng cỏ xanh với hồ và hà mã
 description: Khoảng 11.000–5.000 năm trước, Sahara từng xanh tươi với hồ nước, đồng cỏ, voi và hà mã. Thay đổi nhỏ của quỹ đạo Trái Đất đã biến nó thành sa mạc.
-date: 2026-11-29
+date: 2026-11-01
 category: trai-dat
 imageQuery: Sahara rock art Tassili
 tags:

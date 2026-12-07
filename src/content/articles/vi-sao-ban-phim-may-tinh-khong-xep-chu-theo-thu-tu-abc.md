@@ -1,7 +1,7 @@
 ---
 title: Vì sao bàn phím máy tính không xếp chữ theo thứ tự ABC?
 description: Bố cục QWERTY ra đời từ máy đánh chữ thế kỷ 19. Câu chuyện "để gõ chậm lại" phổ biến nhưng chưa chắc đã đúng.
-date: 2026-11-29
+date: 2026-10-05
 category: kham-pha
 imageQuery: QWERTY keyboard typewriter
 tags:

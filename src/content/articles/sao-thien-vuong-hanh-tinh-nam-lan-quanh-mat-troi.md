@@ -1,7 +1,7 @@
 ---
 title: Sao Thiên Vương – hành tinh "nằm lăn" quanh Mặt Trời
 description: Trục quay của Sao Thiên Vương nghiêng khoảng 98 độ, khiến mỗi cực trải qua 42 năm ban ngày liên tục rồi 42 năm đêm tối.
-date: 2026-11-30
+date: 2026-12-02
 category: vu-tru
 imageQuery: Uranus Voyager 2
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao nước biển có màu xanh?
 description: Nước hấp thụ ánh sáng đỏ mạnh hơn ánh sáng xanh. Ở những vùng nước sâu, trong, ánh sáng xanh lam là màu còn lại nhiều nhất.
-date: 2026-11-28
+date: 2026-11-09
 category: trai-dat
 imageQuery: turquoise ocean water
 tags:

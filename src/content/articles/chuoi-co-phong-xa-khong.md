@@ -1,7 +1,7 @@
 ---
 title: Chuối có phóng xạ? Sự thật thú vị về "liều tương đương một quả chuối"
 description: Chuối chứa kali-40, một đồng vị phóng xạ tự nhiên. Nhưng bạn phải ăn bao nhiêu quả mới đáng lo?
-date: 2026-12-02
+date: 2026-10-23
 category: kham-pha
 imageQuery: bananas bunch
 tags:

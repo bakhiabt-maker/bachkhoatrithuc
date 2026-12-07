@@ -1,7 +1,7 @@
 ---
 title: Hồ Baikal – hồ nước ngọt sâu nhất và cổ nhất thế giới
 description: Hồ Baikal ở Siberia sâu hơn 1.600 m, chứa khoảng 20% lượng nước ngọt mặt của Trái Đất và có tuổi khoảng 25 triệu năm.
-date: 2026-11-30
+date: 2026-11-17
 category: trai-dat
 imageQuery: Lake Baikal ice
 tags:

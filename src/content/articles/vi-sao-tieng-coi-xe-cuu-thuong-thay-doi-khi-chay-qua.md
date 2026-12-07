@@ -1,7 +1,7 @@
 ---
 title: Vì sao tiếng còi xe cứu thương thay đổi khi chạy qua?
 description: Khi nguồn âm lao về phía bạn, sóng âm bị nén lại và nghe cao hơn. Khi nó đi xa, sóng giãn ra và nghe trầm hơn. Đó là hiệu ứng Doppler.
-date: 2026-11-29
+date: 2026-09-26
 category: khoa-hoc
 imageQuery: ambulance siren street
 tags:

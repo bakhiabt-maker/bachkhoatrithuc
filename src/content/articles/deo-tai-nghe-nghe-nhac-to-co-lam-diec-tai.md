@@ -1,7 +1,7 @@
 ---
 title: Đeo tai nghe nghe nhạc to có làm điếc tai?
 description: Âm thanh quá lớn trong thời gian dài làm tổn thương vĩnh viễn các tế bào lông trong tai trong. Hơn 1 tỷ người trẻ có nguy cơ mất thính lực vì thói quen nghe không an toàn.
-date: 2026-11-28
+date: 2026-12-06
 category: suc-khoe
 imageQuery: earphones headphones music
 tags:

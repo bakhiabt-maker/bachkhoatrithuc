@@ -1,7 +1,7 @@
 ---
 title: Vì sao xà phòng "đánh bại" được virus và vi khuẩn?
 description: Phân tử xà phòng có một đầu ưa nước, một đầu ưa dầu. Chúng phá vỡ lớp vỏ chất béo của nhiều loại virus và cuốn vi khuẩn trôi theo dòng nước.
-date: 2026-11-30
+date: 2026-11-16
 category: khoa-hoc
 imageQuery: washing hands with soap
 tags:

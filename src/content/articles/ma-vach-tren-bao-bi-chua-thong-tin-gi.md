@@ -1,7 +1,7 @@
 ---
 title: Mã vạch trên bao bì chứa thông tin gì?
 description: Các vạch đen trắng là những con số được mã hóa bằng độ rộng vạch. Ba số đầu của mã EAN-13 cho biết tổ chức mã số quốc gia nơi đăng ký, không phải nơi sản xuất.
-date: 2026-11-28
+date: 2026-11-05
 category: cong-nghe
 imageQuery: barcode scanner supermarket
 tags:

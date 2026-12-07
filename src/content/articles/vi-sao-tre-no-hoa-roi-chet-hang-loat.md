@@ -1,7 +1,7 @@
 ---
 title: Vì sao tre nở hoa rồi chết hàng loạt?
 description: Có loài tre phải 60–120 năm mới nở hoa một lần, và cả rừng tre cùng loài nở hoa đồng loạt rồi chết, để lại vô số hạt.
-date: 2026-11-28
+date: 2026-10-03
 category: sinh-hoc
 imageQuery: bamboo flowers
 tags:

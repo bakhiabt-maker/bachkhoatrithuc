@@ -1,7 +1,7 @@
 ---
 title: Cảm lạnh và cúm khác nhau thế nào?
 description: Cảm lạnh và cúm đều do virus gây ra, nhưng cúm thường đến đột ngột, sốt cao, đau mỏi toàn thân và có thể gây biến chứng nặng.
-date: 2026-11-30
+date: 2026-09-22
 category: suc-khoe
 imageQuery: influenza virus
 tags:

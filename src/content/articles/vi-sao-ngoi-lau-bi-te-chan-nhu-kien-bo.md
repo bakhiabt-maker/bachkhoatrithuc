@@ -1,7 +1,7 @@
 ---
 title: Vì sao ngồi lâu bị tê chân như "kiến bò"?
 description: Cảm giác tê rần như kiến bò xuất hiện khi dây thần kinh bị đè ép, tín hiệu bị gián đoạn rồi "khởi động lại" lộn xộn.
-date: 2026-11-30
+date: 2026-11-06
 category: kham-pha
 imageQuery: sitting cross-legged floor
 tags:

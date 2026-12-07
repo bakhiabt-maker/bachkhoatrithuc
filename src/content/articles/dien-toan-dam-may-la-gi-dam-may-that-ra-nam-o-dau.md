@@ -1,7 +1,7 @@
 ---
 title: Điện toán đám mây là gì? "Đám mây" thật ra nằm ở đâu?
 description: Ảnh, email, tài liệu "trên mây" thực chất được lưu trong các trung tâm dữ liệu khổng lồ với hàng chục nghìn máy chủ.
-date: 2026-11-27
+date: 2026-10-30
 category: cong-nghe
 imageQuery: data center server room
 tags:

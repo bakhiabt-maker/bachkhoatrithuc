@@ -1,7 +1,7 @@
 ---
 title: Ổ cứng SSD nhanh hơn HDD bao nhiêu và vì sao?
 description: Ổ HDD đọc dữ liệu bằng đầu từ di chuyển trên đĩa quay, còn SSD lưu dữ liệu trong chip nhớ flash, không có bộ phận chuyển động.
-date: 2026-11-30
+date: 2026-11-13
 category: cong-nghe
 imageQuery: solid state drive hard disk drive
 tags:

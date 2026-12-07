@@ -1,7 +1,7 @@
 ---
 title: Đồng bằng sông Cửu Long được bồi đắp ra sao và vì sao đang "chìm"?
 description: Đồng bằng sông Cửu Long là món quà phù sa của sông Mê Kông. Nhưng việc thiếu phù sa, khai thác cát và nước ngầm đang khiến vùng đất này sụt lún.
-date: 2026-11-27
+date: 2026-12-05
 category: trai-dat
 imageQuery: Mekong Delta rice fields river
 tags:

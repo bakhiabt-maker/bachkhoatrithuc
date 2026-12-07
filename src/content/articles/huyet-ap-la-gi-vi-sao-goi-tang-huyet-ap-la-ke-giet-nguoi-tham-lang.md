@@ -1,7 +1,7 @@
 ---
 title: Huyết áp là gì? Vì sao gọi tăng huyết áp là "kẻ giết người thầm lặng"
 description: Tăng huyết áp thường không có triệu chứng nhưng làm tăng nguy cơ đột quỵ, nhồi máu cơ tim. Nhiều người chỉ phát hiện khi đã có biến chứng.
-date: 2026-11-29
+date: 2026-11-04
 category: suc-khoe
 imageQuery: blood pressure monitor
 tags:

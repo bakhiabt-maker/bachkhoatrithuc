@@ -1,7 +1,7 @@
 ---
 title: Vì sao hạt ngô nổ thành bỏng ngô?
 description: Bên trong mỗi hạt ngô nổ có một chút nước. Khi đun nóng, nước biến thành hơi, áp suất tăng cao cho tới khi lớp vỏ cứng vỡ tung.
-date: 2026-11-28
+date: 2026-11-19
 category: kham-pha
 imageQuery: popcorn popping
 tags:

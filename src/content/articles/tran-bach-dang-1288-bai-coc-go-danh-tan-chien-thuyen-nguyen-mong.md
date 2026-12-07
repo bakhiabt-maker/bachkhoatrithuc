@@ -1,7 +1,7 @@
 ---
 title: "Trận Bạch Đằng 1288: bãi cọc gỗ đánh tan chiến thuyền Nguyên Mông"
 description: Lợi dụng thủy triều, quân Trần dưới sự chỉ huy của Trần Hưng Đạo đóng cọc gỗ dưới lòng sông, nhử thuyền giặc vào trận địa và tiêu diệt.
-date: 2026-11-30
+date: 2026-11-14
 category: lich-su
 imageQuery: Bach Dang wooden stakes
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Ai phát minh ra chữ viết?
 description: Chữ viết ra đời độc lập ở ít nhất vài nơi trên thế giới. Sớm nhất là chữ hình nêm của người Sumer, khoảng 5.000 năm trước, ban đầu dùng để ghi chép sổ sách.
-date: 2026-11-29
+date: 2026-11-01
 category: lich-su
 imageQuery: cuneiform clay tablet
 tags:

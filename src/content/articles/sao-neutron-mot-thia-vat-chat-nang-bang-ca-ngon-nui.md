@@ -1,7 +1,7 @@
 ---
 title: "Sao neutron: một thìa vật chất nặng bằng cả ngọn núi"
 description: Sao neutron chỉ rộng khoảng 20 km nhưng nặng hơn Mặt Trời. Một số quay hàng trăm vòng mỗi giây và phát ra tín hiệu đều như đồng hồ.
-date: 2026-11-28
+date: 2026-10-02
 category: vu-tru
 imageQuery: pulsar neutron star Crab
 tags:

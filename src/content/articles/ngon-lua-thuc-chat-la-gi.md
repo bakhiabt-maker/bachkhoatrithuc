@@ -1,7 +1,7 @@
 ---
 title: Ngọn lửa thực chất là gì?
 description: Ngọn lửa không phải chất rắn, lỏng hay khí thông thường. Đó là vùng phản ứng hóa học nóng sáng, nơi nhiên liệu kết hợp với oxy.
-date: 2026-11-28
+date: 2026-09-21
 category: khoa-hoc
 imageQuery: candle flame
 tags:

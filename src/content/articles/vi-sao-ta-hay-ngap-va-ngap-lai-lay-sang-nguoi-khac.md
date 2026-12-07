@@ -1,7 +1,7 @@
 ---
 title: Vì sao ta hay ngáp và ngáp lại "lây" sang người khác?
 description: Ngáp có thể giúp làm mát não và tăng tỉnh táo. Còn việc thấy người khác ngáp rồi ngáp theo có liên quan tới sự đồng cảm.
-date: 2026-11-30
+date: 2026-12-05
 category: kham-pha
 imageQuery: yawning person
 tags:

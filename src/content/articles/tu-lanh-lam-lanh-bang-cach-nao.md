@@ -1,7 +1,7 @@
 ---
 title: Tủ lạnh làm lạnh bằng cách nào?
 description: Tủ lạnh không "tạo ra" hơi lạnh, mà bơm nhiệt từ bên trong ra ngoài nhờ một chất làm lạnh liên tục bay hơi rồi ngưng tụ.
-date: 2026-11-29
+date: 2026-11-02
 category: cong-nghe
 imageQuery: refrigerator open kitchen
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao chúng ta nằm mơ?
 description: Mỗi đêm ta mơ nhiều lần, chủ yếu trong giai đoạn ngủ REM. Khoa học có nhiều giả thuyết, từ sắp xếp ký ức đến "diễn tập" tình huống.
-date: 2026-11-30
+date: 2026-11-08
 category: kham-pha
 imageQuery: sleeping person
 tags:

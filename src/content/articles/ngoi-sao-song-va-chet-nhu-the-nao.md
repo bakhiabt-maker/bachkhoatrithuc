@@ -1,7 +1,7 @@
 ---
 title: Ngôi sao sống và chết như thế nào?
 description: "Từ một đám mây khí đến sao lùn trắng, sao neutron hay lỗ đen: số phận của một ngôi sao phụ thuộc chủ yếu vào khối lượng của nó."
-date: 2026-11-28
+date: 2026-09-26
 category: vu-tru
 imageQuery: Crab Nebula supernova remnant
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao tắc kè hoa đổi màu?
 description: Tắc kè hoa không đổi màu để ngụy trang như nhiều người nghĩ, mà chủ yếu để giao tiếp và điều hòa nhiệt độ, nhờ những tinh thể nano trong da.
-date: 2026-11-30
+date: 2026-09-28
 category: sinh-hoc
 imageQuery: chameleon color change
 tags:

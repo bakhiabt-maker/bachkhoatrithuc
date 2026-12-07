@@ -1,7 +1,7 @@
 ---
 title: Cá heo ngủ như thế nào khi phải ngoi lên thở?
 description: Cá heo có thể cho một nửa bộ não ngủ trong khi nửa kia vẫn thức để thở và canh chừng nguy hiểm.
-date: 2026-11-30
+date: 2026-10-22
 category: sinh-hoc
 imageQuery: bottlenose dolphin
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Dãy Himalaya vẫn đang cao lên mỗi năm
 description: Himalaya được tạo ra từ cú va chạm giữa mảng Ấn Độ và mảng Á – Âu. Trên đỉnh Everest có cả hóa thạch sinh vật biển.
-date: 2026-11-28
+date: 2026-10-16
 category: trai-dat
 imageQuery: Himalayas Mount Everest
 tags:

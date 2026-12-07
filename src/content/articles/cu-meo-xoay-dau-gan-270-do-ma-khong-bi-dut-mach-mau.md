@@ -1,7 +1,7 @@
 ---
 title: Cú mèo xoay đầu gần 270 độ mà không bị đứt mạch máu
 description: Mắt cú mèo hình ống, không đảo được trong hốc mắt. Để bù lại, chúng có cổ siêu linh hoạt và hệ thống mạch máu đặc biệt.
-date: 2026-11-29
+date: 2026-10-06
 category: sinh-hoc
 imageQuery: owl head rotation
 tags:

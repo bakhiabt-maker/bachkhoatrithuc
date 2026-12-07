@@ -1,7 +1,7 @@
 ---
 title: "Pin mặt trời perovskite: vì sao được kỳ vọng thay đổi ngành năng lượng?"
 description: Rẻ hơn, mỏng hơn và có thể in như mực – nhưng perovskite vẫn phải vượt qua bài toán độ bền trước khi phổ biến.
-date: 2026-12-05
+date: 2026-10-01
 category: cong-nghe
 imageQuery: perovskite solar cell
 tags:

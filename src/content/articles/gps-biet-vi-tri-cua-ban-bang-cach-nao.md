@@ -1,7 +1,7 @@
 ---
 title: GPS biết vị trí của bạn bằng cách nào?
 description: Điện thoại nhận tín hiệu thời gian từ ít nhất bốn vệ tinh rồi tính khoảng cách để xác định vị trí. Thuyết tương đối của Einstein cũng góp mặt trong đó.
-date: 2026-11-30
+date: 2026-09-20
 category: cong-nghe
 imageQuery: GPS satellite navigation
 tags:

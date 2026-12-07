@@ -1,7 +1,7 @@
 ---
 title: Vì sao muỗi đốt người này mà không đốt người kia?
 description: Chỉ muỗi cái mới đốt người. Chúng tìm "con mồi" nhờ khí CO₂, mùi cơ thể, nhiệt độ, và một số người hấp dẫn muỗi hơn hẳn.
-date: 2026-11-28
+date: 2026-11-02
 category: sinh-hoc
 imageQuery: Aedes aegypti mosquito
 tags:

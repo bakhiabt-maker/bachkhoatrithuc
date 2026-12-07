@@ -1,7 +1,7 @@
 ---
 title: Năm ánh sáng là gì? Vì sao nhìn sao là nhìn về quá khứ
 description: Năm ánh sáng là đơn vị đo khoảng cách chứ không phải thời gian. Ánh sáng bạn thấy từ các vì sao có thể đã khởi hành từ hàng nghìn năm trước.
-date: 2026-11-29
+date: 2026-10-12
 category: vu-tru
 imageQuery: night sky stars Milky Way
 tags:

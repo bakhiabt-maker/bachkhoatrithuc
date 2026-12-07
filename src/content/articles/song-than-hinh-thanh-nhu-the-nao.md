@@ -1,7 +1,7 @@
 ---
 title: Sóng thần hình thành như thế nào?
 description: Sóng thần ngoài khơi chỉ cao vài chục centimet nhưng lao đi nhanh như máy bay. Khi vào gần bờ, nó dựng đứng thành bức tường nước hủy diệt.
-date: 2026-11-30
+date: 2026-10-05
 category: trai-dat
 imageQuery: tsunami 2004 Indian Ocean
 tags:

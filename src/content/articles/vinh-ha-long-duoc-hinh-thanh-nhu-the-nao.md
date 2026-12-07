@@ -1,7 +1,7 @@
 ---
 title: Vịnh Hạ Long được hình thành như thế nào?
 description: Gần 2.000 hòn đảo đá vôi của vịnh Hạ Long là kết quả của hàng trăm triệu năm trầm tích, nâng lên, mưa bào mòn và nước biển dâng.
-date: 2026-11-29
+date: 2026-11-19
 category: trai-dat
 imageQuery: Ha Long Bay karst
 tags:

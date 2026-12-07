@@ -1,7 +1,7 @@
 ---
 title: Máy bay nặng hàng trăm tấn bay lên bằng cách nào?
 description: Cánh máy bay được thiết kế để làm lệch luồng không khí xuống dưới. Theo định luật Newton, không khí bị đẩy xuống thì cánh được đẩy lên.
-date: 2026-11-29
+date: 2026-11-15
 category: cong-nghe
 imageQuery: airliner takeoff runway
 tags:

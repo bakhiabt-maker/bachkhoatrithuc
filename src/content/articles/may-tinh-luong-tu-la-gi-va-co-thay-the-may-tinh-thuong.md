@@ -1,7 +1,7 @@
 ---
 title: Máy tính lượng tử là gì và có thay thế máy tính thường?
 description: Máy tính lượng tử dùng qubit, có thể ở trạng thái chồng chập của 0 và 1. Chúng hứa hẹn giải những bài toán đặc biệt, chứ không thay thế máy tính thường.
-date: 2026-11-30
+date: 2026-10-12
 category: cong-nghe
 imageQuery: quantum computer IBM
 tags:

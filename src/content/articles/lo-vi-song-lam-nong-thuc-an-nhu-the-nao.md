@@ -1,7 +1,7 @@
 ---
 title: Lò vi sóng làm nóng thức ăn như thế nào?
 description: Lò vi sóng phát sóng điện từ khoảng 2,45 GHz làm các phân tử nước dao động và nóng lên. Vì sao kim loại lại tóe lửa trong lò?
-date: 2026-11-28
+date: 2026-11-26
 category: khoa-hoc
 imageQuery: microwave oven kitchen
 tags:

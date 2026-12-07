@@ -1,7 +1,7 @@
 ---
 title: Tượng đá Moai trên đảo Phục Sinh đã "đi bộ" như thế nào?
 description: Gần 1.000 bức tượng đá khổng lồ nằm rải rác trên hòn đảo xa xôi ở Thái Bình Dương. Thí nghiệm cho thấy người xưa có thể dùng dây thừng để "dắt" tượng đi.
-date: 2026-11-28
+date: 2026-10-29
 category: lich-su
 imageQuery: Moai Easter Island Rapa Nui
 tags:

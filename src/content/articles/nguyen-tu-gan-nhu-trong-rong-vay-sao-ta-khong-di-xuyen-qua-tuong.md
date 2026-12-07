@@ -1,7 +1,7 @@
 ---
 title: Nguyên tử gần như trống rỗng – vậy sao ta không đi xuyên qua tường?
 description: Nếu hạt nhân nguyên tử to bằng hạt đậu đặt giữa sân vận động, electron sẽ ở tận khán đài. Vậy điều gì khiến vật chất rắn chắc?
-date: 2026-11-28
+date: 2026-12-02
 category: khoa-hoc
 imageQuery: atom model Rutherford
 tags:

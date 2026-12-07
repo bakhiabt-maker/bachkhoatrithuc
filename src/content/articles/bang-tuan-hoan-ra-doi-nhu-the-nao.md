@@ -1,7 +1,7 @@
 ---
 title: Bảng tuần hoàn ra đời như thế nào?
 description: Năm 1869, Dmitri Mendeleev xếp các nguyên tố theo khối lượng và tính chất, để trống chỗ cho những nguyên tố chưa ai biết, và dự đoán đúng tính chất của chúng.
-date: 2026-11-29
+date: 2026-12-07
 category: khoa-hoc
 imageQuery: Dmitri Mendeleev periodic table
 tags:

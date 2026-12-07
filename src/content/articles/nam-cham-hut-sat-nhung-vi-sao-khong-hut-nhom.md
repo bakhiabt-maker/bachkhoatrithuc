@@ -1,7 +1,7 @@
 ---
 title: Nam châm hút sắt nhưng vì sao không hút nhôm?
 description: Sắt, niken và coban có các "miền từ" có thể sắp thẳng hàng theo từ trường. Nhôm và đồng không có tính chất này.
-date: 2026-11-29
+date: 2026-10-23
 category: khoa-hoc
 imageQuery: magnet iron filings field lines
 tags:

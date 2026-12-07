@@ -1,7 +1,7 @@
 ---
 title: Vì sao phi hành gia không thể khóc trong không gian?
 description: Trong môi trường vi trọng lực, nước mắt không chảy xuống mà đọng thành giọt quanh mắt. Cuộc sống trên trạm vũ trụ có nhiều điều bất ngờ như vậy.
-date: 2026-11-28
+date: 2026-10-20
 category: vu-tru
 imageQuery: International Space Station astronaut
 tags:

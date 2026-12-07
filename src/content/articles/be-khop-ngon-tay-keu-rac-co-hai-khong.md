@@ -1,7 +1,7 @@
 ---
 title: Bẻ khớp ngón tay kêu "rắc" có hại không?
 description: Tiếng "rắc" khi bẻ khớp đến từ bọt khí hình thành trong dịch khớp. Một bác sĩ đã tự thí nghiệm 60 năm để tìm câu trả lời.
-date: 2026-11-29
+date: 2026-11-01
 category: suc-khoe
 imageQuery: knuckle cracking hands
 tags:

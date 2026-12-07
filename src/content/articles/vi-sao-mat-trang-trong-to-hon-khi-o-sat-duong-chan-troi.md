@@ -1,7 +1,7 @@
 ---
 title: Vì sao Mặt Trăng trông to hơn khi ở sát đường chân trời?
 description: Mặt Trăng mọc trông to bất thường, nhưng nếu chụp ảnh và đo, kích thước gần như không đổi. Đây là một ảo giác thị giác vẫn chưa được giải thích trọn vẹn.
-date: 2026-11-29
+date: 2026-10-10
 category: vu-tru
 imageQuery: moonrise horizon large moon
 tags:

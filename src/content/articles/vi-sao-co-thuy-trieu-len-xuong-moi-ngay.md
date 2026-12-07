@@ -1,7 +1,7 @@
 ---
 title: Vì sao có thủy triều lên xuống mỗi ngày?
 description: Thủy triều chủ yếu do lực hấp dẫn của Mặt Trăng kéo nước đại dương, tạo ra hai "chỗ phình" ở hai phía đối diện của Trái Đất.
-date: 2026-11-28
+date: 2026-11-06
 category: trai-dat
 imageQuery: low tide boats harbour
 tags:

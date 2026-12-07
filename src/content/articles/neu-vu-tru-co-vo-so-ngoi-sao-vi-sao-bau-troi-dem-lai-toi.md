@@ -1,7 +1,7 @@
 ---
 title: Nếu vũ trụ có vô số ngôi sao, vì sao bầu trời đêm lại tối?
 description: Câu hỏi tưởng ngây ngô này có tên là nghịch lý Olbers, và câu trả lời liên quan tới tuổi của vũ trụ.
-date: 2026-11-29
+date: 2026-11-05
 category: vu-tru
 imageQuery: dark night sky stars
 tags:

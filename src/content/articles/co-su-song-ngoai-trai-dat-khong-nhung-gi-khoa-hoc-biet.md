@@ -1,7 +1,7 @@
 ---
 title: Có sự sống ngoài Trái Đất không? Những gì khoa học biết
 description: Đã có hơn 6.000 hành tinh ngoài Hệ Mặt Trời được xác nhận. Một số nằm trong "vùng sống được", nhưng ta vẫn chưa tìm thấy bằng chứng về sự sống.
-date: 2026-11-28
+date: 2026-11-29
 category: vu-tru
 imageQuery: exoplanet artist impression habitable zone
 tags:

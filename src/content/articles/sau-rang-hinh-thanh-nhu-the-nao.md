@@ -1,7 +1,7 @@
 ---
 title: Sâu răng hình thành như thế nào?
 description: Vi khuẩn trong mảng bám ăn đường và thải ra axit, hòa tan dần men răng. Men răng không tự mọc lại, nên phòng ngừa là quan trọng nhất.
-date: 2026-11-30
+date: 2026-11-23
 category: suc-khoe
 imageQuery: tooth decay dental
 tags:

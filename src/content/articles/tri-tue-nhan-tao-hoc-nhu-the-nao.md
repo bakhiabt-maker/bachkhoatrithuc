@@ -1,7 +1,7 @@
 ---
 title: Trí tuệ nhân tạo học như thế nào?
 description: Các hệ thống AI hiện đại không được lập trình từng quy tắc mà "học" từ dữ liệu, bằng cách điều chỉnh hàng triệu đến hàng tỷ tham số.
-date: 2026-11-30
+date: 2026-11-18
 category: cong-nghe
 imageQuery: artificial neural network diagram layers
 tags:

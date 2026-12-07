@@ -1,7 +1,7 @@
 ---
 title: Kim tự tháp Chichén Itzá và "con rắn ánh sáng" của người Maya
 description: Vào ngày xuân phân, thu phân, bóng nắng trên bậc thang kim tự tháp El Castillo tạo hình một con rắn đang bò xuống, minh chứng cho kiến thức thiên văn của người Maya.
-date: 2026-11-28
+date: 2026-12-06
 category: lich-su
 imageQuery: Chichen Itza El Castillo
 tags:

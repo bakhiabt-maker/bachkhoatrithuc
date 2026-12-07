@@ -1,7 +1,7 @@
 ---
 title: Kinh thành Huế được xây dựng như thế nào?
 description: Kinh thành Huế là kinh đô của triều Nguyễn (1802–1945), kết hợp kiến trúc phòng thủ kiểu Vauban phương Tây với quan niệm phong thủy phương Đông.
-date: 2026-11-30
+date: 2026-11-22
 category: lich-su
 imageQuery: Imperial City Hue Ngo Mon
 tags:

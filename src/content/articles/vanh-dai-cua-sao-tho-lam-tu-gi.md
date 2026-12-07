@@ -1,7 +1,7 @@
 ---
 title: Vành đai của Sao Thổ làm từ gì?
 description: Vành đai Sao Thổ rộng hàng trăm nghìn km nhưng có chỗ chỉ dày vài chục mét. Chúng chủ yếu là băng nước.
-date: 2026-11-29
+date: 2026-10-18
 category: vu-tru
 imageQuery: Saturn rings Cassini
 tags:

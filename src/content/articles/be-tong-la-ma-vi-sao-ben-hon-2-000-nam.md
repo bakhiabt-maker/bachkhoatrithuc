@@ -1,7 +1,7 @@
 ---
 title: "Bê tông La Mã: vì sao bền hơn 2.000 năm?"
 description: Mái vòm Pantheon bằng bê tông không cốt thép vẫn đứng vững sau gần 1.900 năm. Bí quyết có thể nằm ở tro núi lửa và những cục vôi "tự chữa lành".
-date: 2026-11-29
+date: 2026-10-20
 category: khoa-hoc
 imageQuery: Pantheon Rome dome
 tags:

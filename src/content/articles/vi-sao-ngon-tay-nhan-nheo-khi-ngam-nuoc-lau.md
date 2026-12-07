@@ -1,7 +1,7 @@
 ---
 title: Vì sao ngón tay nhăn nheo khi ngâm nước lâu?
 description: Da nhăn khi ngâm nước không phải do da hút nước phồng lên đơn thuần. Đó là phản ứng của hệ thần kinh, có thể giúp ta cầm nắm đồ vật ướt chắc hơn.
-date: 2026-11-30
+date: 2026-11-27
 category: kham-pha
 imageQuery: wrinkled fingers water
 tags:

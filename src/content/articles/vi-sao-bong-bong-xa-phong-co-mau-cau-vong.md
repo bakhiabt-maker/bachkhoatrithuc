@@ -1,7 +1,7 @@
 ---
 title: Vì sao bong bóng xà phòng có màu cầu vồng?
 description: Màng xà phòng mỏng hơn sợi tóc hàng trăm lần. Ánh sáng phản xạ ở hai mặt màng giao thoa với nhau, tạo ra những dải màu lấp lánh.
-date: 2026-11-30
+date: 2026-10-09
 category: khoa-hoc
 imageQuery: soap bubble colors
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao bụng kêu "ọc ọc" khi đói?
 description: Tiếng sôi bụng đến từ khí và dịch bị đẩy đi trong ruột. Khi đói, ruột vẫn co bóp để "dọn dẹp", và vì trống rỗng nên tiếng kêu càng rõ.
-date: 2026-11-27
+date: 2026-10-21
 category: kham-pha
 imageQuery: human digestive system diagram
 tags:

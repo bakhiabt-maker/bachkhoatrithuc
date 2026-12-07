@@ -1,7 +1,7 @@
 ---
 title: Chữ Quốc ngữ ra đời như thế nào?
 description: Chữ Quốc ngữ được các giáo sĩ phương Tây cùng người Việt xây dựng từ thế kỷ 17. Từ một công cụ truyền giáo, nó trở thành chữ viết chính thức của Việt Nam.
-date: 2026-11-28
+date: 2026-10-19
 category: lich-su
 imageQuery: Alexandre de Rhodes
 tags:

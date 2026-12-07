@@ -1,7 +1,7 @@
 ---
 title: '"Vành đai lửa" Thái Bình Dương – nơi xảy ra phần lớn động đất trên thế giới'
 description: Khoảng 90% trận động đất và phần lớn núi lửa đang hoạt động tập trung dọc vành đai hình móng ngựa dài khoảng 40.000 km.
-date: 2026-12-03
+date: 2026-11-27
 category: trai-dat
 imageQuery: stratovolcano eruption
 tags:

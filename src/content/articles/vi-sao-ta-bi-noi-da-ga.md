@@ -1,7 +1,7 @@
 ---
 title: Vì sao ta bị "nổi da gà"?
 description: Nổi da gà là phản xạ còn sót lại từ tổ tiên có nhiều lông. Nó xuất hiện khi lạnh, khi sợ, và cả khi nghe một bản nhạc xúc động.
-date: 2026-11-29
+date: 2026-10-30
 category: suc-khoe
 imageQuery: goosebumps skin
 tags:

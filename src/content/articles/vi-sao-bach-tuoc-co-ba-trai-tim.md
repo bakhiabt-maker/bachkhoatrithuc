@@ -1,7 +1,7 @@
 ---
 title: Bạch tuộc có 3 trái tim và máu màu xanh – vì sao vậy?
 description: Hai tim bơm máu qua mang, một tim nuôi cơ thể, còn máu xanh là nhờ một loại protein chứa đồng. Khám phá cơ thể kỳ lạ của bạch tuộc.
-date: 2026-12-06
+date: 2026-11-23
 category: sinh-hoc
 imageQuery: Octopus vulgaris
 tags:

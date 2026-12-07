@@ -1,7 +1,7 @@
 ---
 title: Có thật cần đi bộ 10.000 bước mỗi ngày?
 description: Con số 10.000 bước bắt nguồn từ chiến dịch quảng cáo máy đếm bước ở Nhật Bản. Nghiên cứu cho thấy lợi ích đã rõ từ mức thấp hơn.
-date: 2026-11-28
+date: 2026-09-20
 category: suc-khoe
 imageQuery: people walking park
 tags:

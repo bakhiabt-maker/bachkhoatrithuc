@@ -1,7 +1,7 @@
 ---
 title: Vì sao có người nhìn ra nắng là hắt hơi?
 description: Khoảng 1/4 dân số hắt hơi khi đột ngột nhìn ra ánh sáng mạnh. Hiện tượng di truyền này có tên vui là "hội chứng ACHOO".
-date: 2026-11-30
+date: 2026-10-29
 category: kham-pha
 imageQuery: sneezing
 tags:
@@ -13,25 +13,11 @@ sources:
     url: https://en.wikipedia.org/wiki/Photic_sneeze_reflex
 images:
   - src: /images/vi-sao-co-nguoi-nhin-ra-nang-la-hat-hoi/1.jpg
-    alt: 'A man mid-sneeze. Original CDC caption: "This 2009 photograph captured a sneeze in progress, revealing the plume of salivary droplets as the'
+    alt: Khoảnh khắc hắt hơi, lộ rõ luồng giọt bắn (ảnh CDC 2009)
     author: James Gathany
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Sneeze.JPG
-  - src: /images/vi-sao-co-nguoi-nhin-ra-nang-la-hat-hoi/2.jpg
-    alt: Diagram of Sneeze droplet distribution characteristics of volume-based size distribution
-    author: Z. Y. Han, W. G. Weng and Q. Y. Huang
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:SneezeDropletDistribution.jpg
-  - src: /images/vi-sao-co-nguoi-nhin-ra-nang-la-hat-hoi/3.jpg
-    alt: Sneeze guard in a children's library
-    author: YBStauber
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Library_Sneeze_Guard.jpg
 ---
 
 Bước ra khỏi nhà vào buổi trưa nắng chói chang, bạn bỗng hắt hơi một, hai, ba cái liên tiếp. Nếu bạn là người như vậy, bạn không hề đơn độc: các khảo sát ước tính khoảng **18–35%** dân số có phản xạ này.
@@ -43,9 +29,6 @@ Hiện tượng có tên khoa học là **phản xạ hắt hơi do ánh sáng**
 Nhà triết học Hy Lạp Aristotle đã ghi lại hiện tượng này từ hơn 2.000 năm trước. Ông cho rằng sức nóng của Mặt Trời làm mũi hắt hơi. Thế kỷ 17, nhà triết học Francis Bacon thử nhắm mắt khi ra nắng và thấy không hắt hơi, nên kết luận rằng nguyên nhân là ánh sáng đi vào mắt chứ không phải hơi nóng.
 
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-co-nguoi-nhin-ra-nang-la-hat-hoi/2.jpg" alt="Diagram of Sneeze droplet distribution characteristics of volume-based size distribution" loading="lazy" /><figcaption>Diagram of Sneeze droplet distribution characteristics of volume-based size distribution. <span class="credit">Ảnh: Z. Y. Han, W. G. Weng and Q. Y. Huang / <a href="https://commons.wikimedia.org/wiki/File:SneezeDropletDistribution.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## "Chập mạch" thần kinh
 
@@ -53,9 +36,6 @@ Giả thuyết được nhiều người ủng hộ liên quan tới **dây th�
 
 Khi ánh sáng mạnh đột ngột chiếu vào mắt, đồng tử co lại theo phản xạ. Ở một số người, tín hiệu thần kinh này có thể "lan" sang dây thần kinh sinh ba, khiến não hiểu nhầm là mũi đang bị kích thích, và kích hoạt phản xạ hắt hơi.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-co-nguoi-nhin-ra-nang-la-hat-hoi/3.jpg" alt="Sneeze guard in a children's library" loading="lazy" /><figcaption>Sneeze guard in a children's library. <span class="credit">Ảnh: YBStauber / <a href="https://commons.wikimedia.org/wiki/File:Library_Sneeze_Guard.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Do di truyền
 

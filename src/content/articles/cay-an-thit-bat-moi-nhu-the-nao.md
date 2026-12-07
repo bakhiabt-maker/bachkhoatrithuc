@@ -1,7 +1,7 @@
 ---
 title: Cây ăn thịt bắt mồi như thế nào?
 description: Cây bắt ruồi có thể "đếm" số lần chạm, cây nắp ấm dùng bẫy trơn trượt. Chúng ăn côn trùng vì sống ở nơi đất nghèo dinh dưỡng.
-date: 2026-11-30
+date: 2026-10-11
 category: sinh-hoc
 imageQuery: Venus flytrap
 tags:

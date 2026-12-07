@@ -1,7 +1,7 @@
 ---
 title: Wi-Fi truyền dữ liệu qua không khí bằng cách nào?
 description: Wi-Fi dùng sóng vô tuyến ở tần số 2,4 GHz, 5 GHz và 6 GHz để truyền dữ liệu. Tường dày, lò vi sóng và khoảng cách đều ảnh hưởng tới tốc độ.
-date: 2026-11-28
+date: 2026-12-01
 category: cong-nghe
 imageQuery: Wi-Fi router antennas
 tags:

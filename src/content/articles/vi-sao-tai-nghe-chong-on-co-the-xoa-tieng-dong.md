@@ -1,7 +1,7 @@
 ---
 title: Vì sao tai nghe chống ồn có thể "xóa" tiếng động?
 description: Tai nghe chống ồn chủ động phát ra sóng âm ngược pha với tiếng ồn. Hai sóng cộng lại triệt tiêu nhau theo nguyên lý giao thoa.
-date: 2026-11-28
+date: 2026-09-23
 category: khoa-hoc
 imageQuery: noise cancelling headphones
 tags:

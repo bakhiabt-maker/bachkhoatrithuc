@@ -1,7 +1,7 @@
 ---
 title: Vì sao mèo luôn tiếp đất bằng bốn chân?
 description: Mèo có phản xạ xoay mình trong không trung mà không cần điểm tựa – một bài toán vật lý từng làm các nhà khoa học đau đầu.
-date: 2026-11-29
+date: 2026-09-24
 category: kham-pha
 imageQuery: cat righting reflex falling
 tags:

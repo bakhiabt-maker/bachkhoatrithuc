@@ -1,7 +1,7 @@
 ---
 title: Vì sao đập ruồi khó đến vậy?
 description: Với ruồi, thế giới diễn ra như chuyển động chậm. Mắt ruồi xử lý hình ảnh nhanh gấp nhiều lần mắt người và não chúng lập kế hoạch thoát thân chỉ trong tích tắc.
-date: 2026-11-29
+date: 2026-10-26
 category: kham-pha
 imageQuery: Musca domestica housefly
 tags:
@@ -17,26 +17,19 @@ sources:
     url: https://doi.org/10.1016/j.cub.2008.07.094
 images:
   - src: /images/vi-sao-dap-ruoi-kho-den-vay/1.jpg
-    alt: Common house fly ( Musca domestica ).
+    alt: Ruồi nhà (Musca domestica)
     author: Alvesgaspar
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Musca_domestica_September_2007-1.jpg
   - src: /images/vi-sao-dap-ruoi-kho-den-vay/2.jpg
-    alt: Blowfly , (Calliphoridae) female, Austin's Ferry, Tasmania, Australia
+    alt: Ruồi xanh (họ Calliphoridae)
     author: JJ Harrison ( https://www.jjharrison.com.au/ )
     license: CC BY-SA 1.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/1.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Sarcophagid_fly_Portrait.jpg
-  - src: /images/vi-sao-dap-ruoi-kho-den-vay/3.jpg
-    alt: Musca domestica during copulation, Insect sex .
-    author: Tomascastelazo
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Copulating_flies.jpg
 ---
 
 Bạn cầm vỉ ruồi, rón rén tiến lại gần và đập thật nhanh. Nhưng con ruồi đã bay vút đi từ trước đó. Đây không phải do bạn chậm chạp, mà do ruồi có những "siêu năng lực" đáng nể.
@@ -50,17 +43,15 @@ Mắt và não của mỗi loài có giới hạn riêng về số hình ảnh x
 
 Nói cách khác, ruồi nhìn thế giới với độ phân giải thời gian cao gấp khoảng bốn lần chúng ta. Với ruồi, bàn tay đang lao tới của bạn như đang chuyển động chậm trong một đoạn phim quay chậm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-dap-ruoi-kho-den-vay/2.jpg" alt="Blowfly , (Calliphoridae) female, Austin's Ferry, Tasmania, Australia" loading="lazy" /><figcaption>Blowfly , (Calliphoridae) female, Austin's Ferry, Tasmania, Australia. <span class="credit">Ảnh: JJ Harrison ( https://www.jjharrison.com.au/ ) / <a href="https://commons.wikimedia.org/wiki/File:Sarcophagid_fly_Portrait.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/1.0" rel="nofollow noopener" target="_blank">CC BY-SA 1.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-dap-ruoi-kho-den-vay/2.jpg" alt="Ruồi xanh (họ Calliphoridae)" loading="lazy" /><figcaption>Ruồi xanh (họ Calliphoridae). <span class="credit">Ảnh: JJ Harrison ( https://www.jjharrison.com.au/ ) / <a href="https://commons.wikimedia.org/wiki/File:Sarcophagid_fly_Portrait.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/1.0" rel="nofollow noopener" target="_blank">CC BY-SA 1.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đôi mắt kép
 
 Mỗi mắt ruồi là một **mắt kép** gồm hàng nghìn mắt nhỏ (ommatidia), mỗi mắt nhỏ hướng về một phía hơi khác nhau. Nhờ vậy, ruồi có tầm nhìn gần như **360 độ**, nhìn thấy cả phía sau lưng mà không cần quay đầu. Mắt kép không cho hình ảnh sắc nét như mắt người, nhưng cực kỳ nhạy với chuyển động.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-dap-ruoi-kho-den-vay/3.jpg" alt="Musca domestica during copulation, Insect sex ." loading="lazy" /><figcaption>Musca domestica during copulation, Insect sex. <span class="credit">Ảnh: Tomascastelazo / <a href="https://commons.wikimedia.org/wiki/File:Copulating_flies.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Lập kế hoạch thoát thân
 

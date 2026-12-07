@@ -1,7 +1,7 @@
 ---
 title: Nhật thực và nguyệt thực xảy ra như thế nào?
 description: Mặt Trăng nhỏ hơn Mặt Trời khoảng 400 lần nhưng cũng gần hơn khoảng 400 lần, nên có thể che kín Mặt Trời trong nhật thực toàn phần.
-date: 2026-11-29
+date: 2026-11-08
 category: vu-tru
 imageQuery: total solar eclipse corona
 tags:

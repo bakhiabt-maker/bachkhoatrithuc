@@ -1,7 +1,7 @@
 ---
 title: Vì sao nhìn màn hình lâu lại mỏi mắt?
 description: Khi nhìn màn hình, ta chớp mắt ít hơn và mắt phải điều tiết liên tục. Quy tắc 20-20-20 là cách đơn giản để giảm mỏi mắt.
-date: 2026-11-28
+date: 2026-09-30
 category: suc-khoe
 imageQuery: person using laptop computer screen
 tags:

@@ -1,7 +1,7 @@
 ---
 title: "Kỷ băng hà: khi Trái Đất bị phủ băng"
 description: Cách đây khoảng 20.000 năm, băng phủ dày hàng kilômét trên Bắc Mỹ và Bắc Âu, mực nước biển thấp hơn hiện nay khoảng 120 mét.
-date: 2026-11-28
+date: 2026-10-08
 category: trai-dat
 imageQuery: Last Glacial Maximum ice sheet
 tags:

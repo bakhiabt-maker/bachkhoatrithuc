@@ -1,7 +1,7 @@
 ---
 title: Cây xanh "ăn" gì? Quang hợp hoạt động như thế nào?
 description: Cây dùng ánh sáng Mặt Trời, nước và CO₂ để tạo ra đường và oxy. Quá trình quang hợp nuôi sống gần như toàn bộ sự sống trên Trái Đất.
-date: 2026-11-29
+date: 2026-10-17
 category: sinh-hoc
 imageQuery: green leaf chloroplasts
 tags:

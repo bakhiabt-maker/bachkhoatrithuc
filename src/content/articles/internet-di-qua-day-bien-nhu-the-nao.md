@@ -1,7 +1,7 @@
 ---
 title: Internet đi qua đáy biển như thế nào?
 description: Hơn 95% lưu lượng internet quốc tế đi qua cáp quang dưới đáy biển. Việt Nam kết nối với thế giới qua một số tuyến cáp chính.
-date: 2026-11-30
+date: 2026-10-20
 category: cong-nghe
 imageQuery: submarine communications cable
 tags:

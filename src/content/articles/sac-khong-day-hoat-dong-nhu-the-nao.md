@@ -1,7 +1,7 @@
 ---
 title: Sạc không dây hoạt động như thế nào?
 description: Sạc không dây truyền năng lượng qua từ trường giữa hai cuộn dây, một nguyên lý được Michael Faraday khám phá từ năm 1831.
-date: 2026-11-29
+date: 2026-10-28
 category: cong-nghe
 imageQuery: Qi wireless charger
 tags:
@@ -17,26 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Electromagnetic_induction
 images:
   - src: /images/sac-khong-day-hoat-dong-nhu-the-nao/1.jpg
-    alt: The circuit board (left) and coil (right) of a Samsung EP-P1300 Qi wireless charger.
+    alt: Bảng mạch (trái) và cuộn dây (phải) bên trong một đế sạc không dây chuẩn Qi
     author: 4300streetcar
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Samsung_EP-P1300_wireless_charger_internals.jpg
   - src: /images/sac-khong-day-hoat-dong-nhu-the-nao/2.jpg
-    alt: The bottom side of an LG WCP-300 Qi wireless charger
+    alt: Mặt dưới một đế sạc không dây chuẩn Qi
     author: Dsimic
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:LG_WCP-300_Qi_wireless_charger.jpg
-  - src: /images/sac-khong-day-hoat-dong-nhu-the-nao/3.jpg
-    alt: No attribution required, but appreciated If you can credit piviso.com Visit www.piviso.com for more free photos, videos and sounds.
-    author: PIVISO
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Wireless_car_phone_charger.jpg
 ---
 
 Chỉ cần đặt điện thoại lên một tấm đế, pin bắt đầu được sạc mà không cần cắm dây. Công nghệ tưởng như hiện đại này thực ra dựa trên một hiện tượng vật lý được khám phá gần 200 năm trước.
@@ -45,8 +38,9 @@ Chỉ cần đặt điện thoại lên một tấm đế, pin bắt đầu đư
 
 Năm 1831, nhà khoa học người Anh **Michael Faraday** phát hiện: khi từ trường xuyên qua một cuộn dây thay đổi, trong cuộn dây sẽ xuất hiện dòng điện. Đây là hiện tượng **cảm ứng điện từ**, nguyên lý hoạt động của máy phát điện và máy biến áp.
 
+
 <!-- auto-img -->
-<figure><img src="/images/sac-khong-day-hoat-dong-nhu-the-nao/2.jpg" alt="The bottom side of an LG WCP-300 Qi wireless charger" loading="lazy" /><figcaption>The bottom side of an LG WCP-300 Qi wireless charger. <span class="credit">Ảnh: Dsimic / <a href="https://commons.wikimedia.org/wiki/File:LG_WCP-300_Qi_wireless_charger.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/sac-khong-day-hoat-dong-nhu-the-nao/2.jpg" alt="Mặt dưới một đế sạc không dây chuẩn Qi" loading="lazy" /><figcaption>Mặt dưới một đế sạc không dây chuẩn Qi. <span class="credit">Ảnh: Dsimic / <a href="https://commons.wikimedia.org/wiki/File:LG_WCP-300_Qi_wireless_charger.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hai cuộn dây "nói chuyện" với nhau
@@ -59,9 +53,6 @@ Trong đế sạc không dây có một cuộn dây đồng (cuộn phát). Mặ
 
 Bàn chải đánh răng điện và bếp từ cũng dùng nguyên lý tương tự từ trước khi điện thoại có sạc không dây.
 
-<!-- auto-img -->
-<figure><img src="/images/sac-khong-day-hoat-dong-nhu-the-nao/3.jpg" alt="No attribution required, but appreciated If you can credit piviso.com Visit www.piviso.com for more free photos, videos and sounds." loading="lazy" /><figcaption>No attribution required, but appreciated If you can credit piviso.com Visit www.piviso.com for more free photos, videos and sounds. <span class="credit">Ảnh: PIVISO / <a href="https://commons.wikimedia.org/wiki/File:Wireless_car_phone_charger.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Chuẩn Qi
 

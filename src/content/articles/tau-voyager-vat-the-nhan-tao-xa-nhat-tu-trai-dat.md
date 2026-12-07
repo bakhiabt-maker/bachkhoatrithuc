@@ -1,7 +1,7 @@
 ---
 title: Tàu Voyager – vật thể nhân tạo xa nhất từ Trái Đất
 description: Phóng năm 1977, hai tàu Voyager đã rời khỏi vùng ảnh hưởng của gió Mặt Trời và vẫn gửi tín hiệu về Trái Đất sau gần nửa thế kỷ.
-date: 2026-11-29
+date: 2026-11-13
 category: vu-tru
 imageQuery: Voyager Golden Record
 tags:

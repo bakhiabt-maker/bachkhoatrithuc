@@ -1,7 +1,7 @@
 ---
 title: Khởi nghĩa Hai Bà Trưng – cuộc khởi nghĩa của những người phụ nữ
 description: Năm 40, Trưng Trắc và Trưng Nhị phất cờ khởi nghĩa chống ách đô hộ nhà Hán, giành lại độc lập và xưng vương, mở đầu thời kỳ đấu tranh của dân tộc.
-date: 2026-11-30
+date: 2026-10-03
 category: lich-su
 imageQuery: Trung Sisters temple Hai Ba Trung
 tags:

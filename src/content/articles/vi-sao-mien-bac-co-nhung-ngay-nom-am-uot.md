@@ -1,7 +1,7 @@
 ---
 title: Vì sao miền Bắc có những ngày "nồm" ẩm ướt?
 description: Nồm xảy ra khi không khí nóng ẩm từ biển tràn về gặp nền nhà, tường vẫn còn lạnh sau đợt rét, khiến hơi nước ngưng tụ thành nước đọng khắp nơi.
-date: 2026-11-27
+date: 2026-10-02
 category: trai-dat
 imageQuery: Hanoi fog
 tags:
@@ -17,7 +17,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Climate_of_Vietnam
 images:
   - src: /images/vi-sao-mien-bac-co-nhung-ngay-nom-am-uot/1.jpg
-    alt: Fog in Ba Dinh Ward, Hanoi, Vietnam.
+    alt: Sương mù ở quận Ba Đình, Hà Nội
     author: Banhtrung1
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en

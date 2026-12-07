@@ -1,7 +1,7 @@
 ---
 title: Tiểu hành tinh đã xóa sổ khủng long như thế nào?
 description: 66 triệu năm trước, một tiểu hành tinh rộng khoảng 10 km lao xuống bán đảo Yucatán, gây ra thảm họa khiến khoảng 3/4 các loài trên Trái Đất biến mất.
-date: 2026-11-29
+date: 2026-09-29
 category: vu-tru
 imageQuery: Chicxulub crater asteroid impact
 tags:

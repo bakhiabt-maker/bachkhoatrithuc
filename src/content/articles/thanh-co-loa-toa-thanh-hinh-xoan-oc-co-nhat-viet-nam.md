@@ -1,7 +1,7 @@
 ---
 title: Thành Cổ Loa – tòa thành hình xoắn ốc cổ nhất Việt Nam
 description: Thành Cổ Loa gắn với An Dương Vương và truyền thuyết nỏ thần. Khảo cổ học cho thấy đây là một công trình phòng thủ đồ sộ có từ khoảng thế kỷ 3 TCN.
-date: 2026-11-30
+date: 2026-10-16
 category: lich-su
 imageQuery: Co Loa citadel
 tags:

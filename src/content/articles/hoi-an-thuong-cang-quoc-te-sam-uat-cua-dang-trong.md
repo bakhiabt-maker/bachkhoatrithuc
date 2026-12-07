@@ -1,7 +1,7 @@
 ---
 title: Hội An – thương cảng quốc tế sầm uất của Đàng Trong
 description: Thế kỷ 16–17, Hội An là nơi thương nhân Nhật Bản, Trung Hoa, Bồ Đào Nha, Hà Lan tụ hội buôn bán. Phố cổ còn giữ gần như nguyên vẹn đến ngày nay.
-date: 2026-11-27
+date: 2026-09-22
 category: lich-su
 imageQuery: Hoi An ancient town Japanese bridge
 tags:

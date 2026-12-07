@@ -1,7 +1,7 @@
 ---
 title: Pin lithium-ion hoạt động ra sao và vì sao chai dần theo thời gian?
 description: Pin trong điện thoại, xe điện vận hành bằng cách cho ion lithium đi qua lại giữa hai điện cực. Sau hàng trăm lần sạc, dung lượng giảm dần.
-date: 2026-11-29
+date: 2026-10-14
 category: cong-nghe
 imageQuery: lithium-ion battery cells
 tags:

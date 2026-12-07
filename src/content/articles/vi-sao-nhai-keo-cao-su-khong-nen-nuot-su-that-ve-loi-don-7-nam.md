@@ -1,7 +1,7 @@
 ---
 title: Vì sao nhai kẹo cao su không nên nuốt? Sự thật về lời đồn "7 năm"
 description: Lời đồn kẹo cao su nằm trong bụng 7 năm là không đúng. Nhưng vì sao cơ thể không tiêu hóa được nó, và nuốt nhiều có sao không?
-date: 2026-11-27
+date: 2026-09-21
 category: kham-pha
 imageQuery: chewing gum
 tags:

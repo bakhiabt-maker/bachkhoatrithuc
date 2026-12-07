@@ -1,7 +1,7 @@
 ---
 title: Vì sao Sao Kim tự quay "ngược chiều" so với hầu hết các hành tinh?
 description: Trên Sao Kim, Mặt Trời mọc ở phía tây và một ngày dài hơn cả một năm. Các nhà khoa học vẫn đang tranh luận về nguyên nhân.
-date: 2026-12-07
+date: 2026-11-21
 category: vu-tru
 imageQuery: Venus planet
 tags:

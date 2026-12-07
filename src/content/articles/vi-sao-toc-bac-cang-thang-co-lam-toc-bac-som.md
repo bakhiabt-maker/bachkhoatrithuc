@@ -1,7 +1,7 @@
 ---
 title: Vì sao tóc bạc? Căng thẳng có làm tóc bạc sớm?
 description: Tóc bạc khi các tế bào sắc tố ở nang tóc ngừng hoạt động. Nghiên cứu trên chuột cho thấy căng thẳng có thể làm cạn kiệt tế bào gốc tạo sắc tố.
-date: 2026-11-30
+date: 2026-11-03
 category: kham-pha
 imageQuery: gray hair
 tags:

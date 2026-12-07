@@ -1,7 +1,7 @@
 ---
 title: Vì sao gương đảo trái phải mà không đảo trên dưới?
 description: Đứng trước gương, bạn giơ tay phải thì "người trong gương" giơ tay trái. Nhưng đầu vẫn ở trên, chân vẫn ở dưới. Thực ra gương không đảo trái phải.
-date: 2026-11-30
+date: 2026-10-31
 category: khoa-hoc
 imageQuery: mirror reflection
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao đèn LED tiết kiệm điện hơn bóng đèn sợi đốt?
 description: Bóng đèn sợi đốt biến phần lớn điện năng thành nhiệt. Đèn LED tạo ánh sáng trực tiếp từ chất bán dẫn, hiệu suất cao hơn nhiều lần.
-date: 2026-11-30
+date: 2026-11-02
 category: khoa-hoc
 imageQuery: LED light bulb
 tags:

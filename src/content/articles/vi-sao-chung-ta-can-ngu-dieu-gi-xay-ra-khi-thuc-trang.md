@@ -1,7 +1,7 @@
 ---
 title: Vì sao chúng ta cần ngủ? Điều gì xảy ra khi thức trắng?
 description: Giấc ngủ giúp não củng cố trí nhớ, "dọn dẹp" chất thải và phục hồi cơ thể. Thiếu ngủ kéo dài ảnh hưởng tới tim mạch, miễn dịch và tâm trạng.
-date: 2026-11-30
+date: 2026-11-09
 category: suc-khoe
 imageQuery: sleeping person bedroom
 tags:

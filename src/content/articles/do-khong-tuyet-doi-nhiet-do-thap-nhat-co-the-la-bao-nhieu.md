@@ -1,7 +1,7 @@
 ---
 title: "Độ không tuyệt đối: nhiệt độ thấp nhất có thể là bao nhiêu?"
 description: Không thể có gì lạnh hơn −273,15°C. Ở gần nhiệt độ ấy, vật chất bắt đầu thể hiện những tính chất kỳ lạ.
-date: 2026-11-29
+date: 2026-10-01
 category: khoa-hoc
 imageQuery: Bose-Einstein condensate
 tags:

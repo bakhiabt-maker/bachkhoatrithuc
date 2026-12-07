@@ -1,7 +1,7 @@
 ---
 title: Nơi nóng nhất và lạnh nhất trên Trái Đất là đâu?
 description: Thung lũng Chết ở Mỹ giữ kỷ lục nhiệt độ không khí cao nhất 56,7°C, còn trạm Vostok ở Nam Cực từng ghi nhận −89,2°C.
-date: 2026-11-28
+date: 2026-11-24
 category: kham-pha
 imageQuery: Death Valley Furnace Creek
 tags:

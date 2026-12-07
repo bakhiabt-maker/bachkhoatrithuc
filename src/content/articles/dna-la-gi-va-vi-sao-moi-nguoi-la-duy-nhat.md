@@ -1,7 +1,7 @@
 ---
 title: DNA là gì và vì sao mỗi người là duy nhất?
 description: DNA là "cuốn sách hướng dẫn" xây dựng cơ thể, viết bằng bốn chữ cái A, T, G, C. Con người giống nhau khoảng 99,9% về DNA.
-date: 2026-11-27
+date: 2026-11-20
 category: sinh-hoc
 imageQuery: DNA double helix model
 tags:

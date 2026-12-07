@@ -1,7 +1,7 @@
 ---
 title: Trống đồng Đông Sơn – bảo vật kể chuyện người Việt cổ
 description: Trống đồng Đông Sơn là biểu tượng của nền văn hóa Đông Sơn rực rỡ cách đây khoảng 2.000–2.700 năm. Hoa văn trên mặt trống ghi lại đời sống người Việt cổ.
-date: 2026-11-30
+date: 2026-10-13
 category: lich-su
 imageQuery: Dong Son drum Ngoc Lu
 tags:

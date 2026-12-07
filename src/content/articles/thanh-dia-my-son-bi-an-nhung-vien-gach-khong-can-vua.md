@@ -1,7 +1,7 @@
 ---
 title: Thánh địa Mỹ Sơn – bí ẩn những viên gạch không cần vữa
 description: Quần thể đền tháp Chămpa ở Quảng Nam được xây dựng liên tục qua khoảng 9 thế kỷ. Kỹ thuật kết dính gạch đến nay vẫn còn nhiều tranh luận.
-date: 2026-11-29
+date: 2026-11-04
 category: lich-su
 imageQuery: My Son sanctuary
 tags:

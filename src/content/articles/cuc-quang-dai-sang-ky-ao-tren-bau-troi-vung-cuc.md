@@ -1,7 +1,7 @@
 ---
 title: "Cực quang: dải sáng kỳ ảo trên bầu trời vùng cực"
 description: Cực quang là kết quả của cuộc va chạm giữa gió Mặt Trời và bầu khí quyển Trái Đất, được từ trường dẫn về hai vùng cực.
-date: 2026-11-28
+date: 2026-11-27
 category: vu-tru
 imageQuery: aurora borealis
 tags:

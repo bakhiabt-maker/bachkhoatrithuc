@@ -1,7 +1,7 @@
 ---
 title: Vì sao chim di cư không bị lạc đường?
 description: Chim di cư định hướng bằng Mặt Trời, các vì sao, từ trường Trái Đất và cả mùi. Có loài bay hàng chục nghìn km mỗi năm.
-date: 2026-11-29
+date: 2026-10-19
 category: sinh-hoc
 imageQuery: migrating geese flock flying
 tags:

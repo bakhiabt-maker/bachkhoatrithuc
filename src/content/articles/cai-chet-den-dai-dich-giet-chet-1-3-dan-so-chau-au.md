@@ -1,7 +1,7 @@
 ---
 title: "Cái Chết Đen: đại dịch giết chết 1/3 dân số châu Âu"
 description: Giữa thế kỷ 14, dịch hạch lan khắp châu Âu, châu Á và Bắc Phi, giết chết hàng chục triệu người và làm thay đổi xã hội châu Âu.
-date: 2026-11-28
+date: 2026-09-30
 category: lich-su
 imageQuery: Black Death plague Tournai
 tags:

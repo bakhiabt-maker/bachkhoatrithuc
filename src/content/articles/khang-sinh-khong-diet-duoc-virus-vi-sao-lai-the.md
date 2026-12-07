@@ -1,7 +1,7 @@
 ---
 title: Kháng sinh không diệt được virus – vì sao lại thế?
 description: Kháng sinh tấn công cấu trúc chỉ vi khuẩn mới có. Dùng kháng sinh khi bị cảm cúm do virus không có tác dụng mà còn làm tăng tình trạng kháng thuốc.
-date: 2026-11-29
+date: 2026-12-01
 category: suc-khoe
 imageQuery: bacteria culture agar plate
 tags:
