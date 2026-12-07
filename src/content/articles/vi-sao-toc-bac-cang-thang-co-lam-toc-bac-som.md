@@ -17,26 +17,19 @@ sources:
     url: https://doi.org/10.1038/s41586-020-1935-3
 images:
   - src: /images/vi-sao-toc-bac-cang-thang-co-lam-toc-bac-som/1.jpg
-    alt: Blond hair going gray
+    alt: Tóc vàng đang chuyển bạc
     author: Kritzolina
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Blond_hair_going_gray_01.jpg
   - src: /images/vi-sao-toc-bac-cang-thang-co-lam-toc-bac-som/2.jpg
-    alt: Cheveux gris sur l'arrière de la tête
+    alt: Tóc bạc ở phía sau đầu
     author: Philippe Alès
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Back_head,_grey_hairs.jpg
-  - src: /images/vi-sao-toc-bac-cang-thang-co-lam-toc-bac-som/3.png
-    alt: Photograph of an adult mature female pubic hair with some grey pubic hairs showing aging in humans anatomy
-    author: Elements Of This World
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Female_Pubic_Hair_With_Some_Grey_Hair.png
 ---
 
 Sợi tóc bạc đầu tiên thường khiến nhiều người giật mình. Có người bạc tóc từ tuổi 20, có người đến 60 tuổi vẫn còn tóc đen. Vì sao tóc lại đổi màu?
@@ -50,8 +43,9 @@ Màu tóc do sắc tố **melanin** quyết định. Trong mỗi nang tóc có c
 
 Tỷ lệ và lượng hai loại sắc tố tạo ra vô số màu tóc khác nhau.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-toc-bac-cang-thang-co-lam-toc-bac-som/2.jpg" alt="Cheveux gris sur l'arrière de la tête" loading="lazy" /><figcaption>Cheveux gris sur l'arrière de la tête. <span class="credit">Ảnh: Philippe Alès / <a href="https://commons.wikimedia.org/wiki/File:Back_head,_grey_hairs.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-toc-bac-cang-thang-co-lam-toc-bac-som/2.jpg" alt="Tóc bạc ở phía sau đầu" loading="lazy" /><figcaption>Tóc bạc ở phía sau đầu. <span class="credit">Ảnh: Philippe Alès / <a href="https://commons.wikimedia.org/wiki/File:Back_head,_grey_hairs.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Khi "nhà máy" sắc tố ngừng chạy
@@ -60,9 +54,6 @@ Theo thời gian, tế bào hắc tố trong nang tóc giảm dần hoạt độ
 
 Mỗi sợi tóc mọc từ một nang riêng, nên tóc bạc xuất hiện dần dần, xen lẫn tóc đen, chứ không đổi màu đồng loạt. Một sợi tóc đã mọc dài cũng không tự chuyển sang bạc, mà tóc bạc là sợi mới mọc lên.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-toc-bac-cang-thang-co-lam-toc-bac-som/3.png" alt="Photograph of an adult mature female pubic hair with some grey pubic hairs showing aging in humans anatomy" loading="lazy" /><figcaption>Photograph of an adult mature female pubic hair with some grey pubic hairs showing aging in humans anatomy. <span class="credit">Ảnh: Elements Of This World / <a href="https://commons.wikimedia.org/wiki/File:Female_Pubic_Hair_With_Some_Grey_Hair.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Gen là yếu tố chính
 

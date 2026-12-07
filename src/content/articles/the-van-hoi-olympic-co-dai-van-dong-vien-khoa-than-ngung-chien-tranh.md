@@ -16,22 +16,15 @@ sources:
   - name: Wikipedia (English) – Olympic truce
     url: https://en.wikipedia.org/wiki/Olympic_truce
 images:
-  - src: /images/the-van-hoi-olympic-co-dai-van-dong-vien-khoa-than-ngung-chien-tranh/1.jpg
-    alt: Greece
-    author: dronepicr
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Ancient_Olympia_Stadium_in_Greece_(51224128585).jpg
   - src: /images/the-van-hoi-olympic-co-dai-van-dong-vien-khoa-than-ngung-chien-tranh/2.jpg
-    alt: Olympia - Stadium
+    alt: Sân vận động cổ ở Olympia, Hy Lạp
     author: Annatsach
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Olympia_-_Stadium_-_4.jpg
   - src: /images/the-van-hoi-olympic-co-dai-van-dong-vien-khoa-than-ngung-chien-tranh/3.jpg
-    alt: "AWIB-ISAW: Stadium at Olympia (II) The interior of the stadium at Olympia."
+    alt: Bên trong sân vận động Olympia
     author: Institute for the Study of the Ancient World from New York, United States of Ame
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -47,17 +40,15 @@ Theo truyền thống, Thế vận hội đầu tiên được tổ chức năm 
 
 Thế vận hội được tổ chức 4 năm một lần. Khoảng thời gian 4 năm này được gọi là một **Olympiad**, và người Hy Lạp dùng nó làm đơn vị tính thời gian.
 
+
 <!-- auto-img -->
-<figure><img src="/images/the-van-hoi-olympic-co-dai-van-dong-vien-khoa-than-ngung-chien-tranh/2.jpg" alt="Olympia - Stadium" loading="lazy" /><figcaption>Olympia - Stadium. <span class="credit">Ảnh: Annatsach / <a href="https://commons.wikimedia.org/wiki/File:Olympia_-_Stadium_-_4.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/the-van-hoi-olympic-co-dai-van-dong-vien-khoa-than-ngung-chien-tranh/3.jpg" alt="Bên trong sân vận động Olympia" loading="lazy" /><figcaption>Bên trong sân vận động Olympia. <span class="credit">Ảnh: Institute for the Study of the Ancient World from New York, United States of Ame / <a href="https://commons.wikimedia.org/wiki/File:Stadium_at_Olympia_(II)_(4910582279).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ngừng chiến để thi đấu
 
 Trước và trong thời gian diễn ra Thế vận hội, các thành bang Hy Lạp, vốn thường xuyên chiến tranh với nhau, tuyên bố **"Hòa ước Olympic"** (ekecheiria). Vận động viên và khán giả được bảo đảm an toàn trên đường đến và rời Olympia.
 
-<!-- auto-img -->
-<figure><img src="/images/the-van-hoi-olympic-co-dai-van-dong-vien-khoa-than-ngung-chien-tranh/3.jpg" alt="AWIB-ISAW: Stadium at Olympia (II) The interior of the stadium at Olympia." loading="lazy" /><figcaption>AWIB-ISAW: Stadium at Olympia (II) The interior of the stadium at Olympia. <span class="credit">Ảnh: Institute for the Study of the Ancient World from New York, United States of Ame / <a href="https://commons.wikimedia.org/wiki/File:Stadium_at_Olympia_(II)_(4910582279).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Các môn thi
 

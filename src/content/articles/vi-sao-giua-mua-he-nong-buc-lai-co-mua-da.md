@@ -15,26 +15,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Cumulonimbus_cloud
 images:
   - src: /images/vi-sao-giua-mua-he-nong-buc-lai-co-mua-da/1.jpg
-    alt: Grêle Etupes
+    alt: Hạt mưa đá
     author: Kevain25460
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Gr%C3%AAle.jpg
-  - src: /images/vi-sao-giua-mua-he-nong-buc-lai-co-mua-da/2.jpg
-    alt: The rain and thunder started sometime before 13:40 (UTC+2).
-    author: Sebbog13
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Hailstones_and_a_ruler,_08.06.2025,_IMG_3395.jpg
-  - src: /images/vi-sao-giua-mua-he-nong-buc-lai-co-mua-da/3.jpg
-    alt: Aerial View of Sanshan Island, Hailing Island, Yangjiang City, Guangdong
-    author: YikyuenG
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Aerial_View,_Sanshan_Island,_Hailing_Island,_Jiangcheng_District,_Yangjiang_City.jpg
 ---
 
 Nhiều người ngạc nhiên khi thấy mưa đá rơi vào những ngày giao mùa, thậm chí giữa mùa hè nắng nóng, như ở các tỉnh miền núi phía Bắc. Làm sao băng có thể hình thành khi mặt đất nóng như vậy?
@@ -45,9 +31,6 @@ Mưa đá hình thành trong **mây vũ tích** (mây giông), loại mây có t
 
 Ngày nắng nóng, ẩm chính là điều kiện lý tưởng để hình thành mây giông mạnh: không khí nóng ẩm bốc lên rất nhanh tạo thành những **luồng khí thăng** mạnh mẽ.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-giua-mua-he-nong-buc-lai-co-mua-da/2.jpg" alt="The rain and thunder started sometime before 13:40 (UTC+2)." loading="lazy" /><figcaption>The rain and thunder started sometime before 13:40 (UTC+2). <span class="credit">Ảnh: Sebbog13 / <a href="https://commons.wikimedia.org/wiki/File:Hailstones_and_a_ruler,_08.06.2025,_IMG_3395.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Hạt mưa đá lớn lên thế nào?
 
@@ -58,9 +41,6 @@ Ngày nắng nóng, ẩm chính là điều kiện lý tưởng để hình thà
 
 Nếu cắt đôi một viên mưa đá lớn, bạn có thể thấy nhiều **lớp vòng** trong đục xen kẽ như vân gỗ, ghi lại hành trình lên xuống của nó trong mây.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-giua-mua-he-nong-buc-lai-co-mua-da/3.jpg" alt="Aerial View of Sanshan Island, Hailing Island, Yangjiang City, Guangdong" loading="lazy" /><figcaption>Aerial View of Sanshan Island, Hailing Island, Yangjiang City, Guangdong. <span class="credit">Ảnh: YikyuenG / <a href="https://commons.wikimedia.org/wiki/File:Aerial_View,_Sanshan_Island,_Hailing_Island,_Jiangcheng_District,_Yangjiang_City.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao không tan khi rơi xuống?
 

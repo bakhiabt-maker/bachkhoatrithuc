@@ -15,21 +15,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Properties_of_water
 images:
   - src: /images/vi-sao-nuoc-da-lai-noi-tren-mat-nuoc/1.jpeg
-    alt: "500px provided description: Ice Ice Baby [#frozen ,#water ,#cold ,#blue ,#light ,#motion ,#drops ,#splash ,#dark ,#glass ,#ice ,#drop ,#ripp"
+    alt: Viên đá rơi vào cốc nước
     author: Jan Bambach
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ice_Ice_Baby_(152310599).jpeg
-  - src: /images/vi-sao-nuoc-da-lai-noi-tren-mat-nuoc/2.jpg
-    alt: Jez Timms 2016-01-26
-    author: Jez Timms jeztimms
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Jez_Timms_2016-01-26_(Unsplash).jpg
   - src: /images/vi-sao-nuoc-da-lai-noi-tren-mat-nuoc/3.jpg
-    alt: Even if it was not for the wonderful cool sensation of drinking cold beverages, there would still be something to be gained by adding ice cu
+    alt: Đá lạnh nổi trong cốc nước
     author: Michael Pardo from Niagara, Canada
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -45,8 +38,9 @@ Mỗi phân tử nước (H₂O) có hình chữ V, một đầu hơi âm (oxy) 
 
 Khi đóng băng, các phân tử xếp thành mạng tinh thể lục giác cố định, mỗi phân tử liên kết với 4 phân tử khác. Cấu trúc này có nhiều khoảng trống, khiến nước đá **chiếm thể tích lớn hơn khoảng 9%** so với nước lỏng cùng khối lượng. Đặc hơn thì chìm, loãng hơn thì nổi.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-nuoc-da-lai-noi-tren-mat-nuoc/2.jpg" alt="Jez Timms 2016-01-26" loading="lazy" /><figcaption>Jez Timms 2016-01-26. <span class="credit">Ảnh: Jez Timms jeztimms / <a href="https://commons.wikimedia.org/wiki/File:Jez_Timms_2016-01-26_(Unsplash).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-nuoc-da-lai-noi-tren-mat-nuoc/3.jpg" alt="Đá lạnh nổi trong cốc nước" loading="lazy" /><figcaption>Đá lạnh nổi trong cốc nước. <span class="credit">Ảnh: Michael Pardo from Niagara, Canada / <a href="https://commons.wikimedia.org/wiki/File:On_Ice_(31516434600).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## 4°C – nhiệt độ đặc biệt
@@ -55,9 +49,6 @@ Nước lỏng đặc nhất ở khoảng **4°C**. Vào mùa đông ở xứ l�
 
 Nếu nước đá chìm, hồ sẽ đóng băng từ đáy lên và có thể đông cứng hoàn toàn, sự sống dưới nước khó tồn tại.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-nuoc-da-lai-noi-tren-mat-nuoc/3.jpg" alt="Even if it was not for the wonderful cool sensation of drinking cold beverages, there would still be something to be gained by adding ice cu" loading="lazy" /><figcaption>Even if it was not for the wonderful cool sensation of drinking cold beverages, there would still be something to be gained by adding ice cu. <span class="credit">Ảnh: Michael Pardo from Niagara, Canada / <a href="https://commons.wikimedia.org/wiki/File:On_Ice_(31516434600).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Hệ quả trong đời sống
 

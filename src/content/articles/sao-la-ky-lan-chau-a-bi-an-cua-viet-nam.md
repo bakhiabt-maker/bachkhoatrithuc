@@ -48,6 +48,7 @@ Việc tìm ra một loài thú lớn mới vào cuối thế kỷ 20 là sự k
 Tên "sao la" theo tiếng địa phương được cho là ví cặp sừng thẳng của nó với hai thanh gỗ của chiếc xa quay sợi.
 
 
+
 <!-- auto-img -->
 <figure><img src="/images/sao-la-ky-lan-chau-a-bi-an-cua-viet-nam/2.jpg" alt="Mảnh hộp sọ sao la tại Bảo tàng Động vật học Copenhagen" loading="lazy" /><figcaption>Mảnh hộp sọ sao la tại Bảo tàng Động vật học Copenhagen. <span class="credit">Ảnh: FunkMonk / <a href="https://commons.wikimedia.org/wiki/File:Saola_skull.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
@@ -60,6 +61,7 @@ Tên "sao la" theo tiếng địa phương được cho là ví cặp sừng th�
 - Có tuyến mùi rất lớn ở hai bên mõm.
 
 Vì vẻ ngoài lạ lùng và cực kỳ hiếm gặp, sao la được mệnh danh là **"kỳ lân châu Á"**.
+
 
 
 <!-- auto-img -->

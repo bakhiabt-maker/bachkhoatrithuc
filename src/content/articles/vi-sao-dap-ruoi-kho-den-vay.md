@@ -1,20 +1,20 @@
 ---
-title: "Vì sao đập ruồi khó đến vậy?"
-description: "Với ruồi, thế giới diễn ra như chuyển động chậm. Mắt ruồi xử lý hình ảnh nhanh gấp nhiều lần mắt người và não chúng lập kế hoạch thoát thân chỉ trong tích tắc."
+title: Vì sao đập ruồi khó đến vậy?
+description: Với ruồi, thế giới diễn ra như chuyển động chậm. Mắt ruồi xử lý hình ảnh nhanh gấp nhiều lần mắt người và não chúng lập kế hoạch thoát thân chỉ trong tích tắc.
 date: 2026-11-29
 category: kham-pha
-imageQuery: "housefly compound eye"
+imageQuery: Musca domestica housefly
 tags:
-  - "ruồi"
-  - "côn trùng"
-  - "thị giác"
+  - ruồi
+  - côn trùng
+  - thị giác
 sources:
-  - name: "Wikipedia (English) – Housefly"
-    url: "https://en.wikipedia.org/wiki/Housefly"
-  - name: "Wikipedia (English) – Compound eye"
-    url: "https://en.wikipedia.org/wiki/Compound_eye"
-  - name: "Card & Dickinson (2008) – Visually mediated motor planning in the escape response of Drosophila"
-    url: "https://doi.org/10.1016/j.cub.2008.07.094"
+  - name: Wikipedia (English) – Housefly
+    url: https://en.wikipedia.org/wiki/Housefly
+  - name: Wikipedia (English) – Compound eye
+    url: https://en.wikipedia.org/wiki/Compound_eye
+  - name: Card & Dickinson (2008) – Visually mediated motor planning in the escape response of Drosophila
+    url: https://doi.org/10.1016/j.cub.2008.07.094
 ---
 
 Bạn cầm vỉ ruồi, rón rén tiến lại gần và đập thật nhanh. Nhưng con ruồi đã bay vút đi từ trước đó. Đây không phải do bạn chậm chạp, mà do ruồi có những "siêu năng lực" đáng nể.

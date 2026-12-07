@@ -17,21 +17,21 @@ sources:
     url: https://www.who.int/news-room/fact-sheets/detail/diabetes
 images:
   - src: /images/dai-thao-duong-type-2-khi-co-the-lon-insulin/1.jpg
-    alt: As blood is applied to the test strip, the device shows a reading of 5.3 mmol/l .
+    alt: Máy đo đường huyết hiển thị 5,3 mmol/l khi nhỏ máu lên que thử
     author: Roy Zuo
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:(20250417)_Blood_glucose_meter_09.jpg
   - src: /images/dai-thao-duong-type-2-khi-co-the-lon-insulin/2.jpg
-    alt: Blood sugar monitor GlucoCheck XL (model TD-4277) and accessories
+    alt: Máy đo đường huyết và phụ kiện
     author: Roy Zuo
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:(20250417)_Blood_glucose_meter_10.jpg
   - src: /images/dai-thao-duong-type-2-khi-co-the-lon-insulin/3.jpg
-    alt: The sensor, the needle holder, the test strips.
+    alt: Que thử, kim chích và máy đo
     author: Celeda
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -45,8 +45,9 @@ images:
 
 Khi ta ăn, tinh bột và đường được tiêu hóa thành **glucose** đi vào máu. Glucose là nguồn năng lượng chính của tế bào. Để glucose đi vào được tế bào, cần có **insulin**, một hormone do tuyến tụy tiết ra. Insulin giống như chiếc chìa khóa mở cửa tế bào cho glucose đi vào.
 
+
 <!-- auto-img -->
-<figure><img src="/images/dai-thao-duong-type-2-khi-co-the-lon-insulin/2.jpg" alt="Blood sugar monitor GlucoCheck XL (model TD-4277) and accessories" loading="lazy" /><figcaption>Blood sugar monitor GlucoCheck XL (model TD-4277) and accessories. <span class="credit">Ảnh: Roy Zuo / <a href="https://commons.wikimedia.org/wiki/File:(20250417)_Blood_glucose_meter_10.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/dai-thao-duong-type-2-khi-co-the-lon-insulin/2.jpg" alt="Máy đo đường huyết và phụ kiện" loading="lazy" /><figcaption>Máy đo đường huyết và phụ kiện. <span class="credit">Ảnh: Roy Zuo / <a href="https://commons.wikimedia.org/wiki/File:(20250417)_Blood_glucose_meter_10.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Type 1 và type 2 khác nhau thế nào?
@@ -54,8 +55,9 @@ Khi ta ăn, tinh bột và đường được tiêu hóa thành **glucose** đi 
 - **Type 1**: hệ miễn dịch tấn công nhầm và phá hủy tế bào sản xuất insulin ở tụy. Cơ thể gần như không còn insulin, người bệnh cần tiêm insulin suốt đời. Thường khởi phát ở trẻ em, người trẻ.
 - **Type 2**: cơ thể vẫn tạo ra insulin, nhưng các tế bào **phản ứng kém** với insulin, gọi là **kháng insulin**. Tụy phải làm việc quá sức, lâu dần suy giảm khả năng tiết insulin. Glucose ứ đọng trong máu.
 
+
 <!-- auto-img -->
-<figure><img src="/images/dai-thao-duong-type-2-khi-co-the-lon-insulin/3.jpg" alt="The sensor, the needle holder, the test strips." loading="lazy" /><figcaption>The sensor, the needle holder, the test strips. <span class="credit">Ảnh: Celeda / <a href="https://commons.wikimedia.org/wiki/File:Capteur_de_glyc%C3%A9mie_pour_personnes_diab%C3%A9tiques.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/dai-thao-duong-type-2-khi-co-the-lon-insulin/3.jpg" alt="Que thử, kim chích và máy đo" loading="lazy" /><figcaption>Que thử, kim chích và máy đo. <span class="credit">Ảnh: Celeda / <a href="https://commons.wikimedia.org/wiki/File:Capteur_de_glyc%C3%A9mie_pour_personnes_diab%C3%A9tiques.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ai có nguy cơ?

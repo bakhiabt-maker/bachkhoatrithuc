@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Electrocution
 images:
   - src: /images/vi-sao-chim-dau-tren-day-dien-ma-khong-bi-giat/1.jpg
-    alt: Power line markers
+    alt: Phao đánh dấu trên đường dây điện
     author: Colin Grice
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Power_line_markers_-_geograph.org.uk_-_4512356.jpg
   - src: /images/vi-sao-chim-dau-tren-day-dien-ma-khong-bi-giat/2.jpg
-    alt: Power line heading north, with birds
+    alt: Chim đậu trên đường dây điện
     author: Robin Webster
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Power_line_heading_north,_with_birds_-_geograph.org.uk_-_6434351.jpg
   - src: /images/vi-sao-chim-dau-tren-day-dien-ma-khong-bi-giat/3.jpg
-    alt: Bird diverters on Sandholt Road in Moss Landing, California.
+    alt: Thiết bị xua chim trên đường dây điện ở California
     author: Hydrargyrum
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -49,8 +49,9 @@ Khi chim đậu trên **một sợi dây**, hai chân của nó cùng chạm và
 
 Có thể nói, lúc này con chim cũng có điện thế bằng dây điện, nhưng điều đó không gây hại nếu nó không chạm vào thứ gì khác.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-chim-dau-tren-day-dien-ma-khong-bi-giat/2.jpg" alt="Power line heading north, with birds" loading="lazy" /><figcaption>Power line heading north, with birds. <span class="credit">Ảnh: Robin Webster / <a href="https://commons.wikimedia.org/wiki/File:Power_line_heading_north,_with_birds_-_geograph.org.uk_-_6434351.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-chim-dau-tren-day-dien-ma-khong-bi-giat/2.jpg" alt="Chim đậu trên đường dây điện" loading="lazy" /><figcaption>Chim đậu trên đường dây điện. <span class="credit">Ảnh: Robin Webster / <a href="https://commons.wikimedia.org/wiki/File:Power_line_heading_north,_with_birds_-_geograph.org.uk_-_6434351.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Khi nào chim bị điện giật?
@@ -62,8 +63,9 @@ Nguy hiểm xảy ra khi chim tạo thành **cầu nối** giữa hai điểm c�
 
 Những loài chim lớn với sải cánh rộng như đại bàng, cò, diều hâu dễ gặp nguy hiểm này khi dang cánh cất cánh hoặc hạ cánh trên cột điện. Ở nhiều nước, các công ty điện lực thiết kế cột điện "thân thiện với chim", tăng khoảng cách giữa các dây hoặc bọc cách điện để bảo vệ chim.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-chim-dau-tren-day-dien-ma-khong-bi-giat/3.jpg" alt="Bird diverters on Sandholt Road in Moss Landing, California." loading="lazy" /><figcaption>Bird diverters on Sandholt Road in Moss Landing, California. <span class="credit">Ảnh: Hydrargyrum / <a href="https://commons.wikimedia.org/wiki/File:Power_line_bird_diverters_at_Moss_Landing,_California.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-chim-dau-tren-day-dien-ma-khong-bi-giat/3.jpg" alt="Thiết bị xua chim trên đường dây điện ở California" loading="lazy" /><figcaption>Thiết bị xua chim trên đường dây điện ở California. <span class="credit">Ảnh: Hydrargyrum / <a href="https://commons.wikimedia.org/wiki/File:Power_line_bird_diverters_at_Moss_Landing,_California.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Con người thì khác

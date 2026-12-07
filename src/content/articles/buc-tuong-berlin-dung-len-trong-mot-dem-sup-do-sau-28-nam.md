@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/German_reunification
 images:
   - src: /images/buc-tuong-berlin-dung-len-trong-mot-dem-sup-do-sau-28-nam/1.jpg
-    alt: Berlin 1989; picture taken soon after the fall of the Berlin Wall on November 9.
+    alt: Berlin năm 1989, ngay sau khi Bức tường sụp đổ ngày 9/11
     author: Raphaël Thiémard from Belgium.
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Fall_of_the_Berlin_Wall_1989,_people_walking.jpg
   - src: /images/buc-tuong-berlin-dung-len-trong-mot-dem-sup-do-sau-28-nam/2.jpg
-    alt: Berlin 1989, Fall der Mauer, Chute du mur
+    alt: Người dân Berlin trên Bức tường năm 1989
     author: Raphaël Thiémard from Belgique
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Berlin_1989,_Fall_der_Mauer,_Chute_du_mur_10.jpg
   - src: /images/buc-tuong-berlin-dung-len-trong-mot-dem-sup-do-sau-28-nam/3.jpg
-    alt: 22/12/1989, 00:39, possibly near to the Brandenburg Gate
+    alt: Đêm 22/12/1989 gần Cổng Brandenburg
     author: Raphaël Thiémard from Belgique
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
@@ -47,8 +47,9 @@ Sau Chiến tranh thế giới thứ hai, nước Đức bị chia thành bốn 
 
 Thủ đô Berlin nằm sâu trong lãnh thổ Đông Đức nhưng cũng bị chia làm hai: Đông Berlin và Tây Berlin. Trong những năm 1950, hàng triệu người đã rời Đông Đức sang phía tây, nhiều người qua ngả Berlin.
 
+
 <!-- auto-img -->
-<figure><img src="/images/buc-tuong-berlin-dung-len-trong-mot-dem-sup-do-sau-28-nam/2.jpg" alt="Berlin 1989, Fall der Mauer, Chute du mur" loading="lazy" /><figcaption>Berlin 1989, Fall der Mauer, Chute du mur. <span class="credit">Ảnh: Raphaël Thiémard from Belgique / <a href="https://commons.wikimedia.org/wiki/File:Berlin_1989,_Fall_der_Mauer,_Chute_du_mur_10.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/buc-tuong-berlin-dung-len-trong-mot-dem-sup-do-sau-28-nam/2.jpg" alt="Người dân Berlin trên Bức tường năm 1989" loading="lazy" /><figcaption>Người dân Berlin trên Bức tường năm 1989. <span class="credit">Ảnh: Raphaël Thiémard from Belgique / <a href="https://commons.wikimedia.org/wiki/File:Berlin_1989,_Fall_der_Mauer,_Chute_du_mur_10.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bức tường dài hơn 150 km
@@ -61,8 +62,9 @@ Bức tường không chỉ là một bức tường đơn lẻ, mà là cả m�
 
 Trong 28 năm tồn tại, hàng nghìn người đã tìm cách vượt tường bằng nhiều cách sáng tạo: đào đường hầm, bay khinh khí cầu tự chế, giấu mình trong xe ô tô. Theo các nghiên cứu, ít nhất khoảng 140 người đã thiệt mạng liên quan tới bức tường.
 
+
 <!-- auto-img -->
-<figure><img src="/images/buc-tuong-berlin-dung-len-trong-mot-dem-sup-do-sau-28-nam/3.jpg" alt="22/12/1989, 00:39, possibly near to the Brandenburg Gate" loading="lazy" /><figcaption>22/12/1989, 00:39, possibly near to the Brandenburg Gate. <span class="credit">Ảnh: Raphaël Thiémard from Belgique / <a href="https://commons.wikimedia.org/wiki/File:Berlin_1989,_Fall_der_Mauer,_Chute_du_mur_22.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/buc-tuong-berlin-dung-len-trong-mot-dem-sup-do-sau-28-nam/3.jpg" alt="Đêm 22/12/1989 gần Cổng Brandenburg" loading="lazy" /><figcaption>Đêm 22/12/1989 gần Cổng Brandenburg. <span class="credit">Ảnh: Raphaël Thiémard from Belgique / <a href="https://commons.wikimedia.org/wiki/File:Berlin_1989,_Fall_der_Mauer,_Chute_du_mur_22.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đêm 9/11/1989

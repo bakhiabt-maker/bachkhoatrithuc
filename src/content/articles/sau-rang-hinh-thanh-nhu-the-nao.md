@@ -17,25 +17,19 @@ sources:
     url: https://www.who.int/news-room/fact-sheets/detail/oral-health
 images:
   - src: /images/sau-rang-hinh-thanh-nhu-the-nao/1.png
-    alt: Dyk Tooth decay poster
+    alt: Áp phích minh họa quá trình sâu răng
     author: Suyash Dwivedi
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Dyk_Tooth_decay_(1).png
   - src: /images/sau-rang-hinh-thanh-nhu-the-nao/2.jpg
-    alt: This is a cavity inside a tooth of a 10-year-old boy from India
+    alt: Lỗ sâu bên trong răng của một bé trai 10 tuổi
     author: Suyash.dwivedi
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Dental_Caries_Cavity_2.JPG
-  - src: /images/sau-rang-hinh-thanh-nhu-the-nao/3.jpg
-    alt: At sea aboard USS Abraham Lincoln (CVN 72) Dec.
-    author: U.S. Navy photo by Photographer's Mate Airman Bernardo Fuller.
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:US_Navy_021201-N-5362F-003_Dental_Technician_inspects_a_patient%27s_dental_x-rays_for_signs_of_tooth_decay.jpg
 ---
 
 Theo Tổ chức Y tế Thế giới, sâu răng là một trong những bệnh phổ biến nhất trên thế giới, ảnh hưởng tới hàng tỷ người. Nhiều người nghĩ sâu răng là do "con sâu" ăn răng. Thực ra, thủ phạm là vi khuẩn và axit.
@@ -44,8 +38,9 @@ Theo Tổ chức Y tế Thế giới, sâu răng là một trong những bệnh 
 
 Lớp ngoài cùng của răng là **men răng**, chất cứng nhất trong cơ thể người, chủ yếu cấu tạo từ khoáng chất **hydroxyapatite** chứa canxi và phốt phát. Tuy cứng, men răng lại rất "sợ" axit.
 
+
 <!-- auto-img -->
-<figure><img src="/images/sau-rang-hinh-thanh-nhu-the-nao/2.jpg" alt="This is a cavity inside a tooth of a 10-year-old boy from India" loading="lazy" /><figcaption>This is a cavity inside a tooth of a 10-year-old boy from India. <span class="credit">Ảnh: Suyash.dwivedi / <a href="https://commons.wikimedia.org/wiki/File:Dental_Caries_Cavity_2.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/sau-rang-hinh-thanh-nhu-the-nao/2.jpg" alt="Lỗ sâu bên trong răng của một bé trai 10 tuổi" loading="lazy" /><figcaption>Lỗ sâu bên trong răng của một bé trai 10 tuổi. <span class="credit">Ảnh: Suyash.dwivedi / <a href="https://commons.wikimedia.org/wiki/File:Dental_Caries_Cavity_2.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ba yếu tố gây sâu răng
@@ -56,9 +51,6 @@ Lớp ngoài cùng của răng là **men răng**, chất cứng nhất trong cơ
 
 **3. Thời gian.** Sau mỗi lần ăn, độ pH trong mảng bám giảm mạnh trong khoảng 20–30 phút. Axit hòa tan khoáng chất từ men răng, gọi là quá trình **khử khoáng**.
 
-<!-- auto-img -->
-<figure><img src="/images/sau-rang-hinh-thanh-nhu-the-nao/3.jpg" alt="At sea aboard USS Abraham Lincoln (CVN 72) Dec." loading="lazy" /><figcaption>At sea aboard USS Abraham Lincoln (CVN 72) Dec. <span class="credit">Ảnh: U.S. Navy photo by Photographer's Mate Airman Bernardo Fuller. / <a href="https://commons.wikimedia.org/wiki/File:US_Navy_021201-N-5362F-003_Dental_Technician_inspects_a_patient%27s_dental_x-rays_for_signs_of_tooth_decay.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Cuộc giằng co mỗi ngày
 

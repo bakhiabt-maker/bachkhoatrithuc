@@ -17,19 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/International_Convention_for_the_Safety_of_Life_at_Sea
 images:
   - src: /images/vi-sao-tau-titanic-khong-the-chim-lai-chim/1.jpg
-    alt: The Titanic ready for launch.
+    alt: Tàu Titanic chuẩn bị hạ thủy
     author: Robert Welch
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:RMS_Titanic_ready_for_launch,_1911.jpg
   - src: /images/vi-sao-tau-titanic-khong-the-chim-lai-chim/2.jpg
-    alt: View of the bow of the RMS Titanic photographed in June 2004 by the ROV Hercules during an expedition returning to the shipwreck of the Tita
+    alt: Mũi tàu Titanic dưới đáy biển, ảnh robot lặn Hercules chụp năm 2004
     author: Courtesy of NOAA/Institute for Exploration/University of Rhode Island (NOAA/IFE/
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Titanic_wreck_bow.jpg
   - src: /images/vi-sao-tau-titanic-khong-the-chim-lai-chim/3.jpg
-    alt: RMS Titanic departing Southampton on April 10, 1912.
+    alt: Tàu Titanic rời cảng Southampton ngày 10/4/1912
     author: Francis Godolphin Osbourne Stuart
     license: Public domain
     source: Wikimedia Commons
@@ -44,8 +44,9 @@ Khoảng 23 giờ 40 phút đêm 14/4/1912, trên vùng biển phía bắc Đạ
 
 Vết va chạm không phải là một lỗ thủng lớn, mà là một chuỗi các vết rách, chỗ hở dọc thân tàu ở dưới mực nước, trải dài khoảng 90 m.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-tau-titanic-khong-the-chim-lai-chim/2.jpg" alt="View of the bow of the RMS Titanic photographed in June 2004 by the ROV Hercules during an expedition returning to the shipwreck of the Tita" loading="lazy" /><figcaption>View of the bow of the RMS Titanic photographed in June 2004 by the ROV Hercules during an expedition returning to the shipwreck of the Tita. <span class="credit">Ảnh: Courtesy of NOAA/Institute for Exploration/University of Rhode Island (NOAA/IFE/ / <a href="https://commons.wikimedia.org/wiki/File:Titanic_wreck_bow.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/vi-sao-tau-titanic-khong-the-chim-lai-chim/2.jpg" alt="Mũi tàu Titanic dưới đáy biển, ảnh robot lặn Hercules chụp năm 2004" loading="lazy" /><figcaption>Mũi tàu Titanic dưới đáy biển, ảnh robot lặn Hercules chụp năm 2004. <span class="credit">Ảnh: Courtesy of NOAA/Institute for Exploration/University of Rhode Island (NOAA/IFE/ / <a href="https://commons.wikimedia.org/wiki/File:Titanic_wreck_bow.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao "không thể chìm" lại chìm?
@@ -56,8 +57,9 @@ Thêm vào đó, các vách ngăn không kéo lên tới boong trên cùng. Khi 
 
 Lúc 2 giờ 20 phút sáng 15/4, chưa đầy ba giờ sau va chạm, Titanic gãy làm đôi và chìm hẳn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-tau-titanic-khong-the-chim-lai-chim/3.jpg" alt="RMS Titanic departing Southampton on April 10, 1912." loading="lazy" /><figcaption>RMS Titanic departing Southampton on April 10, 1912. <span class="credit">Ảnh: Francis Godolphin Osbourne Stuart / <a href="https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/vi-sao-tau-titanic-khong-the-chim-lai-chim/3.jpg" alt="Tàu Titanic rời cảng Southampton ngày 10/4/1912" loading="lazy" /><figcaption>Tàu Titanic rời cảng Southampton ngày 10/4/1912. <span class="credit">Ảnh: Francis Godolphin Osbourne Stuart / <a href="https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thiếu xuồng cứu sinh

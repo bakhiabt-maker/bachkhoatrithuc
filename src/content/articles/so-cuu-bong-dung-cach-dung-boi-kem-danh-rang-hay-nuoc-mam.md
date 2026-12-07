@@ -1,20 +1,20 @@
 ---
 title: "Sơ cứu bỏng đúng cách: đừng bôi kem đánh răng hay nước mắm"
-description: "Việc đầu tiên khi bị bỏng nhiệt là xả nước mát trong khoảng 20 phút. Nhiều mẹo dân gian như bôi kem đánh răng, mỡ, nước mắm có thể làm vết bỏng nặng hơn."
+description: Việc đầu tiên khi bị bỏng nhiệt là xả nước mát trong khoảng 20 phút. Nhiều mẹo dân gian như bôi kem đánh răng, mỡ, nước mắm có thể làm vết bỏng nặng hơn.
 date: 2026-11-29
 category: suc-khoe
-imageQuery: "burn first aid cool water"
+imageQuery: first aid kit
 tags:
-  - "sơ cứu"
-  - "bỏng"
-  - "an toàn gia đình"
+  - sơ cứu
+  - bỏng
+  - an toàn gia đình
 sources:
-  - name: "Wikipedia (English) – Burn"
-    url: "https://en.wikipedia.org/wiki/Burn"
-  - name: "WHO – Burns"
-    url: "https://www.who.int/news-room/fact-sheets/detail/burns"
-  - name: "NHS – Burns and scalds"
-    url: "https://www.nhs.uk/conditions/burns-and-scalds/"
+  - name: Wikipedia (English) – Burn
+    url: https://en.wikipedia.org/wiki/Burn
+  - name: WHO – Burns
+    url: https://www.who.int/news-room/fact-sheets/detail/burns
+  - name: NHS – Burns and scalds
+    url: https://www.nhs.uk/conditions/burns-and-scalds/
 ---
 
 Bỏng là tai nạn thường gặp trong gia đình, đặc biệt ở trẻ nhỏ: bỏng nước sôi, bỏng dầu ăn, bỏng bô xe máy, bỏng điện. Sơ cứu đúng trong những phút đầu tiên có thể giảm đáng kể mức độ tổn thương và sẹo.

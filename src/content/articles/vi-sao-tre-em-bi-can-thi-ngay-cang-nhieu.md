@@ -1,20 +1,20 @@
 ---
-title: "Vì sao trẻ em bị cận thị ngày càng nhiều?"
-description: "Cận thị ở trẻ em tăng nhanh trên toàn thế giới, đặc biệt ở Đông Á. Nghiên cứu cho thấy thời gian ở ngoài trời có tác dụng phòng ngừa rõ rệt."
+title: Vì sao trẻ em bị cận thị ngày càng nhiều?
+description: Cận thị ở trẻ em tăng nhanh trên toàn thế giới, đặc biệt ở Đông Á. Nghiên cứu cho thấy thời gian ở ngoài trời có tác dụng phòng ngừa rõ rệt.
 date: 2026-11-30
 category: suc-khoe
-imageQuery: "child myopia glasses"
+imageQuery: child wearing glasses
 tags:
-  - "cận thị"
-  - "trẻ em"
-  - "mắt"
+  - cận thị
+  - trẻ em
+  - mắt
 sources:
-  - name: "Wikipedia (English) – Near-sightedness"
-    url: "https://en.wikipedia.org/wiki/Near-sightedness"
-  - name: "Holden et al., Ophthalmology (2016) – Global prevalence of myopia"
-    url: "https://doi.org/10.1016/j.ophtha.2016.01.006"
-  - name: "WHO – World report on vision"
-    url: "https://www.who.int/publications/i/item/9789241516570"
+  - name: Wikipedia (English) – Near-sightedness
+    url: https://en.wikipedia.org/wiki/Near-sightedness
+  - name: Holden et al., Ophthalmology (2016) – Global prevalence of myopia
+    url: https://doi.org/10.1016/j.ophtha.2016.01.006
+  - name: WHO – World report on vision
+    url: https://www.who.int/publications/i/item/9789241516570
 ---
 
 Ở nhiều lớp học tại các thành phố lớn, số học sinh đeo kính cận đã chiếm tỷ lệ đáng kể. Một nghiên cứu công bố năm 2016 dự báo đến năm 2050, khoảng **một nửa dân số thế giới** có thể bị cận thị.

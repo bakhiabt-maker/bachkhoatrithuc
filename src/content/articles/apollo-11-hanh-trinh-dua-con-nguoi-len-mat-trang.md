@@ -17,19 +17,19 @@ sources:
     url: https://www.nasa.gov/mission/apollo-11/
 images:
   - src: /images/apollo-11-hanh-trinh-dua-con-nguoi-len-mat-trang/1.jpg
-    alt: "Short description : Astronaut Buzz Aldrin on the Moon Full description : Astronaut Buzz Aldrin , Lunar Module pilot, walks on the surface of"
+    alt: Phi hành gia Buzz Aldrin bước đi trên Mặt Trăng (Apollo 11, 1969)
     author: Neil A. Armstrong
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg
   - src: /images/apollo-11-hanh-trinh-dua-con-nguoi-len-mat-trang/2.jpg
-    alt: The Apollo 11 lunar landing mission crew, pictured from left to right, Neil A.
+    alt: "Ba thành viên phi hành đoàn Apollo 11: Neil Armstrong, Michael Collins và Buzz Aldrin"
     author: NASA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Apollo_11_Crew.jpg
   - src: /images/apollo-11-hanh-trinh-dua-con-nguoi-len-mat-trang/3.jpg
-    alt: Astronaut Edwin E."Buzz" Aldrin Jr., Lunar Module pilot, is photographed during the Apollo 11 extravehicular activity on the Moon.
+    alt: Buzz Aldrin, phi công Mô-đun Mặt Trăng, trong lúc hoạt động trên bề mặt Mặt Trăng
     author: NASA Neil A. Armstrong
     license: Public domain
     source: Wikimedia Commons
@@ -44,8 +44,9 @@ Trong Chiến tranh Lạnh, Mỹ và Liên Xô cạnh tranh gay gắt trong lĩn
 
 Năm 1961, Tổng thống Mỹ John F. Kennedy đặt mục tiêu đưa người lên Mặt Trăng và trở về an toàn trước khi thập niên 1960 kết thúc. Chương trình Apollo huy động khoảng 400.000 người làm việc.
 
+
 <!-- auto-img -->
-<figure><img src="/images/apollo-11-hanh-trinh-dua-con-nguoi-len-mat-trang/2.jpg" alt="The Apollo 11 lunar landing mission crew, pictured from left to right, Neil A." loading="lazy" /><figcaption>The Apollo 11 lunar landing mission crew, pictured from left to right, Neil A. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:Apollo_11_Crew.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/apollo-11-hanh-trinh-dua-con-nguoi-len-mat-trang/2.jpg" alt="Ba thành viên phi hành đoàn Apollo 11: Neil Armstrong, Michael Collins và Buzz Aldrin" loading="lazy" /><figcaption>Ba thành viên phi hành đoàn Apollo 11: Neil Armstrong, Michael Collins và Buzz Aldrin. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:Apollo_11_Crew.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tên lửa khổng lồ Saturn V
@@ -56,8 +57,9 @@ Ngày **16/7/1969**, tên lửa **Saturn V** cao khoảng 110 m, khi đó là t�
 - **Buzz Aldrin**: phi công mô-đun Mặt Trăng.
 - **Michael Collins**: phi công mô-đun chỉ huy, ở lại bay quanh quỹ đạo Mặt Trăng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/apollo-11-hanh-trinh-dua-con-nguoi-len-mat-trang/3.jpg" alt="Astronaut Edwin E.&quot;Buzz&quot; Aldrin Jr., Lunar Module pilot, is photographed during the Apollo 11 extravehicular activity on the Moon." loading="lazy" /><figcaption>Astronaut Edwin E.&quot;Buzz&quot; Aldrin Jr., Lunar Module pilot, is photographed during the Apollo 11 extravehicular activity on the Moon. <span class="credit">Ảnh: NASA Neil A. Armstrong / <a href="https://commons.wikimedia.org/wiki/File:Aldrin_Looks_Back_at_Tranquility_Base_-_GPN-2000-001102.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/apollo-11-hanh-trinh-dua-con-nguoi-len-mat-trang/3.jpg" alt="Buzz Aldrin, phi công Mô-đun Mặt Trăng, trong lúc hoạt động trên bề mặt Mặt Trăng" loading="lazy" /><figcaption>Buzz Aldrin, phi công Mô-đun Mặt Trăng, trong lúc hoạt động trên bề mặt Mặt Trăng. <span class="credit">Ảnh: NASA Neil A. Armstrong / <a href="https://commons.wikimedia.org/wiki/File:Aldrin_Looks_Back_at_Tranquility_Base_-_GPN-2000-001102.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hạ cánh căng thẳng

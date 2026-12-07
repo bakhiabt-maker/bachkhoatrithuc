@@ -17,21 +17,14 @@ sources:
     url: https://www.who.int/news-room/fact-sheets/detail/hypertension
 images:
   - src: /images/huyet-ap-la-gi-vi-sao-goi-tang-huyet-ap-la-ke-giet-nguoi-tham-lang/1.jpg
-    alt: Electronic sphygmomanometer, result of measurement is 138/73 mm Hg
+    alt: Máy đo huyết áp điện tử hiển thị 138/73 mmHg
     author: Jacek Halicki
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:2020_Sfigmomanometr_elektroniczny.jpg
-  - src: /images/huyet-ap-la-gi-vi-sao-goi-tang-huyet-ap-la-ke-giet-nguoi-tham-lang/2.jpg
-    alt: Oscillometric Blood Pressure Waveform; Taken from OMRON M2 (HEM-7121-E) blood pressure monitor PC Board using GW INSTEK GDS-1102A-U digital
-    author: Amirhossein Ashrafzadeh
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Oscillometric_Blood_Pressure_Waveform.jpg
   - src: /images/huyet-ap-la-gi-vi-sao-goi-tang-huyet-ap-la-ke-giet-nguoi-tham-lang/3.jpg
-    alt: A healthcare professional performing blood pressure monitoring on a patient.
+    alt: Nhân viên y tế đo huyết áp cho bệnh nhân
     author: rawpixel.com
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -50,17 +43,15 @@ Mỗi khi tim co bóp, nó đẩy máu vào động mạch, tạo ra áp lực l
 
 Ví dụ, 120/80 mmHg nghĩa là tâm thu 120, tâm trương 80.
 
+
 <!-- auto-img -->
-<figure><img src="/images/huyet-ap-la-gi-vi-sao-goi-tang-huyet-ap-la-ke-giet-nguoi-tham-lang/2.jpg" alt="Oscillometric Blood Pressure Waveform; Taken from OMRON M2 (HEM-7121-E) blood pressure monitor PC Board using GW INSTEK GDS-1102A-U digital" loading="lazy" /><figcaption>Oscillometric Blood Pressure Waveform; Taken from OMRON M2 (HEM-7121-E) blood pressure monitor PC Board using GW INSTEK GDS-1102A-U digital. <span class="credit">Ảnh: Amirhossein Ashrafzadeh / <a href="https://commons.wikimedia.org/wiki/File:Oscillometric_Blood_Pressure_Waveform.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/huyet-ap-la-gi-vi-sao-goi-tang-huyet-ap-la-ke-giet-nguoi-tham-lang/3.jpg" alt="Nhân viên y tế đo huyết áp cho bệnh nhân" loading="lazy" /><figcaption>Nhân viên y tế đo huyết áp cho bệnh nhân. <span class="credit">Ảnh: rawpixel.com / <a href="https://commons.wikimedia.org/wiki/File:Blood_pressure_monitoring.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bao nhiêu là cao?
 
 Các hướng dẫn khác nhau một chút, nhưng nhìn chung, huyết áp đo tại phòng khám từ **140/90 mmHg** trở lên (ở nhiều lần đo, nhiều ngày khác nhau) được chẩn đoán là tăng huyết áp. Một số hướng dẫn quốc tế dùng ngưỡng thấp hơn, khoảng 130/80. Bác sĩ sẽ đánh giá cụ thể cho từng người.
 
-<!-- auto-img -->
-<figure><img src="/images/huyet-ap-la-gi-vi-sao-goi-tang-huyet-ap-la-ke-giet-nguoi-tham-lang/3.jpg" alt="A healthcare professional performing blood pressure monitoring on a patient." loading="lazy" /><figcaption>A healthcare professional performing blood pressure monitoring on a patient. <span class="credit">Ảnh: rawpixel.com / <a href="https://commons.wikimedia.org/wiki/File:Blood_pressure_monitoring.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## "Kẻ giết người thầm lặng"
 

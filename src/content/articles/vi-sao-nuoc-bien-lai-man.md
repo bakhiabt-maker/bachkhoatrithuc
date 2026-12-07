@@ -15,21 +15,21 @@ sources:
     url: https://oceanservice.noaa.gov/facts/whysalty.html
 images:
   - src: /images/vi-sao-nuoc-bien-lai-man/1.jpg
-    alt: The life of a salt pan worker is harsh especially at a daily wage of few hundred rupees.
+    alt: Công nhân làm muối trên ruộng muối
     author: Dey.sandip
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Marakkanam_Salt_Pans.JPG
   - src: /images/vi-sao-nuoc-bien-lai-man/2.jpg
-    alt: Salt pans at Żonqor Point
+    alt: Ruộng muối ở Żonqor Point, Malta
     author: Kritzolina
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Salt_pans_at_%C5%BBonqor_Point_06.jpg
   - src: /images/vi-sao-nuoc-bien-lai-man/3.jpg
-    alt: The disused buildings of the Salins de Frontignan (former salt factory closed since 1968) in border of formed salt evapory ponds.
+    alt: Ruộng muối bốc hơi ở Frontignan (Pháp)
     author: Christian Ferrer
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -45,16 +45,18 @@ Nước mưa hòa tan một ít khí CO₂ trong không khí nên có tính axit
 
 Nước sông vẫn có muối, nhưng nồng độ rất thấp nên ta thấy ngọt. Điều khác biệt nằm ở chỗ: khi ra đến biển, nước bốc hơi lên trời, còn muối thì **ở lại**. Chu trình này lặp lại suốt hàng trăm triệu năm, khiến muối tích tụ dần.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-nuoc-bien-lai-man/2.jpg" alt="Salt pans at Żonqor Point" loading="lazy" /><figcaption>Salt pans at Żonqor Point. <span class="credit">Ảnh: Kritzolina / <a href="https://commons.wikimedia.org/wiki/File:Salt_pans_at_%C5%BBonqor_Point_06.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-nuoc-bien-lai-man/2.jpg" alt="Ruộng muối ở Żonqor Point, Malta" loading="lazy" /><figcaption>Ruộng muối ở Żonqor Point, Malta. <span class="credit">Ảnh: Kritzolina / <a href="https://commons.wikimedia.org/wiki/File:Salt_pans_at_%C5%BBonqor_Point_06.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nguồn muối từ đáy biển
 
 Ngoài sông ngòi, các miệng phun thủy nhiệt dưới đáy đại dương và núi lửa ngầm cũng đưa khoáng chất vào nước biển. Nước biển thấm xuống các khe nứt của vỏ Trái Đất, bị đun nóng bởi magma, hòa tan kim loại rồi phun trở lại.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-nuoc-bien-lai-man/3.jpg" alt="The disused buildings of the Salins de Frontignan (former salt factory closed since 1968) in border of formed salt evapory ponds." loading="lazy" /><figcaption>The disused buildings of the Salins de Frontignan (former salt factory closed since 1968) in border of formed salt evapory ponds. <span class="credit">Ảnh: Christian Ferrer / <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_Salins_de_Frontignan_14.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-nuoc-bien-lai-man/3.jpg" alt="Ruộng muối bốc hơi ở Frontignan (Pháp)" loading="lazy" /><figcaption>Ruộng muối bốc hơi ở Frontignan (Pháp). <span class="credit">Ảnh: Christian Ferrer / <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_Salins_de_Frontignan_14.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thành phần của muối biển

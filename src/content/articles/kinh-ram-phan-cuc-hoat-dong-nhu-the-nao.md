@@ -3,7 +3,7 @@ title: Kính râm phân cực hoạt động như thế nào?
 description: Ánh sáng phản chiếu từ mặt nước, mặt đường thường dao động theo phương ngang. Kính phân cực có "hàng rào" chỉ cho ánh sáng dao động dọc đi qua.
 date: 2026-11-28
 category: khoa-hoc
-imageQuery: polarizing filter sunglasses
+imageQuery: polarized sunglasses
 tags:
   - kính phân cực
   - ánh sáng
@@ -15,20 +15,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Polarization_(waves)
   - name: Wikipedia (English) – Edwin H. Land
     url: https://en.wikipedia.org/wiki/Edwin_H._Land
-images:
-  - src: /images/kinh-ram-phan-cuc-hoat-dong-nhu-the-nao/1.jpg
-    alt: Resembling a rippling pool illuminated by underwater lights, the Egg Nebula (CRL 2688) offers astronomers a special look at the normally inv
-    author: "NASA and The Hubble Heritage Team (STScI/AURA); Acknowledgment: W. Sparks (STScI"
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Egg_Nebula.jpg
-  - src: /images/kinh-ram-phan-cuc-hoat-dong-nhu-the-nao/2.jpg
-    alt: Travel Tuesday with BLM Wilderness Specialist Bob Wick to Jupiter Inlet Lighthouse Outstanding Natural Area– A Quiet Oasis in Urban Southern
-    author: mypubliclands
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:-TravelTuesday_with_My_Public_Lands_-_24939105403.jpg
 ---
 
 Đeo kính râm phân cực khi đi câu cá hay lái xe, bạn sẽ thấy ánh chói lóa trên mặt nước, mặt đường biến mất, có thể nhìn rõ cả đá cuội dưới đáy suối. Đây là một ứng dụng thú vị của tính chất ánh sáng mà mắt thường không nhận ra: **sự phân cực**.
@@ -37,9 +23,6 @@ images:
 
 Ánh sáng là sóng điện từ, có điện trường dao động vuông góc với hướng truyền. Ánh sáng Mặt Trời là **ánh sáng không phân cực**: điện trường dao động theo mọi phương, ngang, dọc, chéo một cách ngẫu nhiên.
 
-<!-- auto-img -->
-<figure><img src="/images/kinh-ram-phan-cuc-hoat-dong-nhu-the-nao/2.jpg" alt="Travel Tuesday with BLM Wilderness Specialist Bob Wick to Jupiter Inlet Lighthouse Outstanding Natural Area– A Quiet Oasis in Urban Southern" loading="lazy" /><figcaption>Travel Tuesday with BLM Wilderness Specialist Bob Wick to Jupiter Inlet Lighthouse Outstanding Natural Area– A Quiet Oasis in Urban Southern. <span class="credit">Ảnh: mypubliclands / <a href="https://commons.wikimedia.org/wiki/File:-TravelTuesday_with_My_Public_Lands_-_24939105403.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Phản xạ tạo ra ánh sáng phân cực
 

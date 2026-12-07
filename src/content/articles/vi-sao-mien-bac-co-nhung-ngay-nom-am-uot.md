@@ -1,20 +1,20 @@
 ---
-title: "Vì sao miền Bắc có những ngày \"nồm\" ẩm ướt?"
-description: "Nồm xảy ra khi không khí nóng ẩm từ biển tràn về gặp nền nhà, tường vẫn còn lạnh sau đợt rét, khiến hơi nước ngưng tụ thành nước đọng khắp nơi."
+title: Vì sao miền Bắc có những ngày "nồm" ẩm ướt?
+description: Nồm xảy ra khi không khí nóng ẩm từ biển tràn về gặp nền nhà, tường vẫn còn lạnh sau đợt rét, khiến hơi nước ngưng tụ thành nước đọng khắp nơi.
 date: 2026-11-27
 category: trai-dat
-imageQuery: "condensation wet floor humidity"
+imageQuery: Hanoi fog
 tags:
-  - "nồm ẩm"
-  - "thời tiết miền bắc"
-  - "điểm sương"
+  - nồm ẩm
+  - thời tiết miền bắc
+  - điểm sương
 sources:
-  - name: "Wikipedia (English) – Dew point"
-    url: "https://en.wikipedia.org/wiki/Dew_point"
-  - name: "Wikipedia (English) – Condensation"
-    url: "https://en.wikipedia.org/wiki/Condensation"
-  - name: "Wikipedia (English) – Climate of Vietnam"
-    url: "https://en.wikipedia.org/wiki/Climate_of_Vietnam"
+  - name: Wikipedia (English) – Dew point
+    url: https://en.wikipedia.org/wiki/Dew_point
+  - name: Wikipedia (English) – Condensation
+    url: https://en.wikipedia.org/wiki/Condensation
+  - name: Wikipedia (English) – Climate of Vietnam
+    url: https://en.wikipedia.org/wiki/Climate_of_Vietnam
 ---
 
 Cuối đông, đầu xuân, người dân miền Bắc quen với cảnh nền nhà ướt sũng như vừa lau, tường "đổ mồ hôi", quần áo phơi mãi không khô, gương mờ hơi nước. Đó là hiện tượng **nồm**, một đặc sản thời tiết của vùng đồng bằng Bắc Bộ và Bắc Trung Bộ.

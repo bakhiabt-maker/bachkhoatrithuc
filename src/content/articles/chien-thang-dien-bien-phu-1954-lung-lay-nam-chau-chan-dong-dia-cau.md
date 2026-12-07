@@ -17,13 +17,13 @@ sources:
     url: https://en.wikipedia.org/wiki/1954_Geneva_Conference
 images:
   - src: /images/chien-thang-dien-bien-phu-1954-lung-lay-nam-chau-chan-dong-dia-cau/1.jpg
-    alt: An image of Viet Minh troops planting their flag over the captured French headquarters at Dien Bien Phu, 1954.
+    alt: Bộ đội Việt Minh cắm cờ trên nóc hầm chỉ huy của Pháp ở Điện Biên Phủ, 1954
     author: Vietnam People's Army
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Victory_in_Battle_of_Dien_Bien_Phu.jpg
   - src: /images/chien-thang-dien-bien-phu-1954-lung-lay-nam-chau-chan-dong-dia-cau/2.jpg
-    alt: Contemporary Photo of Vietnminh Storming across Muong Thanh Bridge (May 7, 1954) - Dien Bien Phu Victory Museum - Dien Bien Phu - Vietnam
+    alt: Bộ đội xung phong qua cầu Mường Thanh ngày 7/5/1954 (ảnh tại Bảo tàng Chiến thắng Điện Biên Phủ)
     author: Adam Jones from Kelowna, BC, Canada
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
@@ -37,8 +37,9 @@ Ngày **7/5/1954**, lá cờ "Quyết chiến quyết thắng" tung bay trên n�
 
 Cuối năm 1953, quân đội Pháp xây dựng ở lòng chảo Điện Biên Phủ (Tây Bắc Việt Nam) một **tập đoàn cứ điểm** mạnh nhất Đông Dương, gồm 49 cứ điểm chia thành 3 phân khu, có sân bay, pháo binh, xe tăng và khoảng 16.000 quân. Bộ chỉ huy Pháp tin rằng đối phương không thể đưa pháo hạng nặng vào vùng núi rừng hiểm trở này.
 
+
 <!-- auto-img -->
-<figure><img src="/images/chien-thang-dien-bien-phu-1954-lung-lay-nam-chau-chan-dong-dia-cau/2.jpg" alt="Contemporary Photo of Vietnminh Storming across Muong Thanh Bridge (May 7, 1954) - Dien Bien Phu Victory Museum - Dien Bien Phu - Vietnam" loading="lazy" /><figcaption>Contemporary Photo of Vietnminh Storming across Muong Thanh Bridge (May 7, 1954) - Dien Bien Phu Victory Museum - Dien Bien Phu - Vietnam. <span class="credit">Ảnh: Adam Jones from Kelowna, BC, Canada / <a href="https://commons.wikimedia.org/wiki/File:Contemporary_Photo_of_Vietnminh_Storming_across_Muong_Thanh_Bridge_(1954)_-_Dien_Bien_Phu_Victory_Museum_-_Dien_Bien_Phu_-_Vietnam_(48159225792).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/chien-thang-dien-bien-phu-1954-lung-lay-nam-chau-chan-dong-dia-cau/2.jpg" alt="Bộ đội xung phong qua cầu Mường Thanh ngày 7/5/1954 (ảnh tại Bảo tàng Chiến thắng Điện Biên Phủ)" loading="lazy" /><figcaption>Bộ đội xung phong qua cầu Mường Thanh ngày 7/5/1954 (ảnh tại Bảo tàng Chiến thắng Điện Biên Phủ). <span class="credit">Ảnh: Adam Jones from Kelowna, BC, Canada / <a href="https://commons.wikimedia.org/wiki/File:Contemporary_Photo_of_Vietnminh_Storming_across_Muong_Thanh_Bridge_(1954)_-_Dien_Bien_Phu_Victory_Museum_-_Dien_Bien_Phu_-_Vietnam_(48159225792).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Kéo pháo vào trận địa

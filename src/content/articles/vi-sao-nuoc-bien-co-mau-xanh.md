@@ -15,20 +15,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Ocean_color
 images:
   - src: /images/vi-sao-nuoc-bien-co-mau-xanh/1.jpg
-    alt: Most summers, jewel-toned hues appear in the Black Sea.
+    alt: Nước Biển Đen chuyển màu ngọc lam vào mùa hè (ảnh vệ tinh)
     author: Norman Kuring / NASA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Turquoise_Swirls_in_the_Black_Sea.jpg
   - src: /images/vi-sao-nuoc-bien-co-mau-xanh/2.jpg
-    alt: Water and sky are an electric blue.
+    alt: Nước và trời xanh thẳm
     author: Vyacheslav Argenberg
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Malapascua_(island),_Tropical_beach,_Turquoise_water,_Philippines.jpg
   - src: /images/vi-sao-nuoc-bien-co-mau-xanh/3.jpg
-    alt: iss072e012016 (Oct. 3, 2024) -- The vibrant turquoise water surrounding the Turks and Caicos Islands contrasts against the deep blue of the
+    alt: Nước biển xanh ngọc quanh quần đảo Turks và Caicos nhìn từ Trạm Vũ trụ Quốc tế
     author: NASA Johnson Space Center
     license: Public domain
     source: Wikimedia Commons
@@ -49,8 +49,9 @@ Lý do là các phân tử nước hấp thụ ánh sáng ở đầu **đỏ** c
 
 Đó là lý do các thợ lặn thấy mọi thứ dưới nước sâu đều nhuốm màu xanh, và một vết thương chảy máu ở độ sâu khoảng 20–30 mét có thể trông như màu xanh lục sẫm hay đen thay vì đỏ.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-nuoc-bien-co-mau-xanh/2.jpg" alt="Water and sky are an electric blue." loading="lazy" /><figcaption>Water and sky are an electric blue. <span class="credit">Ảnh: Vyacheslav Argenberg / <a href="https://commons.wikimedia.org/wiki/File:Malapascua_(island),_Tropical_beach,_Turquoise_water,_Philippines.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-nuoc-bien-co-mau-xanh/2.jpg" alt="Nước và trời xanh thẳm" loading="lazy" /><figcaption>Nước và trời xanh thẳm. <span class="credit">Ảnh: Vyacheslav Argenberg / <a href="https://commons.wikimedia.org/wiki/File:Malapascua_(island),_Tropical_beach,_Turquoise_water,_Philippines.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao biển có nhiều màu khác nhau?
@@ -63,8 +64,9 @@ Màu nước biển thay đổi tùy theo những gì có trong nước và dư�
 - **Nâu, vàng đục**: vùng cửa sông có nhiều phù sa, như cửa sông Hồng, sông Mê Kông.
 - **Đỏ, nâu đỏ**: khi một số loài tảo phát triển bùng nổ, gọi là "thủy triều đỏ", có thể gây hại cho sinh vật biển.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-nuoc-bien-co-mau-xanh/3.jpg" alt="iss072e012016 (Oct. 3, 2024) -- The vibrant turquoise water surrounding the Turks and Caicos Islands contrasts against the deep blue of the" loading="lazy" /><figcaption>iss072e012016 (Oct. 3, 2024) -- The vibrant turquoise water surrounding the Turks and Caicos Islands contrasts against the deep blue of the. <span class="credit">Ảnh: NASA Johnson Space Center / <a href="https://commons.wikimedia.org/wiki/File:Turquoise_water_surrounds_the_Turks_and_Caicos_Islands_(54053638497_8e1e86c646_o).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/vi-sao-nuoc-bien-co-mau-xanh/3.jpg" alt="Nước biển xanh ngọc quanh quần đảo Turks và Caicos nhìn từ Trạm Vũ trụ Quốc tế" loading="lazy" /><figcaption>Nước biển xanh ngọc quanh quần đảo Turks và Caicos nhìn từ Trạm Vũ trụ Quốc tế. <span class="credit">Ảnh: NASA Johnson Space Center / <a href="https://commons.wikimedia.org/wiki/File:Turquoise_water_surrounds_the_Turks_and_Caicos_Islands_(54053638497_8e1e86c646_o).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bầu trời có vai trò gì?

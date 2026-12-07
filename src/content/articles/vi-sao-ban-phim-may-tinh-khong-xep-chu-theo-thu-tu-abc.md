@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Dvorak_keyboard_layout
 images:
   - src: /images/vi-sao-ban-phim-may-tinh-khong-xep-chu-theo-thu-tu-abc/1.jpg
-    alt: A close-up view of a vintage Adler typewriter keyboard.
+    alt: Cận cảnh bàn phím máy đánh chữ Adler cổ
     author: Maksym Kozlenko
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Adler_Typewriter_Keyboard_Close-up.jpg
   - src: /images/vi-sao-ban-phim-may-tinh-khong-xep-chu-theo-thu-tu-abc/2.jpg
-    alt: Keyboard of a Monarch Pioneer typewriter (a stripped-down version of the Remington Portable)
+    alt: Bàn phím máy đánh chữ Monarch Pioneer
     author: Cbaile19
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Monarch_Pioneer_keyboard,_2021-02-09,_01.jpg
   - src: /images/vi-sao-ban-phim-may-tinh-khong-xep-chu-theo-thu-tu-abc/3.jpg
-    alt: Royal typewriter keyboard
+    alt: Bàn phím máy đánh chữ Royal
     author: Maksym Kozlenko
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -47,8 +47,9 @@ Bố cục QWERTY bắt nguồn từ máy đánh chữ do nhà phát minh ngư�
 
 Những phiên bản đầu tiên của Sholes có các phím được xếp gần như theo thứ tự bảng chữ cái. Qua nhiều năm thử nghiệm, bố cục dần thay đổi thành QWERTY.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-ban-phim-may-tinh-khong-xep-chu-theo-thu-tu-abc/2.jpg" alt="Keyboard of a Monarch Pioneer typewriter (a stripped-down version of the Remington Portable)" loading="lazy" /><figcaption>Keyboard of a Monarch Pioneer typewriter (a stripped-down version of the Remington Portable). <span class="credit">Ảnh: Cbaile19 / <a href="https://commons.wikimedia.org/wiki/File:Monarch_Pioneer_keyboard,_2021-02-09,_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-ban-phim-may-tinh-khong-xep-chu-theo-thu-tu-abc/2.jpg" alt="Bàn phím máy đánh chữ Monarch Pioneer" loading="lazy" /><figcaption>Bàn phím máy đánh chữ Monarch Pioneer. <span class="credit">Ảnh: Cbaile19 / <a href="https://commons.wikimedia.org/wiki/File:Monarch_Pioneer_keyboard,_2021-02-09,_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Giả thuyết "kẹt cần gõ"
@@ -57,8 +58,9 @@ Câu chuyện phổ biến nhất là: máy đánh chữ cơ khí có các **c�
 
 Nhiều người tóm tắt thành "QWERTY được thiết kế để làm người gõ **chậm lại**". Thực tế, mục tiêu là giảm kẹt cần để người gõ có thể gõ **nhanh hơn mà không bị gián đoạn**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-ban-phim-may-tinh-khong-xep-chu-theo-thu-tu-abc/3.jpg" alt="Royal typewriter keyboard" loading="lazy" /><figcaption>Royal typewriter keyboard. <span class="credit">Ảnh: Maksym Kozlenko / <a href="https://commons.wikimedia.org/wiki/File:2018-09-22_Royal_typewriter_keyboard.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-ban-phim-may-tinh-khong-xep-chu-theo-thu-tu-abc/3.jpg" alt="Bàn phím máy đánh chữ Royal" loading="lazy" /><figcaption>Bàn phím máy đánh chữ Royal. <span class="credit">Ảnh: Maksym Kozlenko / <a href="https://commons.wikimedia.org/wiki/File:2018-09-22_Royal_typewriter_keyboard.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Một giả thuyết khác

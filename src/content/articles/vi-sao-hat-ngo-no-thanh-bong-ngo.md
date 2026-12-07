@@ -15,21 +15,21 @@ sources:
     url: https://doi.org/10.1098/rsif.2014.1247
 images:
   - src: /images/vi-sao-hat-ngo-no-thanh-bong-ngo/1.jpg
-    alt: This black, charred popcorn was burnt by someone who left it for too long in the microwave
+    alt: Bỏng ngô bị cháy đen vì để quá lâu trong lò vi sóng
     author: J. Nathan Matias
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Burnt_popcorn_from_a_microwave.jpg
   - src: /images/vi-sao-hat-ngo-no-thanh-bong-ngo/2.jpg
-    alt: Popcorn.
+    alt: Bỏng ngô
     author: ViajeroExtraviado
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Popcorn_9.jpg
   - src: /images/vi-sao-hat-ngo-no-thanh-bong-ngo/3.jpg
-    alt: Various type of popcorn from a stall photographed at Candy Cottage, Old Forge NY.
+    alt: Nhiều loại bỏng ngô tại một quầy bán kẹo
     author: Guitarbogus
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -46,8 +46,9 @@ Bỏng ngô được làm từ một giống ngô đặc biệt gọi là **ngô
 - **Lớp vỏ ngoài** (vỏ hạt) rất cứng, chắc và gần như không thấm nước.
 - Bên trong là **tinh bột** cứng và một lượng **nước** nhỏ, lý tưởng khoảng 13–14% khối lượng hạt.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-hat-ngo-no-thanh-bong-ngo/2.jpg" alt="Popcorn." loading="lazy" /><figcaption>Popcorn. <span class="credit">Ảnh: ViajeroExtraviado / <a href="https://commons.wikimedia.org/wiki/File:Popcorn_9.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-hat-ngo-no-thanh-bong-ngo/2.jpg" alt="Bỏng ngô" loading="lazy" /><figcaption>Bỏng ngô. <span class="credit">Ảnh: ViajeroExtraviado / <a href="https://commons.wikimedia.org/wiki/File:Popcorn_9.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nồi áp suất tí hon
@@ -56,8 +57,9 @@ Khi đun nóng, nước bên trong hạt ngô bắt đầu biến thành hơi. V
 
 Mỗi hạt ngô lúc này như một **nồi áp suất tí hon**. Khi nhiệt độ bên trong đạt khoảng **180°C**, áp suất có thể cao gấp khoảng 9–10 lần áp suất khí quyển. Lớp vỏ không chịu nổi nữa và vỡ tung.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-hat-ngo-no-thanh-bong-ngo/3.jpg" alt="Various type of popcorn from a stall photographed at Candy Cottage, Old Forge NY." loading="lazy" /><figcaption>Various type of popcorn from a stall photographed at Candy Cottage, Old Forge NY. <span class="credit">Ảnh: Guitarbogus / <a href="https://commons.wikimedia.org/wiki/File:Popcorn_Stall_from_Candy_Cottage,_Old_Forge_NY.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-hat-ngo-no-thanh-bong-ngo/3.jpg" alt="Nhiều loại bỏng ngô tại một quầy bán kẹo" loading="lazy" /><figcaption>Nhiều loại bỏng ngô tại một quầy bán kẹo. <span class="credit">Ảnh: Guitarbogus / <a href="https://commons.wikimedia.org/wiki/File:Popcorn_Stall_from_Candy_Cottage,_Old_Forge_NY.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bung nở trong tích tắc

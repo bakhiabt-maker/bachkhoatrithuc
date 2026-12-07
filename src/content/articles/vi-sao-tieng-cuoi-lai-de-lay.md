@@ -16,22 +16,15 @@ sources:
   - name: Warren et al., Journal of Neuroscience (2006) – Positive emotions preferentially engage an auditory–motor mirror system
     url: https://doi.org/10.1523/JNEUROSCI.2379-06.2006
 images:
-  - src: /images/vi-sao-tieng-cuoi-lai-de-lay/1.jpg
-    alt: 'This is an image with the theme " Rites and Rituals " from:'
-    author: TopmanJnr1
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Elderly_women_and_male_elder_laughing_together_at_Iria_ceremony_Queenstown_Opobo_Kingdom.jpg
   - src: /images/vi-sao-tieng-cuoi-lai-de-lay/2.jpg
-    alt: A man and woman are laughing and playfully spinning around together in an outdoor parking area.
+    alt: Đôi bạn cười đùa xoay vòng ngoài trời
     author: Shixart1985
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:A_man_and_woman_are_laughing_and_playfully_spinning_around_together_in_an_outdoor_parking_area.jpg
   - src: /images/vi-sao-tieng-cuoi-lai-de-lay/3.jpg
-    alt: My younger brother rarely smiles at affection, but this time I caught him in the act of laughing at a hug from our sister while we were Chri
+    alt: Cậu bé bật cười khi được chị ôm
     author: Caia Kaufman Crow
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -47,8 +40,9 @@ Năm 2006, các nhà khoa học tại Đại học College London (Anh) cho ngư
 
 Các âm thanh tích cực như tiếng cười, tiếng reo vui kích hoạt phản ứng này mạnh hơn so với âm thanh tiêu cực.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-tieng-cuoi-lai-de-lay/2.jpg" alt="A man and woman are laughing and playfully spinning around together in an outdoor parking area." loading="lazy" /><figcaption>A man and woman are laughing and playfully spinning around together in an outdoor parking area. <span class="credit">Ảnh: Shixart1985 / <a href="https://commons.wikimedia.org/wiki/File:A_man_and_woman_are_laughing_and_playfully_spinning_around_together_in_an_outdoor_parking_area.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-tieng-cuoi-lai-de-lay/3.jpg" alt="Cậu bé bật cười khi được chị ôm" loading="lazy" /><figcaption>Cậu bé bật cười khi được chị ôm. <span class="credit">Ảnh: Caia Kaufman Crow / <a href="https://commons.wikimedia.org/wiki/File:Sibling_love.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tiếng cười có trước ngôn ngữ
@@ -57,9 +51,6 @@ Tiếng cười có nguồn gốc rất cổ xưa. Tinh tinh, khỉ đột, đư
 
 Điều này cho thấy tiếng cười đã xuất hiện từ rất lâu trước khi con người có ngôn ngữ, như một cách giao tiếp đơn giản: "Đây là trò chơi, không phải đánh nhau thật."
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-tieng-cuoi-lai-de-lay/3.jpg" alt="My younger brother rarely smiles at affection, but this time I caught him in the act of laughing at a hug from our sister while we were Chri" loading="lazy" /><figcaption>My younger brother rarely smiles at affection, but this time I caught him in the act of laughing at a hug from our sister while we were Chri. <span class="credit">Ảnh: Caia Kaufman Crow / <a href="https://commons.wikimedia.org/wiki/File:Sibling_love.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Cười là để gắn kết
 

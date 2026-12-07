@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/List_of_river_systems_by_length
 images:
   - src: /images/song-nile-hay-song-amazon-dai-nhat-the-gioi/1.jpg
-    alt: Thebes is located along the banks of the Nile River in the middle part of Upper Egypt.
+    alt: Thebes (Luxor) nằm bên bờ sông Nile, Thượng Ai Cập
     author: Vyacheslav Argenberg
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Thebes,_Luxor,_Egypt,_Theban_plains.jpg
   - src: /images/song-nile-hay-song-amazon-dai-nhat-the-gioi/2.jpg
-    alt: Aerial view during sunrise of the Mortuary Temple of Hatshepsut , Luxor , Egypt.
+    alt: Đền tang lễ Hatshepsut ở Luxor nhìn từ trên cao lúc bình minh
     author: Diego Delso
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Hatshepsut,_Luxor,_Egipto,_2022-04-03,_DD_13.jpg
   - src: /images/song-nile-hay-song-amazon-dai-nhat-the-gioi/3.jpg
-    alt: Vallee fertile du Nil a Louxor
+    alt: Thung lũng màu mỡ của sông Nile ở Luxor
     author: Không rõ
     license: Public domain
     source: Wikimedia Commons
@@ -45,8 +45,9 @@ Trong nhiều sách giáo khoa, sông **Nile** ở châu Phi được ghi là co
 - **Sông Nile**: chiều dài thường được trích dẫn khoảng **6.650 km**, chảy qua 11 quốc gia và đổ ra Địa Trung Hải ở Ai Cập.
 - **Sông Amazon**: chiều dài thường được trích dẫn khoảng **6.400 km**, nhưng một số nghiên cứu đưa ra con số lên tới khoảng 6.900–7.000 km, đổ ra Đại Tây Dương ở Brazil.
 
+
 <!-- auto-img -->
-<figure><img src="/images/song-nile-hay-song-amazon-dai-nhat-the-gioi/2.jpg" alt="Aerial view during sunrise of the Mortuary Temple of Hatshepsut , Luxor , Egypt." loading="lazy" /><figcaption>Aerial view during sunrise of the Mortuary Temple of Hatshepsut , Luxor , Egypt. <span class="credit">Ảnh: Diego Delso / <a href="https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Hatshepsut,_Luxor,_Egipto,_2022-04-03,_DD_13.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/song-nile-hay-song-amazon-dai-nhat-the-gioi/2.jpg" alt="Đền tang lễ Hatshepsut ở Luxor nhìn từ trên cao lúc bình minh" loading="lazy" /><figcaption>Đền tang lễ Hatshepsut ở Luxor nhìn từ trên cao lúc bình minh. <span class="credit">Ảnh: Diego Delso / <a href="https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Hatshepsut,_Luxor,_Egipto,_2022-04-03,_DD_13.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao khó đo?
@@ -61,8 +62,9 @@ Trong nhiều sách giáo khoa, sông **Nile** ở châu Phi được ghi là co
 
 Một số nhà toán học còn so sánh việc đo bờ sông giống như "nghịch lý đường bờ biển": thước đo càng nhỏ, chiều dài đo được càng lớn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/song-nile-hay-song-amazon-dai-nhat-the-gioi/3.jpg" alt="Vallee fertile du Nil a Louxor" loading="lazy" /><figcaption>Vallee fertile du Nil a Louxor. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:Vallee_fertile_du_Nil_a_Louxor.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/song-nile-hay-song-amazon-dai-nhat-the-gioi/3.jpg" alt="Thung lũng màu mỡ của sông Nile ở Luxor" loading="lazy" /><figcaption>Thung lũng màu mỡ của sông Nile ở Luxor. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:Vallee_fertile_du_Nil_a_Louxor.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Dù sao, Amazon vẫn là "vua"

@@ -1,18 +1,18 @@
 ---
-title: "Deepfake là gì và làm sao để nhận biết?"
-description: "Deepfake dùng trí tuệ nhân tạo để tạo video, giọng nói giả như thật. Kẻ lừa đảo đã dùng chúng để giả danh người thân, lãnh đạo."
+title: Deepfake là gì và làm sao để nhận biết?
+description: Deepfake dùng trí tuệ nhân tạo để tạo video, giọng nói giả như thật. Kẻ lừa đảo đã dùng chúng để giả danh người thân, lãnh đạo.
 date: 2026-11-27
 category: cong-nghe
-imageQuery: "deepfake face swap"
+imageQuery: deepfake
 tags:
-  - "deepfake"
-  - "trí tuệ nhân tạo"
-  - "lừa đảo trực tuyến"
+  - deepfake
+  - trí tuệ nhân tạo
+  - lừa đảo trực tuyến
 sources:
-  - name: "Wikipedia (English) – Deepfake"
-    url: "https://en.wikipedia.org/wiki/Deepfake"
-  - name: "Wikipedia (English) – Generative adversarial network"
-    url: "https://en.wikipedia.org/wiki/Generative_adversarial_network"
+  - name: Wikipedia (English) – Deepfake
+    url: https://en.wikipedia.org/wiki/Deepfake
+  - name: Wikipedia (English) – Generative adversarial network
+    url: https://en.wikipedia.org/wiki/Generative_adversarial_network
 ---
 
 Một cuộc gọi video từ "người thân" khẩn khoản nhờ chuyển tiền gấp. Gương mặt và giọng nói đều quen thuộc, nhưng hình ảnh hơi mờ và cuộc gọi bị ngắt nhanh. Đó có thể là **deepfake**, một trong những chiêu lừa đảo công nghệ cao đáng lo ngại hiện nay.

@@ -44,6 +44,7 @@ Phi hành gia vẫn có thể rơi nước mắt, nhưng nước mắt không l�
 Ở độ cao khoảng 400 km của ISS, lực hấp dẫn của Trái Đất vẫn còn khoảng 90% so với mặt đất. Phi hành gia "lơ lửng" vì cả trạm lẫn người bên trong đang **rơi tự do** quanh Trái Đất với vận tốc khoảng 28.000 km/h. Họ rơi liên tục nhưng không bao giờ chạm đất, vì mặt đất cong đi trước mặt họ.
 
 
+
 <!-- auto-img -->
 <figure><img src="/images/vi-sao-phi-hanh-gia-khong-the-khoc-trong-khong-gian/2.jpg" alt="Phi hành gia Suni Williams đi bộ ngoài Trạm Vũ trụ Quốc tế" loading="lazy" /><figcaption>Phi hành gia Suni Williams đi bộ ngoài Trạm Vũ trụ Quốc tế. <span class="credit">Ảnh: JSC / <a href="https://images.nasa.gov/details/iss072e487421" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
 <!-- /auto-img -->
@@ -54,6 +55,7 @@ Phi hành gia vẫn có thể rơi nước mắt, nhưng nước mắt không l�
 - **Mặt sưng, chân gầy**: dịch cơ thể dồn lên phần trên.
 - **Mất xương và cơ**: không phải chịu sức nặng, xương có thể mất khoảng 1–1,5% khối lượng mỗi tháng. Vì vậy phi hành gia phải tập thể dục khoảng 2 giờ mỗi ngày.
 - **Thị lực**: một số người gặp thay đổi thị lực do áp lực dịch quanh mắt.
+
 
 
 <!-- auto-img -->

@@ -14,22 +14,8 @@ sources:
   - name: Yaemsiri et al. (2010) – Growth rate of human fingernails and toenails
     url: https://doi.org/10.1111/j.1468-3083.2009.03430.x
 images:
-  - src: /images/vi-sao-mong-tay-moc-nhanh-hon-mong-chan/1.jpg
-    alt: Taken at the Carnival parade in the Mission District of San Francisco over the Memorial Day weekend in May, 2004.
-    author: Frank Kovalchek from Anchorage, Alaska, USA
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Parade_goer_with_nice_fingernails_(2461271077).jpg
-  - src: /images/vi-sao-mong-tay-moc-nhanh-hon-mong-chan/2.jpg
-    alt: Photograph of a model
-    author: Lies Thru a Lens
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Close_up_portrait_of_model_Courtney.jpg
   - src: /images/vi-sao-mong-tay-moc-nhanh-hon-mong-chan/3.jpg
-    alt: Close-up of a kid's arms with heart bracelets and colorful nails.
+    alt: Móng tay sơn nhiều màu của một em bé
     author: Nenad Stojkovic
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -45,9 +31,6 @@ Móng được tạo thành chủ yếu từ **keratin**, loại protein cũng c
 
 Các tế bào mới sinh ra ở mầm móng đẩy các tế bào cũ về phía trước. Các tế bào này chết đi, dẹt lại và kết dính chặt với nhau tạo thành tấm móng cứng.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-mong-tay-moc-nhanh-hon-mong-chan/2.jpg" alt="Photograph of a model" loading="lazy" /><figcaption>Photograph of a model. <span class="credit">Ảnh: Lies Thru a Lens / <a href="https://commons.wikimedia.org/wiki/File:Close_up_portrait_of_model_Courtney.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Tốc độ mọc
 
@@ -56,9 +39,6 @@ Một nghiên cứu năm 2010 trên các sinh viên y khoa cho thấy:
 - **Móng tay** mọc trung bình khoảng **3,5 mm mỗi tháng**. Một chiếc móng tay mọc lại hoàn toàn mất khoảng **6 tháng**.
 - **Móng chân** mọc trung bình khoảng **1,6 mm mỗi tháng**, chậm hơn khoảng một nửa. Móng chân cái mọc lại hoàn toàn có thể mất **12–18 tháng**.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-mong-tay-moc-nhanh-hon-mong-chan/3.jpg" alt="Close-up of a kid's arms with heart bracelets and colorful nails." loading="lazy" /><figcaption>Close-up of a kid's arms with heart bracelets and colorful nails. <span class="credit">Ảnh: Nenad Stojkovic / <a href="https://commons.wikimedia.org/wiki/File:Close-up_of_a_kid%27s_arms_with_heart_bracelets_and_colorful_nails._(51538858312).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao móng tay nhanh hơn?
 

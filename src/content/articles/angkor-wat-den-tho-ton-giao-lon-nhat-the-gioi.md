@@ -39,6 +39,7 @@ Mỗi sáng sớm, hàng nghìn du khách tụ tập bên hồ nước trước 
 Từ thế kỷ 9 đến thế kỷ 15, đế chế Khmer hùng mạnh thống trị phần lớn bán đảo Đông Dương. Kinh đô Angkor, gần thành phố Siem Reap ngày nay, có hàng trăm đền đài. Nghiên cứu bằng công nghệ quét laser từ trên không (LiDAR) cho thấy Angkor từng là một trong những vùng đô thị rộng lớn nhất thế giới thời tiền công nghiệp.
 
 
+
 <!-- auto-img -->
 <figure><img src="/images/angkor-wat-den-tho-ton-giao-lon-nhat-the-gioi/3.jpg" alt="Angkor Wat và hào nước bao quanh lúc mặt trời mọc" loading="lazy" /><figcaption>Angkor Wat và hào nước bao quanh lúc mặt trời mọc. <span class="credit">Ảnh: Christophe95 / <a href="https://commons.wikimedia.org/wiki/File:Angkor_Wat_at_sunrise_3.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->

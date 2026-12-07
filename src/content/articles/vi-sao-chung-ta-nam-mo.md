@@ -14,26 +14,13 @@ sources:
   - name: Wikipedia (English) – Rapid eye movement sleep
     url: https://en.wikipedia.org/wiki/Rapid_eye_movement_sleep
 images:
-  - src: /images/vi-sao-chung-ta-nam-mo/1.jpg
-    alt: Homeless on Paulista Avenue, São Paulo city, Brazil
-    author: Wilfredo Rodríguez (Wilfredor)
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Homeless_sleeping_on_Paulista_Avenue,_S%C3%A3o_Paulo_city,_Brazil.jpg
   - src: /images/vi-sao-chung-ta-nam-mo/2.jpg
-    alt: Baby cape fur seal sleeping at Cape Cross, Namibia
+    alt: Hải cẩu con ngủ say ở Cape Cross, Namibia
     author: Giles Laurent
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:014_Baby_cape_fur_seal_sleeping_at_Cape_cross_Photo_by_Giles_Laurent.jpg
-  - src: /images/vi-sao-chung-ta-nam-mo/3.jpg
-    alt: Homeless person in Tallinn , Estonia
-    author: Dmitry G
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Homeless_person_is_sleeping_on_Viru_street.JPG
 ---
 
 Có đêm bạn mơ thấy mình bay lượn, có đêm lại mơ bị rượt đuổi hay đi thi mà quên học bài. Sáng dậy, giấc mơ nhanh chóng tan biến. Con người đã tò mò về giấc mơ từ hàng nghìn năm nay.
@@ -48,9 +35,6 @@ Giấc ngủ gồm nhiều chu kỳ, mỗi chu kỳ khoảng 90 phút, lặp l�
 
 Những giấc mơ sống động, có cốt truyện thường xảy ra trong giai đoạn REM, dù ta cũng có thể mơ ở các giai đoạn khác. Mỗi đêm, chúng ta có thể mơ tổng cộng khoảng 1–2 giờ, nhưng quên gần hết.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-chung-ta-nam-mo/2.jpg" alt="Baby cape fur seal sleeping at Cape Cross, Namibia" loading="lazy" /><figcaption>Baby cape fur seal sleeping at Cape Cross, Namibia. <span class="credit">Ảnh: Giles Laurent / <a href="https://commons.wikimedia.org/wiki/File:014_Baby_cape_fur_seal_sleeping_at_Cape_cross_Photo_by_Giles_Laurent.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao ta mơ? Các giả thuyết chính
 
@@ -64,9 +48,6 @@ Những giấc mơ sống động, có cốt truyện thường xảy ra trong g
 
 Có thể nhiều cơ chế cùng đúng một phần.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-chung-ta-nam-mo/3.jpg" alt="Homeless person in Tallinn , Estonia" loading="lazy" /><figcaption>Homeless person in Tallinn , Estonia. <span class="credit">Ảnh: Dmitry G / <a href="https://commons.wikimedia.org/wiki/File:Homeless_person_is_sleeping_on_Viru_street.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao ta quên giấc mơ?
 

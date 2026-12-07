@@ -17,21 +17,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Blue_carbon
 images:
   - src: /images/rung-ngap-man-tam-khien-xanh-cua-bo-bien/1.jpg
-    alt: Detail of red mangrove ( Rhizophora mangle ) roots in Prado, Bahia state, Brazil.
+    alt: Rễ cây đước đỏ (Rhizophora mangle) ở Bahia, Brazil
     author: Jonathan Wilkins
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Detail_of_mangrove_roots.jpg
-  - src: /images/rung-ngap-man-tam-khien-xanh-cua-bo-bien/2.jpg
-    alt: Дащенки , Варвинський район, кв.
-    author: Berser25
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Roots_of_the_Mangrove_Forest_2024.jpg
   - src: /images/rung-ngap-man-tam-khien-xanh-cua-bo-bien/3.jpg
-    alt: Mangrove roots at low tide.
+    alt: Rễ cây ngập mặn lúc thủy triều xuống
     author: Dan Lundberg
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
@@ -50,17 +43,15 @@ Phần lớn cây cối sẽ chết nếu bị ngập nước mặn. Các loài 
 - **Rễ thở** nhô lên khỏi bùn như những chiếc đũa (rễ mắm) hoặc rễ chống hình vòng cung (rễ đước), giúp cây lấy oxy trong lớp bùn thiếu khí và đứng vững trước sóng.
 - **Đẻ con**: hạt của cây đước nảy mầm ngay khi còn trên cây mẹ, tạo thành trụ mầm dài. Khi rụng xuống, trụ mầm cắm vào bùn hoặc trôi theo nước tìm chỗ mọc.
 
+
 <!-- auto-img -->
-<figure><img src="/images/rung-ngap-man-tam-khien-xanh-cua-bo-bien/2.jpg" alt="Дащенки , Варвинський район, кв." loading="lazy" /><figcaption>Дащенки , Варвинський район, кв. <span class="credit">Ảnh: Berser25 / <a href="https://commons.wikimedia.org/wiki/File:Roots_of_the_Mangrove_Forest_2024.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/rung-ngap-man-tam-khien-xanh-cua-bo-bien/3.jpg" alt="Rễ cây ngập mặn lúc thủy triều xuống" loading="lazy" /><figcaption>Rễ cây ngập mặn lúc thủy triều xuống. <span class="credit">Ảnh: Dan Lundberg / <a href="https://commons.wikimedia.org/wiki/File:Mangrove_roots_at_low_tide.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tấm khiên chống sóng, chống bão
 
 Các nghiên cứu cho thấy một dải rừng ngập mặn đủ rộng có thể làm giảm đáng kể độ cao và năng lượng của sóng, kể cả sóng do bão. Rễ cây giữ đất, chống xói lở bờ biển, đồng thời giữ lại phù sa, giúp bờ biển bồi đắp dần. Nhiều nơi ở Việt Nam đã trồng rừng ngập mặn trước đê biển để bảo vệ đê.
 
-<!-- auto-img -->
-<figure><img src="/images/rung-ngap-man-tam-khien-xanh-cua-bo-bien/3.jpg" alt="Mangrove roots at low tide." loading="lazy" /><figcaption>Mangrove roots at low tide. <span class="credit">Ảnh: Dan Lundberg / <a href="https://commons.wikimedia.org/wiki/File:Mangrove_roots_at_low_tide.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vườn ươm của biển
 

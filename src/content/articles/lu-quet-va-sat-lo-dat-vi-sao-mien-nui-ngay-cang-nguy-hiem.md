@@ -15,21 +15,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Flash_flood
 images:
   - src: /images/lu-quet-va-sat-lo-dat-vi-sao-mien-nui-ngay-cang-nguy-hiem/1.jpg
-    alt: Road Block due to landslide at Girdu on the way to Fort Munro
+    alt: Sạt lở đất chắn ngang đường núi ở Pakistan
     author: Engriq
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Road_Block_due_to_landslide_at_Girdu.JPG
-  - src: /images/lu-quet-va-sat-lo-dat-vi-sao-mien-nui-ngay-cang-nguy-hiem/2.jpg
-    alt: as shown.
-    author: Dquai
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Mountain_after_landslide_near_Erwanping.jpg
   - src: /images/lu-quet-va-sat-lo-dat-vi-sao-mien-nui-ngay-cang-nguy-hiem/3.jpg
-    alt: '"Truck caught in a landslide" (somewhere in Hunza, Pakistan)'
+    alt: Xe tải bị kẹt trong vụ sạt lở ở Hunza, Pakistan
     author: Shaun D Metcalfe away in Thailand
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -49,17 +42,15 @@ Trên sườn đồi, đất đá được giữ lại nhờ **lực ma sát** v
 
 Đặc biệt nguy hiểm là khi có một lớp đất dày nằm trên lớp đá gốc không thấm nước, nước đọng ở ranh giới hai lớp như một "lớp dầu bôi trơn", khiến cả khối đất trượt đi.
 
+
 <!-- auto-img -->
-<figure><img src="/images/lu-quet-va-sat-lo-dat-vi-sao-mien-nui-ngay-cang-nguy-hiem/2.jpg" alt="as shown." loading="lazy" /><figcaption>as shown. <span class="credit">Ảnh: Dquai / <a href="https://commons.wikimedia.org/wiki/File:Mountain_after_landslide_near_Erwanping.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/lu-quet-va-sat-lo-dat-vi-sao-mien-nui-ngay-cang-nguy-hiem/3.jpg" alt="Xe tải bị kẹt trong vụ sạt lở ở Hunza, Pakistan" loading="lazy" /><figcaption>Xe tải bị kẹt trong vụ sạt lở ở Hunza, Pakistan. <span class="credit">Ảnh: Shaun D Metcalfe away in Thailand / <a href="https://commons.wikimedia.org/wiki/File:Truck_caught_in_a_landslide,_Hunza.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Lũ quét – bức tường nước bùn
 
 **Lũ quét** là lũ xảy ra rất nhanh, thường chỉ vài giờ sau mưa lớn, ở các khe suối, thung lũng hẹp dốc. Nước mang theo bùn đất, đá tảng, cây cối, tạo thành dòng chảy có sức tàn phá khủng khiếp. Đôi khi, sạt lở chặn dòng suối tạo thành hồ tạm thời; khi "đập" này vỡ, lũ quét ập xuống bất ngờ.
 
-<!-- auto-img -->
-<figure><img src="/images/lu-quet-va-sat-lo-dat-vi-sao-mien-nui-ngay-cang-nguy-hiem/3.jpg" alt="&quot;Truck caught in a landslide&quot; (somewhere in Hunza, Pakistan)" loading="lazy" /><figcaption>&quot;Truck caught in a landslide&quot; (somewhere in Hunza, Pakistan). <span class="credit">Ảnh: Shaun D Metcalfe away in Thailand / <a href="https://commons.wikimedia.org/wiki/File:Truck_caught_in_a_landslide,_Hunza.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao nguy cơ ngày càng tăng?
 

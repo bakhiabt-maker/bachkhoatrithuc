@@ -15,26 +15,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Dielectric_heating
 images:
   - src: /images/lo-vi-song-lam-nong-thuc-an-nhu-the-nao/1.jpg
-    alt: Large microwave oven embedded in the rear of a kitchen island
+    alt: Lò vi sóng lắp âm trong đảo bếp
     author: Sonny doe
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Kitchen_island_embedded_microwave.jpg
   - src: /images/lo-vi-song-lam-nong-thuc-an-nhu-the-nao/2.jpg
-    alt: The installation of a microwave oven into one of Ikea's "Sektion" kitchen cabinet frames requires a number of special parts which are shown
+    alt: Lắp lò vi sóng vào khung tủ bếp
     author: Stilfehler
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ikea_Sektion_Microwave_Oven_Installation_01.jpg
-  - src: /images/lo-vi-song-lam-nong-thuc-an-nhu-the-nao/3.jpg
-    alt: Appliances in a kitchen in California
-    author: Stilfehler
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:California_Kitchen_Microwave_Oven.jpg
 ---
 
 Lò vi sóng có mặt trong hầu hết căn bếp hiện đại, nhưng nguyên lý của nó thì ít người để ý. Nó được phát minh gần như tình cờ: năm 1945, kỹ sư Percy Spencer đang làm việc với thiết bị radar thì thấy thanh kẹo trong túi bị chảy.
@@ -44,8 +37,9 @@ Lò vi sóng có mặt trong hầu hết căn bếp hiện đại, nhưng nguyê
 **Vi sóng** là sóng điện từ, cùng họ với ánh sáng và sóng radio, nhưng có bước sóng khoảng vài centimet. Lò vi sóng gia dụng thường dùng tần số khoảng **2,45 GHz**. Bộ phận tạo sóng gọi là **magnetron**.
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/lo-vi-song-lam-nong-thuc-an-nhu-the-nao/2.jpg" alt="The installation of a microwave oven into one of Ikea's &quot;Sektion&quot; kitchen cabinet frames requires a number of special parts which are shown" loading="lazy" /><figcaption>The installation of a microwave oven into one of Ikea's &quot;Sektion&quot; kitchen cabinet frames requires a number of special parts which are shown. <span class="credit">Ảnh: Stilfehler / <a href="https://commons.wikimedia.org/wiki/File:Ikea_Sektion_Microwave_Oven_Installation_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/lo-vi-song-lam-nong-thuc-an-nhu-the-nao/2.jpg" alt="Lắp lò vi sóng vào khung tủ bếp" loading="lazy" /><figcaption>Lắp lò vi sóng vào khung tủ bếp. <span class="credit">Ảnh: Stilfehler / <a href="https://commons.wikimedia.org/wiki/File:Ikea_Sektion_Microwave_Oven_Installation_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Làm nóng bằng cách "lắc" phân tử nước
@@ -53,9 +47,6 @@ Lò vi sóng có mặt trong hầu hết căn bếp hiện đại, nhưng nguyê
 Phân tử nước có một đầu hơi âm và một đầu hơi dương. Khi gặp điện trường của vi sóng đổi chiều hàng tỷ lần mỗi giây, các phân tử nước liên tục xoay theo. Chuyển động và va chạm này sinh ra nhiệt, làm thức ăn nóng lên. Thức ăn chứa nhiều nước nóng nhanh hơn thức ăn khô.
 
 
-<!-- auto-img -->
-<figure><img src="/images/lo-vi-song-lam-nong-thuc-an-nhu-the-nao/3.jpg" alt="Appliances in a kitchen in California" loading="lazy" /><figcaption>Appliances in a kitchen in California. <span class="credit">Ảnh: Stilfehler / <a href="https://commons.wikimedia.org/wiki/File:California_Kitchen_Microwave_Oven.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao có chỗ nóng, chỗ nguội?
 

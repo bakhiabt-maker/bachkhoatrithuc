@@ -1,18 +1,18 @@
 ---
-title: "Nhận diện khuôn mặt trên điện thoại hoạt động ra sao?"
-description: "Một số điện thoại chiếu hàng chục nghìn chấm hồng ngoại để dựng bản đồ 3D khuôn mặt, nên không bị đánh lừa bởi một tấm ảnh."
+title: Nhận diện khuôn mặt trên điện thoại hoạt động ra sao?
+description: Một số điện thoại chiếu hàng chục nghìn chấm hồng ngoại để dựng bản đồ 3D khuôn mặt, nên không bị đánh lừa bởi một tấm ảnh.
 date: 2026-11-29
 category: cong-nghe
-imageQuery: "face recognition dots infrared"
+imageQuery: facial recognition system
 tags:
-  - "nhận diện khuôn mặt"
-  - "sinh trắc học"
-  - "bảo mật"
+  - nhận diện khuôn mặt
+  - sinh trắc học
+  - bảo mật
 sources:
-  - name: "Wikipedia (English) – Facial recognition system"
-    url: "https://en.wikipedia.org/wiki/Facial_recognition_system"
-  - name: "Wikipedia (English) – Face ID"
-    url: "https://en.wikipedia.org/wiki/Face_ID"
+  - name: Wikipedia (English) – Facial recognition system
+    url: https://en.wikipedia.org/wiki/Facial_recognition_system
+  - name: Wikipedia (English) – Face ID
+    url: https://en.wikipedia.org/wiki/Face_ID
 ---
 
 Chỉ cần nhìn vào màn hình, điện thoại đã mở khóa. Công nghệ nhận diện khuôn mặt nay có mặt khắp nơi: từ điện thoại, cửa ra vào tòa nhà, sân bay đến thanh toán. Nhưng không phải hệ thống nào cũng giống nhau.

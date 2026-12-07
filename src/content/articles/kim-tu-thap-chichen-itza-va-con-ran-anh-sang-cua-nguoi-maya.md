@@ -17,26 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Maya_calendar
 images:
   - src: /images/kim-tu-thap-chichen-itza-va-con-ran-anh-sang-cua-nguoi-maya/1.jpg
-    alt: El Castillo (pyramid of Kukulcán) in Chichén Itzá
+    alt: Kim tự tháp El Castillo (đền Kukulcán) ở Chichén Itzá, Mexico
     author: Daniel Schwen
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg
   - src: /images/kim-tu-thap-chichen-itza-va-con-ran-anh-sang-cua-nguoi-maya/2.jpg
-    alt: Mesoamerican step-pyramid nicknamed El Castello at Chichen Itza.
+    alt: Kim tự tháp bậc thang El Castillo
     author: Fcb981
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:El_Castillo_Stitch_2008_Edit_2.jpg
-  - src: /images/kim-tu-thap-chichen-itza-va-con-ran-anh-sang-cua-nguoi-maya/3.jpg
-    alt: El Castillo at Chichen Itza Il tempio di Kukulkán a Chichen Itzá, la zona archeologica situata nella penisola dello Yucatan in Messico.
-    author: Fcb981
-    license: CC BY-SA 3.0
-    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:El_Castillo_Stitch_2008_Edit_1.jpg
 ---
 
 Giữa rừng nhiệt đới bán đảo Yucatán (Mexico), kim tự tháp **El Castillo** (còn gọi là đền Kukulcán) ở thành cổ **Chichén Itzá** là một trong những công trình nổi tiếng nhất của nền văn minh Maya.
@@ -45,8 +38,9 @@ Giữa rừng nhiệt đới bán đảo Yucatán (Mexico), kim tự tháp **El 
 
 Chichén Itzá phát triển mạnh khoảng thế kỷ 9 đến thế kỷ 12, là một trong những trung tâm chính trị, kinh tế, tôn giáo lớn nhất của vùng đất Maya. Kiến trúc nơi đây kết hợp phong cách Maya với các ảnh hưởng từ miền trung Mexico.
 
+
 <!-- auto-img -->
-<figure><img src="/images/kim-tu-thap-chichen-itza-va-con-ran-anh-sang-cua-nguoi-maya/2.jpg" alt="Mesoamerican step-pyramid nicknamed El Castello at Chichen Itza." loading="lazy" /><figcaption>Mesoamerican step-pyramid nicknamed El Castello at Chichen Itza. <span class="credit">Ảnh: Fcb981 / <a href="https://commons.wikimedia.org/wiki/File:El_Castillo_Stitch_2008_Edit_2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/kim-tu-thap-chichen-itza-va-con-ran-anh-sang-cua-nguoi-maya/2.jpg" alt="Kim tự tháp bậc thang El Castillo" loading="lazy" /><figcaption>Kim tự tháp bậc thang El Castillo. <span class="credit">Ảnh: Fcb981 / <a href="https://commons.wikimedia.org/wiki/File:El_Castillo_Stitch_2008_Edit_2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Kim tự tháp là một cuốn lịch
@@ -56,9 +50,6 @@ Kim tự tháp El Castillo cao khoảng 30 m, có bốn mặt, mỗi mặt có m
 - Mỗi cầu thang có **91 bậc**, bốn cầu thang tổng cộng 364 bậc, cộng với bậc nền trên đỉnh là **365**, bằng số ngày trong năm Mặt Trời.
 - Các bậc thềm và ô trang trí liên quan tới các con số trong hệ lịch Maya.
 
-<!-- auto-img -->
-<figure><img src="/images/kim-tu-thap-chichen-itza-va-con-ran-anh-sang-cua-nguoi-maya/3.jpg" alt="El Castillo at Chichen Itza Il tempio di Kukulkán a Chichen Itzá, la zona archeologica situata nella penisola dello Yucatan in Messico." loading="lazy" /><figcaption>El Castillo at Chichen Itza Il tempio di Kukulkán a Chichen Itzá, la zona archeologica situata nella penisola dello Yucatan in Messico. <span class="credit">Ảnh: Fcb981 / <a href="https://commons.wikimedia.org/wiki/File:El_Castillo_Stitch_2008_Edit_1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Con rắn ánh sáng
 

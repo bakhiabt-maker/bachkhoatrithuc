@@ -17,26 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Synthetic_diamond
 images:
   - src: /images/kim-cuong-duoc-hinh-thanh-nhu-the-nao/1.jpg
-    alt: Diamonds from the Wyoming-Colorado border area, USA.
+    alt: Kim cương thô từ vùng giáp ranh Wyoming–Colorado (Mỹ)
     author: James St. John
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Diamonds,_State_Line_Kimberlite_Field,_Colorado-Wyoming.jpg
   - src: /images/kim-cuong-duoc-hinh-thanh-nhu-the-nao/2.jpg
-    alt: Diamond crystal from Russia.
+    alt: Tinh thể kim cương từ Nga
     author: James St. John
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Octahedral_diamond_(Mir_Kimberlite;_Mirnyy,_Siberia,_Russia)_2_(24182778077).jpg
-  - src: /images/kim-cuong-duoc-hinh-thanh-nhu-the-nao/3.jpg
-    alt: Diamond (replica) from the Precambrian of South Africa.
-    author: James St. John
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Cullinan_Diamond_(replica)_(Premier_Kimberlite_Pipe,_Precambrian;_Premier_Mine,_South_Africa)_3_(17437634204).jpg
 ---
 
 Kim cương là chất tự nhiên cứng nhất mà con người biết đến. Thế nhưng nó được tạo ra từ **carbon**, cùng nguyên tố với than chì trong ruột bút chì. Điều gì biến carbon thành viên đá quý lấp lánh?
@@ -46,8 +39,9 @@ Kim cương là chất tự nhiên cứng nhất mà con người biết đến.
 - Trong **than chì**, các nguyên tử carbon xếp thành những lớp phẳng hình lục giác, các lớp liên kết lỏng lẻo với nhau nên dễ trượt, làm than chì mềm và để lại vết trên giấy.
 - Trong **kim cương**, mỗi nguyên tử carbon liên kết chặt chẽ với bốn nguyên tử khác theo hình tứ diện, tạo thành mạng tinh thể ba chiều cực kỳ bền vững. Đó là lý do kim cương rất cứng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/kim-cuong-duoc-hinh-thanh-nhu-the-nao/2.jpg" alt="Diamond crystal from Russia." loading="lazy" /><figcaption>Diamond crystal from Russia. <span class="credit">Ảnh: James St. John / <a href="https://commons.wikimedia.org/wiki/File:Octahedral_diamond_(Mir_Kimberlite;_Mirnyy,_Siberia,_Russia)_2_(24182778077).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/kim-cuong-duoc-hinh-thanh-nhu-the-nao/2.jpg" alt="Tinh thể kim cương từ Nga" loading="lazy" /><figcaption>Tinh thể kim cương từ Nga. <span class="credit">Ảnh: James St. John / <a href="https://commons.wikimedia.org/wiki/File:Octahedral_diamond_(Mir_Kimberlite;_Mirnyy,_Siberia,_Russia)_2_(24182778077).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Lò ép sâu trong lòng đất
@@ -61,9 +55,6 @@ Trong điều kiện này, carbon kết tinh thành kim cương. Nhiều viên k
 
 Một hiểu lầm phổ biến là kim cương hình thành từ than đá. Thực tế, than đá thường nằm ở lớp vỏ nông và trẻ hơn nhiều so với kim cương.
 
-<!-- auto-img -->
-<figure><img src="/images/kim-cuong-duoc-hinh-thanh-nhu-the-nao/3.jpg" alt="Diamond (replica) from the Precambrian of South Africa." loading="lazy" /><figcaption>Diamond (replica) from the Precambrian of South Africa. <span class="credit">Ảnh: James St. John / <a href="https://commons.wikimedia.org/wiki/File:Cullinan_Diamond_(replica)_(Premier_Kimberlite_Pipe,_Precambrian;_Premier_Mine,_South_Africa)_3_(17437634204).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Thang máy siêu tốc
 

@@ -15,13 +15,13 @@ sources:
     url: https://en.wikipedia.org/wiki/Fused_filament_fabrication
 images:
   - src: /images/may-in-3d-tao-ra-do-vat-nhu-the-nao/1.jpg
-    alt: U.S. astronaut Barry (Butch) Wilmore is holding a 3-D coupon works with the new 3-D printer aboard the International Space Station.
+    alt: Phi hành gia Barry Wilmore cầm vật thể in bằng máy in 3D trên Trạm Vũ trụ Quốc tế
     author: NASA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:ISS-42_Butch_Wilmore_is_holding_a_3-D_coupon_works_with_the_new_3-D_printer.jpg
   - src: /images/may-in-3d-tao-ra-do-vat-nhu-the-nao/2.jpg
-    alt: We like thick layers when we 3D-print!
+    alt: Vật thể in 3D với các lớp nhựa dày
     author: Creative Tools from Halmstad, Sweden
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -36,8 +36,9 @@ Thay vì đẽo gọt một khối vật liệu, máy in 3D làm ngược lại:
 Đầu tiên, người dùng thiết kế mô hình 3D trên máy tính hoặc tải mẫu có sẵn. Phần mềm "cắt lát" chia mô hình thành hàng trăm, hàng nghìn lớp mỏng, thường dày 0,1–0,3 mm, và tạo lệnh cho máy in. Máy in lần lượt tạo từng lớp, lớp sau chồng lên lớp trước.
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/may-in-3d-tao-ra-do-vat-nhu-the-nao/2.jpg" alt="We like thick layers when we 3D-print!" loading="lazy" /><figcaption>We like thick layers when we 3D-print!. <span class="credit">Ảnh: Creative Tools from Halmstad, Sweden / <a href="https://commons.wikimedia.org/wiki/File:Stacking_box_v02_(15990153464).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/may-in-3d-tao-ra-do-vat-nhu-the-nao/2.jpg" alt="Vật thể in 3D với các lớp nhựa dày" loading="lazy" /><figcaption>Vật thể in 3D với các lớp nhựa dày. <span class="credit">Ảnh: Creative Tools from Halmstad, Sweden / <a href="https://commons.wikimedia.org/wiki/File:Stacking_box_v02_(15990153464).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Các công nghệ phổ biến

@@ -1,18 +1,18 @@
 ---
-title: "Vì sao ta bị say xe?"
-description: "Say xe xảy ra khi mắt và tai trong \"báo cáo\" cho não hai thông tin trái ngược nhau về chuyển động."
+title: Vì sao ta bị say xe?
+description: Say xe xảy ra khi mắt và tai trong "báo cáo" cho não hai thông tin trái ngược nhau về chuyển động.
 date: 2026-11-29
 category: suc-khoe
-imageQuery: "car sickness travel"
+imageQuery: car passenger window road trip
 tags:
-  - "say xe"
-  - "tai trong"
-  - "tiền đình"
+  - say xe
+  - tai trong
+  - tiền đình
 sources:
-  - name: "Wikipedia (English) – Motion sickness"
-    url: "https://en.wikipedia.org/wiki/Motion_sickness"
-  - name: "Wikipedia (English) – Vestibular system"
-    url: "https://en.wikipedia.org/wiki/Vestibular_system"
+  - name: Wikipedia (English) – Motion sickness
+    url: https://en.wikipedia.org/wiki/Motion_sickness
+  - name: Wikipedia (English) – Vestibular system
+    url: https://en.wikipedia.org/wiki/Vestibular_system
 ---
 
 Chỉ sau một đoạn đường đèo quanh co, nhiều người đã thấy chóng mặt, toát mồ hôi, buồn nôn. Say xe, say tàu, say máy bay đều có chung một nguyên nhân: **xung đột cảm giác**.

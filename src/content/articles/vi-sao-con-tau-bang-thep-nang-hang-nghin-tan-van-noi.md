@@ -37,6 +37,7 @@ Thả một chiếc đinh sắt vào chậu nước, nó chìm ngay. Nhưng nh�
 Theo giai thoại, nhà bác học Hy Lạp Archimedes (thế kỷ 3 TCN) được nhà vua nhờ kiểm tra xem chiếc vương miện có phải vàng nguyên chất không. Khi bước vào bồn tắm và thấy nước dâng lên, ông chợt nghĩ ra cách giải và chạy ra đường kêu lên "Eureka!" ("Tìm ra rồi!"). Câu chuyện có thể đã được thêm thắt, nhưng nguyên lý ông tìm ra thì hoàn toàn có thật.
 
 
+
 <!-- auto-img -->
 <figure><img src="/images/vi-sao-con-tau-bang-thep-nang-hang-nghin-tan-van-noi/3.jpg" alt="Tàu container Maersk Hanoi" loading="lazy" /><figcaption>Tàu container Maersk Hanoi. <span class="credit">Ảnh: Petar Milošević / <a href="https://commons.wikimedia.org/wiki/File:MAERSK_HANOI_Container_Ship_(Port_Koper_SIKOP,_2023).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->

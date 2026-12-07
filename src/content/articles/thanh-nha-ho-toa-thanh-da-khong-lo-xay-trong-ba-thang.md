@@ -1,18 +1,18 @@
 ---
-title: "Thành nhà Hồ – tòa thành đá khổng lồ xây trong ba tháng"
-description: "Năm 1397, Hồ Quý Ly cho xây thành đá ở Thanh Hóa với những khối đá nặng hàng chục tấn ghép khít không cần vữa. Thành được UNESCO công nhận năm 2011."
+title: Thành nhà Hồ – tòa thành đá khổng lồ xây trong ba tháng
+description: Năm 1397, Hồ Quý Ly cho xây thành đá ở Thanh Hóa với những khối đá nặng hàng chục tấn ghép khít không cần vữa. Thành được UNESCO công nhận năm 2011.
 date: 2026-11-30
 category: lich-su
-imageQuery: "Citadel of the Ho Dynasty stone gate"
+imageQuery: Citadel of the Ho Dynasty
 tags:
-  - "thành nhà hồ"
-  - "hồ quý ly"
-  - "di sản unesco"
+  - thành nhà hồ
+  - hồ quý ly
+  - di sản unesco
 sources:
-  - name: "Wikipedia (English) – Citadel of the Hồ Dynasty"
-    url: "https://en.wikipedia.org/wiki/Citadel_of_the_Hồ_Dynasty"
-  - name: "UNESCO – Citadel of the Ho Dynasty"
-    url: "https://whc.unesco.org/en/list/1358"
+  - name: Wikipedia (English) – Citadel of the Hồ Dynasty
+    url: https://en.wikipedia.org/wiki/Citadel_of_the_Hồ_Dynasty
+  - name: UNESCO – Citadel of the Ho Dynasty
+    url: https://whc.unesco.org/en/list/1358
 ---
 
 Giữa những cánh đồng lúa ở huyện Vĩnh Lộc (Thanh Hóa) sừng sững những bức tường đá xám cao lớn, với các cổng vòm được ghép từ những khối đá khổng lồ. Đó là **Thành nhà Hồ**, còn gọi là thành Tây Đô.

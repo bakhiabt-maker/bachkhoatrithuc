@@ -1,18 +1,18 @@
 ---
-title: "Phơi nắng có giúp tạo vitamin D không? Phơi bao lâu là đủ?"
-description: "Da tạo ra vitamin D khi tiếp xúc với tia UVB trong ánh nắng. Nhưng phơi nắng quá nhiều lại làm tăng nguy cơ ung thư da."
+title: Phơi nắng có giúp tạo vitamin D không? Phơi bao lâu là đủ?
+description: Da tạo ra vitamin D khi tiếp xúc với tia UVB trong ánh nắng. Nhưng phơi nắng quá nhiều lại làm tăng nguy cơ ung thư da.
 date: 2026-11-28
 category: suc-khoe
-imageQuery: "sunlight skin vitamin D"
+imageQuery: sunbathing beach
 tags:
-  - "vitamin d"
-  - "ánh nắng"
-  - "xương"
+  - vitamin d
+  - ánh nắng
+  - xương
 sources:
-  - name: "Wikipedia (English) – Vitamin D"
-    url: "https://en.wikipedia.org/wiki/Vitamin_D"
-  - name: "NIH Office of Dietary Supplements – Vitamin D"
-    url: "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/"
+  - name: Wikipedia (English) – Vitamin D
+    url: https://en.wikipedia.org/wiki/Vitamin_D
+  - name: NIH Office of Dietary Supplements – Vitamin D
+    url: https://ods.od.nih.gov/factsheets/VitaminD-Consumer/
 ---
 
 Vitamin D được gọi là "vitamin ánh nắng", vì cơ thể có thể tự tạo ra nó khi da tiếp xúc với ánh sáng Mặt Trời. Nhưng phơi nắng thế nào cho đúng?

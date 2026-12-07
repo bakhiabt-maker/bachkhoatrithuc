@@ -15,21 +15,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Magnetoreception
 images:
   - src: /images/vi-sao-chim-di-cu-khong-bi-lac-duong/1.jpg
-    alt: Geese flying, Port Meadow, Oxford
+    alt: Đàn ngỗng bay trên Port Meadow, Oxford
     author: Kaihsu Tai
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Geese_flying_Oxford_20050326.jpg
-  - src: /images/vi-sao-chim-di-cu-khong-bi-lac-duong/2.jpg
-    alt: Modified version of Image:GeeseFlyingOxford20050326 CopyrightKaihsuTai.jpg
-    author: The original uploader was TimVickers at English Wikipedia .
-    license: CC BY-SA 3.0
-    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:GeeseFlyingOxford20050326_modified.jpg
   - src: /images/vi-sao-chim-di-cu-khong-bi-lac-duong/3.jpg
-    alt: Flock of migrating Pale-bellied Brent Geese Branta bernicla hrota in flight over Tralee Bay at Castlegregory Beach, Dingle Peninsula, with t
+    alt: Đàn ngỗng Brent di cư bay qua vịnh Tralee, Ireland
     author: Maoileann
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -48,8 +41,9 @@ Các nghiên cứu cho thấy chim kết hợp nhiều nguồn thông tin:
 - **Địa hình và mùi**: sông, núi, bờ biển là các mốc quen thuộc. Một số loài chim biển dùng khứu giác để định hướng.
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-chim-di-cu-khong-bi-lac-duong/2.jpg" alt="Modified version of Image:GeeseFlyingOxford20050326 CopyrightKaihsuTai.jpg" loading="lazy" /><figcaption>Modified version of Image:GeeseFlyingOxford20050326 CopyrightKaihsuTai.jpg. <span class="credit">Ảnh: The original uploader was TimVickers at English Wikipedia . / <a href="https://commons.wikimedia.org/wiki/File:GeeseFlyingOxford20050326_modified.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-chim-di-cu-khong-bi-lac-duong/3.jpg" alt="Đàn ngỗng Brent di cư bay qua vịnh Tralee, Ireland" loading="lazy" /><figcaption>Đàn ngỗng Brent di cư bay qua vịnh Tralee, Ireland. <span class="credit">Ảnh: Maoileann / <a href="https://commons.wikimedia.org/wiki/File:Wild_Geese-5158,_Tralee_Bay,_Co._Kerry,_Ireland.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những nhà vô địch đường dài
@@ -58,9 +52,6 @@ Các nghiên cứu cho thấy chim kết hợp nhiều nguồn thông tin:
 - **Choắt mỏ thẳng đuôi vằn** từng được ghi nhận bay thẳng không nghỉ hơn 13.000 km từ Alaska đến New Zealand trong khoảng 11 ngày.
 
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-chim-di-cu-khong-bi-lac-duong/3.jpg" alt="Flock of migrating Pale-bellied Brent Geese Branta bernicla hrota in flight over Tralee Bay at Castlegregory Beach, Dingle Peninsula, with t" loading="lazy" /><figcaption>Flock of migrating Pale-bellied Brent Geese Branta bernicla hrota in flight over Tralee Bay at Castlegregory Beach, Dingle Peninsula, with t. <span class="credit">Ảnh: Maoileann / <a href="https://commons.wikimedia.org/wiki/File:Wild_Geese-5158,_Tralee_Bay,_Co._Kerry,_Ireland.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Việt Nam – trạm dừng chân quan trọng
 

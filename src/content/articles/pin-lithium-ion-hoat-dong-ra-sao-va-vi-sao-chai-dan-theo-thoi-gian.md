@@ -49,6 +49,7 @@ Pin có hai điện cực: cực âm thường làm từ than chì (graphit), c�
 Lithium là kim loại nhẹ nhất, nên pin lithium-ion chứa được nhiều năng lượng trên mỗi kilôgam, phù hợp cho thiết bị di động.
 
 
+
 <!-- auto-img -->
 <figure><img src="/images/pin-lithium-ion-hoat-dong-ra-sao-va-vi-sao-chai-dan-theo-thoi-gian/2.jpg" alt="Pin lithium-ion của máy ảnh (3,7 V, 740 mAh)" loading="lazy" /><figcaption>Pin lithium-ion của máy ảnh (3,7 V, 740 mAh). <span class="credit">Ảnh: Raimond Spekking / <a href="https://commons.wikimedia.org/wiki/File:Pentax_Optio_P70_-_Lithium-Ion_Battery_D-LI88-7555.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
@@ -56,6 +57,7 @@ Lithium là kim loại nhẹ nhất, nên pin lithium-ion chứa được nhiề
 ## Vì sao pin chai?
 
 Mỗi lần sạc xả, một phần nhỏ lithium bị "mắc kẹt" trong các phản ứng phụ, tạo lớp màng trên bề mặt điện cực. Vật liệu điện cực cũng co giãn và dần nứt vỡ. Sau vài trăm đến hơn một nghìn chu kỳ, dung lượng có thể còn khoảng 80% ban đầu.
+
 
 
 <!-- auto-img -->

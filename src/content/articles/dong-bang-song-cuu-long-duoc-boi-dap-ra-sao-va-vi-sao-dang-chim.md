@@ -15,20 +15,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Mekong
 images:
   - src: /images/dong-bang-song-cuu-long-duoc-boi-dap-ra-sao-va-vi-sao-dang-chim/1.jpg
-    alt: This Envisat image features Vietnam's Mekong Delta where the Mekong, the world's 12th longest river, fans out into tributaries and empties i
+    alt: "Ảnh vệ tinh Envisat: sông Mê Kông tỏa thành nhiều nhánh đổ ra biển ở đồng bằng sông Cửu Long"
     author: European Space Agency
     license: CC BY-SA 3.0 igo
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Vietnam%27s_Mekong_Delta_ESA219993.jpg
   - src: /images/dong-bang-song-cuu-long-duoc-boi-dap-ra-sao-va-vi-sao-dang-chim/2.png
-    alt: The Mekong Delta in southern Vietnam is one of the most productive agricultural zones in Southeast Asia, essential to rice, fruit, and aquac
+    alt: Đồng bằng sông Cửu Long – vựa lúa quan trọng bậc nhất Đông Nam Á
     author: European Union, Copernicus Sentinel-2 imagery
     license: Attribution
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:The_Mekong_Delta,_Vietnam_(Copernicus_2025-08-07).png
   - src: /images/dong-bang-song-cuu-long-duoc-boi-dap-ra-sao-va-vi-sao-dang-chim/3.jpg
-    alt: This image has been obtained using images acquired by Copernicus Sentinel-1 radar satellites between 1 August 2020 and 1 May 2021 (in descen
+    alt: Bản đồ sụt lún đồng bằng sông Cửu Long từ dữ liệu radar vệ tinh Sentinel-1
     author: European Union, Copernicus Sentinel-1 imagery
     license: Attribution
     source: Wikimedia Commons
@@ -44,8 +44,9 @@ Sông Mê Kông dài khoảng 4.800 km, bắt nguồn từ cao nguyên Tây Tạ
 Mỗi mùa lũ, nước sông tràn đồng mang theo phù sa màu mỡ và nguồn cá tôm dồi dào. Nhờ vậy, đồng bằng trở thành vựa lúa, vựa trái cây và thủy sản lớn nhất của Việt Nam.
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/dong-bang-song-cuu-long-duoc-boi-dap-ra-sao-va-vi-sao-dang-chim/2.png" alt="The Mekong Delta in southern Vietnam is one of the most productive agricultural zones in Southeast Asia, essential to rice, fruit, and aquac" loading="lazy" /><figcaption>The Mekong Delta in southern Vietnam is one of the most productive agricultural zones in Southeast Asia, essential to rice, fruit, and aquac. <span class="credit">Ảnh: European Union, Copernicus Sentinel-2 imagery / <a href="https://commons.wikimedia.org/wiki/File:The_Mekong_Delta,_Vietnam_(Copernicus_2025-08-07).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
+<figure><img src="/images/dong-bang-song-cuu-long-duoc-boi-dap-ra-sao-va-vi-sao-dang-chim/2.png" alt="Đồng bằng sông Cửu Long – vựa lúa quan trọng bậc nhất Đông Nam Á" loading="lazy" /><figcaption>Đồng bằng sông Cửu Long – vựa lúa quan trọng bậc nhất Đông Nam Á. <span class="credit">Ảnh: European Union, Copernicus Sentinel-2 imagery / <a href="https://commons.wikimedia.org/wiki/File:The_Mekong_Delta,_Vietnam_(Copernicus_2025-08-07).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao đồng bằng đang thấp dần?
@@ -58,8 +59,9 @@ Phần lớn đồng bằng chỉ cao hơn mực nước biển khoảng 1 mét.
 - **Nước biển dâng** do biến đổi khí hậu.
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/dong-bang-song-cuu-long-duoc-boi-dap-ra-sao-va-vi-sao-dang-chim/3.jpg" alt="This image has been obtained using images acquired by Copernicus Sentinel-1 radar satellites between 1 August 2020 and 1 May 2021 (in descen" loading="lazy" /><figcaption>This image has been obtained using images acquired by Copernicus Sentinel-1 radar satellites between 1 August 2020 and 1 May 2021 (in descen. <span class="credit">Ảnh: European Union, Copernicus Sentinel-1 imagery / <a href="https://commons.wikimedia.org/wiki/File:Mekong_Delta,_Vietnam_(Copernicus).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
+<figure><img src="/images/dong-bang-song-cuu-long-duoc-boi-dap-ra-sao-va-vi-sao-dang-chim/3.jpg" alt="Bản đồ sụt lún đồng bằng sông Cửu Long từ dữ liệu radar vệ tinh Sentinel-1" loading="lazy" /><figcaption>Bản đồ sụt lún đồng bằng sông Cửu Long từ dữ liệu radar vệ tinh Sentinel-1. <span class="credit">Ảnh: European Union, Copernicus Sentinel-1 imagery / <a href="https://commons.wikimedia.org/wiki/File:Mekong_Delta,_Vietnam_(Copernicus).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hậu quả

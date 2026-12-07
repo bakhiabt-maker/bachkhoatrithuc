@@ -1,20 +1,20 @@
 ---
-title: "Sạc không dây hoạt động như thế nào?"
-description: "Sạc không dây truyền năng lượng qua từ trường giữa hai cuộn dây, một nguyên lý được Michael Faraday khám phá từ năm 1831."
+title: Sạc không dây hoạt động như thế nào?
+description: Sạc không dây truyền năng lượng qua từ trường giữa hai cuộn dây, một nguyên lý được Michael Faraday khám phá từ năm 1831.
 date: 2026-11-29
 category: cong-nghe
-imageQuery: "wireless charging pad smartphone"
+imageQuery: Qi wireless charger
 tags:
-  - "sạc không dây"
-  - "cảm ứng điện từ"
-  - "điện thoại"
+  - sạc không dây
+  - cảm ứng điện từ
+  - điện thoại
 sources:
-  - name: "Wikipedia (English) – Wireless power transfer"
-    url: "https://en.wikipedia.org/wiki/Wireless_power_transfer"
-  - name: "Wikipedia (English) – Qi (standard)"
-    url: "https://en.wikipedia.org/wiki/Qi_(standard)"
-  - name: "Wikipedia (English) – Electromagnetic induction"
-    url: "https://en.wikipedia.org/wiki/Electromagnetic_induction"
+  - name: Wikipedia (English) – Wireless power transfer
+    url: https://en.wikipedia.org/wiki/Wireless_power_transfer
+  - name: Wikipedia (English) – Qi (standard)
+    url: https://en.wikipedia.org/wiki/Qi_(standard)
+  - name: Wikipedia (English) – Electromagnetic induction
+    url: https://en.wikipedia.org/wiki/Electromagnetic_induction
 ---
 
 Chỉ cần đặt điện thoại lên một tấm đế, pin bắt đầu được sạc mà không cần cắm dây. Công nghệ tưởng như hiện đại này thực ra dựa trên một hiện tượng vật lý được khám phá gần 200 năm trước.

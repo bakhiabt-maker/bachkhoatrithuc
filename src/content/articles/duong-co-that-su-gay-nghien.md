@@ -15,21 +15,21 @@ sources:
     url: https://www.who.int/publications/i/item/9789241549028
 images:
   - src: /images/duong-co-that-su-gay-nghien/1.jpg
-    alt: Sugar cubes
+    alt: Đường viên
     author: Dietmar Rabich
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:W%C3%BCrfelzucker_--_2018_--_3564.jpg
   - src: /images/duong-co-that-su-gay-nghien/2.jpg
-    alt: A nurse stands in a clinic or hospital while holding a glass jar filled with white sugar cubes.
+    alt: Y tá cầm lọ thủy tinh đựng đường viên
     author: Shixart1985
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Nurse_holding_a_glass_jar_of_white_sugar_cubes_closeup.jpg
   - src: /images/duong-co-that-su-gay-nghien/3.jpg
-    alt: A bowl of brown and white lump sugar at The Chequers on the village green at Matching Green , Essex , England.
+    alt: Bát đường viên trắng và nâu
     author: Acabashi
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -43,16 +43,18 @@ images:
 
 Khi ăn đồ ngọt, não giải phóng **dopamine**, chất dẫn truyền thần kinh liên quan đến cảm giác thích thú và động lực. Cơ chế này giúp tổ tiên chúng ta ưu tiên thức ăn giàu năng lượng như trái cây chín trong thời kỳ khan hiếm. Một số thí nghiệm trên chuột cho thấy khi được ăn đường cách quãng, chúng có hành vi giống nghiện như ăn ngấu nghiến và có dấu hiệu "cai".
 
+
 <!-- auto-img -->
-<figure><img src="/images/duong-co-that-su-gay-nghien/2.jpg" alt="A nurse stands in a clinic or hospital while holding a glass jar filled with white sugar cubes." loading="lazy" /><figcaption>A nurse stands in a clinic or hospital while holding a glass jar filled with white sugar cubes. <span class="credit">Ảnh: Shixart1985 / <a href="https://commons.wikimedia.org/wiki/File:Nurse_holding_a_glass_jar_of_white_sugar_cubes_closeup.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/duong-co-that-su-gay-nghien/2.jpg" alt="Y tá cầm lọ thủy tinh đựng đường viên" loading="lazy" /><figcaption>Y tá cầm lọ thủy tinh đựng đường viên. <span class="credit">Ảnh: Shixart1985 / <a href="https://commons.wikimedia.org/wiki/File:Nurse_holding_a_glass_jar_of_white_sugar_cubes_closeup.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vậy có phải nghiện thật không?
 
 Các nhà khoa học vẫn còn tranh luận. Ở người, bằng chứng về "nghiện đường" theo nghĩa y học như nghiện chất kích thích còn hạn chế. Nhiều chuyên gia cho rằng ta thèm **thực phẩm siêu chế biến** kết hợp đường, chất béo và muối hơn là thèm đường đơn thuần. Dù gọi tên thế nào, việc ăn quá nhiều đường là có thật và gây hại.
 
+
 <!-- auto-img -->
-<figure><img src="/images/duong-co-that-su-gay-nghien/3.jpg" alt="A bowl of brown and white lump sugar at The Chequers on the village green at Matching Green , Essex , England." loading="lazy" /><figcaption>A bowl of brown and white lump sugar at The Chequers on the village green at Matching Green , Essex , England. <span class="credit">Ảnh: Acabashi / <a href="https://commons.wikimedia.org/wiki/File:Cube_sugar_bowl_at_Matching_Green,_Essex,_England.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/duong-co-that-su-gay-nghien/3.jpg" alt="Bát đường viên trắng và nâu" loading="lazy" /><figcaption>Bát đường viên trắng và nâu. <span class="credit">Ảnh: Acabashi / <a href="https://commons.wikimedia.org/wiki/File:Cube_sugar_bowl_at_Matching_Green,_Essex,_England.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tác hại của dư thừa đường

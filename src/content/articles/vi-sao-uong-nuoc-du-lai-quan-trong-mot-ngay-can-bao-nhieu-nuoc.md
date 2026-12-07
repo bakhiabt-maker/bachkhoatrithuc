@@ -14,22 +14,15 @@ sources:
   - name: Wikipedia (English) – Dehydration
     url: https://en.wikipedia.org/wiki/Dehydration
 images:
-  - src: /images/vi-sao-uong-nuoc-du-lai-quan-trong-mot-ngay-can-bao-nhieu-nuoc/1.jpg
-    alt: Drawing of a boy around 10+ years old, slightly dark Indian skin.
-    author: Debske
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Boy_drinking_water_in_house.jpg
   - src: /images/vi-sao-uong-nuoc-du-lai-quan-trong-mot-ngay-can-bao-nhieu-nuoc/2.jpg
-    alt: Boy drinks water from glass in a cozy home environment
+    alt: Cậu bé uống cốc nước ở nhà
     author: Shixart1985
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Boy_drinks_water_from_glass_in_a_cozy_home_environment.jpg
   - src: /images/vi-sao-uong-nuoc-du-lai-quan-trong-mot-ngay-can-bao-nhieu-nuoc/3.jpg
-    alt: dining outside, ice water
+    alt: Cốc nước đá trên bàn ăn
     author: Kurt Kaiser
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -47,8 +40,9 @@ Nước chiếm khoảng **60%** trọng lượng cơ thể người trưởng t
 - **Bôi trơn**: nước có trong dịch khớp, nước bọt, nước mắt.
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-uong-nuoc-du-lai-quan-trong-mot-ngay-can-bao-nhieu-nuoc/2.jpg" alt="Boy drinks water from glass in a cozy home environment" loading="lazy" /><figcaption>Boy drinks water from glass in a cozy home environment. <span class="credit">Ảnh: Shixart1985 / <a href="https://commons.wikimedia.org/wiki/File:Boy_drinks_water_from_glass_in_a_cozy_home_environment.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-uong-nuoc-du-lai-quan-trong-mot-ngay-can-bao-nhieu-nuoc/3.jpg" alt="Cốc nước đá trên bàn ăn" loading="lazy" /><figcaption>Cốc nước đá trên bàn ăn. <span class="credit">Ảnh: Kurt Kaiser / <a href="https://commons.wikimedia.org/wiki/File:Glass_of_water_ouside.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Một ngày cần bao nhiêu?
@@ -56,9 +50,6 @@ Nước chiếm khoảng **60%** trọng lượng cơ thể người trưởng t
 Câu "uống 8 ly nước mỗi ngày" là lời khuyên dễ nhớ nhưng không chính xác cho mọi người. Một số cơ quan y tế khuyến nghị **tổng lượng nước** (từ cả đồ uống và thức ăn) khoảng 2 lít/ngày với nữ và 2,5 lít/ngày với nam trưởng thành ở điều kiện bình thường. Thức ăn như canh, rau, trái cây cung cấp một phần đáng kể. Bạn cần uống nhiều hơn khi trời nóng, vận động nhiều, sốt hay tiêu chảy.
 
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-uong-nuoc-du-lai-quan-trong-mot-ngay-can-bao-nhieu-nuoc/3.jpg" alt="dining outside, ice water" loading="lazy" /><figcaption>dining outside, ice water. <span class="credit">Ảnh: Kurt Kaiser / <a href="https://commons.wikimedia.org/wiki/File:Glass_of_water_ouside.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Dấu hiệu thiếu nước
 

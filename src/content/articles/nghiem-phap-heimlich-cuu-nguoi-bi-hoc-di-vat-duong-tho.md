@@ -17,20 +17,20 @@ sources:
     url: https://www.redcross.org/take-a-class/first-aid/performing-first-aid/choking
 images:
   - src: /images/nghiem-phap-heimlich-cuu-nguoi-bi-hoc-di-vat-duong-tho/1.jpg
-    alt: Angeline Sanchez, a newly joined Texas State Guardsman, practices the Heimlich Maneuver on a dummy at Regional Basic Orientation Training I
+    alt: Thực hành nghiệm pháp Heimlich trên hình nộm
     author: Sgt. 1st Class Malcolm McClendon
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Angeline_Sanchez,_a_newly_joined_Texas_State_Guardsman,_practices_the_Heimlich_Maneuver_on_a_dummy.jpg
   - src: /images/nghiem-phap-heimlich-cuu-nguoi-bi-hoc-di-vat-duong-tho/2.png
-    alt: An illustration depicting the Heimlich maneuver on an infant.
+    alt: Minh họa nghiệm pháp Heimlich cho trẻ sơ sinh
     author: BruceBlaus
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Heimlich_Infant.png
   - src: /images/nghiem-phap-heimlich-cuu-nguoi-bi-hoc-di-vat-duong-tho/3.jpg
-    alt: Abdominal Thrust / Heimlich Manoeuvre
+    alt: Ép bụng – nghiệm pháp Heimlich
     author: TenarAiuola
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -49,8 +49,9 @@ Một miếng thịt, viên kẹo, hạt nhãn, đồng xu, đồ chơi nhỏ c�
 
 Nếu người đó vẫn **ho mạnh, nói được**, đường thở chỉ bị tắc một phần: hãy khuyến khích họ tiếp tục ho mạnh để tự đẩy dị vật ra, và theo dõi sát.
 
+
 <!-- auto-img -->
-<figure><img src="/images/nghiem-phap-heimlich-cuu-nguoi-bi-hoc-di-vat-duong-tho/2.png" alt="An illustration depicting the Heimlich maneuver on an infant." loading="lazy" /><figcaption>An illustration depicting the Heimlich maneuver on an infant. <span class="credit">Ảnh: BruceBlaus / <a href="https://commons.wikimedia.org/wiki/File:Heimlich_Infant.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/nghiem-phap-heimlich-cuu-nguoi-bi-hoc-di-vat-duong-tho/2.png" alt="Minh họa nghiệm pháp Heimlich cho trẻ sơ sinh" loading="lazy" /><figcaption>Minh họa nghiệm pháp Heimlich cho trẻ sơ sinh. <span class="credit">Ảnh: BruceBlaus / <a href="https://commons.wikimedia.org/wiki/File:Heimlich_Infant.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Với người lớn và trẻ trên 1 tuổi còn tỉnh
@@ -68,8 +69,9 @@ Nếu người đó vẫn **ho mạnh, nói được**, đường thở chỉ b�
 
 Với phụ nữ mang thai hoặc người quá béo, ấn ở vị trí **ngực** (giữa xương ức) thay vì bụng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/nghiem-phap-heimlich-cuu-nguoi-bi-hoc-di-vat-duong-tho/3.jpg" alt="Abdominal Thrust / Heimlich Manoeuvre" loading="lazy" /><figcaption>Abdominal Thrust / Heimlich Manoeuvre. <span class="credit">Ảnh: TenarAiuola / <a href="https://commons.wikimedia.org/wiki/File:AbdominalThrust_HeimlichManoeuvre.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/nghiem-phap-heimlich-cuu-nguoi-bi-hoc-di-vat-duong-tho/3.jpg" alt="Ép bụng – nghiệm pháp Heimlich" loading="lazy" /><figcaption>Ép bụng – nghiệm pháp Heimlich. <span class="credit">Ảnh: TenarAiuola / <a href="https://commons.wikimedia.org/wiki/File:AbdominalThrust_HeimlichManoeuvre.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Với trẻ dưới 1 tuổi

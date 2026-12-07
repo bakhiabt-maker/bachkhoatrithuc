@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Artificial_neural_network
 images:
   - src: /images/tri-tue-nhan-tao-hoc-nhu-the-nao/1.jpg
-    alt: Sketch of the information flow in the Neural Abstraction Pyramid.
+    alt: Sơ đồ dòng thông tin trong một mạng nơ-ron nhiều tầng
     author: Sven Behnke
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Neural_Abstraction_Pyramid.jpg
   - src: /images/tri-tue-nhan-tao-hoc-nhu-the-nao/2.png
-    alt: Illustrations for the Transformer, and attention mechanism.
+    alt: Minh họa kiến trúc Transformer và cơ chế chú ý (attention)
     author: dvgodoy
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Transformer,_stacked_layers_and_sublayers.png
   - src: /images/tri-tue-nhan-tao-hoc-nhu-the-nao/3.png
-    alt: Diagram of an Elman-Network, a specific artificial neural network, with one layer.
+    alt: Sơ đồ mạng nơ-ron hồi quy Elman một tầng
     author: Chrislb
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
@@ -44,8 +44,9 @@ Làm sao dạy máy tính nhận ra con mèo trong ảnh? Cách cũ là viết q
 **Học máy** (machine learning) là cách xây dựng chương trình bằng dữ liệu thay vì quy tắc viết tay. Ta đưa vào hàng nghìn, hàng triệu ảnh đã gắn nhãn "mèo" hoặc "không phải mèo". Chương trình đoán, so với đáp án đúng, rồi tự điều chỉnh để lần sau đoán chính xác hơn. Lặp lại rất nhiều lần, nó dần giỏi lên.
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/tri-tue-nhan-tao-hoc-nhu-the-nao/2.png" alt="Illustrations for the Transformer, and attention mechanism." loading="lazy" /><figcaption>Illustrations for the Transformer, and attention mechanism. <span class="credit">Ảnh: dvgodoy / <a href="https://commons.wikimedia.org/wiki/File:Transformer,_stacked_layers_and_sublayers.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/tri-tue-nhan-tao-hoc-nhu-the-nao/2.png" alt="Minh họa kiến trúc Transformer và cơ chế chú ý (attention)" loading="lazy" /><figcaption>Minh họa kiến trúc Transformer và cơ chế chú ý (attention). <span class="credit">Ảnh: dvgodoy / <a href="https://commons.wikimedia.org/wiki/File:Transformer,_stacked_layers_and_sublayers.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Mạng nơ-ron nhân tạo
@@ -55,8 +56,9 @@ Phần lớn AI ngày nay dùng **mạng nơ-ron nhân tạo**, lấy cảm hứ
 Quá trình huấn luyện là tìm bộ trọng số tốt nhất. Thuật toán **lan truyền ngược** tính xem mỗi trọng số góp phần vào sai số bao nhiêu, rồi chỉnh từng chút một.
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/tri-tue-nhan-tao-hoc-nhu-the-nao/3.png" alt="Diagram of an Elman-Network, a specific artificial neural network, with one layer." loading="lazy" /><figcaption>Diagram of an Elman-Network, a specific artificial neural network, with one layer. <span class="credit">Ảnh: Chrislb / <a href="https://commons.wikimedia.org/wiki/File:DiagramElmanNet.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/tri-tue-nhan-tao-hoc-nhu-the-nao/3.png" alt="Sơ đồ mạng nơ-ron hồi quy Elman một tầng" loading="lazy" /><figcaption>Sơ đồ mạng nơ-ron hồi quy Elman một tầng. <span class="credit">Ảnh: Chrislb / <a href="https://commons.wikimedia.org/wiki/File:DiagramElmanNet.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Mô hình ngôn ngữ lớn
