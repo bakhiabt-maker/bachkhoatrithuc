@@ -16,22 +16,15 @@ sources:
   - name: WHO – World report on vision
     url: https://www.who.int/publications/i/item/9789241516570
 images:
-  - src: /images/vi-sao-tre-em-bi-can-thi-ngay-cang-nhieu/1.png
-    alt: Test image used in following camera examples of fringing.
-    author: "DMahalko , Dale Mahalko, Gilman, WI, USA -- Email: dmahalko@gmail.com"
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Nearsighted_color_fringing_-9.5_diopter_-_source_image.PNG
   - src: /images/vi-sao-tre-em-bi-can-thi-ngay-cang-nhieu/2.jpg
-    alt: "Cropped close-up example from File:Nearsighted color fringing -9.5 diopter - Canon PowerShot A640 thru glasses - overview.jpg See also: Over"
+    alt: Viền màu khi nhìn qua kính cận -9,5 độ (cận cảnh)
     author: "DMahalko , Dale Mahalko, Gilman, WI, USA -- Email: dmahalko@gmail.com"
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Nearsighted_color_fringing_-9.5_diopter_-_Canon_PowerShot_A640_thru_glasses_-_closeup_detail.jpg
   - src: /images/vi-sao-tre-em-bi-can-thi-ngay-cang-nhieu/3.jpg
-    alt: Example of how extremely nearsighted people experience color fringing and distortions if not looking directly through the center of their gl
+    alt: Người cận nặng thấy viền màu và méo hình khi không nhìn thẳng qua tâm kính
     author: "DMahalko , Dale Mahalko, Gilman, WI, USA -- Email: dmahalko@gmail.com"
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0
@@ -48,8 +41,9 @@ images:
 Nguyên nhân chủ yếu ở trẻ em là **nhãn cầu dài ra** quá mức trong quá trình phát triển. Một khi nhãn cầu đã dài ra, nó không thể ngắn lại, nên cận thị thường tăng dần trong suốt tuổi học sinh rồi ổn định ở tuổi trưởng thành.
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-tre-em-bi-can-thi-ngay-cang-nhieu/2.jpg" alt="Cropped close-up example from File:Nearsighted color fringing -9.5 diopter - Canon PowerShot A640 thru glasses - overview.jpg See also: Over" loading="lazy" /><figcaption>Cropped close-up example from File:Nearsighted color fringing -9.5 diopter - Canon PowerShot A640 thru glasses - overview.jpg See also: Over. <span class="credit">Ảnh: DMahalko , Dale Mahalko, Gilman, WI, USA -- Email: dmahalko@gmail.com / <a href="https://commons.wikimedia.org/wiki/File:Nearsighted_color_fringing_-9.5_diopter_-_Canon_PowerShot_A640_thru_glasses_-_closeup_detail.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-tre-em-bi-can-thi-ngay-cang-nhieu/3.jpg" alt="Người cận nặng thấy viền màu và méo hình khi không nhìn thẳng qua tâm kính" loading="lazy" /><figcaption>Người cận nặng thấy viền màu và méo hình khi không nhìn thẳng qua tâm kính. <span class="credit">Ảnh: DMahalko , Dale Mahalko, Gilman, WI, USA -- Email: dmahalko@gmail.com / <a href="https://commons.wikimedia.org/wiki/File:Nearsighted_color_fringing_-9.5_diopter_-_Canon_PowerShot_A640_thru_glasses_-_overview.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Gen và môi trường
@@ -60,9 +54,6 @@ Cha mẹ bị cận thị thì con có nguy cơ cao hơn. Tuy nhiên, gen không
 - Học tập, đọc sách, dùng điện thoại, máy tính bảng ở khoảng cách gần trong thời gian dài.
 
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-tre-em-bi-can-thi-ngay-cang-nhieu/3.jpg" alt="Example of how extremely nearsighted people experience color fringing and distortions if not looking directly through the center of their gl" loading="lazy" /><figcaption>Example of how extremely nearsighted people experience color fringing and distortions if not looking directly through the center of their gl. <span class="credit">Ảnh: DMahalko , Dale Mahalko, Gilman, WI, USA -- Email: dmahalko@gmail.com / <a href="https://commons.wikimedia.org/wiki/File:Nearsighted_color_fringing_-9.5_diopter_-_Canon_PowerShot_A640_thru_glasses_-_overview.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Ánh sáng ngoài trời là "thuốc" phòng cận
 
