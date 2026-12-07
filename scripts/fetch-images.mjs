@@ -50,8 +50,21 @@ const strip = (h = '') => h.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(
 // Chú thích ảnh: lấy câu đầu, tối đa 140 ký tự
 const firstSentence = (t) => { const m = t.match(/^(.{20,140}?[.!?])(\s|$)/); return (m ? m[1] : t.slice(0, 140)).trim(); };
 
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+// Gọi mạng có thử lại khi bị giới hạn tốc độ (429) hoặc lỗi máy chủ (5xx)
+async function fetchRetry(url) {
+  for (let i = 0; ; i++) {
+    const r = await fetch(url, { headers: { 'User-Agent': UA } });
+    if ((r.status === 429 || r.status >= 500) && i < 5) {
+      const wait = Number(r.headers.get('retry-after')) * 1000 || 2000 * 2 ** i;
+      console.log(`… ${r.status}, chờ ${Math.round(wait / 1000)} giây rồi thử lại`);
+      await sleep(wait); continue;
+    }
+    return r;
+  }
+}
 async function getJSON(url) {
-  const r = await fetch(url, { headers: { 'User-Agent': UA } });
+  const r = await fetchRetry(url);
   if (!r.ok) throw new Error(`${r.status} ${url}`);
   return r.json();
 }
@@ -111,7 +124,7 @@ export async function searchNASA(query, want) {
 }
 
 async function download(url, file) {
-  const r = await fetch(url, { headers: { 'User-Agent': UA } });
+  const r = await fetchRetry(url);
   if (!r.ok) throw new Error(`Tải ảnh lỗi ${r.status}: ${url}`);
   writeFileSync(file, Buffer.from(await r.arrayBuffer()));
 }
@@ -145,6 +158,7 @@ async function processFile(file) {
   if (fm.images?.length && !FORCE) return;
   const query = fm.imageQuery || (fm.tags ?? []).join(' ') || fm.title;
   let found = [];
+  if (!FIXTURE) await sleep(700); // tránh bị Wikimedia giới hạn tốc độ
   try { found = await searchCommons(query, COUNT); } catch (e) { console.warn('Commons lỗi:', e.message); }
   if (found.length < COUNT && !FIXTURE) {
     try { found.push(...(await searchNASA(query, COUNT - found.length))); } catch (e) { console.warn('NASA lỗi:', e.message); }
