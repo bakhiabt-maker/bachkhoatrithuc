@@ -13,6 +13,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Motion_sickness
   - name: Wikipedia (English) – Vestibular system
     url: https://en.wikipedia.org/wiki/Vestibular_system
+images:
+  - src: /images/vi-sao-ta-bi-say-xe/1.png
+    alt: motion sickness pathway
+    author: Rahimzadeh G, Tay A, Travica N, Lacy K, Mohamed S, Nahavandi D, Pławiak P, Qazan
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Motion_sickness.png
+  - src: /images/vi-sao-ta-bi-say-xe/2.png
+    alt: ​暈動病的生理機制示意圖：展示了眼睛與前庭系統的感官訊號如何傳遞至大腦，並引發頭暈、嘔吐等一系列症狀。
+    author: Rahimzadeh G, Tay A, Travica N, Lacy K, Mohamed S, Nahavandi D, Pławiak P, Qazan
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Motion_sickness_chinese.png
+  - src: /images/vi-sao-ta-bi-say-xe/3.png
+    alt: Schematic illustrating the neural mismatch model of motion sickness proposed by Charles M.
+    author: ThetaXVIII
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Neural_mismatch_model_of_motion_sickness.png
 ---
 
 Chỉ sau một đoạn đường đèo quanh co, nhiều người đã thấy chóng mặt, toát mồ hôi, buồn nôn. Say xe, say tàu, say máy bay đều có chung một nguyên nhân: **xung đột cảm giác**.
@@ -28,10 +50,18 @@ Não bộ dựa vào nhiều nguồn thông tin để biết cơ thể đang chu
 Khi ngồi trong xe đọc sách hoặc nhìn điện thoại, mắt báo "đang đứng yên" (vì cuốn sách không di chuyển so với bạn), trong khi tai trong báo "đang lắc lư, rẽ trái, phanh gấp". Hai tín hiệu trái ngược khiến não bối rối.
 
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-ta-bi-say-xe/2.png" alt="​暈動病的生理機制示意圖：展示了眼睛與前庭系統的感官訊號如何傳遞至大腦，並引發頭暈、嘔吐等一系列症狀。" loading="lazy" /><figcaption>​暈動病的生理機制示意圖：展示了眼睛與前庭系統的感官訊號如何傳遞至大腦，並引發頭暈、嘔吐等一系列症狀。. <span class="credit">Ảnh: Rahimzadeh G, Tay A, Travica N, Lacy K, Mohamed S, Nahavandi D, Pławiak P, Qazan / <a href="https://commons.wikimedia.org/wiki/File:Motion_sickness_chinese.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vì sao lại buồn nôn?
 
 Một giả thuyết lâu đời cho rằng: trong tự nhiên, việc các giác quan "báo cáo sai lệch" thường là dấu hiệu bị **ngộ độc** thần kinh. Não phản ứng bằng cách gây nôn để tống chất độc ra ngoài. Giả thuyết này chưa được chứng minh hoàn toàn nhưng được nhắc đến nhiều.
 
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-ta-bi-say-xe/3.png" alt="Schematic illustrating the neural mismatch model of motion sickness proposed by Charles M." loading="lazy" /><figcaption>Schematic illustrating the neural mismatch model of motion sickness proposed by Charles M. <span class="credit">Ảnh: ThetaXVIII / <a href="https://commons.wikimedia.org/wiki/File:Neural_mismatch_model_of_motion_sickness.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Ai dễ bị say xe?
 
