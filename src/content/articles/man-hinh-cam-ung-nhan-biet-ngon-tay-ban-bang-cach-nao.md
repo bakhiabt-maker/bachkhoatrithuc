@@ -1,0 +1,36 @@
+---
+title: "Màn hình cảm ứng nhận biết ngón tay bạn bằng cách nào?"
+description: "Màn hình điện dung trên điện thoại cảm nhận sự thay đổi điện tích khi ngón tay chạm vào. Đó là lý do đeo găng tay thường thì không bấm được."
+date: 2026-11-29
+category: cong-nghe
+imageQuery: "capacitive touchscreen smartphone"
+tags:
+  - "màn hình cảm ứng"
+  - "điện dung"
+  - "điện thoại"
+sources:
+  - name: "Wikipedia (English) – Touchscreen"
+    url: "https://en.wikipedia.org/wiki/Touchscreen"
+  - name: "Wikipedia (English) – Capacitive sensing"
+    url: "https://en.wikipedia.org/wiki/Capacitive_sensing"
+---
+
+Bạn chạm nhẹ, vuốt, phóng to bằng hai ngón tay, điện thoại đều hiểu. Nhưng thử dùng bút bi hay đeo găng tay len, màn hình lại "làm ngơ". Vì sao?
+
+## Màn hình điện dung
+
+Hầu hết điện thoại thông minh dùng **màn hình cảm ứng điện dung**. Dưới lớp kính là một lưới điện cực trong suốt, thường làm từ oxit thiếc indium (ITO), tạo ra một điện trường đều trên bề mặt.
+
+Cơ thể người dẫn điện. Khi ngón tay chạm vào, nó "hút" một phần điện tích, làm thay đổi **điện dung** tại điểm đó. Bộ điều khiển quét lưới điện cực hàng trăm lần mỗi giây, tìm ra chỗ thay đổi và xác định tọa độ ngón tay. Vì đo được nhiều điểm cùng lúc, màn hình hỗ trợ **đa điểm**, cho phép thao tác hai ngón tay.
+
+## Vì sao găng tay, bút bi không dùng được?
+
+Len, vải hay nhựa là vật cách điện, không làm thay đổi điện dung. Găng tay cảm ứng có sợi dẫn điện ở đầu ngón. Bút cảm ứng cho điện thoại cũng có đầu bằng cao su dẫn điện.
+
+## Màn hình điện trở – thế hệ cũ
+
+Trước đây, máy ATM, máy PDA hay điện thoại đời cũ thường dùng **màn hình điện trở**: hai lớp màng dẫn điện cách nhau một khe nhỏ. Khi ấn mạnh, hai lớp chạm nhau và máy tính tọa độ. Loại này bấm được bằng bất cứ vật gì nhưng cần lực ấn, kém nhạy và không đa điểm.
+
+## Vì sao màn hình "loạn" khi ướt?
+
+Nước cũng dẫn điện. Giọt nước trên màn hình có thể bị hiểu nhầm là ngón tay, khiến màn hình tự bấm lung tung. Nhiều điện thoại có thuật toán lọc nhiễu, nhưng tốt nhất vẫn nên lau khô trước khi dùng.

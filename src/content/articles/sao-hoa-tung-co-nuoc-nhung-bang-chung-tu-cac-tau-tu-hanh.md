@@ -1,0 +1,36 @@
+---
+title: "Sao Hỏa từng có nước? Những bằng chứng từ các tàu tự hành"
+description: "Lòng sông cạn, khoáng chất hình thành trong nước và băng dưới cực cho thấy Sao Hỏa từng ẩm ướt hơn nhiều so với hôm nay."
+date: 2026-11-29
+category: vu-tru
+imageQuery: "Mars Jezero crater Perseverance"
+tags:
+  - "sao hỏa"
+  - "nước"
+  - "tàu tự hành"
+sources:
+  - name: "Wikipedia (English) – Water on Mars"
+    url: "https://en.wikipedia.org/wiki/Water_on_Mars"
+  - name: "NASA – Mars Exploration"
+    url: "https://science.nasa.gov/mars/"
+---
+
+Ngày nay Sao Hỏa là một hoang mạc lạnh giá, áp suất khí quyển chưa bằng 1% Trái Đất. Nước lỏng gần như không thể tồn tại lâu trên bề mặt. Nhưng hàng tỷ năm trước, bức tranh có thể rất khác.
+
+## Dấu vết sông hồ cổ
+
+Ảnh chụp từ quỹ đạo cho thấy những thung lũng uốn khúc, châu thổ hình quạt và lòng hồ khô. Miệng hố Jezero, nơi tàu Perseverance của NASA hạ cánh năm 2021, được cho là từng là một hồ nước có sông đổ vào. Tàu Curiosity từ năm 2012 cũng tìm thấy đá trầm tích nhiều lớp ở miệng hố Gale, loại đá thường hình thành dưới đáy hồ.
+
+## Khoáng chất "kể chuyện"
+
+Các tàu tự hành đã phát hiện khoáng sét và muối sunfat, những chất thường hình thành khi có nước. Tàu Opportunity từng tìm thấy những viên hematit nhỏ hình cầu, được đặt biệt danh "quả việt quất", cũng là dấu hiệu của môi trường ẩm ướt xưa kia.
+
+## Nước hôm nay ở đâu?
+
+Một lượng lớn nước vẫn còn trên Sao Hỏa, nhưng ở dạng **băng**: trong các chỏm cực và dưới lớp đất ở vĩ độ trung bình. Tàu Phoenix năm 2008 đã đào và nhìn thấy băng nước ngay dưới bề mặt.
+
+## Vì sao Sao Hỏa mất nước?
+
+Sao Hỏa nhỏ hơn Trái Đất, lõi nguội nhanh và mất từ trường toàn cầu từ sớm. Không có "tấm khiên" này, gió Mặt Trời dần thổi bay khí quyển. Khí quyển mỏng đi khiến nước bay hơi và thoát vào vũ trụ. Tàu MAVEN của NASA đã đo được quá trình mất khí này vẫn đang diễn ra.
+
+> Câu hỏi lớn nhất vẫn còn bỏ ngỏ: khi Sao Hỏa còn ẩm ướt, đã từng có sự sống vi sinh ở đó hay chưa? Các mẫu đá do Perseverance thu thập được kỳ vọng sẽ giúp trả lời.

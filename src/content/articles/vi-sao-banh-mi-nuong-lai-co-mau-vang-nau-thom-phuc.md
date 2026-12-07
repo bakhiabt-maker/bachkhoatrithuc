@@ -1,0 +1,34 @@
+---
+title: "Vì sao bánh mì nướng lại có màu vàng nâu thơm phức?"
+description: "Phản ứng Maillard giữa đường và axit amin tạo nên màu nâu và hàng trăm hợp chất mùi thơm trong bánh mì nướng, thịt nướng, cà phê rang."
+date: 2026-11-29
+category: khoa-hoc
+imageQuery: "toast bread Maillard"
+tags:
+  - "phản ứng maillard"
+  - "hóa học thực phẩm"
+  - "nấu ăn"
+sources:
+  - name: "Wikipedia (English) – Maillard reaction"
+    url: "https://en.wikipedia.org/wiki/Maillard_reaction"
+  - name: "Wikipedia (English) – Caramelization"
+    url: "https://en.wikipedia.org/wiki/Caramelization"
+---
+
+Mùi thơm của bánh mì nướng, miếng thịt áp chảo, hạt cà phê vừa rang hay lớp vỏ bánh bao chiên đều có chung một "tác giả": **phản ứng Maillard**, đặt theo tên nhà hóa học người Pháp Louis-Camille Maillard, người mô tả nó năm 1912.
+
+## Phản ứng diễn ra thế nào?
+
+Khi thực phẩm được nung nóng, thường trên khoảng 140°C, các phân tử **đường khử** phản ứng với **axit amin** (thành phần của protein). Chuỗi phản ứng phức tạp này tạo ra hàng trăm hợp chất mới. Một số tạo màu nâu, số khác tạo mùi thơm đặc trưng như mùi bánh, mùi rang, mùi thịt nướng.
+
+## Vì sao luộc không tạo màu nâu?
+
+Nước sôi chỉ đạt khoảng 100°C, chưa đủ nóng để phản ứng Maillard diễn ra mạnh. Hơn nữa bề mặt thực phẩm luôn ướt. Vì thế thịt luộc có màu nhạt, còn thịt nướng, chiên có lớp vỏ vàng nâu thơm. Muốn áp chảo đẹp, đầu bếp thường thấm khô bề mặt thịt trước khi cho vào chảo nóng.
+
+## Đừng nhầm với caramen hóa
+
+**Caramen hóa** là khi đường bị nung nóng một mình, không cần protein, ví dụ khi thắng nước màu kho cá. Phản ứng Maillard cần cả đường và axit amin. Trong nhiều món ăn, hai quá trình diễn ra cùng lúc.
+
+## Nướng vừa đủ thôi
+
+Nướng quá lửa làm thực phẩm cháy đen, có vị đắng. Ở nhiệt độ cao, thực phẩm giàu tinh bột như khoai tây chiên còn có thể tạo ra **acrylamide**, chất được xếp vào nhóm có thể gây ung thư ở người. Các cơ quan an toàn thực phẩm khuyên nên chiên, nướng đến màu vàng thay vì nâu sẫm hay cháy.

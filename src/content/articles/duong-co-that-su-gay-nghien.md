@@ -1,0 +1,41 @@
+---
+title: "Đường có thật sự gây nghiện?"
+description: "Đồ ngọt kích hoạt hệ thống khen thưởng của não, nhưng các nhà khoa học vẫn tranh luận có nên gọi đó là \"nghiện\". WHO khuyến nghị hạn chế đường tự do."
+date: 2026-11-29
+category: suc-khoe
+imageQuery: "sugar cubes"
+tags:
+  - "đường"
+  - "dinh dưỡng"
+  - "não bộ"
+sources:
+  - name: "Wikipedia (English) – Sugar"
+    url: "https://en.wikipedia.org/wiki/Sugar"
+  - name: "WHO – Sugars intake guideline"
+    url: "https://www.who.int/publications/i/item/9789241549028"
+---
+
+Ăn một miếng bánh ngọt, ta muốn ăn thêm miếng nữa. Nhiều người nói đùa mình "nghiện đường". Liệu đó chỉ là cách nói, hay có cơ sở khoa học?
+
+## Đường và hệ thống khen thưởng
+
+Khi ăn đồ ngọt, não giải phóng **dopamine**, chất dẫn truyền thần kinh liên quan đến cảm giác thích thú và động lực. Cơ chế này giúp tổ tiên chúng ta ưu tiên thức ăn giàu năng lượng như trái cây chín trong thời kỳ khan hiếm. Một số thí nghiệm trên chuột cho thấy khi được ăn đường cách quãng, chúng có hành vi giống nghiện như ăn ngấu nghiến và có dấu hiệu "cai".
+
+## Vậy có phải nghiện thật không?
+
+Các nhà khoa học vẫn còn tranh luận. Ở người, bằng chứng về "nghiện đường" theo nghĩa y học như nghiện chất kích thích còn hạn chế. Nhiều chuyên gia cho rằng ta thèm **thực phẩm siêu chế biến** kết hợp đường, chất béo và muối hơn là thèm đường đơn thuần. Dù gọi tên thế nào, việc ăn quá nhiều đường là có thật và gây hại.
+
+## Tác hại của dư thừa đường
+
+- Tăng nguy cơ **thừa cân, béo phì**, tiểu đường type 2.
+- **Sâu răng**: vi khuẩn trong miệng lên men đường, tạo axit ăn mòn men răng.
+- Có liên quan đến gan nhiễm mỡ và bệnh tim mạch.
+
+## Khuyến nghị của WHO
+
+Tổ chức Y tế Thế giới khuyến nghị **đường tự do** chiếm dưới 10% tổng năng lượng mỗi ngày, tốt nhất dưới 5%, tức khoảng 25 g (6 thìa cà phê) với người trưởng thành. Đường tự do là đường được thêm vào thực phẩm, đồ uống, cùng với đường có sẵn trong mật ong, siro, nước ép trái cây. Đường tự nhiên trong trái cây nguyên quả và sữa không tính vào nhóm này.
+
+> Một lon nước ngọt có ga thông thường có thể chứa khoảng 35 g đường, vượt mức khuyến nghị cả ngày.
+
+
+*Bài viết chỉ nhằm cung cấp kiến thức, không thay thế tư vấn của bác sĩ.*

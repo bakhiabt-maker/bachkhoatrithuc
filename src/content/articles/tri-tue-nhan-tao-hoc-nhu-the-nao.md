@@ -1,0 +1,36 @@
+---
+title: "Trí tuệ nhân tạo học như thế nào?"
+description: "Các hệ thống AI hiện đại không được lập trình từng quy tắc mà \"học\" từ dữ liệu, bằng cách điều chỉnh hàng triệu đến hàng tỷ tham số."
+date: 2026-11-30
+category: cong-nghe
+imageQuery: "artificial neural network diagram"
+tags:
+  - "trí tuệ nhân tạo"
+  - "học máy"
+  - "mạng nơ-ron"
+sources:
+  - name: "Wikipedia (English) – Machine learning"
+    url: "https://en.wikipedia.org/wiki/Machine_learning"
+  - name: "Wikipedia (English) – Artificial neural network"
+    url: "https://en.wikipedia.org/wiki/Artificial_neural_network"
+---
+
+Làm sao dạy máy tính nhận ra con mèo trong ảnh? Cách cũ là viết quy tắc: có tai nhọn, có ria, có đuôi… Nhưng mèo có muôn hình vạn trạng, quy tắc nào cũng có ngoại lệ. Trí tuệ nhân tạo (AI) hiện đại đi theo hướng khác: cho máy **xem thật nhiều ví dụ** và để nó tự tìm ra quy luật.
+
+## Học máy: học từ dữ liệu
+
+**Học máy** (machine learning) là cách xây dựng chương trình bằng dữ liệu thay vì quy tắc viết tay. Ta đưa vào hàng nghìn, hàng triệu ảnh đã gắn nhãn "mèo" hoặc "không phải mèo". Chương trình đoán, so với đáp án đúng, rồi tự điều chỉnh để lần sau đoán chính xác hơn. Lặp lại rất nhiều lần, nó dần giỏi lên.
+
+## Mạng nơ-ron nhân tạo
+
+Phần lớn AI ngày nay dùng **mạng nơ-ron nhân tạo**, lấy cảm hứng rất lỏng lẻo từ não người. Mạng gồm nhiều lớp "nơ-ron" là các phép tính đơn giản, nối với nhau bằng các **trọng số**. Lớp đầu có thể nhận ra nét, cạnh. Lớp sau ghép thành hình dạng như mắt, tai. Lớp cuối kết luận "đây là mèo". Khi mạng có nhiều lớp, ta gọi là **học sâu** (deep learning).
+
+Quá trình huấn luyện là tìm bộ trọng số tốt nhất. Thuật toán **lan truyền ngược** tính xem mỗi trọng số góp phần vào sai số bao nhiêu, rồi chỉnh từng chút một.
+
+## Mô hình ngôn ngữ lớn
+
+Các trợ lý trò chuyện như ChatGPT hay Claude dựa trên **mô hình ngôn ngữ lớn**. Chúng được huấn luyện trên lượng văn bản khổng lồ với nhiệm vụ cơ bản là dự đoán từ tiếp theo. Từ nhiệm vụ đơn giản đó, kết hợp với các bước huấn luyện thêm, mô hình học được ngữ pháp, kiến thức và cách lập luận ở mức nhất định.
+
+## Giới hạn cần biết
+
+AI có thể sai một cách rất tự tin, đôi khi "bịa" ra thông tin nghe hợp lý. Nó cũng có thể học theo thiên kiến có sẵn trong dữ liệu. Vì vậy, với thông tin quan trọng, người dùng nên kiểm tra lại từ nguồn đáng tin cậy.

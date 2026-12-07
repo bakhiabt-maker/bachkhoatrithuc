@@ -1,0 +1,42 @@
+---
+title: "Vì sao chúng ta có vân tay?"
+description: "Vân tay hình thành từ trong bụng mẹ và mỗi người một khác, kể cả cặp song sinh cùng trứng. Vậy những đường vân này để làm gì?"
+date: 2026-11-29
+category: kham-pha
+imageQuery: "fingerprint close up"
+tags:
+  - "vân tay"
+  - "cơ thể người"
+  - "hỏi đáp vì sao"
+sources:
+  - name: "Wikipedia (English) – Fingerprint"
+    url: "https://en.wikipedia.org/wiki/Fingerprint"
+  - name: "Wikipedia (English) – Dermatoglyphics"
+    url: "https://en.wikipedia.org/wiki/Dermatoglyphics"
+---
+
+Trên đầu mỗi ngón tay có những đường vân nhỏ uốn lượn thành vòng, xoáy hay hình cung. Chúng là "chữ ký sinh học" đã được dùng để nhận dạng người từ hơn một thế kỷ nay.
+
+## Hình thành từ trong bụng mẹ
+
+Vân tay bắt đầu hình thành khi thai nhi khoảng 10 tuần tuổi và hoàn thiện ở khoảng tuần thứ 17. Hình dạng cụ thể của vân tay phụ thuộc vào gen, nhưng cũng chịu ảnh hưởng bởi những yếu tố ngẫu nhiên trong tử cung: vị trí thai nhi, áp lực, tốc độ phát triển của các lớp da.
+
+Đó là lý do ngay cả cặp **song sinh cùng trứng** có cùng bộ gen cũng có vân tay khác nhau, dù có thể khá giống nhau về kiểu hình.
+
+## Vân tay để làm gì?
+
+Các nhà khoa học vẫn đang tìm hiểu, nhưng có một số giả thuyết:
+
+- **Tăng cảm giác xúc giác**: khi ngón tay lướt trên một bề mặt, các đường vân tạo ra rung động nhỏ, giúp các thụ thể dưới da cảm nhận được kết cấu mịn hay nhám tốt hơn.
+- **Cầm nắm tốt hơn**: các đường vân giúp thoát nước và mồ hôi, tăng độ bám trên một số bề mặt.
+- **Bảo vệ da**: các đường vân có thể giúp da chịu ma sát, hạn chế phồng rộp.
+
+## Từ hiện trường vụ án tới điện thoại
+
+Cuối thế kỷ 19, các nhà khoa học như Henry Faulds và Francis Galton chứng minh vân tay có tính duy nhất và không thay đổi suốt đời. Năm 1892, cảnh sát Argentina lần đầu dùng vân tay để giải một vụ án mạng. Từ đó, vân tay trở thành công cụ quan trọng của ngành điều tra.
+
+Ngày nay, cảm biến vân tay có mặt trên điện thoại, máy tính và khóa cửa. Cảm biến ghi lại các "điểm đặc trưng" như nơi đường vân rẽ nhánh hay kết thúc, rồi so sánh với mẫu đã lưu.
+
+## Người không có vân tay
+
+Có một tình trạng di truyền rất hiếm gọi là **adermatoglyphia**, khiến người mắc không có vân tay. Một số gia đình mắc bệnh này từng gặp khó khăn khi làm thủ tục xuất nhập cảnh vì không thể lấy dấu vân tay.
