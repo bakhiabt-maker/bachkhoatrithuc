@@ -1,0 +1,31 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Base from '../../../layouts/Base.astro';
+import ArticleCard from '../../../components/ArticleCard.astro';
+import { getArticles } from '../../../lib';
+import { CATEGORIES } from '../../../data/categories';
+
+export const getStaticPaths = (async ({ paginate }) => {
+  const all = await getArticles();
+  return CATEGORIES.flatMap((cat) =>
+    paginate(all.filter((a) => a.data.category === cat.slug), { params: { slug: cat.slug }, props: { cat }, pageSize: 24 })
+  );
+}) satisfies GetStaticPaths;
+const { cat, page } = Astro.props;
+---
+<Base title={page.currentPage > 1 ? `${cat.name} – trang ${page.currentPage}` : cat.name} description={cat.description}>
+  <header class="page-head" style={`--c:${cat.color}`}>
+    <h1>{cat.icon} {cat.name}</h1>
+    <p>{cat.description} · {page.total} bài</p>
+  </header>
+  {page.data.length
+    ? <div class="grid">{page.data.map((a) => <ArticleCard article={a} />)}</div>
+    : <p class="empty">Chuyên mục đang được cập nhật, mời bạn quay lại sau.</p>}
+  {page.lastPage > 1 && (
+    <nav class="pager" aria-label="Phân trang">
+      {page.url.prev ? <a href={page.url.prev.endsWith('/') ? page.url.prev : page.url.prev + '/'}>← Mới hơn</a> : <span />}
+      <span>Trang {page.currentPage} / {page.lastPage}</span>
+      {page.url.next ? <a href={page.url.next + '/'}>Cũ hơn →</a> : <span />}
+    </nav>
+  )}
+</Base>

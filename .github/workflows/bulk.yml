@@ -1,0 +1,100 @@
+# Viết hàng loạt: AI lập danh sách đề tài -> 4 máy viết song song (bài + ảnh thật + nguồn) -> gộp -> đăng web
+name: Viết hàng loạt
+on:
+  workflow_dispatch:
+    inputs:
+      tong_so_bai:
+        description: 'Tổng số bài cần viết lần này'
+        default: '100'
+      mo_hinh:
+        description: 'Mẫu AI'
+        type: choice
+        options: [claude-opus-5-5, claude-sonnet-5-5]
+        default: claude-opus-5-5
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: bulk
+  cancel-in-progress: false
+env:
+  ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+  BKTT_MODEL: ${{ inputs.mo_hinh }}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Lập danh sách đề tài
+        run: |
+          test -n "$ANTHROPIC_API_KEY" || { echo "::error::Chưa có secret ANTHROPIC_API_KEY"; exit 1; }
+          PENDING=$(node -e "const fs=require('fs');const q=fs.existsSync('data/topic-queue.json')?JSON.parse(fs.readFileSync('data/topic-queue.json')):[];console.log(q.filter(x=>x.status==='pending').length)")
+          NEED=$(( ${{ inputs.tong_so_bai }} - PENDING ))
+          echo "Đang chờ: $PENDING, cần lập thêm: $NEED"
+          if [ $NEED -gt 0 ]; then node scripts/plan-topics.mjs --total $NEED; fi
+      - name: Lưu danh sách
+        run: |
+          git config user.name "bktt-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/topic-queue.json
+          git diff --cached --quiet || (git commit -m "Danh sách đề tài viết hàng loạt [skip ci]" && git push)
+
+  write:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Viết bài
+        run: node scripts/write-article.mjs --shard ${{ matrix.shard }}/4 --limit $(( (${{ inputs.tong_so_bai }} + 3) / 4 )) || true
+      - name: Lấy ảnh thật cho bài mới
+        run: node scripts/fetch-images.mjs || true
+      - name: Gói các file mới
+        run: |
+          git add -A src/content/articles public/images
+          git diff --cached --name-only > changed.txt
+          wc -l changed.txt
+          tar -czf new-${{ matrix.shard }}.tgz -T changed.txt || tar -czf new-${{ matrix.shard }}.tgz --files-from /dev/null
+      - uses: actions/upload-artifact@v4
+        with:
+          name: new-${{ matrix.shard }}
+          path: new-${{ matrix.shard }}.tgz
+          retention-days: 3
+
+  merge:
+    needs: write
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/download-artifact@v4
+        with: { path: parts }
+      - name: Gộp bài và cập nhật danh sách đề tài
+        run: |
+          for f in parts/*/*.tgz; do tar -xzf "$f"; done
+          node -e "
+            const fs=require('fs');const q=JSON.parse(fs.readFileSync('data/topic-queue.json'));
+            const ids=new Set(fs.readdirSync('src/content/articles').map(f=>(fs.readFileSync('src/content/articles/'+f,'utf8').match(/^topicId: (\d+)/m)||[])[1]).filter(Boolean).map(Number));
+            q.forEach(x=>{if(ids.has(x.id))x.status='done'});fs.writeFileSync('data/topic-queue.json',JSON.stringify(q,null,2));
+            console.log('Đã viết:',q.filter(x=>x.status==='done').length,'/ chờ:',q.filter(x=>x.status==='pending').length)"
+      - name: Lưu và đăng
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "bktt-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A src/content/articles public/images data/topic-queue.json
+          git diff --cached --quiet || (git commit -m "Thêm bài viết hàng loạt [skip ci]" && git push)
+          gh workflow run deploy.yml -f so_bai=0

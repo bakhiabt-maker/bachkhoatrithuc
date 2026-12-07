@@ -16,27 +16,22 @@ import * as z from 'zod/v4';
 import { readdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import YAML from 'yaml';
+import { CATEGORY_GUIDE } from './categories.mjs';
 
 const ARTICLES = 'src/content/articles';
-const MODEL = 'claude-opus-5-5';
+const MODEL = process.env.BKTT_MODEL || 'claude-opus-5-5';
 const BETAS = ['server-side-fallback-2026-07-01'];
 
-const CATEGORIES = {
-  'vu-tru': 'Vũ trụ (thiên văn, hành tinh, thám hiểm không gian)',
-  'khoa-hoc': 'Khoa học (vật lý, hóa học, phát hiện mới)',
-  'cong-nghe': 'Công nghệ (AI, phát minh, thiết bị, năng lượng mới)',
-  'sinh-hoc': 'Thế giới sinh vật (động vật, thực vật, vi sinh vật)',
-  'suc-khoe': 'Sức khỏe (cơ thể người, y học, dinh dưỡng – không đưa lời khuyên điều trị)',
-  'lich-su': 'Lịch sử (nền văn minh, khảo cổ, nhân vật, phát minh xưa)',
-  'trai-dat': 'Trái Đất (địa chất, khí hậu, môi trường, thiên tai)',
-  'kham-pha': 'Khám phá (chuyện lạ có thật, hỏi đáp "vì sao", kỷ lục)',
-};
+const CATEGORIES = CATEGORY_GUIDE;
 
 const args = process.argv.slice(2);
 const opt = (k) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : undefined; };
 const COUNT = Math.max(1, Number(opt('--count') ?? 1));
 const MOCK = !!process.env.BKTT_MOCK;
 const DRAFT = process.env.PUBLISH_MODE === 'draft';
+// Viết theo danh sách đề tài: --shard 0/4 --limit 25 (lấy đề tài pending có id % 4 == 0)
+const QUEUE = 'data/topic-queue.json';
+const SHARD = opt('--shard');
 
 const slugify = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd')
   .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 80).replace(/-$/, '');
@@ -46,7 +41,7 @@ function existingArticles() {
   return readdirSync(ARTICLES).filter((f) => f.endsWith('.md')).map((f) => {
     const m = readFileSync(join(ARTICLES, f), 'utf8').match(/^---\n([\s\S]*?)\n---/);
     const fm = m ? YAML.parse(m[1]) : {};
-    return { slug: f.replace(/\.md$/, ''), title: fm.title, category: fm.category, date: String(fm.date ?? '') };
+    return { slug: f.replace(/\.md$/, ''), title: fm.title, category: fm.category, date: String(fm.date ?? ''), topicId: fm.topicId };
   });
 }
 
@@ -74,15 +69,15 @@ Mọi số liệu và khẳng định phải kiểm chứng được bằng ngu�
 Không bịa số liệu, không phóng đại, không giật tít. Với chủ đề sức khỏe: chỉ cung cấp kiến thức, không chẩn đoán hay khuyên dùng thuốc, nhắc người đọc hỏi ý kiến bác sĩ khi phù hợp.
 Viết bằng tiếng Việt chuẩn, có dấu đầy đủ. Bài viết là nội dung gốc, diễn đạt lại bằng lời của mình, không chép nguyên văn nguồn.`;
 
-async function research(client, category, list) {
+async function research(client, category, list, topic) {
   const recent = list.map((a) => `- ${a.title}`).join('\n');
   const messages = [{
     role: 'user',
     content: `Hôm nay là ${today()}. Hãy viết 1 bài mới cho chuyên mục: ${CATEGORIES[category]}.
 
-1. Chọn một đề tài thú vị, có giá trị kiến thức, ưu tiên phát hiện hoặc sự kiện khoa học mới gần đây (nếu có), hoặc một câu hỏi "vì sao" mà nhiều người tò mò.
+${topic ? `1. Đề tài: "${topic.topic}". Góc nhìn: ${topic.angle}` : `1. Chọn một đề tài thú vị, có giá trị kiến thức, ưu tiên phát hiện hoặc sự kiện khoa học mới gần đây (nếu có), hoặc một câu hỏi "vì sao" mà nhiều người tò mò.
    KHÔNG trùng hoặc gần trùng các bài đã đăng:
-${recent}
+${recent}`}
 2. Dùng công cụ tìm kiếm web để tra cứu và kiểm chứng thông tin từ ít nhất 2 nguồn uy tín.
 3. Viết bài hoàn chỉnh bằng tiếng Việt (600–900 từ, có 3–5 tiêu đề phụ "## "), cuối cùng liệt kê nguồn đã dùng kèm URL đầy đủ.`,
   }];
@@ -127,13 +122,13 @@ function mockArticle() {
   };
 }
 
-async function writeOne(client) {
+async function writeOne(client, topic) {
   const list = existingArticles();
-  const category = pickCategory(list);
+  const category = topic ? topic.category : pickCategory(list);
   let art, seenUrls = new Set();
   if (MOCK) art = mockArticle();
   else {
-    const r = await research(client, category, list);
+    const r = await research(client, category, list, topic);
     seenUrls = r.seenUrls;
     art = await structure(client, r.draft);
   }
@@ -144,7 +139,7 @@ async function writeOne(client) {
   while (existsSync(join(ARTICLES, `${slug}.md`))) slug += '-2';
   const fm = {
     title: art.title, description: art.description, date: today(), category,
-    imageQuery: art.imageQuery, tags: art.tags.map((t) => t.toLowerCase()).slice(0, 5),
+    imageQuery: topic?.imageQuery || art.imageQuery, ...(topic ? { topicId: topic.id } : {}), tags: art.tags.map((t) => t.toLowerCase()).slice(0, 5),
     author: 'Ban biên tập', ...(DRAFT ? { draft: true } : {}), sources,
   };
   const body = art.body.replace(/^#\s.*\n+/, '').trim();
@@ -154,11 +149,20 @@ async function writeOne(client) {
 
 if (!MOCK && !process.env.ANTHROPIC_API_KEY) { console.error('Thiếu ANTHROPIC_API_KEY'); process.exit(1); }
 const client = MOCK ? null : new Anthropic();
+let jobs = Array.from({ length: COUNT }, () => null);
+if (SHARD) {
+  const [i, k] = SHARD.split('/').map(Number);
+  const done = new Set(existingArticles().map((a) => a.topicId).filter(Boolean));
+  const queue = JSON.parse(readFileSync(QUEUE, 'utf8'));
+  jobs = queue.filter((q) => q.status === 'pending' && !done.has(q.id) && q.id % k === i).slice(0, Number(opt('--limit') ?? 1000));
+  console.log(`Phần ${i}/${k}: ${jobs.length} đề tài`);
+}
 let ok = 0;
-for (let i = 0; i < COUNT; i++) {
-  try { await writeOne(client); ok++; } catch (e) {
+for (const topic of jobs) {
+  try { await writeOne(client, topic); ok++; } catch (e) {
     if (e instanceof Anthropic.APIError) console.error(`Lỗi API ${e.status}: ${e.message}`);
     else console.error('Lỗi:', e.message);
   }
 }
-if (ok === 0) process.exit(1);
+console.log(`Xong: ${ok}/${jobs.length} bài`);
+if (ok === 0 && jobs.length) process.exit(1);

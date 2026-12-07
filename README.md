@@ -53,3 +53,9 @@ Sau đó `fetch-images.mjs` lấy 1–3 ảnh thật và dịch chú thích ản
 `scripts/publish-wordpress.mjs` đẩy bài (kèm ảnh, chú thích, nguồn, chuyên mục, thẻ, ảnh đại diện) sang WordPress qua REST API.
 Cần `WP_URL`, `WP_USER`, `WP_APP_PASSWORD` (Application Password tạo trong trang Hồ sơ của WordPress).
 Bài đã đăng được ghi vào `wordpress-published.json` để không đăng trùng.
+
+## Viết hàng loạt
+
+Tab Actions → "Viết hàng loạt" → Run workflow, nhập tổng số bài (ví dụ 100) và mẫu AI.
+AI lập danh sách đề tài đa dạng (`data/topic-queue.json`, không trùng bài cũ), 4 máy viết song song, mỗi bài có nguồn kiểm chứng và 1–3 ảnh thật,
+sau đó tự gộp và đăng lên web. Chạy lại lần nữa sẽ viết tiếp các đề tài còn chờ trước khi lập đề tài mới.

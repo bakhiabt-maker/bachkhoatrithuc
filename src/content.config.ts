@@ -13,6 +13,7 @@ const articles = defineCollection({
     tags: z.array(z.string()).default([]),
     // Từ khóa tiếng Anh để công cụ tự tìm ảnh (Wikimedia Commons / NASA)
     imageQuery: z.string().optional(),
+    topicId: z.number().optional(),
     // 1–3 ảnh thật, mỗi ảnh có tác giả, giấy phép, link nguồn
     images: z.array(z.object({
       src: z.string(),
