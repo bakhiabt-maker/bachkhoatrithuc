@@ -17,7 +17,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Van_der_Waals_force
 images:
   - src: /images/thach-sung-bam-tren-tran-nha-bang-cach-nao/1.jpg
-    alt: The drawing represent a Gecko (Tarentola mauretanica Linnaeus, 1758).
+    alt: Hình vẽ loài tắc kè Tarentola mauretanica
     author: Matteo Gabaglio
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0

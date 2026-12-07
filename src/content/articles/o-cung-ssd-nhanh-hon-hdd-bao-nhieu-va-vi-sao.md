@@ -3,7 +3,7 @@ title: Ổ cứng SSD nhanh hơn HDD bao nhiêu và vì sao?
 description: Ổ HDD đọc dữ liệu bằng đầu từ di chuyển trên đĩa quay, còn SSD lưu dữ liệu trong chip nhớ flash, không có bộ phận chuyển động.
 date: 2026-11-30
 category: cong-nghe
-imageQuery: SSD HDD comparison
+imageQuery: solid state drive hard disk drive
 tags:
   - ssd
   - hdd
@@ -15,14 +15,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Hard_disk_drive
   - name: Wikipedia (English) – Flash memory
     url: https://en.wikipedia.org/wiki/Flash_memory
-images:
-  - src: /images/o-cung-ssd-nhanh-hon-hdd-bao-nhieu-va-vi-sao/1.jpg
-    alt: "An NVIDIA RTX 4090 graphics card (AIB variant: Asus ROG Strix), powered on and operational within my custom-built computer."
-    author: Benlisquare
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Asus_Strix_RTX_4090_operational_corner_view.jpg
 ---
 
 Một trong những cách nâng cấp hiệu quả nhất cho chiếc máy tính cũ là thay ổ cứng HDD bằng **SSD**. Máy có thể khởi động trong vài giây thay vì vài phút. Vì sao lại có sự khác biệt lớn như vậy?

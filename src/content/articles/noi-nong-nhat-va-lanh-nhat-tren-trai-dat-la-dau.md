@@ -15,19 +15,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Lowest_temperature_recorded_on_Earth
 images:
   - src: /images/noi-nong-nhat-va-lanh-nhat-tren-trai-dat-la-dau/1.jpg
-    alt: Death Valley, California
+    alt: Thung lũng Chết (Death Valley), California
     author: JSC
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
     source: NASA Image Library
     sourceUrl: https://images.nasa.gov/details/sts059-s-026
-  - src: /images/noi-nong-nhat-va-lanh-nhat-tren-trai-dat-la-dau/2.jpg
-    alt: Death Valley Heats Up
-    author: NASA/JPL-Caltech
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/PIA23787
 ---
 
 Trái Đất có những nơi khắc nghiệt đến mức khó tin. Dưới đây là những kỷ lục nhiệt độ được Tổ chức Khí tượng Thế giới (WMO) ghi nhận.
@@ -40,9 +33,6 @@ Thung lũng Chết nóng như vậy vì nằm thấp hơn mực nước biển (
 
 Kỷ lục 58°C ở El Azizia (Libya) năm 1922 từng được công nhận suốt 90 năm, nhưng năm 2012 WMO đã hủy bỏ sau khi điều tra phát hiện sai sót trong cách đo.
 
-<!-- auto-img -->
-<figure><img src="/images/noi-nong-nhat-va-lanh-nhat-tren-trai-dat-la-dau/2.jpg" alt="Death Valley Heats Up" loading="lazy" /><figcaption>Death Valley Heats Up. <span class="credit">Ảnh: NASA/JPL-Caltech / <a href="https://images.nasa.gov/details/PIA23787" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Mặt đất còn nóng hơn
 

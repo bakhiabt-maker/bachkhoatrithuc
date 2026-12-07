@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Bullet_Cluster
 images:
   - src: /images/vat-chat-toi-la-gi-85-vat-chat-trong-vu-tru-ta-khong-nhin-thay/1.jpg
-    alt: All galaxies are made up of stars, gas, dust, and dark matter, which are bound together by gravity.
+    alt: Thiên hà gồm sao, khí, bụi và vật chất tối gắn kết với nhau bởi lực hấp dẫn
     author: NASA, ESA, CSA, STScI, J. Jee (Yonsei University, UC Davis), S. Cha (Yonsei Univ
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Bullet_Cluster_(NIRCam_Image)_(bullet-cluster).jpg
   - src: /images/vat-chat-toi-la-gi-85-vat-chat-trong-vu-tru-ta-khong-nhin-thay/2.jpg
-    alt: The Bullet Cluster is made up of two galaxy clusters that are colliding, one moving through the other, about 3.7 billion light-years away in
+    alt: Cụm Viên Đạn (Bullet Cluster) – hai cụm thiên hà va vào nhau, cách ta khoảng 3,7 tỷ năm ánh sáng
     author: "CTIO/NOIRLab/DOE/NSF/AURA Image Processing: T.A. Rector (University of Alaska An"
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Bullet_Cluster_with_DECam_(noirlab2603a).jpg
   - src: /images/vat-chat-toi-la-gi-85-vat-chat-trong-vu-tru-ta-khong-nhin-thay/3.jpg
-    alt: Superimposed mass density contours, caused by gravitational lensing of dark matter.
+    alt: Đường đồng mức khối lượng do hiệu ứng thấu kính hấp dẫn của vật chất tối
     author: User:Mac_Davis
     license: Public domain
     source: Wikimedia Commons
@@ -44,8 +44,9 @@ Tất cả những gì ta nhìn thấy, từ con người, hành tinh, ngôi sao
 
 Năm 1933, nhà thiên văn Thụy Sĩ **Fritz Zwicky** nghiên cứu cụm thiên hà Coma và nhận thấy các thiên hà trong cụm di chuyển quá nhanh. Với lượng vật chất nhìn thấy được, lực hấp dẫn không đủ để giữ chúng lại. Ông cho rằng phải có rất nhiều "vật chất tối" không phát sáng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vat-chat-toi-la-gi-85-vat-chat-trong-vu-tru-ta-khong-nhin-thay/2.jpg" alt="The Bullet Cluster is made up of two galaxy clusters that are colliding, one moving through the other, about 3.7 billion light-years away in" loading="lazy" /><figcaption>The Bullet Cluster is made up of two galaxy clusters that are colliding, one moving through the other, about 3.7 billion light-years away in. <span class="credit">Ảnh: CTIO/NOIRLab/DOE/NSF/AURA Image Processing: T.A. Rector (University of Alaska An / <a href="https://commons.wikimedia.org/wiki/File:Bullet_Cluster_with_DECam_(noirlab2603a).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vat-chat-toi-la-gi-85-vat-chat-trong-vu-tru-ta-khong-nhin-thay/2.jpg" alt="Cụm Viên Đạn (Bullet Cluster) – hai cụm thiên hà va vào nhau, cách ta khoảng 3,7 tỷ năm ánh sáng" loading="lazy" /><figcaption>Cụm Viên Đạn (Bullet Cluster) – hai cụm thiên hà va vào nhau, cách ta khoảng 3,7 tỷ năm ánh sáng. <span class="credit">Ảnh: CTIO/NOIRLab/DOE/NSF/AURA Image Processing: T.A. Rector (University of Alaska An / <a href="https://commons.wikimedia.org/wiki/File:Bullet_Cluster_with_DECam_(noirlab2603a).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thiên hà quay "sai luật"
@@ -54,8 +55,9 @@ Những năm 1970, nhà thiên văn người Mỹ **Vera Rubin** cùng cộng s�
 
 Điều này chỉ có thể giải thích nếu mỗi thiên hà được bao bọc bởi một "quầng" vật chất vô hình khổng lồ, nặng hơn nhiều lần vật chất nhìn thấy được.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vat-chat-toi-la-gi-85-vat-chat-trong-vu-tru-ta-khong-nhin-thay/3.jpg" alt="Superimposed mass density contours, caused by gravitational lensing of dark matter." loading="lazy" /><figcaption>Superimposed mass density contours, caused by gravitational lensing of dark matter.. <span class="credit">Ảnh: User:Mac_Davis / <a href="https://commons.wikimedia.org/wiki/File:Bullet_cluster_lensing.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/vat-chat-toi-la-gi-85-vat-chat-trong-vu-tru-ta-khong-nhin-thay/3.jpg" alt="Đường đồng mức khối lượng do hiệu ứng thấu kính hấp dẫn của vật chất tối" loading="lazy" /><figcaption>Đường đồng mức khối lượng do hiệu ứng thấu kính hấp dẫn của vật chất tối. <span class="credit">Ảnh: User:Mac_Davis / <a href="https://commons.wikimedia.org/wiki/File:Bullet_cluster_lensing.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bằng chứng từ "cụm Viên Đạn"

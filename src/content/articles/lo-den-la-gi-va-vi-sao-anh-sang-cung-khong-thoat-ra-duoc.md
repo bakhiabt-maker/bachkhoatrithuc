@@ -15,26 +15,19 @@ sources:
     url: https://science.nasa.gov/universe/black-holes/
 images:
   - src: /images/lo-den-la-gi-va-vi-sao-anh-sang-cung-khong-thoat-ra-duoc/1.jpg
-    alt: Behemoth Black Hole Found in an Unlikely Place
+    alt: Lỗ đen siêu khối lượng được phát hiện ở một thiên hà bất ngờ (ảnh Hubble)
     author: GSFC
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
     source: NASA Image Library
     sourceUrl: https://images.nasa.gov/details/behemoth-black-hole-found-in-an-unlikely-place_26209716511_o
   - src: /images/lo-den-la-gi-va-vi-sao-anh-sang-cung-khong-thoat-ra-duoc/2.jpg
-    alt: Hubble Helps Find Smallest Known Galaxy Containing a Supermassive Black Hole
+    alt: Hubble giúp tìm ra thiên hà nhỏ nhất từng biết có chứa lỗ đen siêu khối lượng
     author: GSFC
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
     source: NASA Image Library
     sourceUrl: https://images.nasa.gov/details/GSFC_20171208_Archive_e000984
-  - src: /images/lo-den-la-gi-va-vi-sao-anh-sang-cung-khong-thoat-ra-duoc/3.jpg
-    alt: Behemoth Black Hole Found in an Unlikely Place
-    author: GSFC
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/GSFC_20171208_Archive_e000386
 ---
 
 Hãy tưởng tượng bạn ném một quả bóng lên trời. Ném càng mạnh, bóng bay càng cao. Nếu ném đủ nhanh, khoảng 11,2 km/s trên Trái Đất, bóng sẽ thoát hẳn khỏi lực hút của hành tinh. Giờ hãy nghĩ tới một vật thể nặng và đặc đến mức tốc độ thoát còn lớn hơn cả tốc độ ánh sáng. Đó chính là **lỗ đen**.
@@ -45,8 +38,9 @@ Mỗi lỗ đen được bao quanh bởi một mặt cầu tưởng tượng g�
 
 Theo thuyết tương đối rộng của Einstein, khối lượng làm cong không-thời gian. Ở lỗ đen, độ cong lớn tới mức mọi đường đi bên trong chân trời sự kiện đều dẫn vào trung tâm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/lo-den-la-gi-va-vi-sao-anh-sang-cung-khong-thoat-ra-duoc/2.jpg" alt="Hubble Helps Find Smallest Known Galaxy Containing a Supermassive Black Hole" loading="lazy" /><figcaption>Hubble Helps Find Smallest Known Galaxy Containing a Supermassive Black Hole. <span class="credit">Ảnh: GSFC / <a href="https://images.nasa.gov/details/GSFC_20171208_Archive_e000984" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
+<figure><img src="/images/lo-den-la-gi-va-vi-sao-anh-sang-cung-khong-thoat-ra-duoc/2.jpg" alt="Hubble giúp tìm ra thiên hà nhỏ nhất từng biết có chứa lỗ đen siêu khối lượng" loading="lazy" /><figcaption>Hubble giúp tìm ra thiên hà nhỏ nhất từng biết có chứa lỗ đen siêu khối lượng. <span class="credit">Ảnh: GSFC / <a href="https://images.nasa.gov/details/GSFC_20171208_Archive_e000984" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Lỗ đen sinh ra từ đâu?
@@ -54,9 +48,6 @@ Theo thuyết tương đối rộng của Einstein, khối lượng làm cong kh
 - **Lỗ đen khối lượng sao** hình thành khi một ngôi sao rất lớn (thường gấp hơn 20 lần Mặt Trời) cạn nhiên liệu, lõi sụp đổ dưới sức nặng của chính nó.
 - **Lỗ đen siêu khối lượng** nặng từ hàng triệu đến hàng tỷ lần Mặt Trời, nằm ở trung tâm hầu hết các thiên hà lớn. Dải Ngân Hà của chúng ta có lỗ đen Sagittarius A* nặng khoảng 4 triệu lần Mặt Trời.
 
-<!-- auto-img -->
-<figure><img src="/images/lo-den-la-gi-va-vi-sao-anh-sang-cung-khong-thoat-ra-duoc/3.jpg" alt="Behemoth Black Hole Found in an Unlikely Place" loading="lazy" /><figcaption>Behemoth Black Hole Found in an Unlikely Place. <span class="credit">Ảnh: GSFC / <a href="https://images.nasa.gov/details/GSFC_20171208_Archive_e000386" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Làm sao "nhìn thấy" thứ không phát sáng?
 

@@ -16,20 +16,14 @@ sources:
   - name: NASA – Evidence of climate change
     url: https://science.nasa.gov/climate-change/evidence/
 images:
-  - src: /images/hieu-ung-nha-kinh-la-gi-vi-sao-can-co-nhung-khong-nen-qua-nhieu/1.png
-    alt: رسمٌ بياني يُظهر كيفيَّة مُساهمة المُكونات الفرديَّة للغلاف الجوِّي في التأثير الكُلِّي للاحتباس الحراري.
-    author: Bassem Fleifel
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Attribution_of_individual_atmospheric_component_contributions_to_the_terrestrial_greenhouse_effect,_separated_into_feedback_and_forcing_categories_(NASA)-ar.png
   - src: /images/hieu-ung-nha-kinh-la-gi-vi-sao-can-co-nhung-khong-nen-qua-nhieu/2.png
-    alt: This diagram shows the Earth 's " greenhouse effect ." The Earth absorbs some of the energy it receives from the sun and radiates the rest b
+    alt: "Sơ đồ hiệu ứng nhà kính: Trái Đất hấp thụ năng lượng Mặt Trời và giữ lại một phần nhiệt"
     author: US EPA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Earth%27s_greenhouse_effect_(US_EPA,_2012).png
   - src: /images/hieu-ung-nha-kinh-la-gi-vi-sao-can-co-nhung-khong-nen-qua-nhieu/3.png
-    alt: This figure is a simplified, schematic representation of the flows of energy between space, the atmosphere, and the Earth's surface, and sho
+    alt: Sơ đồ đơn giản về dòng năng lượng giữa không gian, khí quyển và bề mặt Trái Đất
     author: Created by Robert A. Rohde and translated in Basque by Josugoni
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
@@ -45,8 +39,9 @@ images:
 
 Các khí nhà kính chính gồm: hơi nước, **carbon dioxide (CO₂)**, metan (CH₄), nitơ oxit (N₂O) và các khí công nghiệp có chứa flo.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hieu-ung-nha-kinh-la-gi-vi-sao-can-co-nhung-khong-nen-qua-nhieu/2.png" alt="This diagram shows the Earth 's &quot; greenhouse effect .&quot; The Earth absorbs some of the energy it receives from the sun and radiates the rest b" loading="lazy" /><figcaption>This diagram shows the Earth 's &quot; greenhouse effect .&quot; The Earth absorbs some of the energy it receives from the sun and radiates the rest b. <span class="credit">Ảnh: US EPA / <a href="https://commons.wikimedia.org/wiki/File:Earth%27s_greenhouse_effect_(US_EPA,_2012).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/hieu-ung-nha-kinh-la-gi-vi-sao-can-co-nhung-khong-nen-qua-nhieu/3.png" alt="Sơ đồ đơn giản về dòng năng lượng giữa không gian, khí quyển và bề mặt Trái Đất" loading="lazy" /><figcaption>Sơ đồ đơn giản về dòng năng lượng giữa không gian, khí quyển và bề mặt Trái Đất. <span class="credit">Ảnh: Created by Robert A. Rohde and translated in Basque by Josugoni / <a href="https://commons.wikimedia.org/wiki/File:Greenhouse_Effect_eu.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ai phát hiện ra?
@@ -56,9 +51,6 @@ Các khí nhà kính chính gồm: hơi nước, **carbon dioxide (CO₂)**, met
 - Năm 1859, John Tyndall (Anh) đo được khả năng hấp thụ nhiệt của hơi nước và CO₂.
 - Năm 1896, Svante Arrhenius (Thụy Điển) tính toán rằng việc tăng CO₂ có thể làm Trái Đất ấm lên.
 
-<!-- auto-img -->
-<figure><img src="/images/hieu-ung-nha-kinh-la-gi-vi-sao-can-co-nhung-khong-nen-qua-nhieu/3.png" alt="This figure is a simplified, schematic representation of the flows of energy between space, the atmosphere, and the Earth's surface, and sho" loading="lazy" /><figcaption>This figure is a simplified, schematic representation of the flows of energy between space, the atmosphere, and the Earth's surface, and sho. <span class="credit">Ảnh: Created by Robert A. Rohde and translated in Basque by Josugoni / <a href="https://commons.wikimedia.org/wiki/File:Greenhouse_Effect_eu.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Khi tấm chăn dày thêm
 

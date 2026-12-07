@@ -15,25 +15,18 @@ sources:
     url: https://en.wikipedia.org/wiki/Đông_Sơn_culture
 images:
   - src: /images/trong-dong-dong-son-bao-vat-ke-chuyen-nguoi-viet-co/1.jpg
-    alt: "NGỌC LŨ BRONZE DRUM Bình Lục District, Hà Nam Province h: 63cm, d: 79.3cm"
+    alt: Trống đồng Ngọc Lũ (Bình Lục, Hà Nam), cao 63 cm, đường kính 79,3 cm
     author: VuThiAnh
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ngoc_Lu.jpg
   - src: /images/trong-dong-dong-son-bao-vat-ke-chuyen-nguoi-viet-co/2.jpg
-    alt: Exhibit in the Vietnam National Museum of Fine Arts - Hanoi, Vietnam.
+    alt: Hiện vật trưng bày tại Bảo tàng Mỹ thuật Việt Nam, Hà Nội
     author: Daderot
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Cover_of_Ngoc_Lu_jar,_from_about_2500_years_ago_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC04742.JPG
-  - src: /images/trong-dong-dong-son-bao-vat-ke-chuyen-nguoi-viet-co/3.jpg
-    alt: An armchair sold in Vientiane, with sculptures from the Ngoc Lu drum .
-    author: Chaoborus
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:DongSongArmchair.jpg
 ---
 
 Ở trung tâm mặt trống là ngôi sao nhiều cánh, xung quanh là những vòng hoa văn: chim Lạc bay, người hóa trang lông chim nhảy múa, nhà sàn mái cong, thuyền chở chiến binh. Trống đồng Đông Sơn như một cuốn "sử ký bằng đồng" của người Việt cổ.
@@ -42,17 +35,15 @@ images:
 
 Tên gọi Đông Sơn xuất phát từ làng Đông Sơn (Thanh Hóa), nơi người ta khai quật được nhiều hiện vật từ những năm 1920. Văn hóa Đông Sơn phát triển khoảng từ thế kỷ 7 TCN đến thế kỷ 1–2 SCN, chủ yếu ở lưu vực sông Hồng, sông Mã, sông Cả. Đây được xem là cơ sở vật chất của thời kỳ các vua Hùng và nhà nước Văn Lang – Âu Lạc.
 
+
 <!-- auto-img -->
-<figure><img src="/images/trong-dong-dong-son-bao-vat-ke-chuyen-nguoi-viet-co/2.jpg" alt="Exhibit in the Vietnam National Museum of Fine Arts - Hanoi, Vietnam." loading="lazy" /><figcaption>Exhibit in the Vietnam National Museum of Fine Arts - Hanoi, Vietnam.. <span class="credit">Ảnh: Daderot / <a href="https://commons.wikimedia.org/wiki/File:Cover_of_Ngoc_Lu_jar,_from_about_2500_years_ago_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC04742.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/trong-dong-dong-son-bao-vat-ke-chuyen-nguoi-viet-co/2.jpg" alt="Hiện vật trưng bày tại Bảo tàng Mỹ thuật Việt Nam, Hà Nội" loading="lazy" /><figcaption>Hiện vật trưng bày tại Bảo tàng Mỹ thuật Việt Nam, Hà Nội. <span class="credit">Ảnh: Daderot / <a href="https://commons.wikimedia.org/wiki/File:Cover_of_Ngoc_Lu_jar,_from_about_2500_years_ago_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC04742.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Kỹ thuật đúc đỉnh cao
 
 Trống được đúc bằng hợp kim đồng thiếc, có trống lớn nặng hàng chục kilôgam. Để đúc được những hoa văn tinh xảo như vậy, người xưa phải làm chủ kỹ thuật làm khuôn và nấu luyện kim loại ở trình độ cao.
 
-<!-- auto-img -->
-<figure><img src="/images/trong-dong-dong-son-bao-vat-ke-chuyen-nguoi-viet-co/3.jpg" alt="An armchair sold in Vientiane, with sculptures from the Ngoc Lu drum ." loading="lazy" /><figcaption>An armchair sold in Vientiane, with sculptures from the Ngoc Lu drum .. <span class="credit">Ảnh: Chaoborus / <a href="https://commons.wikimedia.org/wiki/File:DongSongArmchair.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Những chiếc trống nổi tiếng
 

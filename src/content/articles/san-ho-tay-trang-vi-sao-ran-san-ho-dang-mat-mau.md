@@ -15,19 +15,19 @@ sources:
     url: https://oceanservice.noaa.gov/facts/coral_bleach.html
 images:
   - src: /images/san-ho-tay-trang-vi-sao-ran-san-ho-dang-mat-mau/1.jpg
-    alt: The Great Barrier Reef in Australia has recently been affected by new coral bleaching episode, the fourth one since 2016.
+    alt: Rạn san hô Great Barrier (Úc) bị tẩy trắng
     author: European Union, Copernicus Sentinel-2 imagery
     license: Attribution
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:New_massive_coral_bleaching_event_in_the_Great_Barrier_Reef.jpg
   - src: /images/san-ho-tay-trang-vi-sao-ran-san-ho-dang-mat-mau/2.png
-    alt: The Great Barrier Reef, which is a protected ecosystem and has been designated a UNESCO World Heritage Site since 1981, harbours a large var
+    alt: Rạn san hô Great Barrier – Di sản Thế giới từ năm 1981
     author: European Union, Copernicus Sentinel-2 imagery
     license: Attribution
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Signs_of_Recovery_for_the_Great_Barrier_Reef_coral_(Copernicus).png
   - src: /images/san-ho-tay-trang-vi-sao-ran-san-ho-dang-mat-mau/3.jpg
-    alt: Aerial surveys of nearly 50 reefs off the coast of Queensland, Australia, have revealed extensive coral bleaching in the southern part of th
+    alt: Khảo sát trên không gần 50 rạn san hô ở Queensland cho thấy tẩy trắng trên diện rộng
     author: European Union, Copernicus Sentinel-2 imagery
     license: Attribution
     source: Wikimedia Commons
@@ -42,8 +42,9 @@ Mỗi khối san hô là tập hợp hàng nghìn **polyp**, những con vật n
 
 Bí mật của san hô là những tảo cực nhỏ tên **zooxanthellae** sống bên trong mô của chúng. Tảo quang hợp và chia sẻ đến phần lớn chất dinh dưỡng cho san hô, đổi lại được chỗ ở an toàn. Tảo cũng chính là thứ mang lại màu sắc rực rỡ cho san hô.
 
+
 <!-- auto-img -->
-<figure><img src="/images/san-ho-tay-trang-vi-sao-ran-san-ho-dang-mat-mau/2.png" alt="The Great Barrier Reef, which is a protected ecosystem and has been designated a UNESCO World Heritage Site since 1981, harbours a large var" loading="lazy" /><figcaption>The Great Barrier Reef, which is a protected ecosystem and has been designated a UNESCO World Heritage Site since 1981, harbours a large var. <span class="credit">Ảnh: European Union, Copernicus Sentinel-2 imagery / <a href="https://commons.wikimedia.org/wiki/File:Signs_of_Recovery_for_the_Great_Barrier_Reef_coral_(Copernicus).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
+<figure><img src="/images/san-ho-tay-trang-vi-sao-ran-san-ho-dang-mat-mau/2.png" alt="Rạn san hô Great Barrier – Di sản Thế giới từ năm 1981" loading="lazy" /><figcaption>Rạn san hô Great Barrier – Di sản Thế giới từ năm 1981. <span class="credit">Ảnh: European Union, Copernicus Sentinel-2 imagery / <a href="https://commons.wikimedia.org/wiki/File:Signs_of_Recovery_for_the_Great_Barrier_Reef_coral_(Copernicus).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Khi nước quá nóng
@@ -52,8 +53,9 @@ Nếu nhiệt độ nước biển cao hơn mức bình thường khoảng 1°C 
 
 San hô bị tẩy trắng chưa chết ngay. Nếu nhiệt độ sớm trở lại bình thường, tảo có thể quay lại. Nhưng nếu tình trạng kéo dài, san hô sẽ chết đói và bị rong tảo phủ kín.
 
+
 <!-- auto-img -->
-<figure><img src="/images/san-ho-tay-trang-vi-sao-ran-san-ho-dang-mat-mau/3.jpg" alt="Aerial surveys of nearly 50 reefs off the coast of Queensland, Australia, have revealed extensive coral bleaching in the southern part of th" loading="lazy" /><figcaption>Aerial surveys of nearly 50 reefs off the coast of Queensland, Australia, have revealed extensive coral bleaching in the southern part of th. <span class="credit">Ảnh: European Union, Copernicus Sentinel-2 imagery / <a href="https://commons.wikimedia.org/wiki/File:Extensive_bleaching_in_the_Great_Barrier_Reef_(Copernicus_2024-03-05).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
+<figure><img src="/images/san-ho-tay-trang-vi-sao-ran-san-ho-dang-mat-mau/3.jpg" alt="Khảo sát trên không gần 50 rạn san hô ở Queensland cho thấy tẩy trắng trên diện rộng" loading="lazy" /><figcaption>Khảo sát trên không gần 50 rạn san hô ở Queensland cho thấy tẩy trắng trên diện rộng. <span class="credit">Ảnh: European Union, Copernicus Sentinel-2 imagery / <a href="https://commons.wikimedia.org/wiki/File:Extensive_bleaching_in_the_Great_Barrier_Reef_(Copernicus_2024-03-05).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những đợt tẩy trắng toàn cầu

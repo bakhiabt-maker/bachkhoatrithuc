@@ -15,21 +15,14 @@ sources:
     url: https://science.nasa.gov/mission/webb/
 images:
   - src: /images/kinh-vien-vong-james-webb-nhin-thay-gi-ma-hubble-khong-thay/1.jpg
-    alt: James Webb Space Telescope Mirror Reveal
+    alt: Bộ gương chính của kính James Webb được mở ra trong phòng sạch
     author: NASA/GSFC/Bill Hrybyk
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
     source: NASA Image Library
     sourceUrl: https://images.nasa.gov/details/GSFC_20161102_2016-21507_012
-  - src: /images/kinh-vien-vong-james-webb-nhin-thay-gi-ma-hubble-khong-thay/2.jpg
-    alt: James Webb Space Telescope Mirror Reveal
-    author: NASA/GSFC/Bill Hrybyk
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/GSFC_20161102_2016-21507_025
   - src: /images/kinh-vien-vong-james-webb-nhin-thay-gi-ma-hubble-khong-thay/3.jpg
-    alt: James Webb Space Telescope Mirror Halfway Complete
+    alt: Gương của kính James Webb khi lắp ráp được một nửa
     author: GSFC
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
@@ -45,17 +38,15 @@ Vũ trụ đang giãn nở. Ánh sáng từ những thiên hà rất xa bị "k�
 
 Tia hồng ngoại còn xuyên qua mây bụi tốt hơn, giúp Webb quan sát các ngôi sao đang hình thành bên trong tinh vân, nơi Hubble chỉ thấy một màn bụi tối.
 
+
 <!-- auto-img -->
-<figure><img src="/images/kinh-vien-vong-james-webb-nhin-thay-gi-ma-hubble-khong-thay/2.jpg" alt="James Webb Space Telescope Mirror Reveal" loading="lazy" /><figcaption>James Webb Space Telescope Mirror Reveal. <span class="credit">Ảnh: NASA/GSFC/Bill Hrybyk / <a href="https://images.nasa.gov/details/GSFC_20161102_2016-21507_025" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
+<figure><img src="/images/kinh-vien-vong-james-webb-nhin-thay-gi-ma-hubble-khong-thay/3.jpg" alt="Gương của kính James Webb khi lắp ráp được một nửa" loading="lazy" /><figcaption>Gương của kính James Webb khi lắp ráp được một nửa. <span class="credit">Ảnh: GSFC / <a href="https://images.nasa.gov/details/GSFC_20171208_Archive_e000495" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Lạnh để nhìn rõ
 
 Vật gì ấm cũng phát hồng ngoại, kể cả chính chiếc kính. Vì thế Webb được giữ ở khoảng −230°C nhờ một tấm che nắng 5 lớp rộng cỡ sân tennis. Kính nằm ở điểm Lagrange L2, cách Trái Đất khoảng 1,5 triệu km, luôn quay lưng về phía Mặt Trời, Trái Đất và Mặt Trăng.
 
-<!-- auto-img -->
-<figure><img src="/images/kinh-vien-vong-james-webb-nhin-thay-gi-ma-hubble-khong-thay/3.jpg" alt="James Webb Space Telescope Mirror Halfway Complete" loading="lazy" /><figcaption>James Webb Space Telescope Mirror Halfway Complete. <span class="credit">Ảnh: GSFC / <a href="https://images.nasa.gov/details/GSFC_20171208_Archive_e000495" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Những phát hiện nổi bật
 

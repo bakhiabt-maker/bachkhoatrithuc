@@ -3,7 +3,7 @@ title: Vì sao uống nước đủ lại quan trọng? Một ngày cần bao nh
 description: Nước chiếm khoảng 60% cơ thể người trưởng thành. Nhu cầu nước mỗi người khác nhau, tùy cân nặng, thời tiết và mức vận động.
 date: 2026-11-30
 category: suc-khoe
-imageQuery: glass of water
+imageQuery: drinking water glass
 tags:
   - nước
   - dinh dưỡng
@@ -13,28 +13,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Drinking_water
   - name: Wikipedia (English) – Dehydration
     url: https://en.wikipedia.org/wiki/Dehydration
-images:
-  - src: /images/vi-sao-uong-nuoc-du-lai-quan-trong-mot-ngay-can-bao-nhieu-nuoc/1.jpg
-    alt: Stereo Anaglyphs of River Meanders in Eberswalde Delta
-    author: NASA/JPL/Univ. of Arizona
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/PIA09558
-  - src: /images/vi-sao-uong-nuoc-du-lai-quan-trong-mot-ngay-can-bao-nhieu-nuoc/2.jpg
-    alt: Martian Streambed Evidence Rock in 3-D
-    author: NASA/JPL-Caltech/MSSS
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/PIA16223
-  - src: /images/vi-sao-uong-nuoc-du-lai-quan-trong-mot-ngay-can-bao-nhieu-nuoc/3.jpg
-    alt: STS-35 crewmembers watch a sphere of water float on OV-102's middeck
-    author: JSC
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/s35-15-035
 ---
 
 Nước chiếm khoảng **60%** trọng lượng cơ thể người trưởng thành, ở trẻ sơ sinh còn cao hơn. Ta có thể sống vài tuần không ăn, nhưng chỉ vài ngày nếu không uống nước.
@@ -46,17 +24,11 @@ Nước chiếm khoảng **60%** trọng lượng cơ thể người trưởng t
 - **Đào thải**: thận dùng nước để lọc và loại bỏ chất thải qua nước tiểu.
 - **Bôi trơn**: nước có trong dịch khớp, nước bọt, nước mắt.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-uong-nuoc-du-lai-quan-trong-mot-ngay-can-bao-nhieu-nuoc/2.jpg" alt="Martian Streambed Evidence Rock in 3-D" loading="lazy" /><figcaption>Martian Streambed Evidence Rock in 3-D. <span class="credit">Ảnh: NASA/JPL-Caltech/MSSS / <a href="https://images.nasa.gov/details/PIA16223" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Một ngày cần bao nhiêu?
 
 Câu "uống 8 ly nước mỗi ngày" là lời khuyên dễ nhớ nhưng không chính xác cho mọi người. Một số cơ quan y tế khuyến nghị **tổng lượng nước** (từ cả đồ uống và thức ăn) khoảng 2 lít/ngày với nữ và 2,5 lít/ngày với nam trưởng thành ở điều kiện bình thường. Thức ăn như canh, rau, trái cây cung cấp một phần đáng kể. Bạn cần uống nhiều hơn khi trời nóng, vận động nhiều, sốt hay tiêu chảy.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-uong-nuoc-du-lai-quan-trong-mot-ngay-can-bao-nhieu-nuoc/3.jpg" alt="STS-35 crewmembers watch a sphere of water float on OV-102's middeck" loading="lazy" /><figcaption>STS-35 crewmembers watch a sphere of water float on OV-102's middeck. <span class="credit">Ảnh: JSC / <a href="https://images.nasa.gov/details/s35-15-035" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Dấu hiệu thiếu nước
 

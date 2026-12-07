@@ -15,25 +15,18 @@ sources:
     url: https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD
 images:
   - src: /images/thanh-pompeii-bi-chon-vui-trong-mot-ngay-nhu-the-nao/1.jpg
-    alt: Pompeii, View of Vesuvius from Theatre, with Temple of Isis in foreground.
+    alt: Núi Vesuvius nhìn từ nhà hát Pompeii, phía trước là đền thờ Isis
     author: Gary Todd from Xinzheng, China
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Pompeii_Ruins_%26_Mt._Vesuvius_(48442337717).jpg
   - src: /images/thanh-pompeii-bi-chon-vui-trong-mot-ngay-nhu-the-nao/2.jpg
-    alt: Mount Vesuvius from the ruins of Pompeii.
+    alt: Núi Vesuvius nhìn từ phế tích Pompeii
     author: LeftSocks
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Vesuvius_from_Pompeii_March_2025.jpg
-  - src: /images/thanh-pompeii-bi-chon-vui-trong-mot-ngay-nhu-the-nao/3.jpg
-    alt: Ruins of Pompeii, Vesuvius
-    author: Silar
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:02004_Ruins_of_Pompeii,_Vesuvius.jpg
 ---
 
 Pompeii là một thành phố La Mã sầm uất gần vịnh Naples (Ý), với khoảng 10.000–20.000 cư dân. Năm 79, chỉ trong khoảng một ngày, nó biến mất dưới lớp tro núi lửa.
@@ -44,17 +37,15 @@ Núi lửa **Vesuvius** đã yên lặng hàng trăm năm, người dân không 
 
 Ngày phun trào truyền thống là 24/8 theo thư của Pliny Trẻ, người chứng kiến từ bên kia vịnh. Tuy nhiên, một dòng chữ than phát hiện năm 2018 cùng các bằng chứng khác khiến nhiều nhà khảo cổ cho rằng thảm họa có thể xảy ra vào khoảng tháng 10.
 
+
 <!-- auto-img -->
-<figure><img src="/images/thanh-pompeii-bi-chon-vui-trong-mot-ngay-nhu-the-nao/2.jpg" alt="Mount Vesuvius from the ruins of Pompeii." loading="lazy" /><figcaption>Mount Vesuvius from the ruins of Pompeii.. <span class="credit">Ảnh: LeftSocks / <a href="https://commons.wikimedia.org/wiki/File:Vesuvius_from_Pompeii_March_2025.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/thanh-pompeii-bi-chon-vui-trong-mot-ngay-nhu-the-nao/2.jpg" alt="Núi Vesuvius nhìn từ phế tích Pompeii" loading="lazy" /><figcaption>Núi Vesuvius nhìn từ phế tích Pompeii. <span class="credit">Ảnh: LeftSocks / <a href="https://commons.wikimedia.org/wiki/File:Vesuvius_from_Pompeii_March_2025.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bị lãng quên rồi tái phát hiện
 
 Thành phố bị vùi dưới lớp tro dày 4–6 mét và dần bị lãng quên. Đến thế kỷ 18, các cuộc khai quật có hệ thống mới bắt đầu.
 
-<!-- auto-img -->
-<figure><img src="/images/thanh-pompeii-bi-chon-vui-trong-mot-ngay-nhu-the-nao/3.jpg" alt="Ruins of Pompeii, Vesuvius" loading="lazy" /><figcaption>Ruins of Pompeii, Vesuvius. <span class="credit">Ảnh: Silar / <a href="https://commons.wikimedia.org/wiki/File:02004_Ruins_of_Pompeii,_Vesuvius.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## "Bức ảnh" của đời sống La Mã
 

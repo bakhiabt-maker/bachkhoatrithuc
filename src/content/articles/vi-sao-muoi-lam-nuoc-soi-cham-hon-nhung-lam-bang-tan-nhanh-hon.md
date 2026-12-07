@@ -3,7 +3,7 @@ title: Vì sao muối làm nước sôi chậm hơn nhưng làm băng tan nhanh 
 description: Hòa tan muối vào nước làm tăng nhiệt độ sôi và hạ nhiệt độ đông đặc. Đó là lý do người ta rải muối lên đường băng ở xứ lạnh.
 date: 2026-11-30
 category: khoa-hoc
-imageQuery: salt crystals
+imageQuery: rock salt road ice
 tags:
   - muối
   - hóa học
@@ -13,28 +13,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Freezing-point_depression
   - name: Wikipedia (English) – Boiling-point elevation
     url: https://en.wikipedia.org/wiki/Boiling-point_elevation
-images:
-  - src: /images/vi-sao-muoi-lam-nuoc-soi-cham-hon-nhung-lam-bang-tan-nhanh-hon/1.jpg
-    alt: Crystals May Have Formed in Drying Martian Lake
-    author: NASA/JPL-Caltech/MSSS
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/PIA19077
-  - src: /images/vi-sao-muoi-lam-nuoc-soi-cham-hon-nhung-lam-bang-tan-nhanh-hon/2.jpg
-    alt: ARC-1989-AC89-0068-1
-    author: Bill Clark
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/ARC-1989-AC89-0068-1
-  - src: /images/vi-sao-muoi-lam-nuoc-soi-cham-hon-nhung-lam-bang-tan-nhanh-hon/3.jpg
-    alt: ARC-1989-AC89-0569
-    author: Tom Trower
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/ARC-1989-AC89-0569
 ---
 
 Nhiều người nêm muối vào nồi nước để "sôi nhanh hơn". Thực tế muối làm điều ngược lại, dù hiệu ứng rất nhỏ. Còn ở các nước lạnh, xe rải muối chạy khắp đường mùa đông để làm tan băng. Cả hai hiện tượng có chung một gốc.
@@ -43,17 +21,11 @@ Nhiều người nêm muối vào nồi nước để "sôi nhanh hơn". Thực 
 
 Khi hòa tan một chất như muối vào nước, các hạt chất tan xen vào giữa các phân tử nước. Điều này làm thay đổi một số tính chất của dung dịch, không phụ thuộc chất tan là gì mà chủ yếu phụ thuộc **số lượng hạt**. Các nhà hóa học gọi đó là **tính chất tập hợp**.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-muoi-lam-nuoc-soi-cham-hon-nhung-lam-bang-tan-nhanh-hon/2.jpg" alt="ARC-1989-AC89-0068-1" loading="lazy" /><figcaption>ARC-1989-AC89-0068-1. <span class="credit">Ảnh: Bill Clark / <a href="https://images.nasa.gov/details/ARC-1989-AC89-0068-1" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Sôi ở nhiệt độ cao hơn
 
 Muốn sôi, các phân tử nước phải thoát ra thành hơi. Các hạt muối "chiếm chỗ" ở bề mặt và giữ nước lại, nên cần nhiệt độ cao hơn một chút mới sôi. Tuy nhiên, với lượng muối nêm nấu thông thường, nhiệt độ sôi chỉ tăng chưa tới 1°C. Muối chủ yếu giúp món ăn đậm vị, không làm nước sôi nhanh hay chậm đáng kể.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-muoi-lam-nuoc-soi-cham-hon-nhung-lam-bang-tan-nhanh-hon/3.jpg" alt="ARC-1989-AC89-0569" loading="lazy" /><figcaption>ARC-1989-AC89-0569. <span class="credit">Ảnh: Tom Trower / <a href="https://images.nasa.gov/details/ARC-1989-AC89-0569" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Đông đặc ở nhiệt độ thấp hơn
 

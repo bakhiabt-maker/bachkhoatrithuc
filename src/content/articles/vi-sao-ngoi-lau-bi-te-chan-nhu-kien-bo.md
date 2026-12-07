@@ -13,21 +13,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Paresthesia
 images:
   - src: /images/vi-sao-ngoi-lau-bi-te-chan-nhu-kien-bo/1.jpg
-    alt: Praying women in Nepal
+    alt: Phụ nữ ngồi khoanh chân cầu nguyện ở Nepal
     author: "Original: Anton Gutmann Derivative work: Radomianin"
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Evening_pray_(edited).jpg
-  - src: /images/vi-sao-ngoi-lau-bi-te-chan-nhu-kien-bo/2.jpg
-    alt: Cross-Legged in the Corner
-    author: Michael Coghlan from Adelaide, Australia
-    license: CC BY-SA 2.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Cross-Legged_in_the_Corner_(5960604869).jpg
   - src: /images/vi-sao-ngoi-lau-bi-te-chan-nhu-kien-bo/3.jpg
-    alt: "object type: portrait statue - description: portrait of Gebu, an old master of the royal treasury, sitting cross-legged on the floor, restin"
+    alt: Tượng quan coi kho Gebu ngồi xếp bằng (Ai Cập cổ đại)
     author: ArchaiOptix
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -46,17 +39,15 @@ Khi bạn ngồi đè lên chân trong thời gian dài, dây thần kinh bị *
 - Giai đoạn đầu: chân giảm cảm giác, thấy "tê dại", như không còn là chân mình.
 - Có lúc cử động chân cũng khó khăn vì tín hiệu điều khiển cơ bị ảnh hưởng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-ngoi-lau-bi-te-chan-nhu-kien-bo/2.jpg" alt="Cross-Legged in the Corner" loading="lazy" /><figcaption>Cross-Legged in the Corner. <span class="credit">Ảnh: Michael Coghlan from Adelaide, Australia / <a href="https://commons.wikimedia.org/wiki/File:Cross-Legged_in_the_Corner_(5960604869).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-ngoi-lau-bi-te-chan-nhu-kien-bo/3.jpg" alt="Tượng quan coi kho Gebu ngồi xếp bằng (Ai Cập cổ đại)" loading="lazy" /><figcaption>Tượng quan coi kho Gebu ngồi xếp bằng (Ai Cập cổ đại). <span class="credit">Ảnh: ArchaiOptix / <a href="https://commons.wikimedia.org/wiki/File:Portrait_statue_of_Gebu_sitting_cross-legged_08.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## "Kiến bò" khi đứng dậy
 
 Khi bạn thay đổi tư thế, áp lực được giải phóng, máu và oxy quay lại. Các dây thần kinh "thức dậy" nhưng chưa ổn định, chúng bắn ra những tín hiệu lộn xộn, ngẫu nhiên lên não. Não diễn giải những tín hiệu hỗn loạn ấy thành cảm giác châm chích, rần rần, như kiến bò hay kim châm. Sau vài phút, mọi thứ trở lại bình thường.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-ngoi-lau-bi-te-chan-nhu-kien-bo/3.jpg" alt="object type: portrait statue - description: portrait of Gebu, an old master of the royal treasury, sitting cross-legged on the floor, restin" loading="lazy" /><figcaption>object type: portrait statue - description: portrait of Gebu, an old master of the royal treasury, sitting cross-legged on the floor, restin. <span class="credit">Ảnh: ArchaiOptix / <a href="https://commons.wikimedia.org/wiki/File:Portrait_statue_of_Gebu_sitting_cross-legged_08.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Cùi chỏ "điện giật"
 

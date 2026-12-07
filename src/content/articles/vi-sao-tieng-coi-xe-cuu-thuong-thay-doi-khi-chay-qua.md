@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Redshift
 images:
   - src: /images/vi-sao-tieng-coi-xe-cuu-thuong-thay-doi-khi-chay-qua/1.jpg
-    alt: St John Mercedes ambulance travelling at speed with lights and siren near Cumberland and Stuart Streets, Dunedin, New Zealand.
+    alt: Xe cứu thương chạy nhanh, bật đèn và còi ở Dunedin, New Zealand
     author: Benchill
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:St_John_ambulance_Dunedin.jpg
   - src: /images/vi-sao-tieng-coi-xe-cuu-thuong-thay-doi-khi-chay-qua/2.jpg
-    alt: 1958 Holden FC ambulance siren.
+    alt: Còi của xe cứu thương Holden FC đời 1958
     author: sv1ambo
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:1958_Holden_FC_ambulance_(5456897971).jpg
   - src: /images/vi-sao-tieng-coi-xe-cuu-thuong-thay-doi-khi-chay-qua/3.jpg
-    alt: 1969 Cadillac Superior Rescuer High Top ambulance siren horns.
+    alt: Còi của xe cứu thương Cadillac đời 1969
     author: sv1ambo
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -50,16 +50,18 @@ images:
 
 Hãy tưởng tượng bạn thả những viên đá xuống mặt nước trong khi đi bộ dọc bờ ao: các vòng sóng phía trước bạn dày đặc hơn, phía sau thưa hơn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-tieng-coi-xe-cuu-thuong-thay-doi-khi-chay-qua/2.jpg" alt="1958 Holden FC ambulance siren." loading="lazy" /><figcaption>1958 Holden FC ambulance siren.. <span class="credit">Ảnh: sv1ambo / <a href="https://commons.wikimedia.org/wiki/File:1958_Holden_FC_ambulance_(5456897971).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-tieng-coi-xe-cuu-thuong-thay-doi-khi-chay-qua/2.jpg" alt="Còi của xe cứu thương Holden FC đời 1958" loading="lazy" /><figcaption>Còi của xe cứu thương Holden FC đời 1958. <span class="credit">Ảnh: sv1ambo / <a href="https://commons.wikimedia.org/wiki/File:1958_Holden_FC_ambulance_(5456897971).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Christian Doppler và ban nhạc trên tàu hỏa
 
 Năm 1842, nhà vật lý người Áo **Christian Doppler** đề xuất hiệu ứng này khi nghiên cứu màu sắc của ánh sáng từ các ngôi sao đôi. Năm 1845, nhà khoa học Hà Lan Buys Ballot kiểm chứng bằng một thí nghiệm thú vị: ông cho một nhóm nhạc công thổi kèn một nốt cố định trên toa tàu hỏa đang chạy, trong khi những người có khả năng cảm âm tốt đứng bên đường ray ghi lại cao độ họ nghe được.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-tieng-coi-xe-cuu-thuong-thay-doi-khi-chay-qua/3.jpg" alt="1969 Cadillac Superior Rescuer High Top ambulance siren horns." loading="lazy" /><figcaption>1969 Cadillac Superior Rescuer High Top ambulance siren horns.. <span class="credit">Ảnh: sv1ambo / <a href="https://commons.wikimedia.org/wiki/File:1969_Cadillac_Superior_Rescuer_High_Top_ambulance_(5410304628).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-tieng-coi-xe-cuu-thuong-thay-doi-khi-chay-qua/3.jpg" alt="Còi của xe cứu thương Cadillac đời 1969" loading="lazy" /><figcaption>Còi của xe cứu thương Cadillac đời 1969. <span class="credit">Ảnh: sv1ambo / <a href="https://commons.wikimedia.org/wiki/File:1969_Cadillac_Superior_Rescuer_High_Top_ambulance_(5410304628).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ứng dụng khắp nơi

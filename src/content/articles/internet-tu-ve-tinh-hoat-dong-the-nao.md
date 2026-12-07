@@ -17,21 +17,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Starlink
 images:
   - src: /images/internet-tu-ve-tinh-hoat-dong-the-nao/1.jpg
-    alt: A HughesNet satellite internet dish at a cabin - (C) 2018 Tony Webster
+    alt: Chảo thu internet vệ tinh trên một căn nhà gỗ
     author: Tony Webster from Minneapolis, Minnesota, United States
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:HughesNet_Satellite_Internet_Dish_at_Rural_Cabin_(42696447671).jpg
-  - src: /images/internet-tu-ve-tinh-hoat-dong-the-nao/2.jpg
-    alt: Steelwork contractors' internet satellite dish at the new Derby Arena
-    author: Steve Fareham
-    license: CC BY-SA 2.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Steelwork_contractors%27_internet_satellite_dish_at_the_new_Derby_Arena_-_geograph.org.uk_-_3571203.jpg
   - src: /images/internet-tu-ve-tinh-hoat-dong-the-nao/3.jpg
-    alt: Internet satellite dish that serves entirety of rarotonga
+    alt: Chảo vệ tinh cung cấp internet cho cả đảo Rarotonga
     author: Sleeps-Darkly
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -47,8 +40,9 @@ Trong nhiều thập kỷ, Internet vệ tinh dựa vào các **vệ tinh địa
 
 Nhược điểm lớn là **độ trễ**: tín hiệu phải đi lên vệ tinh và xuống mặt đất, tổng quãng đường hơn 70.000 km cho mỗi chiều truyền. Độ trễ khứ hồi thường khoảng 600 mili giây trở lên, khiến gọi video, chơi game trực tuyến rất khó khăn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/internet-tu-ve-tinh-hoat-dong-the-nao/2.jpg" alt="Steelwork contractors' internet satellite dish at the new Derby Arena" loading="lazy" /><figcaption>Steelwork contractors' internet satellite dish at the new Derby Arena. <span class="credit">Ảnh: Steve Fareham / <a href="https://commons.wikimedia.org/wiki/File:Steelwork_contractors%27_internet_satellite_dish_at_the_new_Derby_Arena_-_geograph.org.uk_-_3571203.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/internet-tu-ve-tinh-hoat-dong-the-nao/3.jpg" alt="Chảo vệ tinh cung cấp internet cho cả đảo Rarotonga" loading="lazy" /><figcaption>Chảo vệ tinh cung cấp internet cho cả đảo Rarotonga. <span class="credit">Ảnh: Sleeps-Darkly / <a href="https://commons.wikimedia.org/wiki/File:Rarotonga,_Internet_satellite_dish,_2019-01-07.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thế hệ mới: chòm vệ tinh quỹ đạo thấp
@@ -57,9 +51,6 @@ Các hệ thống mới đặt vệ tinh ở **quỹ đạo thấp** (LEO), kho�
 
 Nhưng ở độ cao thấp, mỗi vệ tinh chỉ phủ sóng một vùng nhỏ và bay vụt qua bầu trời trong vài phút. Để có kết nối liên tục, cần **hàng nghìn vệ tinh** hoạt động phối hợp, tạo thành một "chòm sao" nhân tạo. Một số hệ thống còn dùng tia laser để truyền dữ liệu trực tiếp giữa các vệ tinh.
 
-<!-- auto-img -->
-<figure><img src="/images/internet-tu-ve-tinh-hoat-dong-the-nao/3.jpg" alt="Internet satellite dish that serves entirety of rarotonga" loading="lazy" /><figcaption>Internet satellite dish that serves entirety of rarotonga. <span class="credit">Ảnh: Sleeps-Darkly / <a href="https://commons.wikimedia.org/wiki/File:Rarotonga,_Internet_satellite_dish,_2019-01-07.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Ăng-ten tự "lái" sóng
 

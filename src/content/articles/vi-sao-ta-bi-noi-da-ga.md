@@ -15,26 +15,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Arrector_pili_muscle
 images:
   - src: /images/vi-sao-ta-bi-noi-da-ga/1.jpg
-    alt: A cloudy 🌨️ weather with cold breeze wind gently touching my skin arousing goosebumps
+    alt: Da nổi gai ốc khi gặp gió lạnh
     author: Bibek101
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ghodaghodi_lake_a_beautiful_part_of_far-west_Nepal.jpg
-  - src: /images/vi-sao-ta-bi-noi-da-ga/2.jpg
-    alt: This is a photo of ASI monument number
-    author: Aditirathod88
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:The_reveal..at_last_the_Taj_Mahal_03.JPG
-  - src: /images/vi-sao-ta-bi-noi-da-ga/3.jpg
-    alt: This is a photo of ASI monument number
-    author: Aditirathod88
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:The_reveal..at_last_the_Taj_Mahal_07.JPG
 ---
 
 Gió lạnh thổi qua, hay khi xem một cảnh phim cảm động, làn da bỗng lấm tấm những nốt nhỏ, lông tay dựng đứng. Hiện tượng này gọi là **nổi da gà**.
@@ -43,9 +29,6 @@ Gió lạnh thổi qua, hay khi xem một cảnh phim cảm động, làn da b�
 
 Ở chân mỗi sợi lông có một bó cơ rất nhỏ gọi là **cơ dựng lông**. Khi hệ thần kinh giao cảm được kích hoạt, các cơ này co lại, kéo sợi lông dựng lên và đẩy vùng da quanh chân lông nhô lên thành những nốt nhỏ. Đây là phản xạ tự động, ta không điều khiển được.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-ta-bi-noi-da-ga/2.jpg" alt="This is a photo of ASI monument number" loading="lazy" /><figcaption>This is a photo of ASI monument number. <span class="credit">Ảnh: Aditirathod88 / <a href="https://commons.wikimedia.org/wiki/File:The_reveal..at_last_the_Taj_Mahal_03.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Di sản từ tổ tiên
 
@@ -55,9 +38,6 @@ Với các loài thú nhiều lông, phản xạ này rất hữu ích:
 
 Con người đã mất phần lớn lớp lông dày, nên nổi da gà không còn giúp ích nhiều. Các nhà khoa học coi đây là một **phản xạ còn sót lại** trong quá trình tiến hóa.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-ta-bi-noi-da-ga/3.jpg" alt="This is a photo of ASI monument number" loading="lazy" /><figcaption>This is a photo of ASI monument number. <span class="credit">Ảnh: Aditirathod88 / <a href="https://commons.wikimedia.org/wiki/File:The_reveal..at_last_the_Taj_Mahal_07.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Nổi da gà vì cảm xúc
 

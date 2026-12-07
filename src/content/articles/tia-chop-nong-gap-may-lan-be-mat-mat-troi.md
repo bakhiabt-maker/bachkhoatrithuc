@@ -3,7 +3,7 @@ title: Tia chớp nóng gấp mấy lần bề mặt Mặt Trời?
 description: Kênh tia chớp có thể đạt khoảng 30.000°C, nóng gấp khoảng 5 lần bề mặt Mặt Trời. Sấm là tiếng nổ của không khí giãn nở đột ngột.
 date: 2026-11-30
 category: khoa-hoc
-imageQuery: lightning strike night
+imageQuery: lightning bolt thunderstorm
 tags:
   - sét
   - điện
@@ -13,14 +13,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Lightning
   - name: NOAA – Lightning
     url: https://www.weather.gov/safety/lightning
-images:
-  - src: /images/tia-chop-nong-gap-may-lan-be-mat-mat-troi/1.jpg
-    alt: A blue-green airglow blankets the bright city lights of the eastern United States
-    author: JSC
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/iss073e0982450
 ---
 
 Một tia sét chỉ kéo dài vài phần nghìn giây, nhưng kênh không khí nó đi qua có thể nóng tới khoảng **30.000°C**, gấp khoảng 5 lần nhiệt độ bề mặt Mặt Trời (khoảng 5.500°C).

@@ -15,7 +15,7 @@ sources:
     url: https://www.iea.org/reports/global-ev-outlook-2024
 images:
   - src: /images/xe-dien-co-thuc-su-sach-hon-xe-xang/1.jpg
-    alt: David Norris with Ford Focus electric cars
+    alt: Xe điện Ford Focus
     author: Fred Deaton
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/

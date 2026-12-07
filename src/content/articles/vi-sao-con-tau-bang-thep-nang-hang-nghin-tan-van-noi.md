@@ -14,22 +14,15 @@ sources:
   - name: Wikipedia (English) – Buoyancy
     url: https://en.wikipedia.org/wiki/Buoyancy
 images:
-  - src: /images/vi-sao-con-tau-bang-thep-nang-hang-nghin-tan-van-noi/1.jpg
-    alt: Damaged container ship, M/V ZIM KINGSTON - IMO 9389693, after losing 109 containers due to an on-board fire and a follow-up storm.
-    author: Gordon Leggett
-    license: CC BY 4.0
-    licenseUrl: https://creativecommons.org/licenses/by/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:2021-11-19_Damaged_container_ship,_MV_ZIM_KINGSTON_-_IMO_9389693.jpg
   - src: /images/vi-sao-con-tau-bang-thep-nang-hang-nghin-tan-van-noi/2.jpg
-    alt: MSC HARMONY III (container ship, 2006, IMO 9309411) in Port Koper (SIKOP, 2024)
+    alt: Tàu container MSC Harmony III tại cảng Koper (Slovenia)
     author: Petar Milošević
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:MSC_HARMONY_III_(container_ship,_2006)_in_Port_Koper_(SIKOP,_2024).jpg
   - src: /images/vi-sao-con-tau-bang-thep-nang-hang-nghin-tan-van-noi/3.jpg
-    alt: "IMO: 9784295 Name: MAERSK HANOI General vessel type: Cargo - Hazard A (Major) Detailed vessel type: Container Ship Navigational Status: Acti"
+    alt: Tàu container Maersk Hanoi
     author: Petar Milošević
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -43,8 +36,9 @@ Thả một chiếc đinh sắt vào chậu nước, nó chìm ngay. Nhưng nh�
 
 Theo giai thoại, nhà bác học Hy Lạp Archimedes (thế kỷ 3 TCN) được nhà vua nhờ kiểm tra xem chiếc vương miện có phải vàng nguyên chất không. Khi bước vào bồn tắm và thấy nước dâng lên, ông chợt nghĩ ra cách giải và chạy ra đường kêu lên "Eureka!" ("Tìm ra rồi!"). Câu chuyện có thể đã được thêm thắt, nhưng nguyên lý ông tìm ra thì hoàn toàn có thật.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-con-tau-bang-thep-nang-hang-nghin-tan-van-noi/2.jpg" alt="MSC HARMONY III (container ship, 2006, IMO 9309411) in Port Koper (SIKOP, 2024)" loading="lazy" /><figcaption>MSC HARMONY III (container ship, 2006, IMO 9309411) in Port Koper (SIKOP, 2024). <span class="credit">Ảnh: Petar Milošević / <a href="https://commons.wikimedia.org/wiki/File:MSC_HARMONY_III_(container_ship,_2006)_in_Port_Koper_(SIKOP,_2024).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-con-tau-bang-thep-nang-hang-nghin-tan-van-noi/3.jpg" alt="Tàu container Maersk Hanoi" loading="lazy" /><figcaption>Tàu container Maersk Hanoi. <span class="credit">Ảnh: Petar Milošević / <a href="https://commons.wikimedia.org/wiki/File:MAERSK_HANOI_Container_Ship_(Port_Koper_SIKOP,_2023).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nguyên lý Archimedes
@@ -54,9 +48,6 @@ Một vật nhúng trong chất lỏng chịu một **lực đẩy hướng lên
 - Nếu vật nặng hơn lượng nước nó chiếm chỗ khi chìm hoàn toàn, nó chìm.
 - Nếu vật có thể chiếm chỗ một lượng nước có trọng lượng bằng chính nó trước khi chìm hẳn, nó nổi.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-con-tau-bang-thep-nang-hang-nghin-tan-van-noi/3.jpg" alt="IMO: 9784295 Name: MAERSK HANOI General vessel type: Cargo - Hazard A (Major) Detailed vessel type: Container Ship Navigational Status: Acti" loading="lazy" /><figcaption>IMO: 9784295 Name: MAERSK HANOI General vessel type: Cargo - Hazard A (Major) Detailed vessel type: Container Ship Navigational Status: Acti. <span class="credit">Ảnh: Petar Milošević / <a href="https://commons.wikimedia.org/wiki/File:MAERSK_HANOI_Container_Ship_(Port_Koper_SIKOP,_2023).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Bí quyết: hình dạng rỗng
 

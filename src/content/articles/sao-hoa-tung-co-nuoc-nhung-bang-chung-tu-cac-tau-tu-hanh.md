@@ -15,21 +15,21 @@ sources:
     url: https://science.nasa.gov/mars/
 images:
   - src: /images/sao-hoa-tung-co-nuoc-nhung-bang-chung-tu-cac-tau-tu-hanh/1.jpg
-    alt: Mars Landing Sites, Including Perseverance (Illustration)
+    alt: Các điểm hạ cánh trên Sao Hỏa, gồm cả tàu Perseverance (minh họa)
     author: NASA/JPL-Caltech
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
     source: NASA Image Library
     sourceUrl: https://images.nasa.gov/details/PIA24320
   - src: /images/sao-hoa-tung-co-nuoc-nhung-bang-chung-tu-cac-tau-tu-hanh/2.jpg
-    alt: Exploring Majestic Jezero Crater (Illustration)
+    alt: Hố Jezero – nơi từng là một hồ nước cổ (minh họa)
     author: NASA/JPL-Caltech
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
     source: NASA Image Library
     sourceUrl: https://images.nasa.gov/details/PIA24309
   - src: /images/sao-hoa-tung-co-nuoc-nhung-bang-chung-tu-cac-tau-tu-hanh/3.jpg
-    alt: An Expanse for Perseverance to Explore
+    alt: Vùng địa hình rộng lớn mà tàu Perseverance khám phá
     author: NASA/JPL-Caltech/ASU/MSSS
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
@@ -43,16 +43,18 @@ Ngày nay Sao Hỏa là một hoang mạc lạnh giá, áp suất khí quyển c
 
 Ảnh chụp từ quỹ đạo cho thấy những thung lũng uốn khúc, châu thổ hình quạt và lòng hồ khô. Miệng hố Jezero, nơi tàu Perseverance của NASA hạ cánh năm 2021, được cho là từng là một hồ nước có sông đổ vào. Tàu Curiosity từ năm 2012 cũng tìm thấy đá trầm tích nhiều lớp ở miệng hố Gale, loại đá thường hình thành dưới đáy hồ.
 
+
 <!-- auto-img -->
-<figure><img src="/images/sao-hoa-tung-co-nuoc-nhung-bang-chung-tu-cac-tau-tu-hanh/2.jpg" alt="Exploring Majestic Jezero Crater (Illustration)" loading="lazy" /><figcaption>Exploring Majestic Jezero Crater (Illustration). <span class="credit">Ảnh: NASA/JPL-Caltech / <a href="https://images.nasa.gov/details/PIA24309" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
+<figure><img src="/images/sao-hoa-tung-co-nuoc-nhung-bang-chung-tu-cac-tau-tu-hanh/2.jpg" alt="Hố Jezero – nơi từng là một hồ nước cổ (minh họa)" loading="lazy" /><figcaption>Hố Jezero – nơi từng là một hồ nước cổ (minh họa). <span class="credit">Ảnh: NASA/JPL-Caltech / <a href="https://images.nasa.gov/details/PIA24309" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Khoáng chất "kể chuyện"
 
 Các tàu tự hành đã phát hiện khoáng sét và muối sunfat, những chất thường hình thành khi có nước. Tàu Opportunity từng tìm thấy những viên hematit nhỏ hình cầu, được đặt biệt danh "quả việt quất", cũng là dấu hiệu của môi trường ẩm ướt xưa kia.
 
+
 <!-- auto-img -->
-<figure><img src="/images/sao-hoa-tung-co-nuoc-nhung-bang-chung-tu-cac-tau-tu-hanh/3.jpg" alt="An Expanse for Perseverance to Explore" loading="lazy" /><figcaption>An Expanse for Perseverance to Explore. <span class="credit">Ảnh: NASA/JPL-Caltech/ASU/MSSS / <a href="https://images.nasa.gov/details/PIA24745" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
+<figure><img src="/images/sao-hoa-tung-co-nuoc-nhung-bang-chung-tu-cac-tau-tu-hanh/3.jpg" alt="Vùng địa hình rộng lớn mà tàu Perseverance khám phá" loading="lazy" /><figcaption>Vùng địa hình rộng lớn mà tàu Perseverance khám phá. <span class="credit">Ảnh: NASA/JPL-Caltech/ASU/MSSS / <a href="https://images.nasa.gov/details/PIA24745" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nước hôm nay ở đâu?

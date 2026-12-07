@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Origin_of_the_Moon
 images:
   - src: /images/mat-trang-ra-doi-nhu-the-nao/1.jpg
-    alt: Full Moon rising behind Chasseral during sunset
+    alt: Trăng tròn mọc sau núi Chasseral (Thụy Sĩ) lúc hoàng hôn
     author: Giles Laurent
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:042_Full_Moon_rising_behind_Chasseral_during_sunset_Photo_by_Giles_Laurent.jpg
   - src: /images/mat-trang-ra-doi-nhu-the-nao/2.jpg
-    alt: Clouds and full moon
+    alt: Mây và trăng tròn
     author: DDwivedi2003
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Full_moon_and_the_clouds.jpg
   - src: /images/mat-trang-ra-doi-nhu-the-nao/3.jpg
-    alt: Earth-moon system and a view from planet Earth to full moon from Planetenlehrpfad Marburg , 2017-04-09.
+    alt: Mô hình hệ Trái Đất – Mặt Trăng tại lối mòn hành tinh ở Marburg (Đức)
     author: Ludwig Sebastian Micheler
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -49,8 +49,9 @@ Trước đây có ba ý tưởng chính:
 
 Mỗi giả thuyết đều gặp khó khăn khi giải thích các dữ liệu thực tế.
 
+
 <!-- auto-img -->
-<figure><img src="/images/mat-trang-ra-doi-nhu-the-nao/2.jpg" alt="Clouds and full moon" loading="lazy" /><figcaption>Clouds and full moon. <span class="credit">Ảnh: DDwivedi2003 / <a href="https://commons.wikimedia.org/wiki/File:Full_moon_and_the_clouds.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/mat-trang-ra-doi-nhu-the-nao/2.jpg" alt="Mây và trăng tròn" loading="lazy" /><figcaption>Mây và trăng tròn. <span class="credit">Ảnh: DDwivedi2003 / <a href="https://commons.wikimedia.org/wiki/File:Full_moon_and_the_clouds.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Giả thuyết va chạm khổng lồ
@@ -59,8 +60,9 @@ Từ những năm 1970, giả thuyết **va chạm lớn** dần được ưa ch
 
 Cú va chạm hất tung một lượng lớn vật chất nóng chảy và hơi đá lên quỹ đạo. Đám vật chất này tụ lại, có thể chỉ trong thời gian rất ngắn, để tạo thành Mặt Trăng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/mat-trang-ra-doi-nhu-the-nao/3.jpg" alt="Earth-moon system and a view from planet Earth to full moon from Planetenlehrpfad Marburg , 2017-04-09." loading="lazy" /><figcaption>Earth-moon system and a view from planet Earth to full moon from Planetenlehrpfad Marburg , 2017-04-09.. <span class="credit">Ảnh: Ludwig Sebastian Micheler / <a href="https://commons.wikimedia.org/wiki/File:Earth-moon_system_and_a_view_from_planet_Earth_to_full_moon_from_Planetenlehrpfad_Marburg,_2017-04-09.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/mat-trang-ra-doi-nhu-the-nao/3.jpg" alt="Mô hình hệ Trái Đất – Mặt Trăng tại lối mòn hành tinh ở Marburg (Đức)" loading="lazy" /><figcaption>Mô hình hệ Trái Đất – Mặt Trăng tại lối mòn hành tinh ở Marburg (Đức). <span class="credit">Ảnh: Ludwig Sebastian Micheler / <a href="https://commons.wikimedia.org/wiki/File:Earth-moon_system_and_a_view_from_planet_Earth_to_full_moon_from_Planetenlehrpfad_Marburg,_2017-04-09.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bằng chứng ủng hộ

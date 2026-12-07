@@ -15,25 +15,18 @@ sources:
     url: https://en.wikipedia.org/wiki/Halley%27s_Comet
 images:
   - src: /images/sao-choi-la-gi-va-vi-sao-co-duoi/1.jpg
-    alt: An image of comet C/1995 O1 (Hale-Bopp), taken on April 04, 1997 with a 225mm f/2.0 Schmidt Camera (focal length 450mm) on Kodak Panther 400
+    alt: Sao chổi Hale-Bopp chụp ngày 4/4/1997
     author: E. Kolmhofer, H. Raab; Johannes-Kepler-Observatory, Linz, Austria ( https://ster
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_1995O1.jpg
   - src: /images/sao-choi-la-gi-va-vi-sao-co-duoi/2.jpg
-    alt: A 35mm camera was used to record this time-exposed image of Comet Hale-Bopp at sunset.
+    alt: Sao chổi Hale-Bopp lúc hoàng hôn
     author: NASA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_from_Space_Shuttle_Columbia_(STS-83).jpg
-  - src: /images/sao-choi-la-gi-va-vi-sao-co-duoi/3.jpg
-    alt: Film photos of Hale-bopp Comet 1997
-    author: Martin Pettitt from Bury St Edmunds, UK
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Hale-bopp_Comet_1997_(50296616493).jpg
 ---
 
 Trong lịch sử, sự xuất hiện của sao chổi thường bị coi là điềm báo chiến tranh hay thiên tai. Ngày nay, chúng ta biết sao chổi là những vật thể cổ xưa, lưu giữ vật chất từ thuở Hệ Mặt Trời mới hình thành.
@@ -42,8 +35,9 @@ Trong lịch sử, sự xuất hiện của sao chổi thường bị coi là đ
 
 Phần lõi của sao chổi, gọi là **nhân**, thường chỉ rộng vài kilômét. Nó được cấu tạo từ băng nước, CO₂ đóng băng, các khí đóng băng khác trộn lẫn với bụi và đá. Nhà thiên văn Fred Whipple gọi chúng là "quả cầu tuyết bẩn".
 
+
 <!-- auto-img -->
-<figure><img src="/images/sao-choi-la-gi-va-vi-sao-co-duoi/2.jpg" alt="A 35mm camera was used to record this time-exposed image of Comet Hale-Bopp at sunset." loading="lazy" /><figcaption>A 35mm camera was used to record this time-exposed image of Comet Hale-Bopp at sunset.. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_from_Space_Shuttle_Columbia_(STS-83).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/sao-choi-la-gi-va-vi-sao-co-duoi/2.jpg" alt="Sao chổi Hale-Bopp lúc hoàng hôn" loading="lazy" /><figcaption>Sao chổi Hale-Bopp lúc hoàng hôn. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_from_Space_Shuttle_Columbia_(STS-83).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đuôi sao chổi hình thành thế nào?
@@ -55,9 +49,6 @@ Khi ở xa, sao chổi chỉ là một cục băng tối. Khi bay vào gần M�
 
 Điều thú vị là đuôi sao chổi luôn hướng **ra xa Mặt Trời**, chứ không nhất thiết phía sau theo hướng bay. Khi sao chổi rời xa Mặt Trời, đuôi đi trước nó.
 
-<!-- auto-img -->
-<figure><img src="/images/sao-choi-la-gi-va-vi-sao-co-duoi/3.jpg" alt="Film photos of Hale-bopp Comet 1997" loading="lazy" /><figcaption>Film photos of Hale-bopp Comet 1997. <span class="credit">Ảnh: Martin Pettitt from Bury St Edmunds, UK / <a href="https://commons.wikimedia.org/wiki/File:Hale-bopp_Comet_1997_(50296616493).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Chúng đến từ đâu?
 

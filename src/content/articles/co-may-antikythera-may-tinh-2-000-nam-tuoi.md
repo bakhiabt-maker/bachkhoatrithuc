@@ -15,21 +15,14 @@ sources:
     url: https://doi.org/10.1038/nature05357
 images:
   - src: /images/co-may-antikythera-may-tinh-2-000-nam-tuoi/1.jpg
-    alt: Main w:en:Antikythera mechanism fragment (fragment A).
+    alt: Mảnh chính (mảnh A) của cỗ máy Antikythera
     author: No machine-readable author provided. Marsyas assumed (based on copyright claims)
     license: CC BY 2.5
     licenseUrl: https://creativecommons.org/licenses/by/2.5
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg
-  - src: /images/co-may-antikythera-may-tinh-2-000-nam-tuoi/2.png
-    alt: Subgraph of Wikidata around the Antikythera mechanism, as per this query taken from its Scholia profile .
-    author: Daniel Mietchen
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Subgraph_of_Wikidata_around_the_Antikythera_mechanism.png
   - src: /images/co-may-antikythera-may-tinh-2-000-nam-tuoi/3.jpg
-    alt: Mechanism of Antikythera, 150-100 BC.
+    alt: Cỗ máy Antikythera, khoảng 150–100 TCN
     author: Zde
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -45,8 +38,9 @@ Năm 1902, nhà khảo cổ Valerios Stais nhận ra có một **bánh răng** t
 
 Kết quả cho thấy có ít nhất **30 bánh răng** bằng đồng được giữ lại, có những bánh răng có răng nhỏ chỉ khoảng 1,5 mm. Những dòng chữ khắc nhỏ trên các mảnh vỡ là "sách hướng dẫn sử dụng" của cỗ máy.
 
+
 <!-- auto-img -->
-<figure><img src="/images/co-may-antikythera-may-tinh-2-000-nam-tuoi/2.png" alt="Subgraph of Wikidata around the Antikythera mechanism, as per this query taken from its Scholia profile ." loading="lazy" /><figcaption>Subgraph of Wikidata around the Antikythera mechanism, as per this query taken from its Scholia profile .. <span class="credit">Ảnh: Daniel Mietchen / <a href="https://commons.wikimedia.org/wiki/File:Subgraph_of_Wikidata_around_the_Antikythera_mechanism.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/co-may-antikythera-may-tinh-2-000-nam-tuoi/3.jpg" alt="Cỗ máy Antikythera, khoảng 150–100 TCN" loading="lazy" /><figcaption>Cỗ máy Antikythera, khoảng 150–100 TCN. <span class="credit">Ảnh: Zde / <a href="https://commons.wikimedia.org/wiki/File:Mechanism_of_Antikythera,_150-100_BC,_NAMA,_191431.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Cỗ máy làm được gì?
@@ -61,9 +55,6 @@ Cỗ máy được xác định có niên đại khoảng thế kỷ 2–1 TCN. 
 
 Các nhà nghiên cứu còn cho rằng cỗ máy có thể hiển thị vị trí của năm hành tinh mà người xưa biết đến.
 
-<!-- auto-img -->
-<figure><img src="/images/co-may-antikythera-may-tinh-2-000-nam-tuoi/3.jpg" alt="Mechanism of Antikythera, 150-100 BC." loading="lazy" /><figcaption>Mechanism of Antikythera, 150-100 BC.. <span class="credit">Ảnh: Zde / <a href="https://commons.wikimedia.org/wiki/File:Mechanism_of_Antikythera,_150-100_BC,_NAMA,_191431.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vượt trước thời đại
 

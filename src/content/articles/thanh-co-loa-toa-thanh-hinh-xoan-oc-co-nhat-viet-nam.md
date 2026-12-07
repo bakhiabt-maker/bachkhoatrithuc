@@ -15,20 +15,20 @@ sources:
     url: https://en.wikipedia.org/wiki/An_Dương_Vương
 images:
   - src: /images/thanh-co-loa-toa-thanh-hinh-xoan-oc-co-nhat-viet-nam/1.jpg
-    alt: Co Loa bronze drum at the Hanoi Museum
+    alt: Trống đồng Cổ Loa tại Bảo tàng Hà Nội
     author: Daaé
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Co_Loa_drums.JPG
   - src: /images/thanh-co-loa-toa-thanh-hinh-xoan-oc-co-nhat-viet-nam/2.jpg
-    alt: Ngự Triều Di Quy communal house inside Cổ Loa Citadel
+    alt: Đình Ngự Triều Di Quy trong khu di tích Cổ Loa
     author: ZiYouXunLu
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Citadelle_de_C%E1%BB%95_Loa.jpg
   - src: /images/thanh-co-loa-toa-thanh-hinh-xoan-oc-co-nhat-viet-nam/3.jpg
-    alt: Am thờ công chúa Mỵ Châu tại xã Cổ Loa, huyện Đông Anh, Hà Nội
+    alt: Am thờ công chúa Mỵ Châu ở xã Cổ Loa, Đông Anh, Hà Nội
     author: VuThiAnh
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -44,8 +44,9 @@ Theo sử cũ và truyền thuyết, An Dương Vương (Thục Phán) xây thà
 
 Truyền thuyết có nhiều yếu tố huyền thoại, nhưng khảo cổ học cho thấy Cổ Loa là một công trình có thật và rất quy mô.
 
+
 <!-- auto-img -->
-<figure><img src="/images/thanh-co-loa-toa-thanh-hinh-xoan-oc-co-nhat-viet-nam/2.jpg" alt="Ngự Triều Di Quy communal house inside Cổ Loa Citadel" loading="lazy" /><figcaption>Ngự Triều Di Quy communal house inside Cổ Loa Citadel. <span class="credit">Ảnh: ZiYouXunLu / <a href="https://commons.wikimedia.org/wiki/File:Citadelle_de_C%E1%BB%95_Loa.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/thanh-co-loa-toa-thanh-hinh-xoan-oc-co-nhat-viet-nam/2.jpg" alt="Đình Ngự Triều Di Quy trong khu di tích Cổ Loa" loading="lazy" /><figcaption>Đình Ngự Triều Di Quy trong khu di tích Cổ Loa. <span class="credit">Ảnh: ZiYouXunLu / <a href="https://commons.wikimedia.org/wiki/File:Citadelle_de_C%E1%BB%95_Loa.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## "Thành ốc"
@@ -58,8 +59,9 @@ Cổ Loa còn được gọi là "Loa thành" vì có hình xoắn ốc. Thành 
 
 Bên ngoài mỗi vòng thành là hào nước nối với sông Hoàng, vừa để phòng thủ vừa để đi lại bằng thuyền. Tổng khối lượng đất đắp ước tính lên tới hàng triệu mét khối, đòi hỏi huy động sức lao động rất lớn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/thanh-co-loa-toa-thanh-hinh-xoan-oc-co-nhat-viet-nam/3.jpg" alt="Am thờ công chúa Mỵ Châu tại xã Cổ Loa, huyện Đông Anh, Hà Nội" loading="lazy" /><figcaption>Am thờ công chúa Mỵ Châu tại xã Cổ Loa, huyện Đông Anh, Hà Nội. <span class="credit">Ảnh: VuThiAnh / <a href="https://commons.wikimedia.org/wiki/File:Am_tho_cong_chua_My_Chau.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/thanh-co-loa-toa-thanh-hinh-xoan-oc-co-nhat-viet-nam/3.jpg" alt="Am thờ công chúa Mỵ Châu ở xã Cổ Loa, Đông Anh, Hà Nội" loading="lazy" /><figcaption>Am thờ công chúa Mỵ Châu ở xã Cổ Loa, Đông Anh, Hà Nội. <span class="credit">Ảnh: VuThiAnh / <a href="https://commons.wikimedia.org/wiki/File:Am_tho_cong_chua_My_Chau.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những phát hiện khảo cổ

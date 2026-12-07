@@ -15,19 +15,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Coriolis_force
 images:
   - src: /images/bao-hinh-thanh-nhu-the-nao-va-vi-sao-lai-xoay-tron/1.jpg
-    alt: TIROS V image of Typhoon Ruth showing well-defined eye.
+    alt: Ảnh vệ tinh TIROS V chụp bão Ruth với mắt bão rõ nét
     author: NOAA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:TIROS_V_image_of_Typhoon_Ruth_showing_well-defined_eye_(2282-48).jpg
   - src: /images/bao-hinh-thanh-nhu-the-nao-va-vi-sao-lai-xoay-tron/2.jpg
-    alt: This image, acquired by one of the Copernicus Sentinel-3 satellites on 29 September, shows the eye of Typhoon Mindulle as it hovered over th
+    alt: Mắt bão Mindulle nhìn từ vệ tinh Copernicus Sentinel-3
     author: European Union, Copernicus Sentinel-3 imagery
     license: Attribution
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:The_eye_of_Typhoon_Mindulle_(Copernicus).jpg
   - src: /images/bao-hinh-thanh-nhu-the-nao-va-vi-sao-lai-xoay-tron/3.jpg
-    alt: Typhoon Haishen underwent a rapid intensification phase on 3 September 2020 to become the first super typhoon of the 2020 Pacific typhoon se
+    alt: Siêu bão Haishen mạnh lên nhanh chóng ngày 3/9/2020
     author: European Union , Copernicus Sentinel-3 imagery
     license: Attribution
     source: Wikimedia Commons
@@ -40,8 +40,9 @@ Mỗi năm, Biển Đông có trung bình khoảng 10 cơn bão và áp thấp n
 
 Bão nhiệt đới chỉ hình thành trên vùng biển có nhiệt độ mặt nước khoảng 26–27°C trở lên. Nước ấm bốc hơi mạnh, không khí ẩm nóng bay lên cao, nguội đi và ngưng tụ thành mây. Quá trình ngưng tụ **giải phóng nhiệt**, làm không khí nóng thêm và bay lên mạnh hơn, hút thêm không khí ẩm từ mặt biển vào. Một vòng lặp tự khuếch đại ra đời.
 
+
 <!-- auto-img -->
-<figure><img src="/images/bao-hinh-thanh-nhu-the-nao-va-vi-sao-lai-xoay-tron/2.jpg" alt="This image, acquired by one of the Copernicus Sentinel-3 satellites on 29 September, shows the eye of Typhoon Mindulle as it hovered over th" loading="lazy" /><figcaption>This image, acquired by one of the Copernicus Sentinel-3 satellites on 29 September, shows the eye of Typhoon Mindulle as it hovered over th. <span class="credit">Ảnh: European Union, Copernicus Sentinel-3 imagery / <a href="https://commons.wikimedia.org/wiki/File:The_eye_of_Typhoon_Mindulle_(Copernicus).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
+<figure><img src="/images/bao-hinh-thanh-nhu-the-nao-va-vi-sao-lai-xoay-tron/2.jpg" alt="Mắt bão Mindulle nhìn từ vệ tinh Copernicus Sentinel-3" loading="lazy" /><figcaption>Mắt bão Mindulle nhìn từ vệ tinh Copernicus Sentinel-3. <span class="credit">Ảnh: European Union, Copernicus Sentinel-3 imagery / <a href="https://commons.wikimedia.org/wiki/File:The_eye_of_Typhoon_Mindulle_(Copernicus).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao bão xoáy?
@@ -50,8 +51,9 @@ Không khí ở xung quanh bị hút vào vùng áp thấp ở trung tâm. Nhưn
 
 Lực Coriolis gần như bằng không ở xích đạo, vì vậy bão hiếm khi hình thành ở vùng sát xích đạo (trong khoảng 5 vĩ độ).
 
+
 <!-- auto-img -->
-<figure><img src="/images/bao-hinh-thanh-nhu-the-nao-va-vi-sao-lai-xoay-tron/3.jpg" alt="Typhoon Haishen underwent a rapid intensification phase on 3 September 2020 to become the first super typhoon of the 2020 Pacific typhoon se" loading="lazy" /><figcaption>Typhoon Haishen underwent a rapid intensification phase on 3 September 2020 to become the first super typhoon of the 2020 Pacific typhoon se. <span class="credit">Ảnh: European Union , Copernicus Sentinel-3 imagery / <a href="https://commons.wikimedia.org/wiki/File:The_eye_of_Typhoon_Haishen.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
+<figure><img src="/images/bao-hinh-thanh-nhu-the-nao-va-vi-sao-lai-xoay-tron/3.jpg" alt="Siêu bão Haishen mạnh lên nhanh chóng ngày 3/9/2020" loading="lazy" /><figcaption>Siêu bão Haishen mạnh lên nhanh chóng ngày 3/9/2020. <span class="credit">Ảnh: European Union , Copernicus Sentinel-3 imagery / <a href="https://commons.wikimedia.org/wiki/File:The_eye_of_Typhoon_Haishen.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Mắt bão

@@ -15,21 +15,21 @@ sources:
     url: https://www.bbc.com/future/article/20130709-why-does-time-speed-up-as-we-age
 images:
   - src: /images/vi-sao-cam-thay-thoi-gian-troi-nhanh-hon-khi-lon-tuoi/1.jpg
-    alt: Sand clock Enschede
+    alt: Đồng hồ cát ở Enschede (Hà Lan)
     author: Gianluca Miscione
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Sand_clock_Enschede.jpg
   - src: /images/vi-sao-cam-thay-thoi-gian-troi-nhanh-hon-khi-lon-tuoi/2.jpg
-    alt: 3 Hourglasses Wellcome Images
+    alt: Ba chiếc đồng hồ cát
     author: Không rõ
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:3_Hourglasses_Wellcome_L0011331.jpg
   - src: /images/vi-sao-cam-thay-thoi-gian-troi-nhanh-hon-khi-lon-tuoi/3.jpg
-    alt: Hourglasses on a bookshelf.
+    alt: Những chiếc đồng hồ cát trên giá sách
     author: Aaaatu
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -43,8 +43,9 @@ images:
 
 Với một đứa trẻ 5 tuổi, một năm là 20% cuộc đời. Với người 50 tuổi, một năm chỉ là 2%. Theo giả thuyết này, ta vô thức so sánh một khoảng thời gian với toàn bộ quãng đời đã sống, nên mỗi năm có vẻ "nhỏ" dần đi. Đây là giải thích dễ hiểu, nhưng khó kiểm chứng bằng thí nghiệm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-cam-thay-thoi-gian-troi-nhanh-hon-khi-lon-tuoi/2.jpg" alt="3 Hourglasses Wellcome Images" loading="lazy" /><figcaption>3 Hourglasses Wellcome Images. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:3_Hourglasses_Wellcome_L0011331.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-cam-thay-thoi-gian-troi-nhanh-hon-khi-lon-tuoi/2.jpg" alt="Ba chiếc đồng hồ cát" loading="lazy" /><figcaption>Ba chiếc đồng hồ cát. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:3_Hourglasses_Wellcome_L0011331.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nhiều ký ức mới, thời gian "dài" hơn
@@ -53,8 +54,9 @@ Một giải thích được nhiều nhà tâm lý học ủng hộ liên quan t
 
 Tuổi thơ đầy những lần đầu tiên: lần đầu đi học, lần đầu thấy biển, lần đầu đi xe đạp. Khi trưởng thành, cuộc sống trở nên quen thuộc, lặp lại: cùng đường đi làm, cùng công việc. Não không cần ghi nhớ nhiều, nên khi nhìn lại, một năm như "trống trơn" và trôi qua nhanh.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-cam-thay-thoi-gian-troi-nhanh-hon-khi-lon-tuoi/3.jpg" alt="Hourglasses on a bookshelf." loading="lazy" /><figcaption>Hourglasses on a bookshelf.. <span class="credit">Ảnh: Aaaatu / <a href="https://commons.wikimedia.org/wiki/File:Hourglasses.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-cam-thay-thoi-gian-troi-nhanh-hon-khi-lon-tuoi/3.jpg" alt="Những chiếc đồng hồ cát trên giá sách" loading="lazy" /><figcaption>Những chiếc đồng hồ cát trên giá sách. <span class="credit">Ảnh: Aaaatu / <a href="https://commons.wikimedia.org/wiki/File:Hourglasses.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nghịch lý kỳ nghỉ

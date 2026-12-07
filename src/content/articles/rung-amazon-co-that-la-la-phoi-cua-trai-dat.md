@@ -14,22 +14,15 @@ sources:
   - name: Wikipedia (English) – Deforestation of the Amazon rainforest
     url: https://en.wikipedia.org/wiki/Deforestation_of_the_Amazon_rainforest
 images:
-  - src: /images/rung-amazon-co-that-la-la-phoi-cua-trai-dat/1.jpg
-    alt: Subject to availability.
-    author: Alexander Gerst
-    license: CC BY-SA 2.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Amazon_rainforest_(Satellite_picture).jpg
   - src: /images/rung-amazon-co-that-la-la-phoi-cua-trai-dat/2.jpg
-    alt: Visão do Alto, da janela do avião, o Rio Solimões, parecendo uma cobra grande, como é chamado pelos indígenas.
+    alt: Sông Solimões uốn lượn giữa rừng Amazon nhìn từ máy bay
     author: lubasi
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Amazon_Rainforest.jpg
   - src: /images/rung-amazon-co-that-la-la-phoi-cua-trai-dat/3.jpg
-    alt: amazon rainforest manaus APA Margem Esquerda do Rio Negro
+    alt: Rừng mưa Amazon gần Manaus, Brazil
     author: James Martins
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0
@@ -43,8 +36,9 @@ Mỗi khi rừng Amazon cháy lớn, mạng xã hội lại lan truyền câu n�
 
 Rừng Amazon trải rộng khoảng 5,5 triệu km² trên lãnh thổ chín quốc gia Nam Mỹ, phần lớn ở Brazil. Đây là rừng mưa nhiệt đới lớn nhất thế giới, chứa khoảng 390 tỷ cây thuộc khoảng 16.000 loài. Sông Amazon chảy qua đây là con sông có lưu lượng nước lớn nhất thế giới.
 
+
 <!-- auto-img -->
-<figure><img src="/images/rung-amazon-co-that-la-la-phoi-cua-trai-dat/2.jpg" alt="Visão do Alto, da janela do avião, o Rio Solimões, parecendo uma cobra grande, como é chamado pelos indígenas." loading="lazy" /><figcaption>Visão do Alto, da janela do avião, o Rio Solimões, parecendo uma cobra grande, como é chamado pelos indígenas.. <span class="credit">Ảnh: lubasi / <a href="https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Amazon_Rainforest.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/rung-amazon-co-that-la-la-phoi-cua-trai-dat/3.jpg" alt="Rừng mưa Amazon gần Manaus, Brazil" loading="lazy" /><figcaption>Rừng mưa Amazon gần Manaus, Brazil. <span class="credit">Ảnh: James Martins / <a href="https://commons.wikimedia.org/wiki/File:Amazon_rainforest_manaus_APA_Margem_Esquerda_do_Rio_Negro_-_panoramio.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao không phải "lá phổi"?
@@ -53,9 +47,6 @@ Rừng Amazon trải rộng khoảng 5,5 triệu km² trên lãnh thổ chín qu
 
 Ngoài ra, khí quyển chứa một lượng oxy khổng lồ, tích lũy qua hàng trăm triệu năm. Dù tất cả các khu rừng biến mất, ta vẫn không bị "ngạt thở" ngay. Phần lớn oxy được tạo ra hiện nay đến từ **sinh vật phù du** và tảo dưới đại dương.
 
-<!-- auto-img -->
-<figure><img src="/images/rung-amazon-co-that-la-la-phoi-cua-trai-dat/3.jpg" alt="amazon rainforest manaus APA Margem Esquerda do Rio Negro" loading="lazy" /><figcaption>amazon rainforest manaus APA Margem Esquerda do Rio Negro. <span class="credit">Ảnh: James Martins / <a href="https://commons.wikimedia.org/wiki/File:Amazon_rainforest_manaus_APA_Margem_Esquerda_do_Rio_Negro_-_panoramio.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vai trò thật sự của Amazon
 

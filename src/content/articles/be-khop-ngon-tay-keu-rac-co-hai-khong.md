@@ -15,7 +15,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/9620243/
 images:
   - src: /images/be-khop-ngon-tay-keu-rac-co-hai-khong/1.jpg
-    alt: Cracking knuckles
+    alt: Bẻ khớp ngón tay
     author: Jaysin Trevino from Evanston, IL, US
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0

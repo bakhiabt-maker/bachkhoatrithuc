@@ -17,26 +17,19 @@ sources:
     url: https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates
 images:
   - src: /images/tim-nguoi-dap-bao-nhieu-lan-trong-mot-doi/1.jpg
-    alt: Human heart model.
+    alt: Mô hình tim người
     author: Alaa Najjar
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Human_heart_model.jpg
   - src: /images/tim-nguoi-dap-bao-nhieu-lan-trong-mot-doi/2.jpg
-    alt: Heart normal anterior exterior anatomy
+    alt: Giải phẫu mặt trước của tim
     author: Patrick J. Lynch, medical illustrator
     license: CC BY 2.5
     licenseUrl: https://creativecommons.org/licenses/by/2.5
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Heart_anterior_exterior_view.jpg
-  - src: /images/tim-nguoi-dap-bao-nhieu-lan-trong-mot-doi/3.jpg
-    alt: Illustration from Anatomy & Physiology, Connexions Web site.
-    author: OpenStax College
-    license: CC BY 3.0
-    licenseUrl: https://creativecommons.org/licenses/by/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:2005_Surface_Anatomy_of_the_Heart.jpg
 ---
 
 Trái tim chỉ to cỡ nắm tay, nặng khoảng 250–350 gam, nhưng làm việc không ngừng nghỉ từ khi ta còn là bào thai đến hơi thở cuối cùng.
@@ -48,17 +41,15 @@ Trái tim chỉ to cỡ nắm tay, nặng khoảng 250–350 gam, nhưng làm vi
 - Trong một đời người khoảng 75–80 năm, tim đập hơn **2,5 tỷ lần**.
 - Mỗi ngày, tim bơm khoảng 7.000 lít máu, đủ đổ đầy hàng chục bồn tắm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tim-nguoi-dap-bao-nhieu-lan-trong-mot-doi/2.jpg" alt="Heart normal anterior exterior anatomy" loading="lazy" /><figcaption>Heart normal anterior exterior anatomy. <span class="credit">Ảnh: Patrick J. Lynch, medical illustrator / <a href="https://commons.wikimedia.org/wiki/File:Heart_anterior_exterior_view.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5" rel="nofollow noopener" target="_blank">CC BY 2.5</a></span></figcaption></figure>
+<figure><img src="/images/tim-nguoi-dap-bao-nhieu-lan-trong-mot-doi/2.jpg" alt="Giải phẫu mặt trước của tim" loading="lazy" /><figcaption>Giải phẫu mặt trước của tim. <span class="credit">Ảnh: Patrick J. Lynch, medical illustrator / <a href="https://commons.wikimedia.org/wiki/File:Heart_anterior_exterior_view.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5" rel="nofollow noopener" target="_blank">CC BY 2.5</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tim bắt đầu đập từ khi nào?
 
 Tim thai bắt đầu có hoạt động co bóp từ khoảng tuần thứ 5–6 của thai kỳ, khi phôi thai còn chưa to bằng hạt đậu. Nhịp tim thai nhi thường nhanh, khoảng 110–160 lần/phút.
 
-<!-- auto-img -->
-<figure><img src="/images/tim-nguoi-dap-bao-nhieu-lan-trong-mot-doi/3.jpg" alt="Illustration from Anatomy &amp; Physiology, Connexions Web site." loading="lazy" /><figcaption>Illustration from Anatomy &amp; Physiology, Connexions Web site.. <span class="credit">Ảnh: OpenStax College / <a href="https://commons.wikimedia.org/wiki/File:2005_Surface_Anatomy_of_the_Heart.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## "Máy tạo nhịp" tự nhiên
 

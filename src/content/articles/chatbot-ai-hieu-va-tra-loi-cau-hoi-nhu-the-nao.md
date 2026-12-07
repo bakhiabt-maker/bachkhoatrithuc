@@ -3,7 +3,7 @@ title: Chatbot AI hiểu và trả lời câu hỏi như thế nào?
 description: Các chatbot như trợ lý AI dựa trên mô hình ngôn ngữ lớn, được huấn luyện để dự đoán từ tiếp theo trên khối lượng văn bản khổng lồ.
 date: 2026-11-28
 category: cong-nghe
-imageQuery: large language model neural network
+imageQuery: chatbot conversation computer screen
 tags:
   - trí tuệ nhân tạo
   - chatbot
@@ -15,28 +15,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)
   - name: Vaswani et al. (2017) – Attention Is All You Need
     url: https://arxiv.org/abs/1706.03762
-images:
-  - src: /images/chatbot-ai-hieu-va-tra-loi-cau-hoi-nhu-the-nao/1.jpg
-    alt: Akan Gold Weight MHNT bovid head
-    author: Didier Descouens
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Akan_Gold_Weight_MHNT_bovid_head.jpg
-  - src: /images/chatbot-ai-hieu-va-tra-loi-cau-hoi-nhu-the-nao/2.jpg
-    alt: A water filled weight that goes up to 25lbs.
-    author: Corn cheese
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:A_weight_with_water_l.jpg
-  - src: /images/chatbot-ai-hieu-va-tra-loi-cau-hoi-nhu-the-nao/3.jpg
-    alt: Two weight training benches in a fitness center in Nürnberg, Germany
-    author: Wolfgang1018
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Two_weight_training_benches.jpg
 ---
 
 Chỉ trong vài năm, các trợ lý trí tuệ nhân tạo (AI) có thể trò chuyện, viết văn, dịch thuật, giải thích bài học, viết mã lập trình đã trở nên quen thuộc với hàng trăm triệu người. Đằng sau chúng là công nghệ gọi là **mô hình ngôn ngữ lớn** (LLM).
@@ -47,9 +25,6 @@ Chỉ trong vài năm, các trợ lý trí tuệ nhân tạo (AI) có thể trò
 
 Để đoán tốt trên hàng nghìn tỷ từ từ sách, báo, trang web, mã nguồn, mô hình buộc phải "nắm bắt" ngữ pháp, kiến thức, cách lập luận và văn phong ẩn chứa trong ngôn ngữ.
 
-<!-- auto-img -->
-<figure><img src="/images/chatbot-ai-hieu-va-tra-loi-cau-hoi-nhu-the-nao/2.jpg" alt="A water filled weight that goes up to 25lbs." loading="lazy" /><figcaption>A water filled weight that goes up to 25lbs.. <span class="credit">Ảnh: Corn cheese / <a href="https://commons.wikimedia.org/wiki/File:A_weight_with_water_l.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Kiến trúc Transformer
 
@@ -57,9 +32,6 @@ Năm 2017, một nhóm nhà nghiên cứu tại Google công bố bài báo "Att
 
 Ví dụ trong câu "Con mèo không chịu ăn vì nó no rồi", cơ chế chú ý giúp mô hình hiểu "nó" là con mèo. Hầu hết các mô hình ngôn ngữ lớn hiện nay dựa trên kiến trúc này.
 
-<!-- auto-img -->
-<figure><img src="/images/chatbot-ai-hieu-va-tra-loi-cau-hoi-nhu-the-nao/3.jpg" alt="Two weight training benches in a fitness center in Nürnberg, Germany" loading="lazy" /><figcaption>Two weight training benches in a fitness center in Nürnberg, Germany. <span class="credit">Ảnh: Wolfgang1018 / <a href="https://commons.wikimedia.org/wiki/File:Two_weight_training_benches.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Ba giai đoạn huấn luyện
 

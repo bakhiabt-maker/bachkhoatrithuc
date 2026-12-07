@@ -15,26 +15,19 @@ sources:
     url: https://www.nhs.uk/conditions/hiccups/
 images:
   - src: /images/vi-sao-ta-bi-nac-cut-va-lam-sao-de-het/1.jpg
-    alt: A 3D medical illustration showing structure of diaphragm and how it supports heart and lungs.
+    alt: Minh họa 3D cơ hoành nâng đỡ tim và phổi
     author: In source box put https://www.scientificanimations.com
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:3D_Medical_Animation_Diaphragm_Structure.jpg
   - src: /images/vi-sao-ta-bi-nac-cut-va-lam-sao-de-het/2.jpg
-    alt: Version 8.25 from the Textbook OpenStax Anatomy and Physiology Published May 18, 2016
+    alt: Hình cơ hoành trong giáo trình Giải phẫu và Sinh lý học OpenStax
     author: OpenStax
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:1113_The_Diaphragm.jpg
-  - src: /images/vi-sao-ta-bi-nac-cut-va-lam-sao-de-het/3.jpg
-    alt: A pig's (Sus scrofa domestica) diaphragm as cut
-    author: Pöllö
-    license: CC BY 3.0
-    licenseUrl: https://creativecommons.org/licenses/by/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Pig%E2%80%99s_diaphragm.jpg
 ---
 
 Ai cũng từng bị nấc cụt, thường sau khi ăn quá no, ăn quá nhanh hay uống nước có ga. Tiếng "hức" vang lên đều đặn, vừa phiền vừa buồn cười.
@@ -45,8 +38,9 @@ Bên dưới phổi có một tấm cơ hình vòm gọi là **cơ hoành**, gi�
 
 Phản xạ này được điều khiển bởi một vòng thần kinh gồm dây thần kinh hoành, dây thần kinh phế vị và một vùng ở thân não.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-ta-bi-nac-cut-va-lam-sao-de-het/2.jpg" alt="Version 8.25 from the Textbook OpenStax Anatomy and Physiology Published May 18, 2016" loading="lazy" /><figcaption>Version 8.25 from the Textbook OpenStax Anatomy and Physiology Published May 18, 2016. <span class="credit">Ảnh: OpenStax / <a href="https://commons.wikimedia.org/wiki/File:1113_The_Diaphragm.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-ta-bi-nac-cut-va-lam-sao-de-het/2.jpg" alt="Hình cơ hoành trong giáo trình Giải phẫu và Sinh lý học OpenStax" loading="lazy" /><figcaption>Hình cơ hoành trong giáo trình Giải phẫu và Sinh lý học OpenStax. <span class="credit">Ảnh: OpenStax / <a href="https://commons.wikimedia.org/wiki/File:1113_The_Diaphragm.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nguyên nhân thường gặp
@@ -56,9 +50,6 @@ Phản xạ này được điều khiển bởi một vòng thần kinh gồm d�
 - Thay đổi nhiệt độ đột ngột, ví dụ uống nước nóng rồi uống nước đá.
 - Xúc động, hồi hộp, cười nhiều.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-ta-bi-nac-cut-va-lam-sao-de-het/3.jpg" alt="A pig's (Sus scrofa domestica) diaphragm as cut" loading="lazy" /><figcaption>A pig's (Sus scrofa domestica) diaphragm as cut. <span class="credit">Ảnh: Pöllö / <a href="https://commons.wikimedia.org/wiki/File:Pig%E2%80%99s_diaphragm.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Thai nhi cũng nấc
 

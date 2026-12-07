@@ -3,7 +3,7 @@ title: Vì sao cơ bắp đau nhức một hai ngày sau khi tập?
 description: Cơn đau cơ khởi phát muộn sau khi tập không phải do axit lactic, mà do những tổn thương nhỏ trong sợi cơ và quá trình hồi phục.
 date: 2026-11-30
 category: suc-khoe
-imageQuery: muscle soreness exercise
+imageQuery: weight training gym muscles
 tags:
   - đau cơ
   - tập thể dục
@@ -13,26 +13,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Delayed_onset_muscle_soreness
   - name: Wikipedia (English) – Lactic acid
     url: https://en.wikipedia.org/wiki/Lactic_acid
-images:
-  - src: /images/vi-sao-co-bap-dau-nhuc-mot-hai-ngay-sau-khi-tap/1.png
-    alt: Figure 1. Three positions of the muscle spindle.
-    author: Balazs Sonkodi, Istvan Berkes, Erika Koltai
-    license: CC BY 4.0
-    licenseUrl: https://creativecommons.org/licenses/by/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Muscle_spindle_antioxidants-09-00212-g001.png
-  - src: /images/vi-sao-co-bap-dau-nhuc-mot-hai-ngay-sau-khi-tap/2.jpg
-    alt: U.S. Air Force Staff Sgt.
-    author: U.S. Air Force photo by Airman 1st Class Jovante Johnson
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Watch_me_lift_(5048028).jpg
-  - src: /images/vi-sao-co-bap-dau-nhuc-mot-hai-ngay-sau-khi-tap/3.jpg
-    alt: "Identifier : physicalculture201908macf ( find matches ) Title : Physical culture Year : 1899 ( 1890s ) Authors : MacFadden, Bernarr Aldolphu"
-    author: MacFadden, Bernarr Aldolphus, 1858-
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Physical_culture_(1908)_(14596110849).jpg
 ---
 
 Sau buổi tập đầu tiên ở phòng gym hay một trận bóng đá cuối tuần, hôm sau bạn thấy bình thường, nhưng đến ngày thứ hai thì đùi, bắp chân đau nhức, đi cầu thang cũng khó khăn. Hiện tượng này có tên là **đau cơ khởi phát muộn** (DOMS).
@@ -41,9 +21,6 @@ Sau buổi tập đầu tiên ở phòng gym hay một trận bóng đá cuối 
 
 Trong nhiều năm, người ta cho rằng đau cơ là do axit lactic tích tụ trong cơ. Nhưng lactate được cơ thể xử lý và đào thải chỉ trong vòng khoảng một giờ sau khi tập, trong khi cơn đau thường đạt đỉnh sau **24–72 giờ**. Vì vậy, giả thuyết này không còn được ủng hộ.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-co-bap-dau-nhuc-mot-hai-ngay-sau-khi-tap/2.jpg" alt="U.S. Air Force Staff Sgt." loading="lazy" /><figcaption>U.S. Air Force Staff Sgt.. <span class="credit">Ảnh: U.S. Air Force photo by Airman 1st Class Jovante Johnson / <a href="https://commons.wikimedia.org/wiki/File:Watch_me_lift_(5048028).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Tổn thương nhỏ trong cơ
 
@@ -55,9 +32,6 @@ Khi vận động quá sức hoặc tập kiểu mới, các sợi cơ chịu nh
 - Hạ tạ từ từ.
 - Chạy đổ dốc.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-co-bap-dau-nhuc-mot-hai-ngay-sau-khi-tap/3.jpg" alt="Identifier : physicalculture201908macf ( find matches ) Title : Physical culture Year : 1899 ( 1890s ) Authors : MacFadden, Bernarr Aldolphu" loading="lazy" /><figcaption>Identifier : physicalculture201908macf ( find matches ) Title : Physical culture Year : 1899 ( 1890s ) Authors : MacFadden, Bernarr Aldolphu. <span class="credit">Ảnh: MacFadden, Bernarr Aldolphus, 1858- / <a href="https://commons.wikimedia.org/wiki/File:Physical_culture_(1908)_(14596110849).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Đau cơ có phải là tập tốt?
 

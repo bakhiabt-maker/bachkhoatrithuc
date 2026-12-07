@@ -15,21 +15,21 @@ sources:
     url: https://www.usgs.gov/special-topics/water-science-school/science/how-much-does-a-cloud-weigh
 images:
   - src: /images/mot-dam-may-nang-hang-tram-tan-vi-sao-van-lo-lung-tren-troi/1.jpg
-    alt: Cumulus cloud above Lechtaler Alps, Austria.
+    alt: Mây tích trên dãy Lechtaler Alps, Áo
     author: Glg
     license: CC BY-SA 2.0 de
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0/de/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Cumulus_cloud_above_Lechtaler_Alps_at_tannheim,_Austria.jpg
   - src: /images/mot-dam-may-nang-hang-tram-tan-vi-sao-van-lo-lung-tren-troi/2.jpg
-    alt: Cumulus humilis under an extended layer of Altostratus in Saint-Remèze, France.
+    alt: Mây tích dưới một lớp mây trung tầng ở Saint-Remèze, Pháp
     author: "Another one of my pictures: This photograph was taken by Medium69 (William Croch"
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Cumulus_humilis_-_39.jpg
   - src: /images/mot-dam-may-nang-hang-tram-tan-vi-sao-van-lo-lung-tren-troi/3.jpg
-    alt: Cumulus clouds in Russia.
+    alt: Mây tích ở Nga
     author: Dmitry Makeev
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -43,16 +43,18 @@ Những đám mây trắng bồng bềnh trông nhẹ như bông. Nhưng theo ư
 
 Mây được tạo thành từ hàng tỷ tỷ giọt nước (hoặc tinh thể băng) cực nhỏ, đường kính chỉ khoảng 0,01–0,02 mm, nhỏ hơn hạt mưa hàng trăm lần. Với kích thước ấy, lực cản của không khí gần như cân bằng với trọng lực. Mỗi giọt rơi cực chậm, chỉ khoảng vài milimet đến một centimet mỗi giây.
 
+
 <!-- auto-img -->
-<figure><img src="/images/mot-dam-may-nang-hang-tram-tan-vi-sao-van-lo-lung-tren-troi/2.jpg" alt="Cumulus humilis under an extended layer of Altostratus in Saint-Remèze, France." loading="lazy" /><figcaption>Cumulus humilis under an extended layer of Altostratus in Saint-Remèze, France.. <span class="credit">Ảnh: Another one of my pictures: This photograph was taken by Medium69 (William Croch / <a href="https://commons.wikimedia.org/wiki/File:Cumulus_humilis_-_39.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/mot-dam-may-nang-hang-tram-tan-vi-sao-van-lo-lung-tren-troi/2.jpg" alt="Mây tích dưới một lớp mây trung tầng ở Saint-Remèze, Pháp" loading="lazy" /><figcaption>Mây tích dưới một lớp mây trung tầng ở Saint-Remèze, Pháp. <span class="credit">Ảnh: Another one of my pictures: This photograph was taken by Medium69 (William Croch / <a href="https://commons.wikimedia.org/wiki/File:Cumulus_humilis_-_39.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Luồng khí nâng đỡ
 
 Mây thường hình thành ở nơi có dòng không khí ấm đi lên. Dòng khí này chỉ cần chậm thôi cũng đủ đỡ những giọt nước nhỏ xíu, thậm chí đẩy chúng lên cao hơn. Đó là lý do mây có thể lơ lửng hàng giờ.
 
+
 <!-- auto-img -->
-<figure><img src="/images/mot-dam-may-nang-hang-tram-tan-vi-sao-van-lo-lung-tren-troi/3.jpg" alt="Cumulus clouds in Russia." loading="lazy" /><figcaption>Cumulus clouds in Russia.. <span class="credit">Ảnh: Dmitry Makeev / <a href="https://commons.wikimedia.org/wiki/File:Cumulus_clouds_in_Russia._img_068.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/mot-dam-may-nang-hang-tram-tan-vi-sao-van-lo-lung-tren-troi/3.jpg" alt="Mây tích ở Nga" loading="lazy" /><figcaption>Mây tích ở Nga. <span class="credit">Ảnh: Dmitry Makeev / <a href="https://commons.wikimedia.org/wiki/File:Cumulus_clouds_in_Russia._img_068.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Mây nặng nhưng không khí còn nặng hơn

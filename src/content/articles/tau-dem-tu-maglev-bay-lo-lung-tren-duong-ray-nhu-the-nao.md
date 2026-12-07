@@ -17,20 +17,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Chūō_Shinkansen
 images:
   - src: /images/tau-dem-tu-maglev-bay-lo-lung-tren-duong-ray-nhu-the-nao/1.jpg
-    alt: Maglev-station in Pudong airport, Shanghai.
+    alt: Ga tàu đệm từ ở sân bay Phố Đông, Thượng Hải
     author: kallerna
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Shanghai_Maglev_2.jpg
   - src: /images/tau-dem-tu-maglev-bay-lo-lung-tren-duong-ray-nhu-the-nao/2.jpg
-    alt: A maglev train is coming out of the Pudong International Airport.
+    alt: Tàu đệm từ rời sân bay quốc tế Phố Đông
     author: User Alex Needham (own photography) on en.wikipedia
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:A_maglev_train_coming_out,_Pudong_International_Airport,_Shanghai.jpg
   - src: /images/tau-dem-tu-maglev-bay-lo-lung-tren-duong-ray-nhu-the-nao/3.jpg
-    alt: Maglev train of Shanghai, China
+    alt: Tàu đệm từ Thượng Hải, Trung Quốc
     author: Chainwit.
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -44,8 +44,9 @@ images:
 
 Tàu thông thường dùng bánh xe thép lăn trên đường ray. Ma sát và rung lắc giới hạn tốc độ và gây hao mòn. Tàu maglev "lơ lửng" cách đường ray khoảng 1–10 cm nhờ lực từ, loại bỏ hoàn toàn ma sát với đường ray. Lực cản duy nhất đáng kể là sức cản của không khí.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tau-dem-tu-maglev-bay-lo-lung-tren-duong-ray-nhu-the-nao/2.jpg" alt="A maglev train is coming out of the Pudong International Airport." loading="lazy" /><figcaption>A maglev train is coming out of the Pudong International Airport.. <span class="credit">Ảnh: User Alex Needham (own photography) on en.wikipedia / <a href="https://commons.wikimedia.org/wiki/File:A_maglev_train_coming_out,_Pudong_International_Airport,_Shanghai.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/tau-dem-tu-maglev-bay-lo-lung-tren-duong-ray-nhu-the-nao/2.jpg" alt="Tàu đệm từ rời sân bay quốc tế Phố Đông" loading="lazy" /><figcaption>Tàu đệm từ rời sân bay quốc tế Phố Đông. <span class="credit">Ảnh: User Alex Needham (own photography) on en.wikipedia / <a href="https://commons.wikimedia.org/wiki/File:A_maglev_train_coming_out,_Pudong_International_Airport,_Shanghai.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hai cách để "bay"
@@ -54,8 +55,9 @@ Tàu thông thường dùng bánh xe thép lăn trên đường ray. Ma sát và
 
 **2. Lực đẩy từ (EDS).** Tàu mang nam châm siêu dẫn cực mạnh. Khi tàu chạy nhanh, từ trường tạo ra dòng điện cảm ứng trong các cuộn dây ở thành đường ray, sinh ra lực đẩy nâng tàu lên khoảng 10 cm. Ở tốc độ thấp, lực này không đủ, nên tàu vẫn cần bánh xe khi khởi động và dừng. Tuyến Chūō Shinkansen của Nhật Bản dùng công nghệ này.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tau-dem-tu-maglev-bay-lo-lung-tren-duong-ray-nhu-the-nao/3.jpg" alt="Maglev train of Shanghai, China" loading="lazy" /><figcaption>Maglev train of Shanghai, China. <span class="credit">Ảnh: Chainwit. / <a href="https://commons.wikimedia.org/wiki/File:China-Shanghai_(2024)_Maglev_train_-_img_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/tau-dem-tu-maglev-bay-lo-lung-tren-duong-ray-nhu-the-nao/3.jpg" alt="Tàu đệm từ Thượng Hải, Trung Quốc" loading="lazy" /><figcaption>Tàu đệm từ Thượng Hải, Trung Quốc. <span class="credit">Ảnh: Chainwit. / <a href="https://commons.wikimedia.org/wiki/File:China-Shanghai_(2024)_Maglev_train_-_img_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đẩy tàu bằng "sóng từ trường"

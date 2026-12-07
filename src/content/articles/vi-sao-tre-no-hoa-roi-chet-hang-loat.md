@@ -3,7 +3,7 @@ title: Vì sao tre nở hoa rồi chết hàng loạt?
 description: Có loài tre phải 60–120 năm mới nở hoa một lần, và cả rừng tre cùng loài nở hoa đồng loạt rồi chết, để lại vô số hạt.
 date: 2026-11-28
 category: sinh-hoc
-imageQuery: bamboo flowering
+imageQuery: bamboo flowers
 tags:
   - tre
   - thực vật
@@ -13,28 +13,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Bamboo
   - name: Wikipedia (English) – Mautam
     url: https://en.wikipedia.org/wiki/Mautam
-images:
-  - src: /images/vi-sao-tre-no-hoa-roi-chet-hang-loat/1.jpg
-    alt: Japanese Knotweed Reynoutria japonica , St.
-    author: Jasper Shide
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Reynoutria_japonica_-_Japanese_Knotweed.jpg
-  - src: /images/vi-sao-tre-no-hoa-roi-chet-hang-loat/2.jpg
-    alt: Reynoutria japonica 'Variegata' in garden in Szczecin, NW Poland
-    author: Krzysztof Ziarnek, Kenraiz
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Reynoutria_japonica_%27Variegata%27_kz01.jpg
-  - src: /images/vi-sao-tre-no-hoa-roi-chet-hang-loat/3.jpg
-    alt: Reynoutria japonica leaf
-    author: Julia Kruse
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Reynoutria_japonica_leaf_(46).jpg
 ---
 
 Ông bà ta có câu "tre già măng mọc". Nhưng có một hiện tượng hiếm hoi khiến người dân vùng tre lo lắng: khi cả rừng tre đồng loạt **nở hoa**, rồi sau đó khô héo và chết.
@@ -43,17 +21,11 @@ images:
 
 Phần lớn loài tre sinh sản bằng thân ngầm, mọc măng mới mỗi năm. Chúng có thể sống hàng chục năm mà không hề ra hoa. Đến một thời điểm nhất định, tùy loài có thể là 30, 60, thậm chí khoảng 120 năm, tre mới ra hoa, kết hạt rồi chết. Kiểu sinh sản này gọi là **ra hoa một lần**.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-tre-no-hoa-roi-chet-hang-loat/2.jpg" alt="Reynoutria japonica 'Variegata' in garden in Szczecin, NW Poland" loading="lazy" /><figcaption>Reynoutria japonica 'Variegata' in garden in Szczecin, NW Poland. <span class="credit">Ảnh: Krzysztof Ziarnek, Kenraiz / <a href="https://commons.wikimedia.org/wiki/File:Reynoutria_japonica_%27Variegata%27_kz01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Đồng loạt khắp nơi
 
 Điều kỳ lạ nhất là tất cả cây tre cùng một loài, có cùng nguồn gốc, thường nở hoa **cùng lúc**, dù được trồng ở những vùng cách xa nhau hay ở các quốc gia khác nhau. Các nhà khoa học cho rằng tre có một loại "đồng hồ sinh học" bên trong đếm thời gian, nhưng cơ chế cụ thể đến nay vẫn chưa được hiểu rõ.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-tre-no-hoa-roi-chet-hang-loat/3.jpg" alt="Reynoutria japonica leaf" loading="lazy" /><figcaption>Reynoutria japonica leaf. <span class="credit">Ảnh: Julia Kruse / <a href="https://commons.wikimedia.org/wiki/File:Reynoutria_japonica_leaf_(46).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao lại đồng loạt?
 

@@ -17,21 +17,14 @@ sources:
     url: https://www.nasa.gov/mission/flame-design/
 images:
   - src: /images/ngon-lua-thuc-chat-la-gi/1.jpg
-    alt: The flame of a candle projected on a table though a glass paper weight acting as a lens.
+    alt: Ngọn lửa nến chiếu lên mặt bàn qua một khối thủy tinh đóng vai trò thấu kính
     author: W.carter
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Candle_light_projected_through_a_glass_orb.jpg
-  - src: /images/ngon-lua-thuc-chat-la-gi/2.jpg
-    alt: ဖယောင်းတိုင် ဆီမီးတောက်၊ Candle Flame
-    author: SarKaLay စာကလေး
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Candle_Flame_(21733).jpg
   - src: /images/ngon-lua-thuc-chat-la-gi/3.jpg
-    alt: A closeup of a cream/yellow candle's flame with round bokeh in the background.
+    alt: Cận cảnh ngọn lửa nến
     author: domdomegg
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -51,17 +44,15 @@ Con người đã sử dụng lửa từ hàng trăm nghìn năm trước, nhưn
 
 Thiếu một trong ba, lửa sẽ tắt. Đó là nguyên lý của chữa cháy: phun nước để hạ nhiệt, phủ chăn ướt hoặc bọt để ngăn oxy, chặt dải cây làm đường băng cản lửa để cắt nhiên liệu.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ngon-lua-thuc-chat-la-gi/2.jpg" alt="ဖယောင်းတိုင် ဆီမီးတောက်၊ Candle Flame" loading="lazy" /><figcaption>ဖယောင်းတိုင် ဆီမီးတောက်၊ Candle Flame. <span class="credit">Ảnh: SarKaLay စာကလေး / <a href="https://commons.wikimedia.org/wiki/File:Candle_Flame_(21733).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/ngon-lua-thuc-chat-la-gi/3.jpg" alt="Cận cảnh ngọn lửa nến" loading="lazy" /><figcaption>Cận cảnh ngọn lửa nến. <span class="credit">Ảnh: domdomegg / <a href="https://commons.wikimedia.org/wiki/File:Candle_flame_closeup.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Điều gì xảy ra trong ngọn nến?
 
 Nhiệt của ngọn lửa làm sáp nến tan chảy, sáp lỏng theo bấc đi lên rồi bốc hơi. Chính **hơi sáp** chứ không phải sáp rắn mới cháy. Hơi này phản ứng với oxy, giải phóng năng lượng dưới dạng nhiệt và ánh sáng, đồng thời tạo ra CO₂ và hơi nước.
 
-<!-- auto-img -->
-<figure><img src="/images/ngon-lua-thuc-chat-la-gi/3.jpg" alt="A closeup of a cream/yellow candle's flame with round bokeh in the background." loading="lazy" /><figcaption>A closeup of a cream/yellow candle's flame with round bokeh in the background.. <span class="credit">Ảnh: domdomegg / <a href="https://commons.wikimedia.org/wiki/File:Candle_flame_closeup.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Màu sắc của ngọn lửa
 

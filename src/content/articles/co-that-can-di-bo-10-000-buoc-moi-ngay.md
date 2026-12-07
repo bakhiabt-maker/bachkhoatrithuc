@@ -3,7 +3,7 @@ title: Có thật cần đi bộ 10.000 bước mỗi ngày?
 description: Con số 10.000 bước bắt nguồn từ chiến dịch quảng cáo máy đếm bước ở Nhật Bản. Nghiên cứu cho thấy lợi ích đã rõ từ mức thấp hơn.
 date: 2026-11-28
 category: suc-khoe
-imageQuery: walking steps pedometer
+imageQuery: people walking park
 tags:
   - đi bộ
   - vận động
@@ -15,21 +15,6 @@ sources:
     url: https://doi.org/10.1016/S2468-2667(21)00302-9
   - name: WHO – Physical activity
     url: https://www.who.int/news-room/fact-sheets/detail/physical-activity
-images:
-  - src: /images/co-that-can-di-bo-10-000-buoc-moi-ngay/1.jpg
-    alt: As a retired physician, this was a great theme for Macro Mondays!
-    author: Thad Zajdowicz
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Keep_walking!_HMM!_(35578723414).jpg
-  - src: /images/co-that-can-di-bo-10-000-buoc-moi-ngay/2.jpg
-    alt: in 2012, I've walked (and ran) 2470 miles.
-    author: brewbooks from near Seattle, USA
-    license: CC BY-SA 2.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Walked_2470_miles_in_2012_-_Flickr_-_brewbooks.jpg
 ---
 
 "Mỗi ngày 10.000 bước" là mục tiêu quen thuộc trên đồng hồ thông minh và ứng dụng sức khỏe. Nhưng con số này đến từ đâu, và có đúng là phải đi đủ 10.000 bước?
@@ -38,9 +23,6 @@ images:
 
 Trước Thế vận hội Tokyo 1964, một công ty Nhật Bản bán máy đếm bước chân có tên **"Manpo-kei"**, nghĩa là "máy đo 10.000 bước". Con số tròn trĩnh, dễ nhớ (chữ "vạn" 万 trong tiếng Nhật còn giống hình người đang bước đi) khiến khẩu hiệu nhanh chóng phổ biến. Nó không xuất phát từ một nghiên cứu khoa học cụ thể.
 
-<!-- auto-img -->
-<figure><img src="/images/co-that-can-di-bo-10-000-buoc-moi-ngay/2.jpg" alt="in 2012, I've walked (and ran) 2470 miles." loading="lazy" /><figcaption>in 2012, I've walked (and ran) 2470 miles.. <span class="credit">Ảnh: brewbooks from near Seattle, USA / <a href="https://commons.wikimedia.org/wiki/File:Walked_2470_miles_in_2012_-_Flickr_-_brewbooks.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Khoa học nói gì?
 

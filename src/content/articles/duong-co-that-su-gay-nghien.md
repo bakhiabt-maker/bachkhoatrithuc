@@ -3,7 +3,7 @@ title: Đường có thật sự gây nghiện?
 description: Đồ ngọt kích hoạt hệ thống khen thưởng của não, nhưng các nhà khoa học vẫn tranh luận có nên gọi đó là "nghiện". WHO khuyến nghị hạn chế đường tự do.
 date: 2026-11-29
 category: suc-khoe
-imageQuery: sugar cubes
+imageQuery: sugar cubes white
 tags:
   - đường
   - dinh dưỡng
@@ -13,14 +13,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Sugar
   - name: WHO – Sugars intake guideline
     url: https://www.who.int/publications/i/item/9789241549028
-images:
-  - src: /images/duong-co-that-su-gay-nghien/1.jpg
-    alt: SKYLAB (SL) - MANUFACTURING (FOOD)
-    author: JSC
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/s72-15409
 ---
 
 Ăn một miếng bánh ngọt, ta muốn ăn thêm miếng nữa. Nhiều người nói đùa mình "nghiện đường". Liệu đó chỉ là cách nói, hay có cơ sở khoa học?

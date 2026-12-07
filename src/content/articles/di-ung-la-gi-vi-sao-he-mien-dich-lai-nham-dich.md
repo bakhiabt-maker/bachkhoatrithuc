@@ -17,25 +17,18 @@ sources:
     url: https://en.wikipedia.org/wiki/Hygiene_hypothesis
 images:
   - src: /images/di-ung-la-gi-vi-sao-he-mien-dich-lai-nham-dich/1.jpg
-    alt: "Pollen from a variety of common plants: sunflower ( Helianthus annuus , small spiky sphericals, colorized pink), morning glory ( Ipomoea pur"
+    alt: Phấn hoa của nhiều loài cây quen thuộc dưới kính hiển vi điện tử (tô màu)
     author: Dartmouth Electron Microscope Facility, Dartmouth College
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Misc_pollen_colorized.jpg
   - src: /images/di-ung-la-gi-vi-sao-he-mien-dich-lai-nham-dich/2.png
-    alt: Depiction of a person suffering from Allergic Rhinitis.
+    alt: Minh họa người bị viêm mũi dị ứng
     author: https://www.myupchar.com/en
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Depiction_of_a_person_suffering_from_Allergic_Rhinitis.png
-  - src: /images/di-ung-la-gi-vi-sao-he-mien-dich-lai-nham-dich/3.png
-    alt: Allergic Rhinitis. See a full animation of this medical topic
-    author: "BruceBlaus . When using this image in external sources it can be cited as: Blaus"
-    license: CC BY 3.0
-    licenseUrl: https://creativecommons.org/licenses/by/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Blausen_0015_AllergicRhinitis.png
 ---
 
 Với hầu hết mọi người, phấn hoa, lông mèo hay tôm cua là vô hại. Nhưng với người bị dị ứng, chúng có thể gây hắt hơi liên tục, nổi mẩn ngứa, thậm chí nguy hiểm tới tính mạng.
@@ -44,8 +37,9 @@ Với hầu hết mọi người, phấn hoa, lông mèo hay tôm cua là vô h�
 
 Hệ miễn dịch có nhiệm vụ nhận diện và tiêu diệt những kẻ xâm nhập nguy hiểm như vi khuẩn, virus, ký sinh trùng. Ở người dị ứng, hệ miễn dịch nhầm lẫn và xem một chất vô hại (gọi là **dị nguyên**) là mối đe dọa.
 
+
 <!-- auto-img -->
-<figure><img src="/images/di-ung-la-gi-vi-sao-he-mien-dich-lai-nham-dich/2.png" alt="Depiction of a person suffering from Allergic Rhinitis." loading="lazy" /><figcaption>Depiction of a person suffering from Allergic Rhinitis.. <span class="credit">Ảnh: https://www.myupchar.com/en / <a href="https://commons.wikimedia.org/wiki/File:Depiction_of_a_person_suffering_from_Allergic_Rhinitis.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/di-ung-la-gi-vi-sao-he-mien-dich-lai-nham-dich/2.png" alt="Minh họa người bị viêm mũi dị ứng" loading="lazy" /><figcaption>Minh họa người bị viêm mũi dị ứng. <span class="credit">Ảnh: https://www.myupchar.com/en / <a href="https://commons.wikimedia.org/wiki/File:Depiction_of_a_person_suffering_from_Allergic_Rhinitis.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hai bước của phản ứng dị ứng
@@ -54,9 +48,6 @@ Hệ miễn dịch có nhiệm vụ nhận diện và tiêu diệt những kẻ 
 
 **Bước 2 – Phản ứng:** Những lần tiếp xúc sau, dị nguyên bám vào IgE trên tế bào mast, kích hoạt tế bào này giải phóng **histamine** và nhiều chất khác. Histamine làm giãn mạch máu, tăng tiết dịch, co thắt phế quản, gây ra các triệu chứng quen thuộc: ngứa, sưng, hắt hơi, chảy nước mũi, nổi mề đay.
 
-<!-- auto-img -->
-<figure><img src="/images/di-ung-la-gi-vi-sao-he-mien-dich-lai-nham-dich/3.png" alt="Allergic Rhinitis. See a full animation of this medical topic" loading="lazy" /><figcaption>Allergic Rhinitis. See a full animation of this medical topic. <span class="credit">Ảnh: BruceBlaus . When using this image in external sources it can be cited as: Blaus / <a href="https://commons.wikimedia.org/wiki/File:Blausen_0015_AllergicRhinitis.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Các dị nguyên thường gặp
 

@@ -3,7 +3,7 @@ title: Vì sao chúng ta nằm mơ?
 description: Mỗi đêm ta mơ nhiều lần, chủ yếu trong giai đoạn ngủ REM. Khoa học có nhiều giả thuyết, từ sắp xếp ký ức đến "diễn tập" tình huống.
 date: 2026-11-30
 category: kham-pha
-imageQuery: sleeping person dream REM
+imageQuery: sleeping person
 tags:
   - giấc mơ
   - giấc ngủ
@@ -13,14 +13,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Dream
   - name: Wikipedia (English) – Rapid eye movement sleep
     url: https://en.wikipedia.org/wiki/Rapid_eye_movement_sleep
-images:
-  - src: /images/vi-sao-chung-ta-nam-mo/1.jpg
-    alt: Normal human body temperature , also known as normothermia or euthermia, is a concept that depends upon the place in the body at which the m
-    author: Karl-Ludwig Poggemann from Salzbergen, Germany
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:%E8%B5%A4%E3%83%90%E3%83%83%E3%82%AF_%E4%BD%93%E6%B8%A9%E8%A8%88_(6048895685).jpg
 ---
 
 Có đêm bạn mơ thấy mình bay lượn, có đêm lại mơ bị rượt đuổi hay đi thi mà quên học bài. Sáng dậy, giấc mơ nhanh chóng tan biến. Con người đã tò mò về giấc mơ từ hàng nghìn năm nay.

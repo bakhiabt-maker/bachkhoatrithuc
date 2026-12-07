@@ -15,20 +15,20 @@ sources:
     url: https://www.fisheries.noaa.gov/species/blue-whale
 images:
   - src: /images/ca-voi-xanh-loai-dong-vat-lon-nhat-tung-song-tren-trai-dat/1.jpg
-    alt: "The whale (Balaenoptera musculus) shown here had a clear breathing pattern: it surfaced every 4 minutes, then breathed either 3 or 4 times i"
+    alt: Cá voi xanh ngoi lên mặt nước để thở
     author: AWeith
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Blow_of_a_blue_whale_in_the_Arctic_sea.jpg
   - src: /images/ca-voi-xanh-loai-dong-vat-lon-nhat-tung-song-tren-trai-dat/2.jpg
-    alt: Adult blue whale ( Balaenoptera musculus ) from the eastern Pacific Ocean.
+    alt: Cá voi xanh trưởng thành ở đông Thái Bình Dương
     author: NMFS Northeast Fisheries Science Center (NOAA)
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Bluewhale877.jpg
   - src: /images/ca-voi-xanh-loai-dong-vat-lon-nhat-tung-song-tren-trai-dat/3.png
-    alt: This is subspecies of Blue Whale (Balaenoptera musculus) with size comparison for scuba person.
+    alt: Kích thước cá voi xanh so với người thợ lặn
     author: ChrisTheWhaleKing & Frederique Lucas
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -42,16 +42,18 @@ Không phải khủng long, mà một loài đang sống cùng thời với chú
 
 Cá voi xanh trưởng thành thường dài 24–30 m. Cá thể lớn nhất được ghi nhận dài khoảng 30 m và các ước tính cho thấy chúng có thể nặng tới khoảng 150–190 tấn. Riêng trái tim nặng khoảng 180 kg, cỡ một chiếc xe máy phân khối lớn. Lưỡi của nó nặng ngang một con voi.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ca-voi-xanh-loai-dong-vat-lon-nhat-tung-song-tren-trai-dat/2.jpg" alt="Adult blue whale ( Balaenoptera musculus ) from the eastern Pacific Ocean." loading="lazy" /><figcaption>Adult blue whale ( Balaenoptera musculus ) from the eastern Pacific Ocean.. <span class="credit">Ảnh: NMFS Northeast Fisheries Science Center (NOAA) / <a href="https://commons.wikimedia.org/wiki/File:Bluewhale877.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/ca-voi-xanh-loai-dong-vat-lon-nhat-tung-song-tren-trai-dat/2.jpg" alt="Cá voi xanh trưởng thành ở đông Thái Bình Dương" loading="lazy" /><figcaption>Cá voi xanh trưởng thành ở đông Thái Bình Dương. <span class="credit">Ảnh: NMFS Northeast Fisheries Science Center (NOAA) / <a href="https://commons.wikimedia.org/wiki/File:Bluewhale877.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ăn những sinh vật tí hon
 
 Thức ăn chính của cá voi xanh là **nhuyễn thể** (krill), những con giáp xác dài vài centimet. Cá voi há miệng đớp một lượng nước khổng lồ, rồi dùng lưỡi đẩy nước ra qua các **tấm sừng hàm** như chiếc lược, giữ lại nhuyễn thể. Vào mùa kiếm ăn, một con có thể ăn tới vài tấn nhuyễn thể mỗi ngày.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ca-voi-xanh-loai-dong-vat-lon-nhat-tung-song-tren-trai-dat/3.png" alt="This is subspecies of Blue Whale (Balaenoptera musculus) with size comparison for scuba person." loading="lazy" /><figcaption>This is subspecies of Blue Whale (Balaenoptera musculus) with size comparison for scuba person.. <span class="credit">Ảnh: ChrisTheWhaleKing &amp; Frederique Lucas / <a href="https://commons.wikimedia.org/wiki/File:Balaenoptera_musculus_size_comparison_for_Wikipedia.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/ca-voi-xanh-loai-dong-vat-lon-nhat-tung-song-tren-trai-dat/3.png" alt="Kích thước cá voi xanh so với người thợ lặn" loading="lazy" /><figcaption>Kích thước cá voi xanh so với người thợ lặn. <span class="credit">Ảnh: ChrisTheWhaleKing &amp; Frederique Lucas / <a href="https://commons.wikimedia.org/wiki/File:Balaenoptera_musculus_size_comparison_for_Wikipedia.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tiếng kêu vang xa

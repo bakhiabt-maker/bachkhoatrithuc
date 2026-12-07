@@ -15,21 +15,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Wave_interference
 images:
   - src: /images/vi-sao-tai-nghe-chong-on-co-the-xoa-tieng-dong/1.jpg
-    alt: Bose QuietComfort 25 Acoustic Noise Cancelling Headphones with Carry Case
+    alt: Tai nghe chống ồn Bose QuietComfort 25 và hộp đựng
     author: Florian Fuchs
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Bose_QuietComfort_25_Acoustic_Noise_Cancelling_Headphones_with_Carry_Case.jpg
-  - src: /images/vi-sao-tai-nghe-chong-on-co-the-xoa-tieng-dong/2.jpg
-    alt: Bose QuietComfort 25 Acoustic Noise Cancelling Headphones
-    author: Florian Fuchs
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Bose_QuietComfort_25_Acoustic_Noise_Cancelling_Headphones.jpg
   - src: /images/vi-sao-tai-nghe-chong-on-co-the-xoa-tieng-dong/3.jpg
-    alt: Sony WH-1000XM3 wireless bluetooth headset with active noise cancelling
+    alt: Tai nghe không dây Sony WH-1000XM3 có chống ồn chủ động
     author: www.digitalpush.net
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -43,17 +36,15 @@ images:
 
 Âm thanh là dao động của không khí: những vùng nén và giãn nối tiếp nhau. Ta có thể vẽ âm thanh thành đường sóng lên xuống. Khi hai sóng gặp nhau, chúng cộng lại. Nếu đỉnh gặp đỉnh, âm to hơn. Nếu đỉnh của sóng này gặp đáy của sóng kia, chúng **triệt tiêu** nhau.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-tai-nghe-chong-on-co-the-xoa-tieng-dong/2.jpg" alt="Bose QuietComfort 25 Acoustic Noise Cancelling Headphones" loading="lazy" /><figcaption>Bose QuietComfort 25 Acoustic Noise Cancelling Headphones. <span class="credit">Ảnh: Florian Fuchs / <a href="https://commons.wikimedia.org/wiki/File:Bose_QuietComfort_25_Acoustic_Noise_Cancelling_Headphones.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-tai-nghe-chong-on-co-the-xoa-tieng-dong/3.jpg" alt="Tai nghe không dây Sony WH-1000XM3 có chống ồn chủ động" loading="lazy" /><figcaption>Tai nghe không dây Sony WH-1000XM3 có chống ồn chủ động. <span class="credit">Ảnh: www.digitalpush.net / <a href="https://commons.wikimedia.org/wiki/File:Sony-WH-1000XM3-kabellose-Bluetooth-Noise-Cancelling-Kopfhoerer.5.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tai nghe làm gì?
 
 Tai nghe chống ồn chủ động (ANC) có các micro nhỏ liên tục "nghe" tiếng ồn xung quanh. Bộ xử lý tính toán rồi phát ra một sóng âm có hình dạng ngược lại, gọi là **ngược pha**. Khi sóng này gặp tiếng ồn trong tai, hai sóng triệt tiêu nhau, bạn nghe thấy yên tĩnh hơn hẳn. Toàn bộ quá trình diễn ra trong vài phần nghìn giây.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-tai-nghe-chong-on-co-the-xoa-tieng-dong/3.jpg" alt="Sony WH-1000XM3 wireless bluetooth headset with active noise cancelling" loading="lazy" /><figcaption>Sony WH-1000XM3 wireless bluetooth headset with active noise cancelling. <span class="credit">Ảnh: www.digitalpush.net / <a href="https://commons.wikimedia.org/wiki/File:Sony-WH-1000XM3-kabellose-Bluetooth-Noise-Cancelling-Kopfhoerer.5.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao vẫn nghe tiếng người nói?
 

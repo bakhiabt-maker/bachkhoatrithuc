@@ -15,20 +15,20 @@ sources:
     url: https://www.nasa.gov/international-space-station/
 images:
   - src: /images/tram-vu-tru-quoc-te-iss-ngoi-nha-bay-quanh-trai-dat-16-lan-moi-ngay/1.jpg
-    alt: iss056e162175 (Sept. 12, 2018) --- Cameras outside the International Space Station captured a stark and sobering view of Hurricane Florence
+    alt: Camera bên ngoài Trạm ISS ghi lại cơn bão Florence năm 2018
     author: NASA/Goddard Space Flight Center
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_(42828603210)_(cropped).jpg
   - src: /images/tram-vu-tru-quoc-te-iss-ngoi-nha-bay-quanh-trai-dat-16-lan-moi-ngay/2.jpg
-    alt: The International Space Station is featured in this image photographed by an STS-134 crew member on the space shuttle Endeavour after the st
+    alt: Trạm Vũ trụ Quốc tế nhìn từ tàu con thoi Endeavour (STS-134)
     author: NASA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:STS-134_International_Space_Station_after_undocking.jpg
   - src: /images/tram-vu-tru-quoc-te-iss-ngoi-nha-bay-quanh-trai-dat-16-lan-moi-ngay/3.jpg
-    alt: The International Space Station as seen from the departing Space Shuttle Discovery during STS-119 .
+    alt: Trạm Vũ trụ Quốc tế nhìn từ tàu con thoi Discovery (STS-119)
     author: National Aeronautics and Space Administration
     license: Public domain
     source: Wikimedia Commons
@@ -43,16 +43,18 @@ ISS là dự án hợp tác giữa cơ quan vũ trụ của Mỹ, Nga, châu Âu
 
 Trạm có kích thước gần bằng một sân bóng đá nếu tính cả các tấm pin Mặt Trời, khối lượng khoảng 420 tấn. Nó được lắp ráp dần qua hàng chục chuyến phóng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tram-vu-tru-quoc-te-iss-ngoi-nha-bay-quanh-trai-dat-16-lan-moi-ngay/2.jpg" alt="The International Space Station is featured in this image photographed by an STS-134 crew member on the space shuttle Endeavour after the st" loading="lazy" /><figcaption>The International Space Station is featured in this image photographed by an STS-134 crew member on the space shuttle Endeavour after the st. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:STS-134_International_Space_Station_after_undocking.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/tram-vu-tru-quoc-te-iss-ngoi-nha-bay-quanh-trai-dat-16-lan-moi-ngay/2.jpg" alt="Trạm Vũ trụ Quốc tế nhìn từ tàu con thoi Endeavour (STS-134)" loading="lazy" /><figcaption>Trạm Vũ trụ Quốc tế nhìn từ tàu con thoi Endeavour (STS-134). <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:STS-134_International_Space_Station_after_undocking.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bay nhanh đến mức nào?
 
 ISS bay ở độ cao khoảng 400 km với tốc độ khoảng 28.000 km/h, hoàn thành một vòng quanh Trái Đất trong khoảng 90 phút. Như vậy, mỗi ngày phi hành gia thấy khoảng **16 lần Mặt Trời mọc và lặn**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tram-vu-tru-quoc-te-iss-ngoi-nha-bay-quanh-trai-dat-16-lan-moi-ngay/3.jpg" alt="The International Space Station as seen from the departing Space Shuttle Discovery during STS-119 ." loading="lazy" /><figcaption>The International Space Station as seen from the departing Space Shuttle Discovery during STS-119 .. <span class="credit">Ảnh: National Aeronautics and Space Administration / <a href="https://commons.wikimedia.org/wiki/File:ISS_March_2009.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/tram-vu-tru-quoc-te-iss-ngoi-nha-bay-quanh-trai-dat-16-lan-moi-ngay/3.jpg" alt="Trạm Vũ trụ Quốc tế nhìn từ tàu con thoi Discovery (STS-119)" loading="lazy" /><figcaption>Trạm Vũ trụ Quốc tế nhìn từ tàu con thoi Discovery (STS-119). <span class="credit">Ảnh: National Aeronautics and Space Administration / <a href="https://commons.wikimedia.org/wiki/File:ISS_March_2009.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao trên trạm không trọng lực?

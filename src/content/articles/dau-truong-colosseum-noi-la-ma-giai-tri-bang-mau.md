@@ -15,21 +15,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Gladiator
 images:
   - src: /images/dau-truong-colosseum-noi-la-ma-giai-tri-bang-mau/1.jpg
-    alt: A 4×4 segment panorama of the Colosseum at dusk.
+    alt: Đấu trường Colosseum lúc chạng vạng
     author: Diliff
     license: CC BY-SA 2.5
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.5
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome-April_2007-1-_copie_2B.jpg
-  - src: /images/dau-truong-colosseum-noi-la-ma-giai-tri-bang-mau/2.jpg
-    alt: A 4x4 segment panorama of the Coliseum at dusk.
-    author: Diliff
-    license: CC BY-SA 2.5
-    licenseUrl: https://creativecommons.org/licenses/by-sa/2.5
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg
   - src: /images/dau-truong-colosseum-noi-la-ma-giai-tri-bang-mau/3.jpg
-    alt: Rome Colosseumt
+    alt: Đấu trường Colosseum, Rome
     author: Wilfredo Rodríguez (Wilfredor)
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -45,8 +38,9 @@ Hoàng đế Vespasian khởi công xây dựng Colosseum vào khoảng năm 70�
 
 Tên gọi chính thức thời đó là **Amphitheatrum Flavium** (Đấu trường Flavius, theo tên dòng họ của các hoàng đế). Cái tên Colosseum có lẽ xuất phát từ bức tượng khổng lồ (colossus) của Nero đặt gần đó.
 
+
 <!-- auto-img -->
-<figure><img src="/images/dau-truong-colosseum-noi-la-ma-giai-tri-bang-mau/2.jpg" alt="A 4x4 segment panorama of the Coliseum at dusk." loading="lazy" /><figcaption>A 4x4 segment panorama of the Coliseum at dusk.. <span class="credit">Ảnh: Diliff / <a href="https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5" rel="nofollow noopener" target="_blank">CC BY-SA 2.5</a></span></figcaption></figure>
+<figure><img src="/images/dau-truong-colosseum-noi-la-ma-giai-tri-bang-mau/3.jpg" alt="Đấu trường Colosseum, Rome" loading="lazy" /><figcaption>Đấu trường Colosseum, Rome. <span class="credit">Ảnh: Wilfredo Rodríguez (Wilfredor) / <a href="https://commons.wikimedia.org/wiki/File:Rome_Colosseum_001.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Kỳ quan kỹ thuật
@@ -57,9 +51,6 @@ Tên gọi chính thức thời đó là **Amphitheatrum Flavium** (Đấu trư�
 - Một tấm bạt khổng lồ (velarium) có thể căng lên che nắng cho khán giả, do các thủy thủ điều khiển.
 - Người La Mã dùng **bê tông** và đá travertine, kết hợp hệ thống vòm cung chịu lực.
 
-<!-- auto-img -->
-<figure><img src="/images/dau-truong-colosseum-noi-la-ma-giai-tri-bang-mau/3.jpg" alt="Rome Colosseumt" loading="lazy" /><figcaption>Rome Colosseumt. <span class="credit">Ảnh: Wilfredo Rodríguez (Wilfredor) / <a href="https://commons.wikimedia.org/wiki/File:Rome_Colosseum_001.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Thế giới dưới đấu trường
 

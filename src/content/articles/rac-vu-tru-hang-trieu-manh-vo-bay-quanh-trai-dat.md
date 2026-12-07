@@ -17,20 +17,13 @@ sources:
     url: https://www.esa.int/Space_Safety/Space_Debris/Space_debris_by_the_numbers
 images:
   - src: /images/rac-vu-tru-hang-trieu-manh-vo-bay-quanh-trai-dat/1.jpg
-    alt: Debris plot by NASA. A computer-generated image of objects in Earth orbit that are currently being tracked.
+    alt: Ảnh mô phỏng của NASA các vật thể đang được theo dõi trên quỹ đạo Trái Đất
     author: NASA image
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Debris-GEO1280.jpg
-  - src: /images/rac-vu-tru-hang-trieu-manh-vo-bay-quanh-trai-dat/2.png
-    alt: Overview of the key space sustainability issues being considered in the 2020s decade.
-    author: Pablo Carlos Budassi
-    license: CC BY 4.0
-    licenseUrl: https://creativecommons.org/licenses/by/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Space_sustainability_overview.png
   - src: /images/rac-vu-tru-hang-trieu-manh-vo-bay-quanh-trai-dat/3.png
-    alt: An axonometric view displays various Earth orbits, illustrating space debris and active satellites.
+    alt: Các quỹ đạo quanh Trái Đất với rác vũ trụ và vệ tinh đang hoạt động
     author: Pablo Carlos Budassi
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -48,8 +41,9 @@ Theo ước tính của Cơ quan Vũ trụ châu Âu (ESA), quanh Trái Đất c
 - Khoảng **1 triệu** mảnh từ 1–10 cm.
 - Hơn **100 triệu** mảnh nhỏ hơn 1 cm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/rac-vu-tru-hang-trieu-manh-vo-bay-quanh-trai-dat/2.png" alt="Overview of the key space sustainability issues being considered in the 2020s decade." loading="lazy" /><figcaption>Overview of the key space sustainability issues being considered in the 2020s decade.. <span class="credit">Ảnh: Pablo Carlos Budassi / <a href="https://commons.wikimedia.org/wiki/File:Space_sustainability_overview.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/rac-vu-tru-hang-trieu-manh-vo-bay-quanh-trai-dat/3.png" alt="Các quỹ đạo quanh Trái Đất với rác vũ trụ và vệ tinh đang hoạt động" loading="lazy" /><figcaption>Các quỹ đạo quanh Trái Đất với rác vũ trụ và vệ tinh đang hoạt động. <span class="credit">Ảnh: Pablo Carlos Budassi / <a href="https://commons.wikimedia.org/wiki/File:Space_sustainability_urgency_in_earth_orbits_black.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nhỏ nhưng chết người
@@ -58,9 +52,6 @@ Theo ước tính của Cơ quan Vũ trụ châu Âu (ESA), quanh Trái Đất c
 
 Trạm Vũ trụ Quốc tế đã nhiều lần phải điều chỉnh quỹ đạo để tránh các mảnh rác, và có lớp giáp bảo vệ đặc biệt ở những khu vực quan trọng.
 
-<!-- auto-img -->
-<figure><img src="/images/rac-vu-tru-hang-trieu-manh-vo-bay-quanh-trai-dat/3.png" alt="An axonometric view displays various Earth orbits, illustrating space debris and active satellites." loading="lazy" /><figcaption>An axonometric view displays various Earth orbits, illustrating space debris and active satellites.. <span class="credit">Ảnh: Pablo Carlos Budassi / <a href="https://commons.wikimedia.org/wiki/File:Space_sustainability_urgency_in_earth_orbits_black.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Rác từ đâu ra?
 

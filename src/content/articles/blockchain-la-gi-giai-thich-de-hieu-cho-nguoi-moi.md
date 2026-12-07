@@ -17,26 +17,12 @@ sources:
     url: https://bitcoin.org/bitcoin.pdf
 images:
   - src: /images/blockchain-la-gi-giai-thich-de-hieu-cho-nguoi-moi/1.jpg
-    alt: Books about Bitcoin, cryptocurrency and blockchain at Donner Rotterdam, 22 December 2017
+    alt: Sách về Bitcoin, tiền mã hóa và blockchain tại một hiệu sách ở Rotterdam (2017)
     author: Someone Not Awful
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Blockchain_books_Donner_Rotterdam_22_Dec_2017.jpg
-  - src: /images/blockchain-la-gi-giai-thich-de-hieu-cho-nguoi-moi/2.png
-    alt: Non Fungible Technology - Sale
-    author: NonFungibleTechnology
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:NFT-Consulting-Blockchain-Background-Decentralized-Finance-112.png
-  - src: /images/blockchain-la-gi-giai-thich-de-hieu-cho-nguoi-moi/3.png
-    alt: NFT Liquidity Protocol - Overview
-    author: NonFungibleTechnology
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:NFT-Consulting-Blockchain-Background-Decentralized-Finance-Defi-Protocol2.png
 ---
 
 Blockchain thường được nhắc tới cùng Bitcoin và tiền mã hóa. Nhưng bản thân công nghệ này là một ý tưởng khá đơn giản về cách ghi chép dữ liệu.
@@ -47,9 +33,6 @@ Hãy tưởng tượng một lớp học có quỹ lớp. Thay vì chỉ thủ q
 
 Blockchain chính là một cuốn sổ cái như vậy, được sao chép trên hàng nghìn máy tính khắp thế giới.
 
-<!-- auto-img -->
-<figure><img src="/images/blockchain-la-gi-giai-thich-de-hieu-cho-nguoi-moi/2.png" alt="Non Fungible Technology - Sale" loading="lazy" /><figcaption>Non Fungible Technology - Sale. <span class="credit">Ảnh: NonFungibleTechnology / <a href="https://commons.wikimedia.org/wiki/File:NFT-Consulting-Blockchain-Background-Decentralized-Finance-112.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## "Khối" và "chuỗi"
 
@@ -59,9 +42,6 @@ Blockchain chính là một cuốn sổ cái như vậy, được sao chép trê
 
 Mã băm có đặc điểm: chỉ cần thay đổi một ký tự trong dữ liệu, mã băm sẽ thay đổi hoàn toàn. Vì vậy, nếu ai đó sửa một khối cũ, mọi khối phía sau đều bị "gãy", phải tính lại toàn bộ, điều gần như bất khả thi trên mạng lưới lớn.
 
-<!-- auto-img -->
-<figure><img src="/images/blockchain-la-gi-giai-thich-de-hieu-cho-nguoi-moi/3.png" alt="NFT Liquidity Protocol - Overview" loading="lazy" /><figcaption>NFT Liquidity Protocol - Overview. <span class="credit">Ảnh: NonFungibleTechnology / <a href="https://commons.wikimedia.org/wiki/File:NFT-Consulting-Blockchain-Background-Decentralized-Finance-Defi-Protocol2.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Ai được ghi khối mới?
 

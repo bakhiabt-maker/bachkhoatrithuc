@@ -15,26 +15,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Voice_confrontation
 images:
   - src: /images/vi-sao-giong-noi-cua-minh-khi-ghi-am-nghe-rat-la/1.jpg
-    alt: Actor Siddharth records his voice for the Tamil language version of the TeachAIDS animation at Rajiv Menon Productions in Chennai, Tamil Nad
+    alt: Diễn viên Siddharth thu âm giọng nói trong phòng thu
     author: TeachAIDS from Stanford, California, USA
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Siddharth_-_TeachAIDS_Recording_Session_(13567213604).jpg
   - src: /images/vi-sao-giong-noi-cua-minh-khi-ghi-am-nghe-rat-la/2.jpg
-    alt: Electro-Voice RE20 microphone set up for voice-over recording in an isolation booth.
+    alt: Micro Electro-Voice RE20 đặt sẵn trong buồng thu âm cách âm
     author: Binksternet
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:EV_RE20_voiceover_booth.jpg
-  - src: /images/vi-sao-giong-noi-cua-minh-khi-ghi-am-nghe-rat-la/3.jpg
-    alt: Actor Navdeep Pallapollu records his voice for the Telugu language version of the TeachAIDS animation at Annapurna Studios in Hyderabad, And
-    author: TeachAIDS from Stanford, California, USA
-    license: CC BY-SA 2.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Navdeep_Pallapollu_-_TeachAIDS_Recording_Session_(13550595433).jpg
 ---
 
 Lần đầu nghe lại giọng mình trong đoạn ghi âm, hầu hết mọi người đều bất ngờ, thậm chí ngượng ngùng: "Giọng mình đâu có như thế!". Nhưng thật ra, đó mới là giọng mà người khác vẫn nghe hằng ngày.
@@ -49,17 +42,15 @@ Khi bạn nói, âm thanh đến tai bạn theo hai đường:
 
 Âm thanh truyền qua xương có xu hướng làm nổi bật các âm **trầm**. Vì thế, giọng nói "trong đầu" mà bạn nghe thường trầm, ấm và đầy đặn hơn so với thực tế.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-giong-noi-cua-minh-khi-ghi-am-nghe-rat-la/2.jpg" alt="Electro-Voice RE20 microphone set up for voice-over recording in an isolation booth." loading="lazy" /><figcaption>Electro-Voice RE20 microphone set up for voice-over recording in an isolation booth.. <span class="credit">Ảnh: Binksternet / <a href="https://commons.wikimedia.org/wiki/File:EV_RE20_voiceover_booth.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-giong-noi-cua-minh-khi-ghi-am-nghe-rat-la/2.jpg" alt="Micro Electro-Voice RE20 đặt sẵn trong buồng thu âm cách âm" loading="lazy" /><figcaption>Micro Electro-Voice RE20 đặt sẵn trong buồng thu âm cách âm. <span class="credit">Ảnh: Binksternet / <a href="https://commons.wikimedia.org/wiki/File:EV_RE20_voiceover_booth.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bản ghi âm "lột trần" giọng nói
 
 Bản ghi âm chỉ có phần âm thanh truyền qua không khí. Bỏ đi phần trầm từ xương, giọng nói nghe **cao hơn, mỏng hơn** so với những gì bạn quen nghe cả đời.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-giong-noi-cua-minh-khi-ghi-am-nghe-rat-la/3.jpg" alt="Actor Navdeep Pallapollu records his voice for the Telugu language version of the TeachAIDS animation at Annapurna Studios in Hyderabad, And" loading="lazy" /><figcaption>Actor Navdeep Pallapollu records his voice for the Telugu language version of the TeachAIDS animation at Annapurna Studios in Hyderabad, And. <span class="credit">Ảnh: TeachAIDS from Stanford, California, USA / <a href="https://commons.wikimedia.org/wiki/File:Navdeep_Pallapollu_-_TeachAIDS_Recording_Session_(13550595433).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao ta lại thấy khó chịu?
 

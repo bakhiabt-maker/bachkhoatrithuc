@@ -17,13 +17,13 @@ sources:
     url: https://en.wikipedia.org/wiki/Imaginal_disc
 images:
   - src: /images/sau-bien-thanh-buom-dieu-gi-xay-ra-ben-trong-cai-ken/1.jpg
-    alt: Photo by Joanna Gilkeson/USFWS.
+    alt: Kén của bướm vua (monarch)
     author: USFWSmidwest
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Monarch_butterfly_after_emerging_from_chrysalis_(27850956870).jpg
   - src: /images/sau-bien-thanh-buom-dieu-gi-xay-ra-ben-trong-cai-ken/2.jpg
-    alt: Monarch Butterfly emerges from chrysalis (found in backyard on 10/17/14) and is released 10/28/14.
+    alt: Bướm vua vừa chui ra khỏi kén
     author: Andy Reago & Chrissy McClarren
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -40,8 +40,9 @@ Một con sâu béo tròn, bò chậm chạp và chỉ biết ăn lá, vài tu�
 3. **Nhộng**: sâu ngừng ăn, tạo vỏ bọc cứng (ở bướm ngày) hoặc kén tơ (ở nhiều loài bướm đêm).
 4. **Bướm trưởng thành**: chui ra khỏi nhộng, giao phối và đẻ trứng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/sau-bien-thanh-buom-dieu-gi-xay-ra-ben-trong-cai-ken/2.jpg" alt="Monarch Butterfly emerges from chrysalis (found in backyard on 10/17/14) and is released 10/28/14." loading="lazy" /><figcaption>Monarch Butterfly emerges from chrysalis (found in backyard on 10/17/14) and is released 10/28/14.. <span class="credit">Ảnh: Andy Reago &amp; Chrissy McClarren / <a href="https://commons.wikimedia.org/wiki/File:Monarch_chrysalis_10-22-14_(15041577004).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/sau-bien-thanh-buom-dieu-gi-xay-ra-ben-trong-cai-ken/2.jpg" alt="Bướm vua vừa chui ra khỏi kén" loading="lazy" /><figcaption>Bướm vua vừa chui ra khỏi kén. <span class="credit">Ảnh: Andy Reago &amp; Chrissy McClarren / <a href="https://commons.wikimedia.org/wiki/File:Monarch_chrysalis_10-22-14_(15041577004).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## "Món súp" trong nhộng

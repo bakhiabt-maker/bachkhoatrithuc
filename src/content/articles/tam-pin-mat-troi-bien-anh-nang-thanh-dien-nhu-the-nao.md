@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Photoelectric_effect
 images:
   - src: /images/tam-pin-mat-troi-bien-anh-nang-thanh-dien-nhu-the-nao/1.jpg
-    alt: 3 Kilowatt Solar Panels (Waree) mounted on a household rooftop
+    alt: Hệ pin mặt trời 3 kW trên mái một ngôi nhà
     author: Dr. Chinchu C.
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Rooftop_Solar_Panels_3KW.jpg
   - src: /images/tam-pin-mat-troi-bien-anh-nang-thanh-dien-nhu-the-nao/2.jpg
-    alt: Rooftop solar panels in Caldicot
+    alt: Pin mặt trời áp mái ở Caldicot (xứ Wales)
     author: Jaggery
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Rooftop_solar_panels_in_Caldicot_-_geograph.org.uk_-_6388281.jpg
   - src: /images/tam-pin-mat-troi-bien-anh-nang-thanh-dien-nhu-the-nao/3.jpg
-    alt: Rooftop Solar panels on homes in Mehsana, Gujarat, India
+    alt: Pin mặt trời trên mái nhà dân ở Gujarat, Ấn Độ
     author: Nizil Shah
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -45,8 +45,9 @@ Những tấm pin mặt trời màu xanh đen ngày càng xuất hiện nhiều 
 
 Ánh sáng được tạo thành từ những "hạt" năng lượng gọi là **photon**. Năm 1905, Albert Einstein giải thích hiện tượng **quang điện**: khi photon có đủ năng lượng chiếu vào vật liệu, nó có thể đánh bật electron ra khỏi nguyên tử. Công trình này mang lại cho ông giải Nobel Vật lý năm 1921.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tam-pin-mat-troi-bien-anh-nang-thanh-dien-nhu-the-nao/2.jpg" alt="Rooftop solar panels in Caldicot" loading="lazy" /><figcaption>Rooftop solar panels in Caldicot. <span class="credit">Ảnh: Jaggery / <a href="https://commons.wikimedia.org/wiki/File:Rooftop_solar_panels_in_Caldicot_-_geograph.org.uk_-_6388281.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/tam-pin-mat-troi-bien-anh-nang-thanh-dien-nhu-the-nao/2.jpg" alt="Pin mặt trời áp mái ở Caldicot (xứ Wales)" loading="lazy" /><figcaption>Pin mặt trời áp mái ở Caldicot (xứ Wales). <span class="credit">Ảnh: Jaggery / <a href="https://commons.wikimedia.org/wiki/File:Rooftop_solar_panels_in_Caldicot_-_geograph.org.uk_-_6388281.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bên trong một tế bào quang điện
@@ -60,8 +61,9 @@ Tại chỗ tiếp giáp giữa hai lớp hình thành một **điện trường
 
 Một tấm pin gồm nhiều tế bào ghép nối tiếp nhau. Bộ **inverter** sẽ chuyển dòng điện một chiều thành dòng xoay chiều để dùng trong gia đình hoặc hòa vào lưới điện.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tam-pin-mat-troi-bien-anh-nang-thanh-dien-nhu-the-nao/3.jpg" alt="Rooftop Solar panels on homes in Mehsana, Gujarat, India" loading="lazy" /><figcaption>Rooftop Solar panels on homes in Mehsana, Gujarat, India. <span class="credit">Ảnh: Nizil Shah / <a href="https://commons.wikimedia.org/wiki/File:Rooftop_Solar_panels_on_homes_in_Mehsana,_Gujarat,_India.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/tam-pin-mat-troi-bien-anh-nang-thanh-dien-nhu-the-nao/3.jpg" alt="Pin mặt trời trên mái nhà dân ở Gujarat, Ấn Độ" loading="lazy" /><figcaption>Pin mặt trời trên mái nhà dân ở Gujarat, Ấn Độ. <span class="credit">Ảnh: Nizil Shah / <a href="https://commons.wikimedia.org/wiki/File:Rooftop_Solar_panels_on_homes_in_Mehsana,_Gujarat,_India.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hiệu suất bao nhiêu?

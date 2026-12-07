@@ -3,7 +3,7 @@ title: Vì sao nước biển lại mặn?
 description: Mỗi lít nước biển chứa khoảng 35 gam muối. Lượng muối khổng lồ ấy đến từ đá trên đất liền, từ miệng núi lửa dưới đáy biển và hàng trăm triệu năm tích tụ.
 date: 2026-11-30
 category: trai-dat
-imageQuery: sea salt evaporation pond
+imageQuery: salt evaporation ponds
 tags:
   - đại dương
   - muối
@@ -13,14 +13,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Seawater
   - name: NOAA – Why is the ocean salty?
     url: https://oceanservice.noaa.gov/facts/whysalty.html
-images:
-  - src: /images/vi-sao-nuoc-bien-lai-man/1.jpg
-    alt: San Francisco Bay, California as seen from STS-59
-    author: JSC
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/sts059-213-009
 ---
 
 Nếu làm bay hơi hết nước trong đại dương, lớp muối còn lại có thể phủ kín toàn bộ đất liền với độ dày hơn 150 mét. Vậy muối ở đâu ra, và vì sao sông thì ngọt còn biển lại mặn?

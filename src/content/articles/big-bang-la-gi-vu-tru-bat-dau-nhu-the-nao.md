@@ -15,21 +15,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Cosmic_microwave_background
 images:
   - src: /images/big-bang-la-gi-vu-tru-bat-dau-nhu-the-nao/1.jpeg
-    alt: This map of the Cosmic Microwave Background radiation, imprinted on the sky when the universe was 370,000 years old, shows tiny temperature
+    alt: Bản đồ bức xạ phông vi sóng vũ trụ – ánh sáng in lên bầu trời khi vũ trụ mới 380.000 tuổi
     author: ESA and the Planck Collaboration
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_(CMB).jpeg
-  - src: /images/big-bang-la-gi-vu-tru-bat-dau-nhu-the-nao/2.jpg
-    alt: Cosmic Microwave Background
-    author: ESA and the Planck Collaboration
-    license: CC BY 4.0
-    licenseUrl: https://creativecommons.org/licenses/by/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_(Planck-CMB-SMICA).jpg
   - src: /images/big-bang-la-gi-vu-tru-bat-dau-nhu-the-nao/3.jpg
-    alt: Planck space telescope image of the oldest light in the universe.
+    alt: Ảnh của kính Planck về "ánh sáng cổ xưa nhất" của vũ trụ
     author: NASA's Scientific Visualization Studio - Marit Jentoft-Nilsen, Global Science an
     license: Public domain
     source: Wikimedia Commons
@@ -44,17 +37,15 @@ Những năm 1920, nhà thiên văn Edwin Hubble (dựa trên các kết quả t
 
 Lemaître, một linh mục và nhà vật lý người Bỉ, là một trong những người đầu tiên đề xuất rằng vũ trụ bắt nguồn từ một trạng thái ban đầu cực kỳ đặc.
 
+
 <!-- auto-img -->
-<figure><img src="/images/big-bang-la-gi-vu-tru-bat-dau-nhu-the-nao/2.jpg" alt="Cosmic Microwave Background" loading="lazy" /><figcaption>Cosmic Microwave Background. <span class="credit">Ảnh: ESA and the Planck Collaboration / <a href="https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_(Planck-CMB-SMICA).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/big-bang-la-gi-vu-tru-bat-dau-nhu-the-nao/3.jpg" alt="Ảnh của kính Planck về &quot;ánh sáng cổ xưa nhất&quot; của vũ trụ" loading="lazy" /><figcaption>Ảnh của kính Planck về &quot;ánh sáng cổ xưa nhất&quot; của vũ trụ. <span class="credit">Ảnh: NASA's Scientific Visualization Studio - Marit Jentoft-Nilsen, Global Science an / <a href="https://commons.wikimedia.org/wiki/File:Oldest_Light_in_the_Universe_(SVS30133).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Manh mối thứ hai: "tiếng vọng" của thuở ban đầu
 
 Năm 1965, hai kỹ sư Arno Penzias và Robert Wilson phát hiện một tín hiệu vi sóng mờ nhạt đến từ mọi hướng trên bầu trời. Họ thậm chí đã nghĩ đó là nhiễu do phân chim trong ăng-ten! Hóa ra, đó là **bức xạ nền vi sóng vũ trụ**, ánh sáng còn sót lại từ khi vũ trụ khoảng 380.000 năm tuổi, đúng như lý thuyết Big Bang dự đoán. Phát hiện này mang lại cho họ giải Nobel Vật lý năm 1978.
 
-<!-- auto-img -->
-<figure><img src="/images/big-bang-la-gi-vu-tru-bat-dau-nhu-the-nao/3.jpg" alt="Planck space telescope image of the oldest light in the universe." loading="lazy" /><figcaption>Planck space telescope image of the oldest light in the universe.. <span class="credit">Ảnh: NASA's Scientific Visualization Studio - Marit Jentoft-Nilsen, Global Science an / <a href="https://commons.wikimedia.org/wiki/File:Oldest_Light_in_the_Universe_(SVS30133).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Manh mối thứ ba: hydro và heli
 

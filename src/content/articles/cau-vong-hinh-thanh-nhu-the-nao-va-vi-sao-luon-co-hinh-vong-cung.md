@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Dispersion_(optics)
 images:
   - src: /images/cau-vong-hinh-thanh-nhu-the-nao-va-vi-sao-luon-co-hinh-vong-cung/1.jpg
-    alt: Steam phase eruption of Castle Geyser demonstrates primary and secondary rainbows and Alexander's band in Yellowstone National Park .
+    alt: Cầu vồng đôi cùng dải tối Alexander trong hơi nước mạch phun Castle Geyser, Yellowstone
     author: "Brocken Inaglory : Brocken Inaglory"
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Steam_Phase_eruption_of_Castle_geyser_with_double_rainbow.jpg
   - src: /images/cau-vong-hinh-thanh-nhu-the-nao-va-vi-sao-luon-co-hinh-vong-cung/2.jpg
-    alt: Ring-billed gull and a rainbow over the Niagara River
+    alt: Cầu vồng trên sông Niagara
     author: Rhododendrites
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ring-billed_gull_and_a_rainbow_(52910).jpg
   - src: /images/cau-vong-hinh-thanh-nhu-the-nao-va-vi-sao-luon-co-hinh-vong-cung/3.jpg
-    alt: View from Hopi Point over Grand Canyon with rainbow
+    alt: Cầu vồng trên Grand Canyon nhìn từ Hopi Point
     author: Tuxyso
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -43,8 +43,9 @@ Sau cơn mưa chiều, khi nắng vừa ló ra sau lưng, bạn có thể thấy
 
 Ánh sáng trắng của Mặt Trời là hỗn hợp nhiều màu. Khi đi vào một giọt nước, ánh sáng bị **khúc xạ** (bẻ cong), sau đó **phản xạ** ở mặt sau giọt nước, rồi khúc xạ lần nữa khi đi ra. Mỗi màu bị bẻ cong một mức khác nhau, đỏ ít nhất, tím nhiều nhất. Hiện tượng tách màu này gọi là **tán sắc**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/cau-vong-hinh-thanh-nhu-the-nao-va-vi-sao-luon-co-hinh-vong-cung/2.jpg" alt="Ring-billed gull and a rainbow over the Niagara River" loading="lazy" /><figcaption>Ring-billed gull and a rainbow over the Niagara River. <span class="credit">Ảnh: Rhododendrites / <a href="https://commons.wikimedia.org/wiki/File:Ring-billed_gull_and_a_rainbow_(52910).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/cau-vong-hinh-thanh-nhu-the-nao-va-vi-sao-luon-co-hinh-vong-cung/2.jpg" alt="Cầu vồng trên sông Niagara" loading="lazy" /><figcaption>Cầu vồng trên sông Niagara. <span class="credit">Ảnh: Rhododendrites / <a href="https://commons.wikimedia.org/wiki/File:Ring-billed_gull_and_a_rainbow_(52910).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao có hình vòng cung?
@@ -53,8 +54,9 @@ Sau cơn mưa chiều, khi nắng vừa ló ra sau lưng, bạn có thể thấy
 
 Thực ra cầu vồng là **một vòng tròn đầy đủ**. Đứng trên máy bay hay đỉnh núi cao, đôi khi bạn có thể thấy cầu vồng tròn trọn vẹn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/cau-vong-hinh-thanh-nhu-the-nao-va-vi-sao-luon-co-hinh-vong-cung/3.jpg" alt="View from Hopi Point over Grand Canyon with rainbow" loading="lazy" /><figcaption>View from Hopi Point over Grand Canyon with rainbow. <span class="credit">Ảnh: Tuxyso / <a href="https://commons.wikimedia.org/wiki/File:Grand_Canyon_Hopi_Point_with_rainbow_2013.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/cau-vong-hinh-thanh-nhu-the-nao-va-vi-sao-luon-co-hinh-vong-cung/3.jpg" alt="Cầu vồng trên Grand Canyon nhìn từ Hopi Point" loading="lazy" /><figcaption>Cầu vồng trên Grand Canyon nhìn từ Hopi Point. <span class="credit">Ảnh: Tuxyso / <a href="https://commons.wikimedia.org/wiki/File:Grand_Canyon_Hopi_Point_with_rainbow_2013.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Cầu vồng đôi

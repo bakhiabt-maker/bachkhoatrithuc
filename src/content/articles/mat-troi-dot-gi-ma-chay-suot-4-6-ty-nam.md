@@ -17,19 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Mass–energy_equivalence
 images:
   - src: /images/mat-troi-dot-gi-ma-chay-suot-4-6-ty-nam/1.jpg
-    alt: The Sun emitted a strong solar flare, peaking at 10:37 a.m.
+    alt: Mặt Trời phóng ra một vụ bùng nổ (solar flare) mạnh
     author: NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Scott Wiessinger
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Strong_Solar_Flare_Erupts_from_Sun,_May_27,_2024_and_Another_May_29th_(SVS14597_-_SDO_May_29_2024_1434UT_131).jpg
   - src: /images/mat-troi-dot-gi-ma-chay-suot-4-6-ty-nam/2.jpg
-    alt: NASA’s Solar Dynamics Observatory captured this image of an X3.3 solar flare – as seen in the bright flash and loop on the left – on Oct.
+    alt: Đài quan sát SDO của NASA ghi lại vụ bùng nổ Mặt Trời cấp X3.3
     author: NASA's Scientific Visualization Studio - eMITS/Scott Wiessinger, Telophase/Miles
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Sun_Releases_Strong_Solar_Flare_on_October_23,_2024_(SVS14709_-_SDO_X3pt3_10-23-2024_0340_131-304-171).jpg
   - src: /images/mat-troi-dot-gi-ma-chay-suot-4-6-ty-nam/3.jpg
-    alt: This is a close-up image captured by NASA’s Solar Dynamics Observatory of today’s solar flare.
+    alt: Cận cảnh một vụ bùng nổ Mặt Trời do SDO ghi lại
     author: NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Scott Wiessinger
     license: Public domain
     source: Wikimedia Commons
@@ -42,8 +42,9 @@ Thế kỷ 19, các nhà khoa học từng tính toán: nếu Mặt Trời là m
 
 Câu trả lời đến từ vật lý hạt nhân thế kỷ 20. Ở lõi Mặt Trời, nhiệt độ khoảng **15 triệu °C** và áp suất cực lớn. Trong điều kiện ấy, các hạt nhân hydro (proton) chuyển động nhanh tới mức có thể vượt qua lực đẩy điện và hợp nhất với nhau. Qua một chuỗi phản ứng, bốn hạt nhân hydro tạo thành một hạt nhân heli. Quá trình này gọi là **phản ứng tổng hợp hạt nhân** hay **nhiệt hạch**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/mat-troi-dot-gi-ma-chay-suot-4-6-ty-nam/2.jpg" alt="NASA’s Solar Dynamics Observatory captured this image of an X3.3 solar flare – as seen in the bright flash and loop on the left – on Oct." loading="lazy" /><figcaption>NASA’s Solar Dynamics Observatory captured this image of an X3.3 solar flare – as seen in the bright flash and loop on the left – on Oct.. <span class="credit">Ảnh: NASA's Scientific Visualization Studio - eMITS/Scott Wiessinger, Telophase/Miles / <a href="https://commons.wikimedia.org/wiki/File:Sun_Releases_Strong_Solar_Flare_on_October_23,_2024_(SVS14709_-_SDO_X3pt3_10-23-2024_0340_131-304-171).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/mat-troi-dot-gi-ma-chay-suot-4-6-ty-nam/2.jpg" alt="Đài quan sát SDO của NASA ghi lại vụ bùng nổ Mặt Trời cấp X3.3" loading="lazy" /><figcaption>Đài quan sát SDO của NASA ghi lại vụ bùng nổ Mặt Trời cấp X3.3. <span class="credit">Ảnh: NASA's Scientific Visualization Studio - eMITS/Scott Wiessinger, Telophase/Miles / <a href="https://commons.wikimedia.org/wiki/File:Sun_Releases_Strong_Solar_Flare_on_October_23,_2024_(SVS14709_-_SDO_X3pt3_10-23-2024_0340_131-304-171).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## E = mc²
@@ -52,8 +53,9 @@ Một hạt nhân heli nhẹ hơn một chút so với tổng bốn proton ban �
 
 Mỗi giây, Mặt Trời biến khoảng **4 triệu tấn** vật chất thành năng lượng. Nghe nhiều, nhưng so với khối lượng khổng lồ của Mặt Trời (gấp khoảng 333.000 lần Trái Đất), con số này rất nhỏ.
 
+
 <!-- auto-img -->
-<figure><img src="/images/mat-troi-dot-gi-ma-chay-suot-4-6-ty-nam/3.jpg" alt="This is a close-up image captured by NASA’s Solar Dynamics Observatory of today’s solar flare." loading="lazy" /><figcaption>This is a close-up image captured by NASA’s Solar Dynamics Observatory of today’s solar flare.. <span class="credit">Ảnh: NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Scott Wiessinger / <a href="https://commons.wikimedia.org/wiki/File:Mid-level_Solar_Flare_Erupts_from_Sun_on_March_31,_2022_(SVS14129_-_March_31_M9pt7_flare_131-171_1080).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/mat-troi-dot-gi-ma-chay-suot-4-6-ty-nam/3.jpg" alt="Cận cảnh một vụ bùng nổ Mặt Trời do SDO ghi lại" loading="lazy" /><figcaption>Cận cảnh một vụ bùng nổ Mặt Trời do SDO ghi lại. <span class="credit">Ảnh: NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Scott Wiessinger / <a href="https://commons.wikimedia.org/wiki/File:Mid-level_Solar_Flare_Erupts_from_Sun_on_March_31,_2022_(SVS14129_-_March_31_M9pt7_flare_131-171_1080).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hành trình hàng chục nghìn năm của ánh sáng

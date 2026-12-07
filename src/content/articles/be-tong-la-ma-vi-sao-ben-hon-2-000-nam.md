@@ -17,21 +17,14 @@ sources:
     url: https://doi.org/10.1126/sciadv.add1602
 images:
   - src: /images/be-tong-la-ma-vi-sao-ben-hon-2-000-nam/1.jpg
-    alt: Pantheon (Rome) - Dome interior
+    alt: Mái vòm bê tông của đền Pantheon (Rome) nhìn từ bên trong
     author: Wilfredo Rodríguez (Wilfredor)
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Pantheon_(Rome),_Dome_interior.jpg
-  - src: /images/be-tong-la-ma-vi-sao-ben-hon-2-000-nam/2.jpg
-    alt: Dome of Pantheon (Rome)
-    author: Livioandronico2013
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Dome_of_Pantheon_(Rome).jpg
   - src: /images/be-tong-la-ma-vi-sao-ben-hon-2-000-nam/3.jpg
-    alt: The Pantheon dome, Rome The coffered dome has a central oculus as the main source of natural light.
+    alt: Mái vòm ô cờ của Pantheon với lỗ thông sáng (oculus) ở giữa
     author: Ank Kumar
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -52,17 +45,15 @@ Bê tông La Mã được làm từ:
 
 Tro núi lửa phản ứng với vôi tạo ra các khoáng chất kết dính rất bền.
 
+
 <!-- auto-img -->
-<figure><img src="/images/be-tong-la-ma-vi-sao-ben-hon-2-000-nam/2.jpg" alt="Dome of Pantheon (Rome)" loading="lazy" /><figcaption>Dome of Pantheon (Rome). <span class="credit">Ảnh: Livioandronico2013 / <a href="https://commons.wikimedia.org/wiki/File:Dome_of_Pantheon_(Rome).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/be-tong-la-ma-vi-sao-ben-hon-2-000-nam/3.jpg" alt="Mái vòm ô cờ của Pantheon với lỗ thông sáng (oculus) ở giữa" loading="lazy" /><figcaption>Mái vòm ô cờ của Pantheon với lỗ thông sáng (oculus) ở giữa. <span class="credit">Ảnh: Ank Kumar / <a href="https://commons.wikimedia.org/wiki/File:The_Pantheon_dome,_Rome_(Ank_Kumar)_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bê tông "lớn lên" trong nước biển
 
 Năm 2017, nhóm nghiên cứu của nhà địa chất Marie Jackson phân tích bê tông từ các bến cảng La Mã cổ. Họ phát hiện nước biển thấm vào bê tông, phản ứng với tro núi lửa và vôi, tạo ra các tinh thể khoáng hiếm như **tobermorit nhôm** và phillipsit. Những tinh thể này phát triển trong các lỗ rỗng và vết nứt, làm bê tông chắc thêm theo thời gian. Bê tông hiện đại thì ngược lại, nước biển thường làm nó xuống cấp.
 
-<!-- auto-img -->
-<figure><img src="/images/be-tong-la-ma-vi-sao-ben-hon-2-000-nam/3.jpg" alt="The Pantheon dome, Rome The coffered dome has a central oculus as the main source of natural light." loading="lazy" /><figcaption>The Pantheon dome, Rome The coffered dome has a central oculus as the main source of natural light.. <span class="credit">Ảnh: Ank Kumar / <a href="https://commons.wikimedia.org/wiki/File:The_Pantheon_dome,_Rome_(Ank_Kumar)_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Những cục vôi "tự chữa lành"
 

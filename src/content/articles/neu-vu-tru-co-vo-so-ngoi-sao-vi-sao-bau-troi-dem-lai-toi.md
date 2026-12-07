@@ -15,21 +15,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Observable_universe
 images:
   - src: /images/neu-vu-tru-co-vo-so-ngoi-sao-vi-sao-bau-troi-dem-lai-toi/1.jpg
-    alt: View of the Scottish Dark Sky Observatory at night time, with stars visible.
+    alt: Đài quan sát bầu trời tối Scotland vào ban đêm
     author: Dave Dubya
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Scottish_Dark_Sky_Observatory,_night_sky,_Dec_2017.jpg
-  - src: /images/neu-vu-tru-co-vo-so-ngoi-sao-vi-sao-bau-troi-dem-lai-toi/2.jpg
-    alt: Paul Volkmer 2016
-    author: Paul Volkmer laup
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Stars_Dark_Blue_Night_(Unsplash).jpg
   - src: /images/neu-vu-tru-co-vo-so-ngoi-sao-vi-sao-bau-troi-dem-lai-toi/3.jpg
-    alt: An image of the stars
+    alt: Bầu trời đầy sao
     author: Hox Vaimmbru
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -45,8 +38,9 @@ Nhưng bầu trời đêm lại tối. Mâu thuẫn này được gọi là **ng
 
 Một giải thích từng được đưa ra là các đám mây bụi chắn ánh sáng. Nhưng nếu vũ trụ tồn tại vô hạn thời gian, bụi sẽ hấp thụ năng lượng, nóng lên và tự phát sáng. Vì vậy, giải thích này không thỏa đáng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/neu-vu-tru-co-vo-so-ngoi-sao-vi-sao-bau-troi-dem-lai-toi/2.jpg" alt="Paul Volkmer 2016" loading="lazy" /><figcaption>Paul Volkmer 2016. <span class="credit">Ảnh: Paul Volkmer laup / <a href="https://commons.wikimedia.org/wiki/File:Stars_Dark_Blue_Night_(Unsplash).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/neu-vu-tru-co-vo-so-ngoi-sao-vi-sao-bau-troi-dem-lai-toi/3.jpg" alt="Bầu trời đầy sao" loading="lazy" /><figcaption>Bầu trời đầy sao. <span class="credit">Ảnh: Hox Vaimmbru / <a href="https://commons.wikimedia.org/wiki/File:Night_Stars.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Câu trả lời: vũ trụ có tuổi
@@ -55,9 +49,6 @@ Lời giải nằm ở chỗ vũ trụ **không tồn tại mãi mãi**. Theo m�
 
 Thêm vào đó, các ngôi sao cũng không sống mãi, chúng có thời gian sống giới hạn.
 
-<!-- auto-img -->
-<figure><img src="/images/neu-vu-tru-co-vo-so-ngoi-sao-vi-sao-bau-troi-dem-lai-toi/3.jpg" alt="An image of the stars" loading="lazy" /><figcaption>An image of the stars. <span class="credit">Ảnh: Hox Vaimmbru / <a href="https://commons.wikimedia.org/wiki/File:Night_Stars.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Sự giãn nở của vũ trụ
 

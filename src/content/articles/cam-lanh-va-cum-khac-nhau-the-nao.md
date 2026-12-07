@@ -17,21 +17,14 @@ sources:
     url: https://www.cdc.gov/flu/signs-symptoms/coldflu.html
 images:
   - src: /images/cam-lanh-va-cum-khac-nhau-the-nao/1.jpg
-    alt: Creative artwork featuring 3D prints of influenza virus, colorized in Halloween-appropriate colors (surface glycoprotein hemagglutinin is pu
+    alt: Mô hình in 3D virus cúm, các protein bề mặt được tô màu
     author: NIAID
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Influenza_Virus.jpg
-  - src: /images/cam-lanh-va-cum-khac-nhau-the-nao/2.jpg
-    alt: Creative artwork featuring colorized 3D prints of influenza virus (surface glycoprotein hemagglutinin is purple and neuraminidase is yellow;
-    author: NIAID
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Influenza_Virus_-_52637526839.jpg
   - src: /images/cam-lanh-va-cum-khac-nhau-the-nao/3.jpg
-    alt: Colorized transmission electron micrograph showing H1N1 influenza virus particles.
+    alt: Ảnh kính hiển vi điện tử (tô màu) các hạt virus cúm H1N1
     author: NIAID
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -49,8 +42,9 @@ Khi bị sổ mũi, đau họng, nhiều người nói chung chung là "bị c�
 - Người bệnh vẫn có thể sinh hoạt gần như bình thường.
 - Tự khỏi sau khoảng 7–10 ngày.
 
+
 <!-- auto-img -->
-<figure><img src="/images/cam-lanh-va-cum-khac-nhau-the-nao/2.jpg" alt="Creative artwork featuring colorized 3D prints of influenza virus (surface glycoprotein hemagglutinin is purple and neuraminidase is yellow;" loading="lazy" /><figcaption>Creative artwork featuring colorized 3D prints of influenza virus (surface glycoprotein hemagglutinin is purple and neuraminidase is yellow;. <span class="credit">Ảnh: NIAID / <a href="https://commons.wikimedia.org/wiki/File:Influenza_Virus_-_52637526839.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/cam-lanh-va-cum-khac-nhau-the-nao/3.jpg" alt="Ảnh kính hiển vi điện tử (tô màu) các hạt virus cúm H1N1" loading="lazy" /><figcaption>Ảnh kính hiển vi điện tử (tô màu) các hạt virus cúm H1N1. <span class="credit">Ảnh: NIAID / <a href="https://commons.wikimedia.org/wiki/File:H1N1_Influenza_Virus_Particles_(8411599236).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Cúm (influenza)
@@ -61,9 +55,6 @@ Khi bị sổ mũi, đau họng, nhiều người nói chung chung là "bị c�
 - Ho khan, đau họng.
 - Có thể phải nằm bẹp vài ngày, mệt mỏi kéo dài đến hai tuần.
 
-<!-- auto-img -->
-<figure><img src="/images/cam-lanh-va-cum-khac-nhau-the-nao/3.jpg" alt="Colorized transmission electron micrograph showing H1N1 influenza virus particles." loading="lazy" /><figcaption>Colorized transmission electron micrograph showing H1N1 influenza virus particles.. <span class="credit">Ảnh: NIAID / <a href="https://commons.wikimedia.org/wiki/File:H1N1_Influenza_Virus_Particles_(8411599236).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao cúm nguy hiểm hơn?
 

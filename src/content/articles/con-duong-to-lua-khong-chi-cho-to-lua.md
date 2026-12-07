@@ -15,21 +15,14 @@ sources:
     url: https://en.unesco.org/silkroad/
 images:
   - src: /images/con-duong-to-lua-khong-chi-cho-to-lua/1.jpg
-    alt: Khiva - town of The Silk Road, with Caravan entering to Ota gate.
+    alt: Đoàn lạc đà tiến vào cổng Ota của Khiva – thành phố trên Con đường tơ lụa
     author: Petar Milošević
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:The_Silk_Road,_Khiva_(%D0%9A%D0%B0%D1%80%D0%B0%D0%B2%D0%B0%D0%BD,_%D0%98%D1%87%D0%B0%D0%BD_%D0%9A%D0%B0%D0%BB%D0%B0,_%D0%A5%D0%B8%D0%B2%D0%B0).jpg
-  - src: /images/con-duong-to-lua-khong-chi-cho-to-lua/2.jpg
-    alt: Khiva - town of The Silk Road, with Caravan entering to Ota gate.
-    author: Petar Milošević
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Khiva_town_of_The_Silk_Road_(%D0%9A%D0%B0%D1%80%D0%B0%D0%B2%D0%B0%D0%BD,_%D0%98%D1%87%D0%B0%D0%BD_%D0%9A%D0%B0%D0%BB%D0%B0,_%D0%A5%D0%B8%D0%B2%D0%B0).jpg
   - src: /images/con-duong-to-lua-khong-chi-cho-to-lua/3.jpg
-    alt: People today across in the Indus valley (Pakistan) travel in form of a Caravan in order to avoid theft and such mishaps along the way.
+    alt: Đoàn người đi theo lối đoàn lữ hành ở thung lũng sông Ấn (Pakistan)
     author: Omer Farooq
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -43,8 +36,9 @@ images:
 
 Thuật ngữ "Con đường tơ lụa" (Seidenstraße) do nhà địa lý người Đức Ferdinand von Richthofen đặt ra năm 1877. Tơ lụa Trung Hoa là mặt hàng xa xỉ được giới quý tộc La Mã ưa chuộng, nên trở thành biểu tượng cho cả mạng lưới.
 
+
 <!-- auto-img -->
-<figure><img src="/images/con-duong-to-lua-khong-chi-cho-to-lua/2.jpg" alt="Khiva - town of The Silk Road, with Caravan entering to Ota gate." loading="lazy" /><figcaption>Khiva - town of The Silk Road, with Caravan entering to Ota gate.. <span class="credit">Ảnh: Petar Milošević / <a href="https://commons.wikimedia.org/wiki/File:Khiva_town_of_The_Silk_Road_(%D0%9A%D0%B0%D1%80%D0%B0%D0%B2%D0%B0%D0%BD,_%D0%98%D1%87%D0%B0%D0%BD_%D0%9A%D0%B0%D0%BB%D0%B0,_%D0%A5%D0%B8%D0%B2%D0%B0).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/con-duong-to-lua-khong-chi-cho-to-lua/3.jpg" alt="Đoàn người đi theo lối đoàn lữ hành ở thung lũng sông Ấn (Pakistan)" loading="lazy" /><figcaption>Đoàn người đi theo lối đoàn lữ hành ở thung lũng sông Ấn (Pakistan). <span class="credit">Ảnh: Omer Farooq / <a href="https://commons.wikimedia.org/wiki/File:The_Caravan.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hàng hóa đa dạng
@@ -53,9 +47,6 @@ Thuật ngữ "Con đường tơ lụa" (Seidenstraße) do nhà địa lý ngư�
 - Từ phương Tây và Trung Á: ngựa, len, thủy tinh, vàng bạc, nho, ngọc.
 - Hiếm có thương nhân nào đi trọn tuyến. Hàng hóa được chuyển tay qua nhiều chặng, giá tăng dần theo quãng đường.
 
-<!-- auto-img -->
-<figure><img src="/images/con-duong-to-lua-khong-chi-cho-to-lua/3.jpg" alt="People today across in the Indus valley (Pakistan) travel in form of a Caravan in order to avoid theft and such mishaps along the way." loading="lazy" /><figcaption>People today across in the Indus valley (Pakistan) travel in form of a Caravan in order to avoid theft and such mishaps along the way.. <span class="credit">Ảnh: Omer Farooq / <a href="https://commons.wikimedia.org/wiki/File:The_Caravan.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Giao lưu tư tưởng và công nghệ
 

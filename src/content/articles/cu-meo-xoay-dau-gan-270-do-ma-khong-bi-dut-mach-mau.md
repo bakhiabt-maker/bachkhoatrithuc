@@ -15,7 +15,7 @@ sources:
     url: https://doi.org/10.1126/science.1230677
 images:
   - src: /images/cu-meo-xoay-dau-gan-270-do-ma-khong-bi-dut-mach-mau/1.jpg
-    alt: A en:little owl with its head turned around completely towards the back.
+    alt: Một con cú nhỏ xoay đầu quay hẳn ra phía sau
     author: Tyw7
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0

@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Mycorrhiza
 images:
   - src: /images/nam-khong-phai-la-thuc-vat-vay-chung-la-gi/1.jpg
-    alt: A lone mushroom emerges from decaying wood, its delicate cap tinged with earthy brown, while a pale stem rises from the velvety embrace of m
+    alt: Một cây nấm mọc lên từ thân gỗ mục
     author: Derk29
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:The_Mushroom%E2%80%99s_Quiet_Ascent.jpg
   - src: /images/nam-khong-phai-la-thuc-vat-vay-chung-la-gi/2.jpeg
-    alt: "500px provided description: Small mushroom growing in a pine forest [#autumn ,#yellow ,#park ,#leaves ,#red ,#soil ,#forest ,#nature ,#tree"
+    alt: Cây nấm nhỏ mọc trong rừng thông
     author: Tetyana Mykolayivna Hripliva
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Small_Mushroom_(218155347).jpeg
   - src: /images/nam-khong-phai-la-thuc-vat-vay-chung-la-gi/3.jpg
-    alt: In-situ record of Aureoboletus betula with leaf litter moved aside to reveal white cottony material around the base.
+    alt: Gạt lớp lá rụng để lộ sợi nấm trắng như bông quanh gốc nấm Aureoboletus betula
     author: WillThomas
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -43,16 +43,18 @@ Ngày xưa, nấm được xếp chung với thực vật vì chúng mọc lên 
 
 Phân tích di truyền cho thấy nấm có quan hệ họ hàng gần với động vật hơn là với thực vật. Thành tế bào nấm chứa **kitin**, chất cũng có trong vỏ côn trùng, tôm cua. Giống động vật, nấm phải lấy chất dinh dưỡng từ bên ngoài. Nhưng thay vì ăn rồi tiêu hóa bên trong, nấm tiết enzyme ra môi trường để phân giải thức ăn rồi hấp thụ.
 
+
 <!-- auto-img -->
-<figure><img src="/images/nam-khong-phai-la-thuc-vat-vay-chung-la-gi/2.jpeg" alt="500px provided description: Small mushroom growing in a pine forest [#autumn ,#yellow ,#park ,#leaves ,#red ,#soil ,#forest ,#nature ,#tree" loading="lazy" /><figcaption>500px provided description: Small mushroom growing in a pine forest [#autumn ,#yellow ,#park ,#leaves ,#red ,#soil ,#forest ,#nature ,#tree. <span class="credit">Ảnh: Tetyana Mykolayivna Hripliva / <a href="https://commons.wikimedia.org/wiki/File:Small_Mushroom_(218155347).jpeg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<figure><img src="/images/nam-khong-phai-la-thuc-vat-vay-chung-la-gi/2.jpeg" alt="Cây nấm nhỏ mọc trong rừng thông" loading="lazy" /><figcaption>Cây nấm nhỏ mọc trong rừng thông. <span class="credit">Ảnh: Tetyana Mykolayivna Hripliva / <a href="https://commons.wikimedia.org/wiki/File:Small_Mushroom_(218155347).jpeg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Cây nấm chỉ là "quả"
 
 Cây nấm ta hái ăn thực chất chỉ là **thể quả**, bộ phận sinh sản tạo bào tử. Phần chính của nấm là mạng **sợi nấm** (hệ sợi) mảnh như tơ lan rộng dưới đất hay trong gỗ mục. Một số mạng sợi nấm rất khổng lồ: một cá thể nấm Armillaria ở bang Oregon (Mỹ) trải rộng gần 10 km², được xem là một trong những sinh vật lớn nhất thế giới.
 
+
 <!-- auto-img -->
-<figure><img src="/images/nam-khong-phai-la-thuc-vat-vay-chung-la-gi/3.jpg" alt="In-situ record of Aureoboletus betula with leaf litter moved aside to reveal white cottony material around the base." loading="lazy" /><figcaption>In-situ record of Aureoboletus betula with leaf litter moved aside to reveal white cottony material around the base.. <span class="credit">Ảnh: WillThomas / <a href="https://commons.wikimedia.org/wiki/File:Aureoboletus-betula-shaggy-stalked-bolete-pisgah-national-forest-north-carolina-04-basal-mycelium.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/nam-khong-phai-la-thuc-vat-vay-chung-la-gi/3.jpg" alt="Gạt lớp lá rụng để lộ sợi nấm trắng như bông quanh gốc nấm Aureoboletus betula" loading="lazy" /><figcaption>Gạt lớp lá rụng để lộ sợi nấm trắng như bông quanh gốc nấm Aureoboletus betula. <span class="credit">Ảnh: WillThomas / <a href="https://commons.wikimedia.org/wiki/File:Aureoboletus-betula-shaggy-stalked-bolete-pisgah-national-forest-north-carolina-04-basal-mycelium.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những vai trò không thể thiếu

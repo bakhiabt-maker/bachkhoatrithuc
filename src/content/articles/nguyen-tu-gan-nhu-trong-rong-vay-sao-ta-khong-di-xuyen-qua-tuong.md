@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Pauli_exclusion_principle
 images:
   - src: /images/nguyen-tu-gan-nhu-trong-rong-vay-sao-ta-khong-di-xuyen-qua-tuong/1.png
-    alt: Representation of the atom according the Rutherford's Atomic Model
+    alt: Mô hình nguyên tử theo Rutherford
     author: Vmaiamir
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Rutherford_Atomic_Model.png
   - src: /images/nguyen-tu-gan-nhu-trong-rong-vay-sao-ta-khong-di-xuyen-qua-tuong/2.png
-    alt: Experimento por el que se dedujo el modelo atómico de Rutherford
+    alt: Thí nghiệm giúp Rutherford suy ra mô hình nguyên tử
     author: Amaia Torres Piñeiro
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Rutherforden_eredu_atomikoa.png
   - src: /images/nguyen-tu-gan-nhu-trong-rong-vay-sao-ta-khong-di-xuyen-qua-tuong/3.jpg
-    alt: Ernest Rutherford, 1st Baron Rutherford of Nelson was born on this day 30 August 1871.
+    alt: Ernest Rutherford (1871–1937)
     author: Archives New Zealand from New Zealand
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
@@ -47,8 +47,9 @@ Từ thí nghiệm này, Rutherford kết luận: gần như toàn bộ khối l
 
 Để hình dung: nếu hạt nhân to bằng hạt đậu đặt giữa sân vận động, các electron sẽ ở đâu đó quanh khán đài. Phần còn lại là khoảng trống. Nếu ép hết khoảng trống trong mọi nguyên tử của toàn bộ loài người, khối vật chất còn lại có thể chỉ nhỏ cỡ một viên đường.
 
+
 <!-- auto-img -->
-<figure><img src="/images/nguyen-tu-gan-nhu-trong-rong-vay-sao-ta-khong-di-xuyen-qua-tuong/2.png" alt="Experimento por el que se dedujo el modelo atómico de Rutherford" loading="lazy" /><figcaption>Experimento por el que se dedujo el modelo atómico de Rutherford. <span class="credit">Ảnh: Amaia Torres Piñeiro / <a href="https://commons.wikimedia.org/wiki/File:Rutherforden_eredu_atomikoa.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/nguyen-tu-gan-nhu-trong-rong-vay-sao-ta-khong-di-xuyen-qua-tuong/2.png" alt="Thí nghiệm giúp Rutherford suy ra mô hình nguyên tử" loading="lazy" /><figcaption>Thí nghiệm giúp Rutherford suy ra mô hình nguyên tử. <span class="credit">Ảnh: Amaia Torres Piñeiro / <a href="https://commons.wikimedia.org/wiki/File:Rutherforden_eredu_atomikoa.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thế sao bàn tay không xuyên qua mặt bàn?
@@ -59,8 +60,9 @@ Có hai lý do chính:
 
 **2. Nguyên lý loại trừ Pauli.** Theo cơ học lượng tử, hai electron không thể cùng ở một trạng thái giống hệt nhau. Khi các nguyên tử bị ép vào nhau, electron buộc phải chiếm những trạng thái có năng lượng cao hơn, đòi hỏi rất nhiều năng lượng. Điều này tạo ra "sức chống nén" khiến vật chất có thể tích và độ cứng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/nguyen-tu-gan-nhu-trong-rong-vay-sao-ta-khong-di-xuyen-qua-tuong/3.jpg" alt="Ernest Rutherford, 1st Baron Rutherford of Nelson was born on this day 30 August 1871." loading="lazy" /><figcaption>Ernest Rutherford, 1st Baron Rutherford of Nelson was born on this day 30 August 1871.. <span class="credit">Ảnh: Archives New Zealand from New Zealand / <a href="https://commons.wikimedia.org/wiki/File:Ernest_Rutherford_(9615659875).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/nguyen-tu-gan-nhu-trong-rong-vay-sao-ta-khong-di-xuyen-qua-tuong/3.jpg" alt="Ernest Rutherford (1871–1937)" loading="lazy" /><figcaption>Ernest Rutherford (1871–1937). <span class="credit">Ảnh: Archives New Zealand from New Zealand / <a href="https://commons.wikimedia.org/wiki/File:Ernest_Rutherford_(9615659875).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Electron không phải "hành tinh nhỏ"

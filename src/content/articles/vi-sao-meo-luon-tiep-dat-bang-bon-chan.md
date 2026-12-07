@@ -15,7 +15,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Falling_cat_problem
 images:
   - src: /images/vi-sao-meo-luon-tiep-dat-bang-bon-chan/1.jpg
-    alt: Falling Cat - a short film by Etienne-Jules Marey, first showed how cats land on their feet.
+    alt: '"Mèo rơi" – loạt ảnh của Étienne-Jules Marey lần đầu cho thấy mèo tiếp đất bằng chân như thế nào'
     author: Étienne-Jules Marey
     license: Public domain
     source: Wikimedia Commons

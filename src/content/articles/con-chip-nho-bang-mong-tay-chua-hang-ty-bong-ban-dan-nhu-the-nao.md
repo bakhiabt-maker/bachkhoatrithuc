@@ -17,26 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Extreme_ultraviolet_lithography
 images:
   - src: /images/con-chip-nho-bang-mong-tay-chua-hang-ty-bong-ban-dan-nhu-the-nao/1.jpg
-    alt: Munich, Germany - Various integrated circuits and silicon wafers
+    alt: Các vi mạch và tấm wafer silicon trưng bày ở Munich (Đức)
     author: Fabio Alessandro Locati
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Fale_-_Monaco_-_81.jpg
   - src: /images/con-chip-nho-bang-mong-tay-chua-hang-ty-bong-ban-dan-nhu-the-nao/2.jpg
-    alt: A wafer is a thin slice of semiconductor material , such as a silicon crystal , used in the fabrication of integrated circuits and other mic
+    alt: Tấm wafer – lát mỏng tinh thể silicon dùng để chế tạo vi mạch
     author: Sangitiana Fararano
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Wafer_20110212.jpg
-  - src: /images/con-chip-nho-bang-mong-tay-chua-hang-ty-bong-ban-dan-nhu-the-nao/3.jpg
-    alt: Munich, Germany - Intel, RISC Alpha, LSI Logic, Siemens integrated circuits and Siemens wafers at the Deutsches Museum
-    author: Fabio Alessandro Locati
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Fale_-_Monaco_-_72.jpg
 ---
 
 Con chip trong một chiếc điện thoại thông minh hiện đại có thể chứa **hàng chục tỷ** bóng bán dẫn (transistor), trên một miếng silic nhỏ hơn móng tay. Đây là một trong những thành tựu sản xuất tinh vi nhất mà con người từng đạt được.
@@ -47,17 +40,15 @@ Bóng bán dẫn là một công tắc điện tử không có bộ phận chuy�
 
 Bóng bán dẫn đầu tiên được chế tạo năm 1947 tại Phòng thí nghiệm Bell (Mỹ) bởi John Bardeen, Walter Brattain và William Shockley. Nó to bằng lòng bàn tay. Ba nhà khoa học nhận giải Nobel Vật lý năm 1956.
 
+
 <!-- auto-img -->
-<figure><img src="/images/con-chip-nho-bang-mong-tay-chua-hang-ty-bong-ban-dan-nhu-the-nao/2.jpg" alt="A wafer is a thin slice of semiconductor material , such as a silicon crystal , used in the fabrication of integrated circuits and other mic" loading="lazy" /><figcaption>A wafer is a thin slice of semiconductor material , such as a silicon crystal , used in the fabrication of integrated circuits and other mic. <span class="credit">Ảnh: Sangitiana Fararano / <a href="https://commons.wikimedia.org/wiki/File:Wafer_20110212.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/con-chip-nho-bang-mong-tay-chua-hang-ty-bong-ban-dan-nhu-the-nao/2.jpg" alt="Tấm wafer – lát mỏng tinh thể silicon dùng để chế tạo vi mạch" loading="lazy" /><figcaption>Tấm wafer – lát mỏng tinh thể silicon dùng để chế tạo vi mạch. <span class="credit">Ảnh: Sangitiana Fararano / <a href="https://commons.wikimedia.org/wiki/File:Wafer_20110212.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao là silic?
 
 Silic là chất **bán dẫn**: không dẫn điện tốt như kim loại, cũng không cách điện như thủy tinh. Bằng cách pha thêm một lượng rất nhỏ nguyên tố khác (như bo, phốt pho), các kỹ sư điều khiển được khả năng dẫn điện của từng vùng silic. Silic còn có sẵn dồi dào trong cát.
 
-<!-- auto-img -->
-<figure><img src="/images/con-chip-nho-bang-mong-tay-chua-hang-ty-bong-ban-dan-nhu-the-nao/3.jpg" alt="Munich, Germany - Intel, RISC Alpha, LSI Logic, Siemens integrated circuits and Siemens wafers at the Deutsches Museum" loading="lazy" /><figcaption>Munich, Germany - Intel, RISC Alpha, LSI Logic, Siemens integrated circuits and Siemens wafers at the Deutsches Museum. <span class="credit">Ảnh: Fabio Alessandro Locati / <a href="https://commons.wikimedia.org/wiki/File:Fale_-_Monaco_-_72.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## "In" mạch bằng ánh sáng
 

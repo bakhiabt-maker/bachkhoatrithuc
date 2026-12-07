@@ -15,20 +15,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Bottlenose_dolphin
 images:
   - src: /images/ca-heo-ngu-nhu-the-nao-khi-phai-ngoi-len-tho/1.jpg
-    alt: Atlantic bottlenose dolphin jumping at Pelican point, Namibia
+    alt: Cá heo mũi chai nhảy lên khỏi mặt nước ở Pelican Point, Namibia
     author: Giles Laurent
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:010_Atlantic_bottlenose_dolphin_jumping_at_Pelican_point_Photo_by_Giles_Laurent.jpg
   - src: /images/ca-heo-ngu-nhu-the-nao-khi-phai-ngoi-len-tho/2.jpg
-    alt: Bottlenose Dolphin - Tursiops truncatus A dolphin surfs the wake of a research boat on the Banana River - near the Kennedy Space Center .
+    alt: Cá heo mũi chai lướt theo sóng tàu nghiên cứu trên sông Banana (Florida)
     author: NASA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01.jpg
   - src: /images/ca-heo-ngu-nhu-the-nao-khi-phai-ngoi-len-tho/3.jpg
-    alt: Adult female Bottlenose Dolphin with two young at side, near Chanonry Point , Inner Moray Firth , Scotland.
+    alt: Cá heo mũi chai mẹ cùng hai con gần Chanonry Point, Scotland
     author: Peter Asprey , http://www.peter-asprey.com/
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
@@ -50,16 +50,18 @@ Nửa não thức đảm nhiệm việc:
 
 Khi ngủ theo kiểu này, cá heo thường nhắm một mắt. Mắt đang mở nối với nửa não đang thức (mắt trái nối với bán cầu não phải và ngược lại).
 
+
 <!-- auto-img -->
-<figure><img src="/images/ca-heo-ngu-nhu-the-nao-khi-phai-ngoi-len-tho/2.jpg" alt="Bottlenose Dolphin - Tursiops truncatus A dolphin surfs the wake of a research boat on the Banana River - near the Kennedy Space Center ." loading="lazy" /><figcaption>Bottlenose Dolphin - Tursiops truncatus A dolphin surfs the wake of a research boat on the Banana River - near the Kennedy Space Center .. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/ca-heo-ngu-nhu-the-nao-khi-phai-ngoi-len-tho/2.jpg" alt="Cá heo mũi chai lướt theo sóng tàu nghiên cứu trên sông Banana (Florida)" loading="lazy" /><figcaption>Cá heo mũi chai lướt theo sóng tàu nghiên cứu trên sông Banana (Florida). <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bơi trong lúc ngủ
 
 Cá heo ngủ thường bơi chậm rãi ngay sát mặt nước, hoặc nằm bất động như khúc gỗ trôi. Cá heo mẹ và con non còn có thể bơi liên tục suốt nhiều tuần sau khi sinh, gần như không có lúc nghỉ hẳn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ca-heo-ngu-nhu-the-nao-khi-phai-ngoi-len-tho/3.jpg" alt="Adult female Bottlenose Dolphin with two young at side, near Chanonry Point , Inner Moray Firth , Scotland." loading="lazy" /><figcaption>Adult female Bottlenose Dolphin with two young at side, near Chanonry Point , Inner Moray Firth , Scotland.. <span class="credit">Ảnh: Peter Asprey , http://www.peter-asprey.com/ / <a href="https://commons.wikimedia.org/wiki/File:Bottlenose_dolphin_with_young.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/ca-heo-ngu-nhu-the-nao-khi-phai-ngoi-len-tho/3.jpg" alt="Cá heo mũi chai mẹ cùng hai con gần Chanonry Point, Scotland" loading="lazy" /><figcaption>Cá heo mũi chai mẹ cùng hai con gần Chanonry Point, Scotland. <span class="credit">Ảnh: Peter Asprey , http://www.peter-asprey.com/ / <a href="https://commons.wikimedia.org/wiki/File:Bottlenose_dolphin_with_young.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Loài nào cũng có khả năng này?

@@ -17,26 +17,19 @@ sources:
     url: https://doi.org/10.1038/s41467-019-11690-z
 images:
   - src: /images/luon-dien-phong-dien-manh-toi-muc-nao/1.jpg
-    alt: Electric eel ( Electrophorus electricus ).
+    alt: Lươn điện (Electrophorus electricus)
     author: Steven G. Johnson
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Electric-eel.jpg
   - src: /images/luon-dien-phong-dien-manh-toi-muc-nao/2.jpg
-    alt: Photo of Electrophorus electricus (electric eel) at the Steinhart Aquarium in San Francisco
+    alt: Lươn điện ở thủy cung Steinhart, San Francisco
     author: Stan Shebs
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Electrophorus_electricus_3.jpg
-  - src: /images/luon-dien-phong-dien-manh-toi-muc-nao/3.jpg
-    alt: Electric Eel
-    author: Không rõ
-    license: CC BY 2.5
-    licenseUrl: https://creativecommons.org/licenses/by/2.5
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Electric_Eel.jpg
 ---
 
 Ở các con sông và đầm lầy vùng Amazon (Nam Mỹ) có một sinh vật có thể phóng ra dòng điện đủ mạnh để làm choáng một con ngựa: **lươn điện**.
@@ -45,8 +38,9 @@ images:
 
 Dù tên gọi là lươn, lươn điện thực ra thuộc nhóm **cá dao** (họ Gymnotidae), có quan hệ gần với cá da trơn hơn là với các loài lươn thật. Chúng dài tới khoảng 2 mét, thân trụ, và thường ngoi lên mặt nước để thở không khí, vì phần lớn oxy chúng cần được lấy qua miệng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/luon-dien-phong-dien-manh-toi-muc-nao/2.jpg" alt="Photo of Electrophorus electricus (electric eel) at the Steinhart Aquarium in San Francisco" loading="lazy" /><figcaption>Photo of Electrophorus electricus (electric eel) at the Steinhart Aquarium in San Francisco. <span class="credit">Ảnh: Stan Shebs / <a href="https://commons.wikimedia.org/wiki/File:Electrophorus_electricus_3.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/luon-dien-phong-dien-manh-toi-muc-nao/2.jpg" alt="Lươn điện ở thủy cung Steinhart, San Francisco" loading="lazy" /><figcaption>Lươn điện ở thủy cung Steinhart, San Francisco. <span class="credit">Ảnh: Stan Shebs / <a href="https://commons.wikimedia.org/wiki/File:Electrophorus_electricus_3.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Pin sinh học sống
@@ -58,9 +52,6 @@ Lươn điện có ba cơ quan phát điện:
 - Hai cơ quan lớn tạo ra **điện áp cao** để săn mồi và tự vệ.
 - Một cơ quan nhỏ tạo **điện áp thấp** để định vị và "nhìn" xung quanh trong làn nước đục, giống như radar.
 
-<!-- auto-img -->
-<figure><img src="/images/luon-dien-phong-dien-manh-toi-muc-nao/3.jpg" alt="Electric Eel" loading="lazy" /><figcaption>Electric Eel. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:Electric_Eel.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5" rel="nofollow noopener" target="_blank">CC BY 2.5</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Kỷ lục 860 vôn
 

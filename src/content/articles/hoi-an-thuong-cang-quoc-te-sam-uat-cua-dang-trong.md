@@ -17,26 +17,19 @@ sources:
     url: https://whc.unesco.org/en/list/948
 images:
   - src: /images/hoi-an-thuong-cang-quoc-te-sam-uat-cua-dang-trong/1.jpg
-    alt: http://whc.unesco.org/en/list/948 " rel="nofollow">Hoi An Ancient town is located in Viet Nam’s central Quang Nam Province, on the north ban
+    alt: Phố cổ Hội An (Quảng Nam) – Di sản Thế giới UNESCO
     author: David McKelvey from Brisbane, Australia
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Crossing_the_Bridge,_Hoi_An_Ancient_Town,_Vietnam_(6944149870).jpg
   - src: /images/hoi-an-thuong-cang-quoc-te-sam-uat-cua-dang-trong/2.jpg
-    alt: The Japanese Covered Bridge spanning a canal in Hoi An Ancient Town.
+    alt: Chùa Cầu (cầu Nhật Bản) bắc qua con lạch trong phố cổ Hội An
     author: lumoplank
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Hoi_An,_Part_II_-_HoiAn10210.jpg
-  - src: /images/hoi-an-thuong-cang-quoc-te-sam-uat-cua-dang-trong/3.jpg
-    alt: The Japanese Covered Bridge in Ancient Town, Hoi An
-    author: theloneconspirator
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Japanese_Bridge,_Hoi_An_(360444168).jpg
 ---
 
 Ngày nay, du khách đến Hội An để dạo phố đèn lồng, ngắm những ngôi nhà tường vàng mái ngói rêu phong. Nhưng ít ai hình dung được rằng cách đây bốn thế kỷ, nơi đây là một trong những thương cảng nhộn nhịp nhất Đông Nam Á.
@@ -47,8 +40,9 @@ Hội An nằm bên bờ sông Thu Bồn, gần cửa biển, thuận lợi cho 
 
 Thương nhân từ Nhật Bản, Trung Hoa, Bồ Đào Nha, Hà Lan, Anh, Pháp, Ấn Độ đến đây trao đổi hàng hóa: tơ lụa, đường, trầm hương, quế, gốm sứ, đồng, bạc… Nhiều thương nhân ở lại hàng tháng để chờ gió mùa đổi chiều mới quay về.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hoi-an-thuong-cang-quoc-te-sam-uat-cua-dang-trong/2.jpg" alt="The Japanese Covered Bridge spanning a canal in Hoi An Ancient Town." loading="lazy" /><figcaption>The Japanese Covered Bridge spanning a canal in Hoi An Ancient Town.. <span class="credit">Ảnh: lumoplank / <a href="https://commons.wikimedia.org/wiki/File:Hoi_An,_Part_II_-_HoiAn10210.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/hoi-an-thuong-cang-quoc-te-sam-uat-cua-dang-trong/2.jpg" alt="Chùa Cầu (cầu Nhật Bản) bắc qua con lạch trong phố cổ Hội An" loading="lazy" /><figcaption>Chùa Cầu (cầu Nhật Bản) bắc qua con lạch trong phố cổ Hội An. <span class="credit">Ảnh: lumoplank / <a href="https://commons.wikimedia.org/wiki/File:Hoi_An,_Part_II_-_HoiAn10210.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Phố Nhật và phố Hoa
@@ -57,9 +51,6 @@ Thời kỳ đầu, người Nhật lập ra một khu phố riêng ở Hội An
 
 Sau khi Mạc phủ Tokugawa ban lệnh hạn chế người Nhật ra nước ngoài từ những năm 1630, cộng đồng người Nhật ở Hội An suy giảm dần. Người Hoa trở thành cộng đồng thương nhân chính, để lại nhiều hội quán như Phúc Kiến, Quảng Đông, Triều Châu.
 
-<!-- auto-img -->
-<figure><img src="/images/hoi-an-thuong-cang-quoc-te-sam-uat-cua-dang-trong/3.jpg" alt="The Japanese Covered Bridge in Ancient Town, Hoi An" loading="lazy" /><figcaption>The Japanese Covered Bridge in Ancient Town, Hoi An. <span class="credit">Ảnh: theloneconspirator / <a href="https://commons.wikimedia.org/wiki/File:Japanese_Bridge,_Hoi_An_(360444168).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Nơi gắn với chữ Quốc ngữ
 

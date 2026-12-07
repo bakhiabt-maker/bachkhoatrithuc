@@ -3,7 +3,7 @@ title: Vì sao hành tây làm ta chảy nước mắt?
 description: Khi dao cắt qua củ hành, một chuỗi phản ứng hóa học tạo ra một loại khí bay lên mắt và kích thích tuyến lệ.
 date: 2026-11-30
 category: kham-pha
-imageQuery: cutting onion
+imageQuery: chopped onion cutting board
 tags:
   - hành tây
   - hóa học đời sống
@@ -15,19 +15,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Onion
 images:
   - src: /images/vi-sao-hanh-tay-lam-ta-chay-nuoc-mat/1.jpg
-    alt: View of Expedition 28 FE Volkov cutting an Onion in the Node 1
+    alt: Phi hành gia Volkov cắt hành tây trên Trạm Vũ trụ Quốc tế
     author: JSC
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
     source: NASA Image Library
     sourceUrl: https://images.nasa.gov/details/iss028e009652
-  - src: /images/vi-sao-hanh-tay-lam-ta-chay-nuoc-mat/2.jpg
-    alt: Cat's Eye Nebula
-    author: GSFC
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/GSFC_20171208_Archive_e002155
 ---
 
 Thái hành là "cực hình" của nhiều người đứng bếp. Đôi mắt cay xè, nước mắt chảy dù chẳng có chuyện gì buồn. Thủ phạm là một vũ khí hóa học nhỏ mà củ hành dùng để tự vệ.
@@ -41,9 +34,6 @@ Tế bào hành chứa các hợp chất lưu huỳnh. Bình thường, chúng �
 
 Khí này bay lên, tiếp xúc với mắt và kích thích các đầu dây thần kinh ở giác mạc. Não nhận tín hiệu "có chất lạ" và ra lệnh cho tuyến lệ tiết nước mắt để rửa trôi.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-hanh-tay-lam-ta-chay-nuoc-mat/2.jpg" alt="Cat's Eye Nebula" loading="lazy" /><figcaption>Cat's Eye Nebula. <span class="credit">Ảnh: GSFC / <a href="https://images.nasa.gov/details/GSFC_20171208_Archive_e002155" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao hành nấu chín không làm cay mắt?
 

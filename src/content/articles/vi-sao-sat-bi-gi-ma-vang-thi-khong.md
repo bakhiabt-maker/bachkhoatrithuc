@@ -17,26 +17,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Noble_metal
 images:
   - src: /images/vi-sao-sat-bi-gi-ma-vang-thi-khong/1.jpg
-    alt: Chains
+    alt: Những sợi xích sắt
     author: XoMEoX
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Chains_(14833828988).jpg
-  - src: /images/vi-sao-sat-bi-gi-ma-vang-thi-khong/2.jpg
-    alt: '"Hall of the hanged" in the Museum of the Mine of Saint-Etienne, France.'
-    author: Hélène Rival
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Couriot_Salle_Pendus_Cadenas_large.jpg
-  - src: /images/vi-sao-sat-bi-gi-ma-vang-thi-khong/3.jpg
-    alt: Malin Beg, Glencolmcille, County Donegal, Ireland, July 1984
-    author: Ardfern
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Malin_Beg,_Glencolmcille,_County_Donegal,_July_1984_(05).jpg
 ---
 
 Một chiếc đinh sắt bỏ ngoài trời mưa chỉ sau vài ngày đã lấm tấm gỉ nâu đỏ. Trong khi đó, những đồ trang sức bằng vàng trong mộ cổ Ai Cập vẫn sáng lấp lánh sau hơn 3.000 năm. Sự khác biệt nằm ở "tính cách hóa học" của mỗi kim loại.
@@ -47,17 +33,11 @@ Gỉ là kết quả của quá trình **oxi hóa**: sắt nhường electron ch
 
 Muối làm tăng tốc độ gỉ vì nước muối dẫn điện tốt hơn, giúp các electron di chuyển dễ dàng. Đó là lý do xe cộ, cầu cống ở vùng ven biển gỉ nhanh hơn nhiều.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-sat-bi-gi-ma-vang-thi-khong/2.jpg" alt="&quot;Hall of the hanged&quot; in the Museum of the Mine of Saint-Etienne, France." loading="lazy" /><figcaption>&quot;Hall of the hanged&quot; in the Museum of the Mine of Saint-Etienne, France.. <span class="credit">Ảnh: Hélène Rival / <a href="https://commons.wikimedia.org/wiki/File:Couriot_Salle_Pendus_Cadenas_large.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Gỉ sắt "ăn mòn" tận gốc
 
 Một số kim loại như nhôm cũng bị oxi hóa, nhưng lớp oxit nhôm tạo thành rất mỏng, đặc và bám chắc, như một lớp áo giáp bảo vệ kim loại bên trong. Ngược lại, gỉ sắt xốp, dễ bong tróc, để lộ lớp sắt mới bên dưới tiếp tục bị gỉ. Dần dần, cả miếng sắt có thể bị ăn mòn hoàn toàn.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-sat-bi-gi-ma-vang-thi-khong/3.jpg" alt="Malin Beg, Glencolmcille, County Donegal, Ireland, July 1984" loading="lazy" /><figcaption>Malin Beg, Glencolmcille, County Donegal, Ireland, July 1984. <span class="credit">Ảnh: Ardfern / <a href="https://commons.wikimedia.org/wiki/File:Malin_Beg,_Glencolmcille,_County_Donegal,_July_1984_(05).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vàng – kim loại "quý tộc"
 

@@ -17,20 +17,20 @@ sources:
     url: https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue
 images:
   - src: /images/vi-sao-muoi-dot-nguoi-nay-ma-khong-dot-nguoi-kia/1.jpg
-    alt: The mosquito in this photo is yellow fever mosquito, it can be identified by their white markings on legs.
+    alt: Muỗi vằn (Aedes aegypti) – nhận ra nhờ các vạch trắng trên chân
     author: Wee Hong
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Aedes_aegypti_on_leaf.jpg
   - src: /images/vi-sao-muoi-dot-nguoi-nay-ma-khong-dot-nguoi-kia/2.jpg
-    alt: Ochlerotatus sp. mosquito biting a human.
+    alt: Muỗi Ochlerotatus đốt người
     author: "Original author: US Department of Agriculture; then denoised rescaled, enhanced "
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Aedes_aegypti_biting_human.jpg
   - src: /images/vi-sao-muoi-dot-nguoi-nay-ma-khong-dot-nguoi-kia/3.jpg
-    alt: Feeding Mosquito
+    alt: Muỗi đang hút máu
     author: John Ragai from Petaling Jaya, Malaysia
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -44,8 +44,9 @@ Ngồi cùng một nhóm bạn buổi tối, có người bị muỗi đốt chi
 
 Muỗi đực chỉ ăn mật hoa và nhựa cây. Muỗi cái cũng ăn những thứ ngọt đó để lấy năng lượng, nhưng cần **protein trong máu** để nuôi trứng. Vì vậy, chỉ muỗi cái mới đốt người và động vật.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-muoi-dot-nguoi-nay-ma-khong-dot-nguoi-kia/2.jpg" alt="Ochlerotatus sp. mosquito biting a human." loading="lazy" /><figcaption>Ochlerotatus sp. mosquito biting a human.. <span class="credit">Ảnh: Original author: US Department of Agriculture; then denoised rescaled, enhanced  / <a href="https://commons.wikimedia.org/wiki/File:Aedes_aegypti_biting_human.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/vi-sao-muoi-dot-nguoi-nay-ma-khong-dot-nguoi-kia/2.jpg" alt="Muỗi Ochlerotatus đốt người" loading="lazy" /><figcaption>Muỗi Ochlerotatus đốt người. <span class="credit">Ảnh: Original author: US Department of Agriculture; then denoised rescaled, enhanced  / <a href="https://commons.wikimedia.org/wiki/File:Aedes_aegypti_biting_human.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Muỗi tìm người như thế nào?
@@ -57,8 +58,9 @@ Muỗi dùng nhiều tín hiệu theo từng khoảng cách:
 3. **Nhiệt độ và hơi ẩm** từ cơ thể khi đến gần.
 4. **Màu sắc**: một số nghiên cứu cho thấy muỗi bị thu hút bởi màu tối và màu đỏ, cam sau khi đã ngửi thấy CO₂.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-muoi-dot-nguoi-nay-ma-khong-dot-nguoi-kia/3.jpg" alt="Feeding Mosquito" loading="lazy" /><figcaption>Feeding Mosquito. <span class="credit">Ảnh: John Ragai from Petaling Jaya, Malaysia / <a href="https://commons.wikimedia.org/wiki/File:Aedes_aegypti_mosquito.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-muoi-dot-nguoi-nay-ma-khong-dot-nguoi-kia/3.jpg" alt="Muỗi đang hút máu" loading="lazy" /><figcaption>Muỗi đang hút máu. <span class="credit">Ảnh: John Ragai from Petaling Jaya, Malaysia / <a href="https://commons.wikimedia.org/wiki/File:Aedes_aegypti_mosquito.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao có người "hút muỗi" hơn?

@@ -14,22 +14,15 @@ sources:
   - name: Wikipedia (English) – Moon
     url: https://en.wikipedia.org/wiki/Moon
 images:
-  - src: /images/vi-sao-mat-trang-luon-quay-mot-mat-ve-phia-trai-dat/1.jpg
-    alt: KSC-2014-3455
-    author: KSC
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/KSC-2014-3455
   - src: /images/vi-sao-mat-trang-luon-quay-mot-mat-ve-phia-trai-dat/2.jpg
-    alt: Even Closer Now
+    alt: Cận cảnh bề mặt Mặt Trăng
     author: NASA
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
     source: NASA Image Library
     sourceUrl: https://images.nasa.gov/details/art002e009276
   - src: /images/vi-sao-mat-trang-luon-quay-mot-mat-ve-phia-trai-dat/3.jpg
-    alt: Orientale on Display
+    alt: Lòng chảo Orientale ở rìa Mặt Trăng
     author: NASA
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
@@ -43,17 +36,15 @@ Ngắm trăng bao nhiêu đêm, bạn vẫn chỉ thấy những vết "chú Cu�
 
 Lực hấp dẫn của Trái Đất kéo Mặt Trăng không đều: phía gần bị kéo mạnh hơn phía xa, làm Mặt Trăng hơi phình ra theo hướng Trái Đất. Thuở sơ khai, khi Mặt Trăng quay nhanh hơn, phần phình này bị kéo lệch đi, tạo ra một lực hãm như phanh. Qua hàng trăm triệu năm, tốc độ tự quay chậm dần cho đến khi bằng tốc độ quay quanh Trái Đất. Trạng thái cân bằng đó gọi là **khóa thủy triều**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-mat-trang-luon-quay-mot-mat-ve-phia-trai-dat/2.jpg" alt="Even Closer Now" loading="lazy" /><figcaption>Even Closer Now. <span class="credit">Ảnh: NASA / <a href="https://images.nasa.gov/details/art002e009276" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-mat-trang-luon-quay-mot-mat-ve-phia-trai-dat/3.jpg" alt="Lòng chảo Orientale ở rìa Mặt Trăng" loading="lazy" /><figcaption>Lòng chảo Orientale ở rìa Mặt Trăng. <span class="credit">Ảnh: NASA / <a href="https://images.nasa.gov/details/art002e009212" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Mặt khuất có tối không?
 
 Nhiều người gọi nửa kia là "mặt tối", nhưng thực ra nó nhận ánh sáng Mặt Trời nhiều như mặt gần. Gọi đúng là **mặt khuất**. Con người chỉ nhìn thấy mặt khuất lần đầu năm 1959 nhờ tàu Luna 3 của Liên Xô. Năm 2019, tàu Hằng Nga 4 của Trung Quốc trở thành tàu đầu tiên hạ cánh xuống mặt khuất.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-mat-trang-luon-quay-mot-mat-ve-phia-trai-dat/3.jpg" alt="Orientale on Display" loading="lazy" /><figcaption>Orientale on Display. <span class="credit">Ảnh: NASA / <a href="https://images.nasa.gov/details/art002e009212" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Thực ra ta thấy hơn một nửa
 

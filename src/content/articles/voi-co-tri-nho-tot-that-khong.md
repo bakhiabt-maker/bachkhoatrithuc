@@ -15,26 +15,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Elephant
 images:
   - src: /images/voi-co-tri-nho-tot-that-khong/1.jpg
-    alt: African Elephants (Loxodonta africana) are the largest land animals on Earth, characterized by their massive size large ears and tusks (pres
+    alt: Voi châu Phi (Loxodonta africana) – loài động vật trên cạn lớn nhất
     author: Timothy Akolamazima
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:African_Elephant_Closeup.jpg
-  - src: /images/voi-co-tri-nho-tot-that-khong/2.jpg
-    alt: African elephants (Loxodonta africana) are the largest land animals on Earth, characterized by their massive size large ears and tusks (pres
-    author: Timothy Akolamazima
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:African_elephant_dual.jpg
-  - src: /images/voi-co-tri-nho-tot-that-khong/3.jpg
-    alt: African elephants(Loxodonta africana) are the largest land animals on Earth, characterized by their massive size large ears and tusks (prese
-    author: Timothy Akolamazima
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:African_elephant_front_view_portrait.jpg
 ---
 
 Câu nói "trí nhớ như voi" có từ lâu ở nhiều nền văn hóa. Khoa học hiện đại cho thấy điều này không hề phóng đại.
@@ -43,9 +29,6 @@ Câu nói "trí nhớ như voi" có từ lâu ở nhiều nền văn hóa. Khoa 
 
 Não voi nặng khoảng **5 kg**, lớn nhất trong các loài động vật sống trên cạn, và chứa khoảng 250 tỷ nơ-ron, gấp khoảng ba lần não người (dù phần lớn nằm ở tiểu não). Vùng hồi hải mã, nơi liên quan tới trí nhớ, cũng khá phát triển.
 
-<!-- auto-img -->
-<figure><img src="/images/voi-co-tri-nho-tot-that-khong/2.jpg" alt="African elephants (Loxodonta africana) are the largest land animals on Earth, characterized by their massive size large ears and tusks (pres" loading="lazy" /><figcaption>African elephants (Loxodonta africana) are the largest land animals on Earth, characterized by their massive size large ears and tusks (pres. <span class="credit">Ảnh: Timothy Akolamazima / <a href="https://commons.wikimedia.org/wiki/File:African_elephant_dual.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Voi đầu đàn: "thư viện sống"
 
@@ -53,9 +36,6 @@ Não voi nặng khoảng **5 kg**, lớn nhất trong các loài động vật s
 
 Trong đợt hạn hán năm 1993 ở Tanzania, các nhà nghiên cứu nhận thấy những đàn voi có con đầu đàn lớn tuổi, từng trải qua đợt hạn hán trước đó vào thập niên 1960, đã rời khỏi khu bảo tồn để tìm tới những nguồn nước xa. Những đàn này có tỷ lệ voi con sống sót cao hơn nhiều.
 
-<!-- auto-img -->
-<figure><img src="/images/voi-co-tri-nho-tot-that-khong/3.jpg" alt="African elephants(Loxodonta africana) are the largest land animals on Earth, characterized by their massive size large ears and tusks (prese" loading="lazy" /><figcaption>African elephants(Loxodonta africana) are the largest land animals on Earth, characterized by their massive size large ears and tusks (prese. <span class="credit">Ảnh: Timothy Akolamazima / <a href="https://commons.wikimedia.org/wiki/File:African_elephant_front_view_portrait.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Nhận ra "người quen" sau nhiều năm
 

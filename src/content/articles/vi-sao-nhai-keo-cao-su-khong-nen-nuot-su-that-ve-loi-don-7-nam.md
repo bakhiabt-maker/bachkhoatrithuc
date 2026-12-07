@@ -15,21 +15,14 @@ sources:
     url: https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest/
 images:
   - src: /images/vi-sao-nhai-keo-cao-su-khong-nen-nuot-su-that-ve-loi-don-7-nam/1.jpg
-    alt: Pattern on the stucked Chewing Gum on Berlin Wall .
+    alt: Kẹo cao su dính trên một đoạn Bức tường Berlin
     author: Nasir Khan Saikat
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Chewing_Gum_on_Berlin_Wall_(3).JPG
-  - src: /images/vi-sao-nhai-keo-cao-su-khong-nen-nuot-su-that-ve-loi-don-7-nam/2.jpg
-    alt: Pattern on the stucked Chewing Gum on Berlin Wall .
-    author: Nasir Khan Saikat
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Chewing_Gum_on_Berlin_Wall_(1).JPG
   - src: /images/vi-sao-nhai-keo-cao-su-khong-nen-nuot-su-that-ve-loi-don-7-nam/3.jpg
-    alt: Sugar free chewing gums
+    alt: Kẹo cao su không đường
     author: Pascua Theus
     license: CC BY-SA 2.5
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.5
@@ -45,8 +38,9 @@ Ngày xưa, kẹo cao su được làm từ nhựa cây tự nhiên như **chicl
 
 Đường và hương liệu trong kẹo được hấp thụ như thức ăn bình thường. Nhưng phần cốt kẹo dẻo dai thì enzyme tiêu hóa của chúng ta không phân hủy được.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-nhai-keo-cao-su-khong-nen-nuot-su-that-ve-loi-don-7-nam/2.jpg" alt="Pattern on the stucked Chewing Gum on Berlin Wall ." loading="lazy" /><figcaption>Pattern on the stucked Chewing Gum on Berlin Wall .. <span class="credit">Ảnh: Nasir Khan Saikat / <a href="https://commons.wikimedia.org/wiki/File:Chewing_Gum_on_Berlin_Wall_(1).JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-nhai-keo-cao-su-khong-nen-nuot-su-that-ve-loi-don-7-nam/3.jpg" alt="Kẹo cao su không đường" loading="lazy" /><figcaption>Kẹo cao su không đường. <span class="credit">Ảnh: Pascua Theus / <a href="https://commons.wikimedia.org/wiki/File:Kaugummis.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5" rel="nofollow noopener" target="_blank">CC BY-SA 2.5</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nó đi đâu?
@@ -55,9 +49,6 @@ Không tiêu hóa được không có nghĩa là bị kẹt lại. Hệ tiêu h�
 
 Vì vậy, chuyện "7 năm" chỉ là lời đồn.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-nhai-keo-cao-su-khong-nen-nuot-su-that-ve-loi-don-7-nam/3.jpg" alt="Sugar free chewing gums" loading="lazy" /><figcaption>Sugar free chewing gums. <span class="credit">Ảnh: Pascua Theus / <a href="https://commons.wikimedia.org/wiki/File:Kaugummis.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5" rel="nofollow noopener" target="_blank">CC BY-SA 2.5</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vậy có nên nuốt không?
 

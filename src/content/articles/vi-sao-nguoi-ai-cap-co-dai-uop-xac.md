@@ -15,26 +15,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Ancient_Egyptian_funerary_practices
 images:
   - src: /images/vi-sao-nguoi-ai-cap-co-dai-uop-xac/1.jpg
-    alt: Ancient Egypt. Mummy of woman from Thebes.
+    alt: Xác ướp một phụ nữ ở Thebes, Ai Cập cổ đại
     author: Wilfredo Rodríguez (Wilfredor)
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ancient_Egypt._Mummy_of_woman_from_Thebes._1070-945_BC._Vatican_Museums.jpg
   - src: /images/vi-sao-nguoi-ai-cap-co-dai-uop-xac/2.jpg
-    alt: Egyptian mummies in Ägyptisches Museum Berlin
+    alt: Xác ướp Ai Cập tại Bảo tàng Ai Cập Berlin
     author: Yair Haklai
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Egyptian_mummies_in_%C3%84gyptisches_Museum_Berlin.jpg
-  - src: /images/vi-sao-nguoi-ai-cap-co-dai-uop-xac/3.jpg
-    alt: Egyptian mummies in Ägyptisches Museum Berlin
-    author: Yair Haklai
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Egyptian_mummies_in_%C3%84gyptisches_Museum_Berlin-2.jpg
 ---
 
 Xác ướp Ai Cập là một trong những hình ảnh nổi tiếng nhất của thế giới cổ đại. Đằng sau nó là một hệ thống niềm tin phức tạp về cái chết và sự sống vĩnh hằng.
@@ -43,8 +36,9 @@ Xác ướp Ai Cập là một trong những hình ảnh nổi tiếng nhất c�
 
 Người Ai Cập cổ đại tin rằng con người có nhiều thành phần linh hồn, trong đó có **ka** (sinh lực) và **ba** (nhân cách). Sau khi chết, các linh hồn này cần một "ngôi nhà" là thể xác để quay về. Nếu thể xác bị hủy hoại, linh hồn có thể mất nơi nương tựa. Vì vậy, bảo tồn thi thể là việc hệ trọng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-nguoi-ai-cap-co-dai-uop-xac/2.jpg" alt="Egyptian mummies in Ägyptisches Museum Berlin" loading="lazy" /><figcaption>Egyptian mummies in Ägyptisches Museum Berlin. <span class="credit">Ảnh: Yair Haklai / <a href="https://commons.wikimedia.org/wiki/File:Egyptian_mummies_in_%C3%84gyptisches_Museum_Berlin.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-nguoi-ai-cap-co-dai-uop-xac/2.jpg" alt="Xác ướp Ai Cập tại Bảo tàng Ai Cập Berlin" loading="lazy" /><figcaption>Xác ướp Ai Cập tại Bảo tàng Ai Cập Berlin. <span class="credit">Ảnh: Yair Haklai / <a href="https://commons.wikimedia.org/wiki/File:Egyptian_mummies_in_%C3%84gyptisches_Museum_Berlin.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Quy trình khoảng 70 ngày
@@ -54,9 +48,6 @@ Theo ghi chép của Herodotus và bằng chứng khảo cổ, quy trình ướp
 2. **Làm khô**: thi thể được phủ **muối natron**, một loại muối tự nhiên, trong khoảng 40 ngày để hút hết nước.
 3. **Quấn vải**: thi thể được bôi dầu, nhựa thơm, rồi quấn nhiều lớp vải lanh, xen kẽ bùa hộ mệnh.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-nguoi-ai-cap-co-dai-uop-xac/3.jpg" alt="Egyptian mummies in Ägyptisches Museum Berlin" loading="lazy" /><figcaption>Egyptian mummies in Ägyptisches Museum Berlin. <span class="credit">Ảnh: Yair Haklai / <a href="https://commons.wikimedia.org/wiki/File:Egyptian_mummies_in_%C3%84gyptisches_Museum_Berlin-2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Ướp xác không chỉ dành cho pharaoh
 

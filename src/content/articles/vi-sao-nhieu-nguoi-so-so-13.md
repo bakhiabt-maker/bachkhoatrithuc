@@ -15,7 +15,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Friday_the_13th
 images:
   - src: /images/vi-sao-nhieu-nguoi-so-so-13/1.jpg
-    alt: I took a picture of two calendars March and November 2020 and circled the 13 on Friday.
+    alt: Lịch tháng 3 và tháng 11/2020 với ngày thứ Sáu 13 được khoanh tròn
     author: I do care about
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0

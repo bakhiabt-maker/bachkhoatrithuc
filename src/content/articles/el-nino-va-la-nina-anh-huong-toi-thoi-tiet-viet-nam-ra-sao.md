@@ -15,19 +15,19 @@ sources:
     url: https://www.climate.gov/enso
 images:
   - src: /images/el-nino-va-la-nina-anh-huong-toi-thoi-tiet-viet-nam-ra-sao/1.png
-    alt: A visualization of sea surface temperatures during the 1997-1998 super el nino event
+    alt: Mô phỏng nhiệt độ mặt biển trong đợt siêu El Niño 1997–1998
     author: Charles Thompson
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:El_Nino_Southern_Osscilation_1997-1998_Sea_Surface_Temperatures.png
   - src: /images/el-nino-va-la-nina-anh-huong-toi-thoi-tiet-viet-nam-ra-sao/2.jpg
-    alt: Sea surface temperature anomalies from March to August 1997showing evolution of major El Nino.
+    alt: Dị thường nhiệt độ mặt biển từ tháng 3 đến tháng 8/1997 khi El Niño hình thành
     author: NOAA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Sea_surface_temperature_anomalies_from_March_to_August_1997_showing_evolution_of_major_El_Nino_(2268-446).jpg
   - src: /images/el-nino-va-la-nina-anh-huong-toi-thoi-tiet-viet-nam-ra-sao/3.jpg
-    alt: During La Niña , sea surface temperatures in the eastern tropical Pacific are below average, and temperatures in the western tropical Pacifi
+    alt: Khi có La Niña, nước biển ở đông Thái Bình Dương lạnh hơn bình thường
     author: NASA image by Jesse Allen, using AMSR-E data processed and provided by Chelle Ge
     license: Public domain
     source: Wikimedia Commons
@@ -40,8 +40,9 @@ Những năm hạn mặn nghiêm trọng ở đồng bằng sông Cửu Long nh�
 
 Từ hàng trăm năm trước, ngư dân Peru nhận thấy cứ vài năm một lần, vào khoảng dịp Giáng sinh, dòng nước ấm bất thường xuất hiện ngoài khơi khiến cá biến mất. Họ gọi hiện tượng này là **El Niño**, tiếng Tây Ban Nha nghĩa là "cậu bé", ám chỉ Chúa Hài Đồng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/el-nino-va-la-nina-anh-huong-toi-thoi-tiet-viet-nam-ra-sao/2.jpg" alt="Sea surface temperature anomalies from March to August 1997showing evolution of major El Nino." loading="lazy" /><figcaption>Sea surface temperature anomalies from March to August 1997showing evolution of major El Nino.. <span class="credit">Ảnh: NOAA / <a href="https://commons.wikimedia.org/wiki/File:Sea_surface_temperature_anomalies_from_March_to_August_1997_showing_evolution_of_major_El_Nino_(2268-446).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/el-nino-va-la-nina-anh-huong-toi-thoi-tiet-viet-nam-ra-sao/2.jpg" alt="Dị thường nhiệt độ mặt biển từ tháng 3 đến tháng 8/1997 khi El Niño hình thành" loading="lazy" /><figcaption>Dị thường nhiệt độ mặt biển từ tháng 3 đến tháng 8/1997 khi El Niño hình thành. <span class="credit">Ảnh: NOAA / <a href="https://commons.wikimedia.org/wiki/File:Sea_surface_temperature_anomalies_from_March_to_August_1997_showing_evolution_of_major_El_Nino_(2268-446).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chuyện gì xảy ra ở Thái Bình Dương?
@@ -53,8 +54,9 @@ Bình thường, **gió mậu dịch** thổi từ đông sang tây dọc xích 
 
 Hai pha này luân phiên không đều đặn, mỗi đợt thường kéo dài 9–12 tháng, đôi khi lâu hơn, cách nhau khoảng 2–7 năm. Các nhà khoa học gọi chung là **ENSO** (El Niño – Dao động Nam).
 
+
 <!-- auto-img -->
-<figure><img src="/images/el-nino-va-la-nina-anh-huong-toi-thoi-tiet-viet-nam-ra-sao/3.jpg" alt="During La Niña , sea surface temperatures in the eastern tropical Pacific are below average, and temperatures in the western tropical Pacifi" loading="lazy" /><figcaption>During La Niña , sea surface temperatures in the eastern tropical Pacific are below average, and temperatures in the western tropical Pacifi. <span class="credit">Ảnh: NASA image by Jesse Allen, using AMSR-E data processed and provided by Chelle Ge / <a href="https://commons.wikimedia.org/wiki/File:Sea_Surface_Temperature_-_November_2007.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/el-nino-va-la-nina-anh-huong-toi-thoi-tiet-viet-nam-ra-sao/3.jpg" alt="Khi có La Niña, nước biển ở đông Thái Bình Dương lạnh hơn bình thường" loading="lazy" /><figcaption>Khi có La Niña, nước biển ở đông Thái Bình Dương lạnh hơn bình thường. <span class="credit">Ảnh: NASA image by Jesse Allen, using AMSR-E data processed and provided by Chelle Ge / <a href="https://commons.wikimedia.org/wiki/File:Sea_Surface_Temperature_-_November_2007.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ảnh hưởng tới Việt Nam

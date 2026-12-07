@@ -13,21 +13,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Ice-cream_headache
 images:
   - src: /images/vi-sao-an-kem-nhanh-lai-bi-buot-oc/1.jpg
-    alt: three multicoloured ice creams in cones with sprinkles around the edge
+    alt: Ba cây kem ốc quế nhiều màu
     author: AlphaLemur
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ice_cream_in_cones.jpg
-  - src: /images/vi-sao-an-kem-nhanh-lai-bi-buot-oc/2.jpg
-    alt: "Purbeck Ice Cream, with flavours: Serious Chocolate Banoffee Ripple Both were bought from Brighton Beach Hut."
-    author: Andy Li
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:2_ice_cream_cones_2025-05-02.jpg
   - src: /images/vi-sao-an-kem-nhanh-lai-bi-buot-oc/3.jpg
-    alt: Ice Cream Cone in Chimaltenango, Guatemala
+    alt: Kem ốc quế ở Chimaltenango, Guatemala
     author: Drew Coffman
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -41,17 +34,15 @@ Ngày hè nóng nực, bạn ăn vội một que kem hay hút một hơi trà s�
 
 Khi một thứ rất lạnh chạm vào **vòm miệng** hoặc phía sau họng, các mạch máu ở khu vực này nhanh chóng co lại vì lạnh, sau đó giãn ra đột ngột để đưa máu ấm đến làm nóng lại. Sự thay đổi nhanh chóng này kích thích các thụ thể đau xung quanh mạch máu.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-an-kem-nhanh-lai-bi-buot-oc/2.jpg" alt="Purbeck Ice Cream, with flavours: Serious Chocolate Banoffee Ripple Both were bought from Brighton Beach Hut." loading="lazy" /><figcaption>Purbeck Ice Cream, with flavours: Serious Chocolate Banoffee Ripple Both were bought from Brighton Beach Hut.. <span class="credit">Ảnh: Andy Li / <a href="https://commons.wikimedia.org/wiki/File:2_ice_cream_cones_2025-05-02.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-an-kem-nhanh-lai-bi-buot-oc/3.jpg" alt="Kem ốc quế ở Chimaltenango, Guatemala" loading="lazy" /><figcaption>Kem ốc quế ở Chimaltenango, Guatemala. <span class="credit">Ảnh: Drew Coffman / <a href="https://commons.wikimedia.org/wiki/File:Ice_Cream_Cone_-_Chimaltenango_Guatemala.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đau ở miệng sao lại thấy ở trán?
 
 Tín hiệu đau từ vòm miệng được truyền về não qua **dây thần kinh sinh ba**, dây thần kinh cũng đảm nhận cảm giác ở vùng mặt và trán. Não "hiểu nhầm" nguồn gốc cơn đau, cảm thấy nó ở trán hay thái dương. Hiện tượng này gọi là **đau quy chiếu**, giống như cơn đau tim có thể được cảm thấy ở cánh tay trái.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-an-kem-nhanh-lai-bi-buot-oc/3.jpg" alt="Ice Cream Cone in Chimaltenango, Guatemala" loading="lazy" /><figcaption>Ice Cream Cone in Chimaltenango, Guatemala. <span class="credit">Ảnh: Drew Coffman / <a href="https://commons.wikimedia.org/wiki/File:Ice_Cream_Cone_-_Chimaltenango_Guatemala.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Phổ biến nhưng vô hại
 

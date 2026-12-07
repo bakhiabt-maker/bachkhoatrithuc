@@ -15,26 +15,12 @@ sources:
     url: https://www.nasa.gov/image-article/great-wall/
 images:
   - src: /images/van-ly-truong-thanh-co-nhin-thay-duoc-tu-vu-tru-khong/1.jpg
-    alt: Space Radar Image of Great Wall of China
+    alt: Ảnh radar từ không gian chụp Vạn Lý Trường Thành
     author: NASA/JPL
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
     source: NASA Image Library
     sourceUrl: https://images.nasa.gov/details/PIA01838
-  - src: /images/van-ly-truong-thanh-co-nhin-thay-duoc-tu-vu-tru-khong/2.jpg
-    alt: Earth Observations taken by the Expedition 10 crew
-    author: JSC
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/iss010e18338
-  - src: /images/van-ly-truong-thanh-co-nhin-thay-duoc-tu-vu-tru-khong/3.jpg
-    alt: STS-61A earth observations
-    author: JSC
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/61a-039-052
 ---
 
 "Vạn Lý Trường Thành là công trình nhân tạo duy nhất nhìn thấy được từ vũ trụ." Câu nói này từng xuất hiện cả trong sách giáo khoa nhiều nước. Nhưng nó không đúng.
@@ -43,9 +29,6 @@ images:
 
 Theo khảo sát của Trung Quốc công bố năm 2012, tổng chiều dài các đoạn tường thành qua nhiều triều đại lên tới khoảng **21.000 km**. Tuy nhiên, bề rộng của tường thường chỉ khoảng 5–9 mét, màu sắc lại gần giống đất đá xung quanh. Từ độ cao khoảng 400 km của Trạm Vũ trụ Quốc tế, nhìn thấy nó bằng mắt thường giống như cố nhìn một sợi tóc từ khoảng cách hơn 3 km.
 
-<!-- auto-img -->
-<figure><img src="/images/van-ly-truong-thanh-co-nhin-thay-duoc-tu-vu-tru-khong/2.jpg" alt="Earth Observations taken by the Expedition 10 crew" loading="lazy" /><figcaption>Earth Observations taken by the Expedition 10 crew. <span class="credit">Ảnh: JSC / <a href="https://images.nasa.gov/details/iss010e18338" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Phi hành gia nói gì?
 
@@ -53,9 +36,6 @@ Dương Lợi Vĩ, phi hành gia đầu tiên của Trung Quốc, sau chuyến b
 
 Trong khi đó, từ quỹ đạo thấp, phi hành gia lại dễ dàng thấy các thành phố lớn về đêm, sân bay, đường cao tốc rộng, hay những nhà kính phủ trắng ở Almería (Tây Ban Nha).
 
-<!-- auto-img -->
-<figure><img src="/images/van-ly-truong-thanh-co-nhin-thay-duoc-tu-vu-tru-khong/3.jpg" alt="STS-61A earth observations" loading="lazy" /><figcaption>STS-61A earth observations. <span class="credit">Ảnh: JSC / <a href="https://images.nasa.gov/details/61a-039-052" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Lịch sử của bức tường
 

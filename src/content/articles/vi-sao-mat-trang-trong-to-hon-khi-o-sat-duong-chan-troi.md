@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Ponzo_illusion
 images:
   - src: /images/vi-sao-mat-trang-trong-to-hon-khi-o-sat-duong-chan-troi/1.jpg
-    alt: Deep in the heart of the Atacama Desert, home of the Paranal Observatory, the Sun is setting at the start of another clear night.
+    alt: Mặt Trăng mọc trên sa mạc Atacama, nơi đặt Đài quan sát Paranal
     author: ESO/G. Lombardi
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Red_Moon_Rising.jpg
   - src: /images/vi-sao-mat-trang-trong-to-hon-khi-o-sat-duong-chan-troi/2.jpg
-    alt: The Moon appears more red/orange as it first begins to rise due to scattering of light by Earths atmosphere.
+    alt: Mặt Trăng lúc mới mọc có màu đỏ cam do khí quyển tán xạ ánh sáng
     author: A. Ghizzi Panizza /ESO
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Moonrise_(_DSC3183b-CC).jpg
   - src: /images/vi-sao-mat-trang-trong-to-hon-khi-o-sat-duong-chan-troi/3.jpg
-    alt: In this photo the full Moon can be seen rising over Maunakea.
+    alt: Trăng tròn mọc trên núi Maunakea (Hawaii)
     author: International Gemini Observatory/NOIRLab/AURA/NSF/J. Pollard
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -50,16 +50,18 @@ Thậm chí, Mặt Trăng ở đường chân trời còn ở **xa bạn hơn** 
 
 Đây là **ảo giác Mặt Trăng**, đã được ghi chép từ thời Hy Lạp cổ đại và Trung Hoa cổ đại.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-mat-trang-trong-to-hon-khi-o-sat-duong-chan-troi/2.jpg" alt="The Moon appears more red/orange as it first begins to rise due to scattering of light by Earths atmosphere." loading="lazy" /><figcaption>The Moon appears more red/orange as it first begins to rise due to scattering of light by Earths atmosphere.. <span class="credit">Ảnh: A. Ghizzi Panizza /ESO / <a href="https://commons.wikimedia.org/wiki/File:Moonrise_(_DSC3183b-CC).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-mat-trang-trong-to-hon-khi-o-sat-duong-chan-troi/2.jpg" alt="Mặt Trăng lúc mới mọc có màu đỏ cam do khí quyển tán xạ ánh sáng" loading="lazy" /><figcaption>Mặt Trăng lúc mới mọc có màu đỏ cam do khí quyển tán xạ ánh sáng. <span class="credit">Ảnh: A. Ghizzi Panizza /ESO / <a href="https://commons.wikimedia.org/wiki/File:Moonrise_(_DSC3183b-CC).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Không phải do khí quyển "phóng đại"
 
 Một cách giải thích sai phổ biến là khí quyển hoạt động như kính lúp làm Mặt Trăng to ra. Thực tế, khí quyển chỉ làm Mặt Trăng ở chân trời hơi dẹt theo chiều đứng và có màu vàng cam, chứ không phóng to.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-mat-trang-trong-to-hon-khi-o-sat-duong-chan-troi/3.jpg" alt="In this photo the full Moon can be seen rising over Maunakea." loading="lazy" /><figcaption>In this photo the full Moon can be seen rising over Maunakea.. <span class="credit">Ảnh: International Gemini Observatory/NOIRLab/AURA/NSF/J. Pollard / <a href="https://commons.wikimedia.org/wiki/File:Moonrise_over_Maunakea_(iotw2419a).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-mat-trang-trong-to-hon-khi-o-sat-duong-chan-troi/3.jpg" alt="Trăng tròn mọc trên núi Maunakea (Hawaii)" loading="lazy" /><figcaption>Trăng tròn mọc trên núi Maunakea (Hawaii). <span class="credit">Ảnh: International Gemini Observatory/NOIRLab/AURA/NSF/J. Pollard / <a href="https://commons.wikimedia.org/wiki/File:Moonrise_over_Maunakea_(iotw2419a).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những giả thuyết

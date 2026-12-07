@@ -17,21 +17,21 @@ sources:
     url: https://www.savethesaola.org/
 images:
   - src: /images/sao-la-ky-lan-chau-a-bi-an-cua-viet-nam/1.jpg
-    alt: Saola ( Pseudoryx nghetinhensis )
+    alt: Sao la (Pseudoryx nghetinhensis)
     author: Dao Nguyen and James Hardcastle
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Pseudoryx_nghetinhensis_318200.jpg
   - src: /images/sao-la-ky-lan-chau-a-bi-an-cua-viet-nam/2.jpg
-    alt: Saola skull fragments, Zoological Museum, Copenhagen.
+    alt: Mảnh hộp sọ sao la tại Bảo tàng Động vật học Copenhagen
     author: FunkMonk
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Saola_skull.jpg
   - src: /images/sao-la-ky-lan-chau-a-bi-an-cua-viet-nam/3.jpg
-    alt: Saola skin and horns, some of the first known evidence of the existence of this species.
+    alt: Da và sừng sao la – một trong những bằng chứng đầu tiên về loài này
     author: FunkMonk
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -47,8 +47,9 @@ Việc tìm ra một loài thú lớn mới vào cuối thế kỷ 20 là sự k
 
 Tên "sao la" theo tiếng địa phương được cho là ví cặp sừng thẳng của nó với hai thanh gỗ của chiếc xa quay sợi.
 
+
 <!-- auto-img -->
-<figure><img src="/images/sao-la-ky-lan-chau-a-bi-an-cua-viet-nam/2.jpg" alt="Saola skull fragments, Zoological Museum, Copenhagen." loading="lazy" /><figcaption>Saola skull fragments, Zoological Museum, Copenhagen.. <span class="credit">Ảnh: FunkMonk / <a href="https://commons.wikimedia.org/wiki/File:Saola_skull.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/sao-la-ky-lan-chau-a-bi-an-cua-viet-nam/2.jpg" alt="Mảnh hộp sọ sao la tại Bảo tàng Động vật học Copenhagen" loading="lazy" /><figcaption>Mảnh hộp sọ sao la tại Bảo tàng Động vật học Copenhagen. <span class="credit">Ảnh: FunkMonk / <a href="https://commons.wikimedia.org/wiki/File:Saola_skull.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Trông như thế nào?
@@ -60,8 +61,9 @@ Tên "sao la" theo tiếng địa phương được cho là ví cặp sừng th�
 
 Vì vẻ ngoài lạ lùng và cực kỳ hiếm gặp, sao la được mệnh danh là **"kỳ lân châu Á"**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/sao-la-ky-lan-chau-a-bi-an-cua-viet-nam/3.jpg" alt="Saola skin and horns, some of the first known evidence of the existence of this species." loading="lazy" /><figcaption>Saola skin and horns, some of the first known evidence of the existence of this species.. <span class="credit">Ảnh: FunkMonk / <a href="https://commons.wikimedia.org/wiki/File:Saola_skin.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/sao-la-ky-lan-chau-a-bi-an-cua-viet-nam/3.jpg" alt="Da và sừng sao la – một trong những bằng chứng đầu tiên về loài này" loading="lazy" /><figcaption>Da và sừng sao la – một trong những bằng chứng đầu tiên về loài này. <span class="credit">Ảnh: FunkMonk / <a href="https://commons.wikimedia.org/wiki/File:Saola_skin.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bóng ma của dãy Trường Sơn

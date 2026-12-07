@@ -15,13 +15,13 @@ sources:
     url: https://en.wikipedia.org/wiki/Bose–Einstein_condensate
 images:
   - src: /images/do-khong-tuyet-doi-nhiet-do-thap-nhat-co-the-la-bao-nhieu/1.jpg
-    alt: This artist's conception shows atoms in a Bose-Einstein Condensate (BEC) being pushed by laser light.
+    alt: Minh họa các nguyên tử trong ngưng tụ Bose–Einstein bị đẩy bởi tia laser
     author: National Institute of Standards and Technology
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Bose-Einstein_Condensate_(BEC)_(9026745391).jpg
   - src: /images/do-khong-tuyet-doi-nhiet-do-thap-nhat-co-the-la-bao-nhieu/3.jpg
-    alt: In the July 14, 1995 issue of Science magazine, researchers from JILA reported achieving a temperature far lower than had ever been produced
+    alt: Ảnh ngưng tụ Bose–Einstein đầu tiên do nhóm JILA tạo ra năm 1995
     author: National Institute of Standards and Technology
     license: Public domain
     source: Wikimedia Commons
@@ -36,8 +36,9 @@ Mọi vật chất được tạo từ nguyên tử và phân tử luôn chuyể
 
 Khi làm lạnh, chuyển động chậm dần. Độ không tuyệt đối là trạng thái mà vật chất có năng lượng thấp nhất có thể. Theo cơ học lượng tử, các hạt vẫn còn một chút dao động tối thiểu, nhưng không thể lấy thêm năng lượng nào ra được nữa.
 
+
 <!-- auto-img -->
-<figure><img src="/images/do-khong-tuyet-doi-nhiet-do-thap-nhat-co-the-la-bao-nhieu/3.jpg" alt="In the July 14, 1995 issue of Science magazine, researchers from JILA reported achieving a temperature far lower than had ever been produced" loading="lazy" /><figcaption>In the July 14, 1995 issue of Science magazine, researchers from JILA reported achieving a temperature far lower than had ever been produced. <span class="credit">Ảnh: National Institute of Standards and Technology / <a href="https://commons.wikimedia.org/wiki/File:Quantum_Physics;_Bose_Einstein_condensate_(5940505475).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/do-khong-tuyet-doi-nhiet-do-thap-nhat-co-the-la-bao-nhieu/3.jpg" alt="Ảnh ngưng tụ Bose–Einstein đầu tiên do nhóm JILA tạo ra năm 1995" loading="lazy" /><figcaption>Ảnh ngưng tụ Bose–Einstein đầu tiên do nhóm JILA tạo ra năm 1995. <span class="credit">Ảnh: National Institute of Standards and Technology / <a href="https://commons.wikimedia.org/wiki/File:Quantum_Physics;_Bose_Einstein_condensate_(5940505475).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thang nhiệt độ kelvin

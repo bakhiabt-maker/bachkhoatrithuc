@@ -17,25 +17,18 @@ sources:
     url: https://exoplanetarchive.ipac.caltech.edu/
 images:
   - src: /images/co-su-song-ngoai-trai-dat-khong-nhung-gi-khoa-hoc-biet/1.jpg
-    alt: This illustration shows what exoplanet K2-18 b could look like based on science data.
+    alt: Hình minh họa ngoại hành tinh K2-18 b dựa trên dữ liệu khoa học
     author: "Illustration: NASA, ESA, CSA, Joseph Olmsted (STScI) Science: Nikku Madhusudhan "
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Exoplanet_K2-18_b_(Illustration).jpg
   - src: /images/co-su-song-ngoai-trai-dat-khong-nhung-gi-khoa-hoc-biet/2.jpg
-    alt: This artist’s impression shows the exoplanet LHS 1140b, which orbits a red dwarf star 40 light-years from Earth and may be the new holder of
+    alt: Hình minh họa ngoại hành tinh LHS 1140 b quay quanh một sao lùn đỏ cách Trái Đất 40 năm ánh sáng
     author: ESO/spaceengine.org
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_super-Earth_exoplanet_LHS_1140b.jpg
-  - src: /images/co-su-song-ngoai-trai-dat-khong-nhung-gi-khoa-hoc-biet/3.jpg
-    alt: This planet is located in the liquid water habitable zone surrounding its host star, a small, faint red star named LHS 1140.
-    author: M. Weiss/CfA
-    license: CC BY 4.0
-    licenseUrl: https://creativecommons.org/licenses/by/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_newly-discovered_rocky_exoplanet,_LHS_1140b_(eso1712c).jpg
 ---
 
 Con người đã tự hỏi "chúng ta có cô đơn trong vũ trụ không?" từ hàng nghìn năm nay. Ngày nay, khoa học đã có những công cụ để thực sự tìm kiếm câu trả lời.
@@ -46,8 +39,9 @@ Năm 1995, hai nhà thiên văn Thụy Sĩ Michel Mayor và Didier Queloz phát 
 
 Các nhà thiên văn ước tính trung bình mỗi ngôi sao trong Ngân Hà có ít nhất một hành tinh. Như vậy, chỉ riêng thiên hà của chúng ta đã có hàng trăm tỷ hành tinh.
 
+
 <!-- auto-img -->
-<figure><img src="/images/co-su-song-ngoai-trai-dat-khong-nhung-gi-khoa-hoc-biet/2.jpg" alt="This artist’s impression shows the exoplanet LHS 1140b, which orbits a red dwarf star 40 light-years from Earth and may be the new holder of" loading="lazy" /><figcaption>This artist’s impression shows the exoplanet LHS 1140b, which orbits a red dwarf star 40 light-years from Earth and may be the new holder of. <span class="credit">Ảnh: ESO/spaceengine.org / <a href="https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_super-Earth_exoplanet_LHS_1140b.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/co-su-song-ngoai-trai-dat-khong-nhung-gi-khoa-hoc-biet/2.jpg" alt="Hình minh họa ngoại hành tinh LHS 1140 b quay quanh một sao lùn đỏ cách Trái Đất 40 năm ánh sáng" loading="lazy" /><figcaption>Hình minh họa ngoại hành tinh LHS 1140 b quay quanh một sao lùn đỏ cách Trái Đất 40 năm ánh sáng. <span class="credit">Ảnh: ESO/spaceengine.org / <a href="https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_super-Earth_exoplanet_LHS_1140b.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vùng "Goldilocks"
@@ -56,9 +50,6 @@ Sự sống như ta biết cần nước lỏng. Vì vậy, các nhà khoa học
 
 Ví dụ nổi tiếng là hệ TRAPPIST-1, cách khoảng 40 năm ánh sáng, có bảy hành tinh cỡ Trái Đất, vài hành tinh nằm trong vùng sống được.
 
-<!-- auto-img -->
-<figure><img src="/images/co-su-song-ngoai-trai-dat-khong-nhung-gi-khoa-hoc-biet/3.jpg" alt="This planet is located in the liquid water habitable zone surrounding its host star, a small, faint red star named LHS 1140." loading="lazy" /><figcaption>This planet is located in the liquid water habitable zone surrounding its host star, a small, faint red star named LHS 1140.. <span class="credit">Ảnh: M. Weiss/CfA / <a href="https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_newly-discovered_rocky_exoplanet,_LHS_1140b_(eso1712c).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Tìm "dấu hiệu sinh học"
 

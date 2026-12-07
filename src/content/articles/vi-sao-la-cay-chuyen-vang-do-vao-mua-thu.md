@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Anthocyanin
 images:
   - src: /images/vi-sao-la-cay-chuyen-vang-do-vao-mua-thu/1.jpg
-    alt: Maple leaves
+    alt: Lá phong mùa thu
     author: Aney
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Red_Maple_Leaves_in_Yahiko.JPG
   - src: /images/vi-sao-la-cay-chuyen-vang-do-vao-mua-thu/2.jpg
-    alt: high contrast photo of a red maple leaf on a fallen paper birch trunk.
+    alt: Chiếc lá phong đỏ trên thân cây bạch dương đổ
     author: The Cosmonaut
     license: CC BY-SA 2.5 ca
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Red_maple_leaf_on_paper_birch.jpg
   - src: /images/vi-sao-la-cay-chuyen-vang-do-vao-mua-thu/3.jpg
-    alt: Autumn maple leaves and evergreen needles on the Oberg Mountain Trail Head in Tofte, Minnesota
+    alt: Lá phong mùa thu và lá kim thường xanh ở Minnesota (Mỹ)
     author: Lorie Shaull
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -45,8 +45,9 @@ Mùa thu ở những vùng ôn đới như Nhật Bản, Hàn Quốc, Canada n�
 
 Lá cây có màu xanh nhờ **diệp lục** (chlorophyll), sắc tố hấp thụ ánh sáng để quang hợp. Ngoài diệp lục, lá còn có các sắc tố **carotenoid** màu vàng, cam, giống chất tạo màu cho cà rốt. Trong mùa sinh trưởng, diệp lục có rất nhiều và liên tục được tạo mới, nên che lấp hết màu vàng cam.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-la-cay-chuyen-vang-do-vao-mua-thu/2.jpg" alt="high contrast photo of a red maple leaf on a fallen paper birch trunk." loading="lazy" /><figcaption>high contrast photo of a red maple leaf on a fallen paper birch trunk.. <span class="credit">Ảnh: The Cosmonaut / <a href="https://commons.wikimedia.org/wiki/File:Red_maple_leaf_on_paper_birch.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en" rel="nofollow noopener" target="_blank">CC BY-SA 2.5 ca</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-la-cay-chuyen-vang-do-vao-mua-thu/2.jpg" alt="Chiếc lá phong đỏ trên thân cây bạch dương đổ" loading="lazy" /><figcaption>Chiếc lá phong đỏ trên thân cây bạch dương đổ. <span class="credit">Ảnh: The Cosmonaut / <a href="https://commons.wikimedia.org/wiki/File:Red_maple_leaf_on_paper_birch.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en" rel="nofollow noopener" target="_blank">CC BY-SA 2.5 ca</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Khi ngày ngắn lại
@@ -55,8 +56,9 @@ Vào thu, ngày ngắn đi và trời lạnh hơn. Cây rụng lá chuẩn bị 
 
 Khi màu xanh nhạt dần, các sắc tố vàng cam vốn có sẵn **lộ ra**. Đó là lý do lá bạch dương, lá ngân hạnh chuyển vàng óng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-la-cay-chuyen-vang-do-vao-mua-thu/3.jpg" alt="Autumn maple leaves and evergreen needles on the Oberg Mountain Trail Head in Tofte, Minnesota" loading="lazy" /><figcaption>Autumn maple leaves and evergreen needles on the Oberg Mountain Trail Head in Tofte, Minnesota. <span class="credit">Ảnh: Lorie Shaull / <a href="https://commons.wikimedia.org/wiki/File:Autumn_maple_leaves_and_evergreen_needles_on_the_Oberg_Mountain_Trail_Head_in_Tofte,_Minnesota.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-la-cay-chuyen-vang-do-vao-mua-thu/3.jpg" alt="Lá phong mùa thu và lá kim thường xanh ở Minnesota (Mỹ)" loading="lazy" /><figcaption>Lá phong mùa thu và lá kim thường xanh ở Minnesota (Mỹ). <span class="credit">Ảnh: Lorie Shaull / <a href="https://commons.wikimedia.org/wiki/File:Autumn_maple_leaves_and_evergreen_needles_on_the_Oberg_Mountain_Trail_Head_in_Tofte,_Minnesota.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Màu đỏ được tạo mới

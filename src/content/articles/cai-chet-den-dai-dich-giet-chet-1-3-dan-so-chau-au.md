@@ -15,7 +15,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Yersinia_pestis
 images:
   - src: /images/cai-chet-den-dai-dich-giet-chet-1-3-dan-so-chau-au/1.jpg
-    alt: Miniature by Pierart dou Tielt illustrating the Tractatus quartus by Gilles li Muisit (Tournai, c.
+    alt: "Tranh minh họa của Pierart dou Tielt: người dân Tournai chôn nạn nhân dịch hạch (khoảng năm 1349)"
     author: Pierart dou Tielt (fl. 1340-1360)
     license: Public domain
     source: Wikimedia Commons

@@ -3,7 +3,7 @@ title: Vì sao xà phòng "đánh bại" được virus và vi khuẩn?
 description: Phân tử xà phòng có một đầu ưa nước, một đầu ưa dầu. Chúng phá vỡ lớp vỏ chất béo của nhiều loại virus và cuốn vi khuẩn trôi theo dòng nước.
 date: 2026-11-30
 category: khoa-hoc
-imageQuery: washing hands soap foam
+imageQuery: washing hands with soap
 tags:
   - xà phòng
   - rửa tay
@@ -15,14 +15,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Micelle
   - name: WHO – Hand hygiene
     url: https://www.who.int/campaigns/world-hand-hygiene-day
-images:
-  - src: /images/vi-sao-xa-phong-danh-bai-duoc-virus-va-vi-khuan/1.jpg
-    alt: MEN'S Biore. Cleanser for men.
-    author: Shigeru-a24
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Cleanser_for_men.jpg
 ---
 
 Rửa tay bằng xà phòng là một trong những cách đơn giản và rẻ nhất để phòng bệnh. Nhưng một bánh xà phòng bình thường làm thế nào để chống lại vi trùng?

@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Thin-film_interference
 images:
   - src: /images/vi-sao-bong-bong-xa-phong-co-mau-cau-vong/1.jpg
-    alt: Seven prismatic colors reflecting from soap bubble
+    alt: Bong bóng xà phòng phản chiếu bảy sắc cầu vồng
     author: Saral Shots
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Colors_on_bubble.jpg
   - src: /images/vi-sao-bong-bong-xa-phong-co-mau-cau-vong/2.jpg
-    alt: Soap bubble consists of water and soap.
+    alt: Bong bóng xà phòng làm từ nước và xà phòng
     author: Alina Vozna
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Soap_bubble_in_the_air.jpg
   - src: /images/vi-sao-bong-bong-xa-phong-co-mau-cau-vong/3.jpg
-    alt: This image shows a lamp's reflection on a soap bubble, revealing a vibrant rainbow pattern resulting from thin film interference.
+    alt: Ánh đèn phản chiếu trên bong bóng xà phòng tạo vân cầu vồng do giao thoa màng mỏng
     author: Pksois23
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -43,8 +43,9 @@ Bong bóng xà phòng là một trong những thí nghiệm vật lý đẹp nh�
 
 Bong bóng xà phòng là một lớp nước mỏng kẹp giữa hai lớp phân tử xà phòng. Độ dày của màng chỉ khoảng vài trăm nanomet, tương đương bước sóng của ánh sáng nhìn thấy, mỏng hơn sợi tóc hàng trăm lần.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-bong-bong-xa-phong-co-mau-cau-vong/2.jpg" alt="Soap bubble consists of water and soap." loading="lazy" /><figcaption>Soap bubble consists of water and soap.. <span class="credit">Ảnh: Alina Vozna / <a href="https://commons.wikimedia.org/wiki/File:Soap_bubble_in_the_air.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-bong-bong-xa-phong-co-mau-cau-vong/2.jpg" alt="Bong bóng xà phòng làm từ nước và xà phòng" loading="lazy" /><figcaption>Bong bóng xà phòng làm từ nước và xà phòng. <span class="credit">Ảnh: Alina Vozna / <a href="https://commons.wikimedia.org/wiki/File:Soap_bubble_in_the_air.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ánh sáng "chồng" lên nhau
@@ -56,8 +57,9 @@ Khi ánh sáng chiếu vào bong bóng, một phần phản xạ ở mặt ngoà
 
 Hiện tượng này gọi là **giao thoa màng mỏng**. Màu ta thấy phụ thuộc vào độ dày của màng tại từng điểm và góc nhìn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-bong-bong-xa-phong-co-mau-cau-vong/3.jpg" alt="This image shows a lamp's reflection on a soap bubble, revealing a vibrant rainbow pattern resulting from thin film interference." loading="lazy" /><figcaption>This image shows a lamp's reflection on a soap bubble, revealing a vibrant rainbow pattern resulting from thin film interference.. <span class="credit">Ảnh: Pksois23 / <a href="https://commons.wikimedia.org/wiki/File:Thin_Film_Interference_Soap_Bubble.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-bong-bong-xa-phong-co-mau-cau-vong/3.jpg" alt="Ánh đèn phản chiếu trên bong bóng xà phòng tạo vân cầu vồng do giao thoa màng mỏng" loading="lazy" /><figcaption>Ánh đèn phản chiếu trên bong bóng xà phòng tạo vân cầu vồng do giao thoa màng mỏng. <span class="credit">Ảnh: Pksois23 / <a href="https://commons.wikimedia.org/wiki/File:Thin_Film_Interference_Soap_Bubble.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Màu sắc chuyển động

@@ -17,21 +17,21 @@ sources:
     url: https://whc.unesco.org/en/list/672
 images:
   - src: /images/vinh-ha-long-duoc-hinh-thanh-nhu-the-nao/1.jpg
-    alt: Ha Long Bay (Halong Bay) in North Vietnam.
+    alt: Vịnh Hạ Long, Quảng Ninh
     author: Vyacheslav Argenberg
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ha_Long_Bay,_Tower_karsts.jpg
   - src: /images/vinh-ha-long-duoc-hinh-thanh-nhu-the-nao/2.jpg
-    alt: Karst limestone islands rising from the waters of Ha Long Bay
+    alt: Những đảo đá vôi karst nhô lên giữa vịnh Hạ Long
     author: lumoplank
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_-_Halong1419.jpg
   - src: /images/vinh-ha-long-duoc-hinh-thanh-nhu-the-nao/3.jpg
-    alt: Cruise and tour boats anchored among karst limestone islands in Ha Long Bay at dusk.
+    alt: Tàu du lịch neo giữa các đảo đá vôi vịnh Hạ Long lúc chạng vạng
     author: lumoplank
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -47,8 +47,9 @@ Phần lớn các đảo ở vịnh Hạ Long được tạo thành từ **đá 
 
 Về sau, các chuyển động kiến tạo nâng khối đá vôi này lên khỏi mặt nước, tạo thành một vùng núi đá vôi rộng lớn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vinh-ha-long-duoc-hinh-thanh-nhu-the-nao/2.jpg" alt="Karst limestone islands rising from the waters of Ha Long Bay" loading="lazy" /><figcaption>Karst limestone islands rising from the waters of Ha Long Bay. <span class="credit">Ảnh: lumoplank / <a href="https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_-_Halong1419.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/vinh-ha-long-duoc-hinh-thanh-nhu-the-nao/2.jpg" alt="Những đảo đá vôi karst nhô lên giữa vịnh Hạ Long" loading="lazy" /><figcaption>Những đảo đá vôi karst nhô lên giữa vịnh Hạ Long. <span class="credit">Ảnh: lumoplank / <a href="https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_-_Halong1419.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Mưa "điêu khắc" đá
@@ -57,8 +58,9 @@ Nước mưa hòa tan CO₂ trở thành axit yếu, có thể hòa tan đá vô
 
 Vịnh Hạ Long là ví dụ tiêu biểu nhất thế giới về **karst dạng tháp** đã bị nước biển nhấn chìm một phần.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vinh-ha-long-duoc-hinh-thanh-nhu-the-nao/3.jpg" alt="Cruise and tour boats anchored among karst limestone islands in Ha Long Bay at dusk." loading="lazy" /><figcaption>Cruise and tour boats anchored among karst limestone islands in Ha Long Bay at dusk.. <span class="credit">Ảnh: lumoplank / <a href="https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_-_Halong1407.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/vinh-ha-long-duoc-hinh-thanh-nhu-the-nao/3.jpg" alt="Tàu du lịch neo giữa các đảo đá vôi vịnh Hạ Long lúc chạng vạng" loading="lazy" /><figcaption>Tàu du lịch neo giữa các đảo đá vôi vịnh Hạ Long lúc chạng vạng. <span class="credit">Ảnh: lumoplank / <a href="https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_-_Halong1407.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Biển tiến vào

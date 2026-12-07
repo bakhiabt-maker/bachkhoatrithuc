@@ -14,27 +14,13 @@ sources:
   - name: Wikipedia (English) – Countercurrent exchange
     url: https://en.wikipedia.org/wiki/Countercurrent_exchange
 images:
-  - src: /images/ca-tho-duoi-nuoc-bang-cach-nao/1.jpg
-    alt: A catch of White seabass at Ensenada fish market, Baja California, Mexico
-    author: Tomascastelazo
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Ensenada_fish_market_2.jpg
   - src: /images/ca-tho-duoi-nuoc-bang-cach-nao/2.jpg
-    alt: Fish gills are organs that allow fish to breathe underwater.
+    alt: Mang cá – cơ quan giúp cá thở dưới nước
     author: Krishna satya 333
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Fish_gills.jpg
-  - src: /images/ca-tho-duoi-nuoc-bang-cach-nao/3.jpg
-    alt: Anhinga trying to swallow a fish caught from the river in Parque Estadual Encontro das Águas, Brazil.
-    author: Giles Laurent
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:019_Anhinga_eating_a_fish_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg
 ---
 
 Nước chứa oxy, nhưng ít hơn không khí rất nhiều, thường chỉ khoảng 1/30 hoặc ít hơn. Vậy mà cá vẫn bơi lội khỏe mạnh suốt đời dưới nước. Bí mật nằm ở bộ mang tinh vi.
@@ -43,9 +29,6 @@ Nước chứa oxy, nhưng ít hơn không khí rất nhiều, thường chỉ k
 
 Hai bên đầu cá có các **cung mang**, mỗi cung mang mang hàng trăm **sợi mang** mảnh như lược. Trên mỗi sợi mang lại có vô số **phiến mang** nhỏ hơn, mỏng chỉ vài tế bào, chứa đầy mao mạch. Cấu trúc nhiều tầng này tạo ra diện tích bề mặt rất lớn để trao đổi khí.
 
-<!-- auto-img -->
-<figure><img src="/images/ca-tho-duoi-nuoc-bang-cach-nao/2.jpg" alt="Fish gills are organs that allow fish to breathe underwater." loading="lazy" /><figcaption>Fish gills are organs that allow fish to breathe underwater.. <span class="credit">Ảnh: Krishna satya 333 / <a href="https://commons.wikimedia.org/wiki/File:Fish_gills.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Nước chảy một chiều
 
@@ -53,9 +36,6 @@ Cá há miệng hớp nước, rồi khép miệng và đẩy nước qua mang, 
 
 Một số loài cá như cá ngừ, nhiều loài cá mập phải **bơi liên tục** với miệng mở để nước tự chảy qua mang. Nếu ngừng bơi, chúng có thể bị ngạt.
 
-<!-- auto-img -->
-<figure><img src="/images/ca-tho-duoi-nuoc-bang-cach-nao/3.jpg" alt="Anhinga trying to swallow a fish caught from the river in Parque Estadual Encontro das Águas, Brazil." loading="lazy" /><figcaption>Anhinga trying to swallow a fish caught from the river in Parque Estadual Encontro das Águas, Brazil.. <span class="credit">Ảnh: Giles Laurent / <a href="https://commons.wikimedia.org/wiki/File:019_Anhinga_eating_a_fish_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Cơ chế dòng chảy ngược
 

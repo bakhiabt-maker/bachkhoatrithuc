@@ -3,7 +3,7 @@ title: Vì sao ta hay ngáp và ngáp lại "lây" sang người khác?
 description: Ngáp có thể giúp làm mát não và tăng tỉnh táo. Còn việc thấy người khác ngáp rồi ngáp theo có liên quan tới sự đồng cảm.
 date: 2026-11-30
 category: kham-pha
-imageQuery: yawning
+imageQuery: yawning person
 tags:
   - ngáp
   - cơ thể người
@@ -13,28 +13,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Yawn
   - name: Wikipedia (English) – Contagious yawning
     url: https://en.wikipedia.org/wiki/Contagious_yawning
-images:
-  - src: /images/vi-sao-ta-hay-ngap-va-ngap-lai-lay-sang-nguoi-khac/1.jpg
-    alt: KSC-01PP-0784
-    author: KSC
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/01pp0784
-  - src: /images/vi-sao-ta-hay-ngap-va-ngap-lai-lay-sang-nguoi-khac/2.jpg
-    alt: KSC01pp0784
-    author: KSC
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/KSC01pp0784
-  - src: /images/vi-sao-ta-hay-ngap-va-ngap-lai-lay-sang-nguoi-khac/3.jpg
-    alt: KSC-01PP-0783
-    author: KSC
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/01pp0783
 ---
 
 Chỉ cần đọc chữ "ngáp" vài lần, có thể bạn đã muốn ngáp rồi. Đây là một trong những hành vi phổ biến nhất nhưng cũng khó giải thích nhất của cơ thể.
@@ -43,17 +21,11 @@ Chỉ cần đọc chữ "ngáp" vài lần, có thể bạn đã muốn ngáp r
 
 Thai nhi đã biết ngáp từ khoảng tuần thứ 11–12 của thai kỳ. Không chỉ con người, gần như mọi loài động vật có xương sống đều ngáp: chó, mèo, sư tử, chim, cả cá và rắn.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-ta-hay-ngap-va-ngap-lai-lay-sang-nguoi-khac/2.jpg" alt="KSC01pp0784" loading="lazy" /><figcaption>KSC01pp0784. <span class="credit">Ảnh: KSC / <a href="https://images.nasa.gov/details/KSC01pp0784" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Ngáp để lấy thêm oxy? Chưa chắc
 
 Một giả thuyết lâu đời cho rằng ta ngáp vì thiếu oxy. Nhưng các thí nghiệm cho người hít không khí giàu oxy hoặc giàu CO₂ đều không làm thay đổi tần suất ngáp. Giả thuyết này vì vậy không được ủng hộ nhiều.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-ta-hay-ngap-va-ngap-lai-lay-sang-nguoi-khac/3.jpg" alt="KSC-01PP-0783" loading="lazy" /><figcaption>KSC-01PP-0783. <span class="credit">Ảnh: KSC / <a href="https://images.nasa.gov/details/01pp0783" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Giả thuyết làm mát não
 

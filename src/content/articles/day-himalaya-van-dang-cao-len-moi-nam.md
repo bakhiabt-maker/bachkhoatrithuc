@@ -17,26 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Indian_Plate
 images:
   - src: /images/day-himalaya-van-dang-cao-len-moi-nam/1.jpg
-    alt: Mount Everest, the highest mountain in the world.
+    alt: Đỉnh Everest – ngọn núi cao nhất thế giới
     author: Vyacheslav Argenberg
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Everest,_Himalayas.jpg
   - src: /images/day-himalaya-van-dang-cao-len-moi-nam/2.jpg
-    alt: Mount Everest North Face as seen from the path to the base camp, Rongbuk Valley , Tibet (5,160 m).
+    alt: Mặt Bắc đỉnh Everest nhìn từ đường lên trại căn cứ, thung lũng Rongbuk (Tây Tạng)
     author: Luca Galuzzi ( Lucag )
     license: CC BY-SA 2.5
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.5
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg
-  - src: /images/day-himalaya-van-dang-cao-len-moi-nam/3.jpg
-    alt: Mount Everest is the Himalaya mountain range located in the Mahalangur Himal sub-range of the Himalayas.
-    author: Nir B. Gurung
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Sunset_view_of_Everest.jpg
 ---
 
 Đỉnh Everest cao **8.849 mét**, nóc nhà của thế giới. Nhưng ít ai biết rằng đá ở gần đỉnh Everest chứa hóa thạch của những sinh vật từng sống dưới đáy biển. Làm sao đáy biển lại lên tới độ cao gần 9 km?
@@ -47,8 +40,9 @@ Khoảng 200 triệu năm trước, Ấn Độ là một phần của siêu lụ
 
 Giữa Ấn Độ và lục địa châu Á khi đó là **đại dương Tethys**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/day-himalaya-van-dang-cao-len-moi-nam/2.jpg" alt="Mount Everest North Face as seen from the path to the base camp, Rongbuk Valley , Tibet (5,160 m)." loading="lazy" /><figcaption>Mount Everest North Face as seen from the path to the base camp, Rongbuk Valley , Tibet (5,160 m).. <span class="credit">Ảnh: Luca Galuzzi ( Lucag ) / <a href="https://commons.wikimedia.org/wiki/File:Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5" rel="nofollow noopener" target="_blank">CC BY-SA 2.5</a></span></figcaption></figure>
+<figure><img src="/images/day-himalaya-van-dang-cao-len-moi-nam/2.jpg" alt="Mặt Bắc đỉnh Everest nhìn từ đường lên trại căn cứ, thung lũng Rongbuk (Tây Tạng)" loading="lazy" /><figcaption>Mặt Bắc đỉnh Everest nhìn từ đường lên trại căn cứ, thung lũng Rongbuk (Tây Tạng). <span class="credit">Ảnh: Luca Galuzzi ( Lucag ) / <a href="https://commons.wikimedia.org/wiki/File:Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5" rel="nofollow noopener" target="_blank">CC BY-SA 2.5</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Cú va chạm khổng lồ
@@ -57,9 +51,6 @@ Khoảng **50 triệu năm trước**, mảng Ấn Độ va vào mảng Á – �
 
 Trầm tích đáy đại dương Tethys bị đẩy lên, trở thành đá trên các đỉnh núi. Đó là lý do người ta tìm thấy hóa thạch sinh vật biển như **huệ biển, tay cuộn** trong lớp đá vôi gần đỉnh Everest.
 
-<!-- auto-img -->
-<figure><img src="/images/day-himalaya-van-dang-cao-len-moi-nam/3.jpg" alt="Mount Everest is the Himalaya mountain range located in the Mahalangur Himal sub-range of the Himalayas." loading="lazy" /><figcaption>Mount Everest is the Himalaya mountain range located in the Mahalangur Himal sub-range of the Himalayas.. <span class="credit">Ảnh: Nir B. Gurung / <a href="https://commons.wikimedia.org/wiki/File:Sunset_view_of_Everest.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vẫn đang cao lên
 

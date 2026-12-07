@@ -15,7 +15,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Biological_immortality
 images:
   - src: /images/sua-bat-tu-co-that-khong/1.jpeg
-    alt: Image of Turritopsis dohrnii by Dr.
+    alt: Sứa bất tử Turritopsis dohrnii
     author: Dr. Karen J. Osborn
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en

@@ -3,7 +3,7 @@ title: Vì sao có thủy triều lên xuống mỗi ngày?
 description: Thủy triều chủ yếu do lực hấp dẫn của Mặt Trăng kéo nước đại dương, tạo ra hai "chỗ phình" ở hai phía đối diện của Trái Đất.
 date: 2026-11-28
 category: trai-dat
-imageQuery: tide low high harbor
+imageQuery: low tide boats harbour
 tags:
   - thủy triều
   - mặt trăng
@@ -13,25 +13,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Tide
   - name: NOAA – What causes tides?
     url: https://oceanservice.noaa.gov/facts/tides.html
-images:
-  - src: /images/vi-sao-co-thuy-trieu-len-xuong-moi-ngay/1.jpg
-    alt: The Raw Water Storage Impoundment, a 97 million-gallon capacity mini-reservoir, reaches 60 percent completion.
-    author: U.S. Army Corps of Engineers Savannah District
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Raw_Water_Storage_Impoundment_-_Savannah_Harbor_Expansion_Project_-_60%25_completion_(32747299526).jpg
-  - src: /images/vi-sao-co-thuy-trieu-len-xuong-moi-ngay/2.jpg
-    alt: Construction teams continue to create a raw water storage impoundment in Effingham County, Georgia.
-    author: U.S. Army Corps of Engineers Savannah District
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Work_continues_on_the_raw_water_storage_impoundment_as_part_of_the_Savannah_Harbor_Expansion_Project_(29544182892).jpg
-  - src: /images/vi-sao-co-thuy-trieu-len-xuong-moi-ngay/3.jpg
-    alt: Workers construct a specialized water drainage system completely around a new raw water storage impoundment in Effingham County, Georgia.
-    author: U.S. Army Corps of Engineers Savannah District
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Work_continues_on_the_raw_water_storage_impoundment_as_part_of_the_Savannah_Harbor_Expansion_Project_(29619889006).jpg
 ---
 
 Ở các bãi biển như Sầm Sơn, Vũng Tàu hay ở các cửa sông miền Tây, người dân biết rõ giờ nước lên, nước ròng. Ngư dân đi biển, người nuôi tôm, người làm muối đều phải theo lịch thủy triều. Vậy điều gì khiến cả đại dương "thở" lên xuống đều đặn như vậy?
@@ -45,17 +26,11 @@ Lực hấp dẫn của Mặt Trăng tác dụng lên mọi vật trên Trái Đ
 
 Như vậy, Trái Đất có **hai chỗ phình nước** ở hai phía đối diện. Khi Trái Đất tự quay, mỗi điểm trên bờ biển lần lượt đi qua hai chỗ phình và hai chỗ trũng, nên nhiều nơi có hai lần triều lên và hai lần triều xuống mỗi ngày.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-co-thuy-trieu-len-xuong-moi-ngay/2.jpg" alt="Construction teams continue to create a raw water storage impoundment in Effingham County, Georgia." loading="lazy" /><figcaption>Construction teams continue to create a raw water storage impoundment in Effingham County, Georgia.. <span class="credit">Ảnh: U.S. Army Corps of Engineers Savannah District / <a href="https://commons.wikimedia.org/wiki/File:Work_continues_on_the_raw_water_storage_impoundment_as_part_of_the_Savannah_Harbor_Expansion_Project_(29544182892).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao giờ triều thay đổi mỗi ngày?
 
 Mặt Trăng cũng đang di chuyển trên quỹ đạo quanh Trái Đất. Vì vậy, một "ngày Mặt Trăng" dài khoảng **24 giờ 50 phút**. Đó là lý do giờ nước lên mỗi ngày đến muộn hơn khoảng 50 phút so với hôm trước.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-co-thuy-trieu-len-xuong-moi-ngay/3.jpg" alt="Workers construct a specialized water drainage system completely around a new raw water storage impoundment in Effingham County, Georgia." loading="lazy" /><figcaption>Workers construct a specialized water drainage system completely around a new raw water storage impoundment in Effingham County, Georgia.. <span class="credit">Ảnh: U.S. Army Corps of Engineers Savannah District / <a href="https://commons.wikimedia.org/wiki/File:Work_continues_on_the_raw_water_storage_impoundment_as_part_of_the_Savannah_Harbor_Expansion_Project_(29619889006).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Triều cường và triều kém
 

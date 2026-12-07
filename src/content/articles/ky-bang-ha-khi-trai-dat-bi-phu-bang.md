@@ -15,21 +15,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Milankovitch_cycles
 images:
   - src: /images/ky-bang-ha-khi-trai-dat-bi-phu-bang/1.jpg
-    alt: Map of the Laurentide ice sheet and other related ice sheets in North America during the Last Glacial Maximum
+    alt: Bản đồ dải băng Laurentide và các dải băng ở Bắc Mỹ thời Cực đại Băng hà cuối cùng
     author: April S. Dalton, Chris R. Stokes, Christine L. Batchelor
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Laurentide_ice_sheet_map.jpg
-  - src: /images/ky-bang-ha-khi-trai-dat-bi-phu-bang/2.jpg
-    alt: Prehistoric migration routes for Y-chromosome Haplogroup N lineage following the retreat of ice sheets after the Last Glacial Maximum (22–18
-    author: Hong Shi, Xuebin Qi, Hua Zhong, Yi Peng, Xiaoming Zhang, Runlin Z. Ma, Bing Su
-    license: CC BY 2.5
-    licenseUrl: https://creativecommons.org/licenses/by/2.5
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Prehistoric_migration_routes_for_Y-chromosome_Haplogroup_N_lineage_following_the_retreat_of_ice_sheets_after_the_Last_Glacial_Maximum_(22%E2%80%9318_kya).jpg
   - src: /images/ky-bang-ha-khi-trai-dat-bi-phu-bang/3.png
-    alt: Sites of remnants of LIS ice and its reconstructed elevation during the last glacial maximum.
+    alt: Các vị trí còn sót lại của dải băng Laurentide và độ cao ước tính thời Cực đại Băng hà
     author: Denis Lacelle, David A. Fisher, Stéphanie Coulombe, Daniel Fortier, Roxanne Frap
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -43,8 +36,9 @@ Nếu quay ngược thời gian khoảng 20.000 năm, bạn sẽ thấy một Tr
 
 Theo nghĩa rộng, Trái Đất đang ở trong một kỷ băng hà, vì vẫn còn các dải băng lớn ở Nam Cực và Greenland. Kỷ băng hà hiện tại bắt đầu khoảng 2,6 triệu năm trước. Trong đó có những **thời kỳ băng giá** kéo dài khoảng chục vạn năm, xen kẽ với các **thời kỳ gian băng** ấm hơn. Chúng ta đang sống trong một thời kỳ gian băng bắt đầu khoảng 11.700 năm trước.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ky-bang-ha-khi-trai-dat-bi-phu-bang/2.jpg" alt="Prehistoric migration routes for Y-chromosome Haplogroup N lineage following the retreat of ice sheets after the Last Glacial Maximum (22–18" loading="lazy" /><figcaption>Prehistoric migration routes for Y-chromosome Haplogroup N lineage following the retreat of ice sheets after the Last Glacial Maximum (22–18. <span class="credit">Ảnh: Hong Shi, Xuebin Qi, Hua Zhong, Yi Peng, Xiaoming Zhang, Runlin Z. Ma, Bing Su / <a href="https://commons.wikimedia.org/wiki/File:Prehistoric_migration_routes_for_Y-chromosome_Haplogroup_N_lineage_following_the_retreat_of_ice_sheets_after_the_Last_Glacial_Maximum_(22%E2%80%9318_kya).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5" rel="nofollow noopener" target="_blank">CC BY 2.5</a></span></figcaption></figure>
+<figure><img src="/images/ky-bang-ha-khi-trai-dat-bi-phu-bang/3.png" alt="Các vị trí còn sót lại của dải băng Laurentide và độ cao ước tính thời Cực đại Băng hà" loading="lazy" /><figcaption>Các vị trí còn sót lại của dải băng Laurentide và độ cao ước tính thời Cực đại Băng hà. <span class="credit">Ảnh: Denis Lacelle, David A. Fisher, Stéphanie Coulombe, Daniel Fortier, Roxanne Frap / <a href="https://commons.wikimedia.org/wiki/File:41598_2018_31166_Fig1_HTML.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao băng tiến rồi lùi?
@@ -57,9 +51,6 @@ Năm 1920–1940, nhà khoa học Serbia **Milutin Milanković** tính toán r�
 
 Những thay đổi này làm lượng nắng chiếu tới các vĩ độ cao vào mùa hè thay đổi. Khi mùa hè ở Bắc bán cầu quá mát, băng tuyết mùa đông không tan hết và tích tụ dần. Các cơ chế khuếch đại như nồng độ CO₂ và băng trắng phản xạ ánh nắng khiến biến đổi trở nên lớn hơn.
 
-<!-- auto-img -->
-<figure><img src="/images/ky-bang-ha-khi-trai-dat-bi-phu-bang/3.png" alt="Sites of remnants of LIS ice and its reconstructed elevation during the last glacial maximum." loading="lazy" /><figcaption>Sites of remnants of LIS ice and its reconstructed elevation during the last glacial maximum.. <span class="credit">Ảnh: Denis Lacelle, David A. Fisher, Stéphanie Coulombe, Daniel Fortier, Roxanne Frap / <a href="https://commons.wikimedia.org/wiki/File:41598_2018_31166_Fig1_HTML.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Thế giới thời băng hà
 

@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Lunar_eclipse
 images:
   - src: /images/nhat-thuc-va-nguyet-thuc-xay-ra-nhu-the-nao/1.jpg
-    alt: Total Solar eclipse in France.
+    alt: Nhật thực toàn phần ở Pháp
     author: Luc Viatour
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg
   - src: /images/nhat-thuc-va-nguyet-thuc-xay-ra-nhu-the-nao/2.jpg
-    alt: Eclipse totale du soleil en Espagne le 12 août 2026 à 20h30
+    alt: Nhật thực toàn phần ở Tây Ban Nha ngày 12/8/2026
     author: Lviatour
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Eclipse-totale-2026-couronne-Luc-Viatour.jpg
   - src: /images/nhat-thuc-va-nguyet-thuc-xay-ra-nhu-the-nao/3.jpg
-    alt: This view is an HDR composite of 18 different exposures to bring out the detail in the Corona.
+    alt: Vầng nhật hoa trong nhật thực toàn phần (ảnh ghép 18 lần phơi sáng)
     author: Brucewaters
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -49,8 +49,9 @@ Có một sự trùng hợp kỳ diệu: Mặt Trời có đường kính lớn 
 - **Nhật thực một phần**: chỉ một phần Mặt Trời bị che.
 - **Nhật thực hình khuyên**: khi Mặt Trăng ở xa Trái Đất hơn, nó trông nhỏ hơn và không che kín, để lại một "vòng lửa".
 
+
 <!-- auto-img -->
-<figure><img src="/images/nhat-thuc-va-nguyet-thuc-xay-ra-nhu-the-nao/2.jpg" alt="Eclipse totale du soleil en Espagne le 12 août 2026 à 20h30" loading="lazy" /><figcaption>Eclipse totale du soleil en Espagne le 12 août 2026 à 20h30. <span class="credit">Ảnh: Lviatour / <a href="https://commons.wikimedia.org/wiki/File:Eclipse-totale-2026-couronne-Luc-Viatour.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/nhat-thuc-va-nguyet-thuc-xay-ra-nhu-the-nao/2.jpg" alt="Nhật thực toàn phần ở Tây Ban Nha ngày 12/8/2026" loading="lazy" /><figcaption>Nhật thực toàn phần ở Tây Ban Nha ngày 12/8/2026. <span class="credit">Ảnh: Lviatour / <a href="https://commons.wikimedia.org/wiki/File:Eclipse-totale-2026-couronne-Luc-Viatour.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nguyệt thực: Trái Đất che Mặt Trăng
@@ -59,8 +60,9 @@ Nguyệt thực xảy ra khi Trái Đất nằm giữa Mặt Trời và Mặt Tr
 
 Trong nguyệt thực toàn phần, Mặt Trăng không tối hẳn mà chuyển sang màu đỏ đồng, gọi là **"trăng máu"**. Đó là vì ánh sáng Mặt Trời đi qua khí quyển Trái Đất bị tán xạ mất phần ánh sáng xanh, chỉ còn ánh sáng đỏ bị bẻ cong chiếu tới Mặt Trăng. Có thể nói, đó là ánh sáng của tất cả bình minh và hoàng hôn trên Trái Đất cùng lúc.
 
+
 <!-- auto-img -->
-<figure><img src="/images/nhat-thuc-va-nguyet-thuc-xay-ra-nhu-the-nao/3.jpg" alt="This view is an HDR composite of 18 different exposures to bring out the detail in the Corona." loading="lazy" /><figcaption>This view is an HDR composite of 18 different exposures to bring out the detail in the Corona.. <span class="credit">Ảnh: Brucewaters / <a href="https://commons.wikimedia.org/wiki/File:2024_Total_Solar_Eclipse_Corona.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/nhat-thuc-va-nguyet-thuc-xay-ra-nhu-the-nao/3.jpg" alt="Vầng nhật hoa trong nhật thực toàn phần (ảnh ghép 18 lần phơi sáng)" loading="lazy" /><figcaption>Vầng nhật hoa trong nhật thực toàn phần (ảnh ghép 18 lần phơi sáng). <span class="credit">Ảnh: Brucewaters / <a href="https://commons.wikimedia.org/wiki/File:2024_Total_Solar_Eclipse_Corona.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao không tháng nào cũng có?

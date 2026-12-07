@@ -15,21 +15,21 @@ sources:
     url: https://whc.unesco.org/en/list/949
 images:
   - src: /images/thanh-dia-my-son-bi-an-nhung-vien-gach-khong-can-vua/1.jpg
-    alt: Mỹ Sơn Sanctuary Kalan E7
+    alt: Tháp E7 ở thánh địa Mỹ Sơn
     author: Chainwit.
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:2024_-_M%E1%BB%B9_S%C6%A1n_Sanctuary_Temple_E7_-_img_01.jpg
   - src: /images/thanh-dia-my-son-bi-an-nhung-vien-gach-khong-can-vua/2.jpg
-    alt: My Son is a cluster of ruined Hindu temples in central Vietnam, constructed between the 4th and the 13th century by the Champa Kingdom.
+    alt: Quần thể đền tháp Chăm Mỹ Sơn, xây dựng từ thế kỷ 4 đến thế kỷ 13
     author: Philip Nalangan
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:My_Son_Sanctuary_Vietnam_06.jpg
   - src: /images/thanh-dia-my-son-bi-an-nhung-vien-gach-khong-can-vua/3.jpg
-    alt: Brick temple B5 with adjacent ruins in Group B at My Son Sanctuary.
+    alt: Đền gạch B5 và các phế tích nhóm B ở Mỹ Sơn
     author: lumoplank
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -45,8 +45,9 @@ Từ khoảng thế kỷ 4 đến thế kỷ 13, các vua Chămpa liên tục x�
 
 Các nhà nghiên cứu ước tính từng có khoảng 70 công trình tại Mỹ Sơn. Ngày nay chỉ còn khoảng vài chục công trình, nhiều công trình đã đổ nát.
 
+
 <!-- auto-img -->
-<figure><img src="/images/thanh-dia-my-son-bi-an-nhung-vien-gach-khong-can-vua/2.jpg" alt="My Son is a cluster of ruined Hindu temples in central Vietnam, constructed between the 4th and the 13th century by the Champa Kingdom." loading="lazy" /><figcaption>My Son is a cluster of ruined Hindu temples in central Vietnam, constructed between the 4th and the 13th century by the Champa Kingdom.. <span class="credit">Ảnh: Philip Nalangan / <a href="https://commons.wikimedia.org/wiki/File:My_Son_Sanctuary_Vietnam_06.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/thanh-dia-my-son-bi-an-nhung-vien-gach-khong-can-vua/2.jpg" alt="Quần thể đền tháp Chăm Mỹ Sơn, xây dựng từ thế kỷ 4 đến thế kỷ 13" loading="lazy" /><figcaption>Quần thể đền tháp Chăm Mỹ Sơn, xây dựng từ thế kỷ 4 đến thế kỷ 13. <span class="credit">Ảnh: Philip Nalangan / <a href="https://commons.wikimedia.org/wiki/File:My_Son_Sanctuary_Vietnam_06.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bí ẩn kỹ thuật xây gạch
@@ -59,8 +60,9 @@ Các nhà nghiên cứu ước tính từng có khoảng 70 công trình tại M
 
 Đến nay, câu trả lời vẫn chưa thống nhất. Những hoa văn chạm khắc trực tiếp trên gạch sau khi xây cũng là dấu ấn nghệ thuật đặc sắc.
 
+
 <!-- auto-img -->
-<figure><img src="/images/thanh-dia-my-son-bi-an-nhung-vien-gach-khong-can-vua/3.jpg" alt="Brick temple B5 with adjacent ruins in Group B at My Son Sanctuary." loading="lazy" /><figcaption>Brick temple B5 with adjacent ruins in Group B at My Son Sanctuary.. <span class="credit">Ảnh: lumoplank / <a href="https://commons.wikimedia.org/wiki/File:My_Son_Sanctuary_-_MySon10249.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/thanh-dia-my-son-bi-an-nhung-vien-gach-khong-can-vua/3.jpg" alt="Đền gạch B5 và các phế tích nhóm B ở Mỹ Sơn" loading="lazy" /><figcaption>Đền gạch B5 và các phế tích nhóm B ở Mỹ Sơn. <span class="credit">Ảnh: lumoplank / <a href="https://commons.wikimedia.org/wiki/File:My_Son_Sanctuary_-_MySon10249.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bom đạn chiến tranh

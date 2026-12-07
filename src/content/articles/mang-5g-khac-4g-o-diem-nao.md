@@ -17,7 +17,7 @@ sources:
     url: https://www.itu.int/en/ITU-R/study-groups/rsg5/rwp5d/imt-2020/Pages/default.aspx
 images:
   - src: /images/mang-5g-khac-4g-o-diem-nao/1.jpg
-    alt: Un site mobile de l'opérateur o2, dans le quartier de la gare de Munich, installé sur un toit-terrasse et pris de dessous depuis l'escalier
+    alt: Trạm phát sóng di động trên sân thượng một tòa nhà ở Munich (Đức)
     author: Yumikember
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
