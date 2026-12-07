@@ -1,18 +1,26 @@
 ---
-title: "Sứa bất tử có thật không?"
-description: "Loài sứa Turritopsis dohrnii có thể quay ngược vòng đời, từ dạng trưởng thành trở về dạng non. Về lý thuyết, nó có thể không chết vì già."
+title: Sứa bất tử có thật không?
+description: Loài sứa Turritopsis dohrnii có thể quay ngược vòng đời, từ dạng trưởng thành trở về dạng non. Về lý thuyết, nó có thể không chết vì già.
 date: 2026-11-28
 category: sinh-hoc
-imageQuery: "Turritopsis dohrnii immortal jellyfish"
+imageQuery: Turritopsis dohrnii immortal jellyfish
 tags:
-  - "sứa"
-  - "động vật biển"
-  - "lão hóa"
+  - sứa
+  - động vật biển
+  - lão hóa
 sources:
-  - name: "Wikipedia (English) – Turritopsis dohrnii"
-    url: "https://en.wikipedia.org/wiki/Turritopsis_dohrnii"
-  - name: "Wikipedia (English) – Biological immortality"
-    url: "https://en.wikipedia.org/wiki/Biological_immortality"
+  - name: Wikipedia (English) – Turritopsis dohrnii
+    url: https://en.wikipedia.org/wiki/Turritopsis_dohrnii
+  - name: Wikipedia (English) – Biological immortality
+    url: https://en.wikipedia.org/wiki/Biological_immortality
+images:
+  - src: /images/sua-bat-tu-co-that-khong/1.jpeg
+    alt: Image of Turritopsis dohrnii by Dr.
+    author: Dr. Karen J. Osborn
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Turritopsisdohrnii.jpeg
 ---
 
 Trong đại dương có một loài sứa nhỏ, chỉ to cỡ móng tay út, sở hữu khả năng khiến các nhà khoa học kinh ngạc: **quay ngược thời gian** của chính cơ thể nó. Đó là loài *Turritopsis dohrnii*, thường được gọi là "sứa bất tử".

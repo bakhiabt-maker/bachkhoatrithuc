@@ -1,18 +1,25 @@
 ---
-title: "Vì sao mèo luôn tiếp đất bằng bốn chân?"
-description: "Mèo có phản xạ xoay mình trong không trung mà không cần điểm tựa – một bài toán vật lý từng làm các nhà khoa học đau đầu."
+title: Vì sao mèo luôn tiếp đất bằng bốn chân?
+description: Mèo có phản xạ xoay mình trong không trung mà không cần điểm tựa – một bài toán vật lý từng làm các nhà khoa học đau đầu.
 date: 2026-11-29
 category: kham-pha
-imageQuery: "cat righting reflex falling"
+imageQuery: cat righting reflex falling
 tags:
-  - "mèo"
-  - "vật lý"
-  - "động vật"
+  - mèo
+  - vật lý
+  - động vật
 sources:
-  - name: "Wikipedia (English) – Cat righting reflex"
-    url: "https://en.wikipedia.org/wiki/Cat_righting_reflex"
-  - name: "Wikipedia (English) – Falling cat problem"
-    url: "https://en.wikipedia.org/wiki/Falling_cat_problem"
+  - name: Wikipedia (English) – Cat righting reflex
+    url: https://en.wikipedia.org/wiki/Cat_righting_reflex
+  - name: Wikipedia (English) – Falling cat problem
+    url: https://en.wikipedia.org/wiki/Falling_cat_problem
+images:
+  - src: /images/vi-sao-meo-luon-tiep-dat-bang-bon-chan/1.jpg
+    alt: Falling Cat - a short film by Etienne-Jules Marey, first showed how cats land on their feet.
+    author: Étienne-Jules Marey
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Falling_cat_1894.jpg
 ---
 
 Thả một chú mèo ngửa bụng từ độ cao vừa phải, chỉ trong tích tắc nó đã xoay người và tiếp đất nhẹ nhàng bằng bốn chân. Khả năng này gọi là **phản xạ tự điều chỉnh** của mèo.

@@ -1,18 +1,26 @@
 ---
-title: "Vì sao nhiều người sợ số 13?"
-description: "Nỗi sợ số 13 phổ biến ở phương Tây tới mức nhiều tòa nhà bỏ qua tầng 13. Nguồn gốc của nó đến từ tôn giáo, văn hóa và cả tâm lý con người."
+title: Vì sao nhiều người sợ số 13?
+description: Nỗi sợ số 13 phổ biến ở phương Tây tới mức nhiều tòa nhà bỏ qua tầng 13. Nguồn gốc của nó đến từ tôn giáo, văn hóa và cả tâm lý con người.
 date: 2026-11-29
 category: kham-pha
-imageQuery: "Friday the 13th calendar"
+imageQuery: Friday the 13th calendar
 tags:
-  - "số 13"
-  - "văn hóa"
-  - "tâm lý học"
+  - số 13
+  - văn hóa
+  - tâm lý học
 sources:
-  - name: "Wikipedia (English) – Triskaidekaphobia"
-    url: "https://en.wikipedia.org/wiki/Triskaidekaphobia"
-  - name: "Wikipedia (English) – Friday the 13th"
-    url: "https://en.wikipedia.org/wiki/Friday_the_13th"
+  - name: Wikipedia (English) – Triskaidekaphobia
+    url: https://en.wikipedia.org/wiki/Triskaidekaphobia
+  - name: Wikipedia (English) – Friday the 13th
+    url: https://en.wikipedia.org/wiki/Friday_the_13th
+images:
+  - src: /images/vi-sao-nhieu-nguoi-so-so-13/1.jpg
+    alt: I took a picture of two calendars March and November 2020 and circled the 13 on Friday.
+    author: I do care about
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Double-Friday-The-13th.jpg
 ---
 
 Ở nhiều khách sạn, chung cư phương Tây, thang máy đi thẳng từ tầng 12 lên tầng 14. Một số hãng hàng không không có hàng ghế số 13. Nỗi sợ này có hẳn tên gọi trong y học: **triskaidekaphobia**.
