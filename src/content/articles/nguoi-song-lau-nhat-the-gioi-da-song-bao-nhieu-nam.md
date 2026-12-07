@@ -15,6 +15,27 @@ sources:
     url: https://en.wikipedia.org/wiki/Oldest_people
   - name: Wikipedia (English) – Blue Zone
     url: https://en.wikipedia.org/wiki/Blue_Zone
+images:
+  - src: /images/nguoi-song-lau-nhat-the-gioi-da-song-bao-nhieu-nam/1.jpg
+    alt: This is a family photograph of Jeanne Calment, the world's oldest human, believed to have been taken around 1895.
+    author: Sipa/Rex/Shutterstock
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Jeanne_Calment_age_20.jpg
+  - src: /images/nguoi-song-lau-nhat-the-gioi-da-song-bao-nhieu-nam/2.jpg
+    alt: Dokkum, Zuiderbolwerk cemetery.
+    author: Dominicus Johannes Bergsma
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Dokkum,_begraafplaats_Zuiderbolwerk._20-09-2021._(d.j.b)_01.jpg
+  - src: /images/nguoi-song-lau-nhat-the-gioi-da-song-bao-nhieu-nam/3.jpg
+    alt: A clock or chronometer is a device that measures and displays time.
+    author: SAHAYA RAJAN S
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Clock_at_different_time.jpg
 ---
 
 Con người có thể sống lâu nhất bao nhiêu năm? Theo những ghi nhận đã được xác minh kỹ lưỡng, kỷ lục hiện thuộc về một cụ bà người Pháp.
@@ -29,9 +50,17 @@ Bà Calment được cho là vẫn đạp xe đến năm 100 tuổi, và có l�
 
 Năm 2018, một số nhà nghiên cứu Nga đặt nghi vấn rằng con gái bà đã mạo danh mẹ. Tuy nhiên, các nhà nghiên cứu Pháp và nhiều chuyên gia nhân khẩu học đã phản bác, và kỷ lục của bà vẫn được công nhận rộng rãi.
 
+<!-- auto-img -->
+<figure><img src="/images/nguoi-song-lau-nhat-the-gioi-da-song-bao-nhieu-nam/2.jpg" alt="Dokkum, Zuiderbolwerk cemetery." loading="lazy" /><figcaption>Dokkum, Zuiderbolwerk cemetery. <span class="credit">Ảnh: Dominicus Johannes Bergsma / <a href="https://commons.wikimedia.org/wiki/File:Dokkum,_begraafplaats_Zuiderbolwerk._20-09-2021._(d.j.b)_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Xác minh tuổi không dễ
 
 Có nhiều người tự nhận hoặc được cho là sống tới 130, 150 tuổi. Nhưng để được công nhận, cần có giấy khai sinh, hồ sơ điều tra dân số, giấy tờ kết hôn và nhiều tài liệu khác nhất quán với nhau. Ở nhiều nơi, các giấy tờ cách đây hơn một thế kỷ không còn hoặc không đáng tin cậy, nên rất khó xác minh.
+
+<!-- auto-img -->
+<figure><img src="/images/nguoi-song-lau-nhat-the-gioi-da-song-bao-nhieu-nam/3.jpg" alt="A clock or chronometer is a device that measures and displays time." loading="lazy" /><figcaption>A clock or chronometer is a device that measures and displays time. <span class="credit">Ảnh: SAHAYA RAJAN S / <a href="https://commons.wikimedia.org/wiki/File:Clock_at_different_time.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Những "vùng xanh"
 

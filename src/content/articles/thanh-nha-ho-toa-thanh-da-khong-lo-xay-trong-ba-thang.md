@@ -13,6 +13,27 @@ sources:
     url: https://en.wikipedia.org/wiki/Citadel_of_the_Hồ_Dynasty
   - name: UNESCO – Citadel of the Ho Dynasty
     url: https://whc.unesco.org/en/list/1358
+images:
+  - src: /images/thanh-nha-ho-toa-thanh-da-khong-lo-xay-trong-ba-thang/1.jpg
+    alt: Ho dynasty's citadel
+    author: Loi Nguyen Duc
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ho_dynasty%27s_citadel,_Vietnam.jpg
+  - src: /images/thanh-nha-ho-toa-thanh-da-khong-lo-xay-trong-ba-thang/2.jpg
+    alt: cổng Bắc thành nhà Hồ - chụp năm 1998
+    author: Gieng Cung
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_B%E1%BA%AFc_th%C3%A0nh_nh%C3%A0_H%E1%BB%93_.jpg
+  - src: /images/thanh-nha-ho-toa-thanh-da-khong-lo-xay-trong-ba-thang/3.jpg
+    alt: Cổng Nam thành Tây Đô (thành nhà Hồ), Thanh Hóa, Việt Nam
+    author: vi:Thành viên:Silviculture
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Tay_Do_castle_South_gate.JPG
 ---
 
 Giữa những cánh đồng lúa ở huyện Vĩnh Lộc (Thanh Hóa) sừng sững những bức tường đá xám cao lớn, với các cổng vòm được ghép từ những khối đá khổng lồ. Đó là **Thành nhà Hồ**, còn gọi là thành Tây Đô.
@@ -23,6 +44,10 @@ Cuối thế kỷ 14, nhà Trần suy yếu. **Hồ Quý Ly**, một đại th�
 
 Năm 1400, Hồ Quý Ly lên ngôi, lập ra nhà Hồ, đổi tên nước thành Đại Ngu. Triều đại này tồn tại ngắn ngủi, đến năm 1407 thì bị quân Minh xâm lược.
 
+<!-- auto-img -->
+<figure><img src="/images/thanh-nha-ho-toa-thanh-da-khong-lo-xay-trong-ba-thang/2.jpg" alt="cổng Bắc thành nhà Hồ - chụp năm 1998" loading="lazy" /><figcaption>cổng Bắc thành nhà Hồ - chụp năm 1998. <span class="credit">Ảnh: Gieng Cung / <a href="https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_B%E1%BA%AFc_th%C3%A0nh_nh%C3%A0_H%E1%BB%93_.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Xây dựng thần tốc
 
 Theo sử sách, phần thành đá được xây dựng chỉ trong khoảng **ba tháng**. Đây là một kỳ tích, vì thành được làm từ những khối đá lớn:
@@ -30,6 +55,10 @@ Theo sử sách, phần thành đá được xây dựng chỉ trong khoảng **
 - Mỗi cạnh thành dài khoảng 870–880 m, tường cao khoảng 6–10 m.
 - Nhiều khối đá dài tới vài mét, nặng hàng chục tấn, khối lớn nhất được ước tính khoảng 26 tấn.
 - Thành có bốn cổng theo bốn hướng, cổng chính ở phía nam với ba cửa vòm.
+
+<!-- auto-img -->
+<figure><img src="/images/thanh-nha-ho-toa-thanh-da-khong-lo-xay-trong-ba-thang/3.jpg" alt="Cổng Nam thành Tây Đô (thành nhà Hồ), Thanh Hóa, Việt Nam" loading="lazy" /><figcaption>Cổng Nam thành Tây Đô (thành nhà Hồ), Thanh Hóa, Việt Nam. <span class="credit">Ảnh: vi:Thành viên:Silviculture / <a href="https://commons.wikimedia.org/wiki/File:Tay_Do_castle_South_gate.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Bí ẩn kỹ thuật
 

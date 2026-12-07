@@ -13,6 +13,27 @@ sources:
     url: https://en.wikipedia.org/wiki/Vitamin_D
   - name: NIH Office of Dietary Supplements – Vitamin D
     url: https://ods.od.nih.gov/factsheets/VitaminD-Consumer/
+images:
+  - src: /images/phoi-nang-co-giup-tao-vitamin-d-khong-phoi-bao-lau-la-du/1.jpeg
+    alt: Sunbathing on the beach title QS:P1476,en:"Sunbathing on the beach " label QS:Len,"Sunbathing on the beach "
+    author: Paul Fischer
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Paul_Fischer_Sunbathing_on_the_beach.jpeg
+  - src: /images/phoi-nang-co-giup-tao-vitamin-d-khong-phoi-bao-lau-la-du/2.jpg
+    alt: People on the beach. Sunbathing.
+    author: Vyacheslav Argenberg
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:People_on_the_beach,_Sunbathing,_Gili_Trawangan_(island),_Indonesia.jpg
+  - src: /images/phoi-nang-co-giup-tao-vitamin-d-khong-phoi-bao-lau-la-du/3.jpg
+    alt: Sunbathing at Bondi Beach ( Sydney , Australia ).
+    author: chris fleizach
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Sunbathing_on_a_beach_in_Australia-1Jan2004.jpg
 ---
 
 Vitamin D được gọi là "vitamin ánh nắng", vì cơ thể có thể tự tạo ra nó khi da tiếp xúc với ánh sáng Mặt Trời. Nhưng phơi nắng thế nào cho đúng?
@@ -21,11 +42,19 @@ Vitamin D được gọi là "vitamin ánh nắng", vì cơ thể có thể tự
 
 Trong da có một chất tiền thân của vitamin D. Khi tia **UVB** trong ánh nắng chiếu vào, chất này chuyển hóa thành vitamin D₃. Sau đó, gan và thận tiếp tục biến đổi nó thành dạng hoạt động mà cơ thể sử dụng được.
 
+<!-- auto-img -->
+<figure><img src="/images/phoi-nang-co-giup-tao-vitamin-d-khong-phoi-bao-lau-la-du/2.jpg" alt="People on the beach. Sunbathing." loading="lazy" /><figcaption>People on the beach. Sunbathing. <span class="credit">Ảnh: Vyacheslav Argenberg / <a href="https://commons.wikimedia.org/wiki/File:People_on_the_beach,_Sunbathing,_Gili_Trawangan_(island),_Indonesia.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vitamin D để làm gì?
 
 - Giúp ruột **hấp thụ canxi và phốt pho**, thiết yếu cho xương và răng chắc khỏe.
 - Thiếu vitamin D ở trẻ em có thể gây **còi xương**: chậm lớn, chân vòng kiềng, chậm mọc răng. Ở người lớn có thể gây loãng xương, nhuyễn xương.
 - Vitamin D cũng tham gia vào hoạt động của cơ và hệ miễn dịch.
+
+<!-- auto-img -->
+<figure><img src="/images/phoi-nang-co-giup-tao-vitamin-d-khong-phoi-bao-lau-la-du/3.jpg" alt="Sunbathing at Bondi Beach ( Sydney , Australia )." loading="lazy" /><figcaption>Sunbathing at Bondi Beach ( Sydney , Australia ). <span class="credit">Ảnh: chris fleizach / <a href="https://commons.wikimedia.org/wiki/File:Sunbathing_on_a_beach_in_Australia-1Jan2004.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Phơi nắng bao lâu là đủ?
 

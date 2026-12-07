@@ -13,6 +13,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Motion_sickness
   - name: Wikipedia (English) – Vestibular system
     url: https://en.wikipedia.org/wiki/Vestibular_system
+images:
+  - src: /images/vi-sao-ta-bi-say-xe/1.jpg
+    alt: Ok, so it was a little warm today, +44 degrees and I thought it was time to go out and take some pictures of my new wheels.
+    author: TuRbO_J from Adelaide, Australia
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:2013_Renault_Latitude_(X43_MY13)_Privilege_dCi_sedan_(15551643003).jpg
+  - src: /images/vi-sao-ta-bi-say-xe/2.jpg
+    alt: Since Eastside City Park started blocking off Albert Street, I've wanted to try and see what the walking diversion is like.
+    author: Elliott Brown from Birmingham, United Kingdom
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Eastside_City_Park_-_walking_diversion_-_New_Canal_Street_-_Curzon_Street_Station_(6170109251).jpg
+  - src: /images/vi-sao-ta-bi-say-xe/3.jpg
+    alt: The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai.
+    author: Rutiknatekar
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Mumbai_Bandra-Worli_Sea_Link.jpg
 ---
 
 Chỉ sau một đoạn đường đèo quanh co, nhiều người đã thấy chóng mặt, toát mồ hôi, buồn nôn. Say xe, say tàu, say máy bay đều có chung một nguyên nhân: **xung đột cảm giác**.
@@ -27,9 +49,17 @@ Não bộ dựa vào nhiều nguồn thông tin để biết cơ thể đang chu
 
 Khi ngồi trong xe đọc sách hoặc nhìn điện thoại, mắt báo "đang đứng yên" (vì cuốn sách không di chuyển so với bạn), trong khi tai trong báo "đang lắc lư, rẽ trái, phanh gấp". Hai tín hiệu trái ngược khiến não bối rối.
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-ta-bi-say-xe/2.jpg" alt="Since Eastside City Park started blocking off Albert Street, I've wanted to try and see what the walking diversion is like." loading="lazy" /><figcaption>Since Eastside City Park started blocking off Albert Street, I've wanted to try and see what the walking diversion is like. <span class="credit">Ảnh: Elliott Brown from Birmingham, United Kingdom / <a href="https://commons.wikimedia.org/wiki/File:Eastside_City_Park_-_walking_diversion_-_New_Canal_Street_-_Curzon_Street_Station_(6170109251).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vì sao lại buồn nôn?
 
 Một giả thuyết lâu đời cho rằng: trong tự nhiên, việc các giác quan "báo cáo sai lệch" thường là dấu hiệu bị **ngộ độc** thần kinh. Não phản ứng bằng cách gây nôn để tống chất độc ra ngoài. Giả thuyết này chưa được chứng minh hoàn toàn nhưng được nhắc đến nhiều.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-ta-bi-say-xe/3.jpg" alt="The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai." loading="lazy" /><figcaption>The Bandra Worli Sea Link is an ubiquitous symbol of 21st century Mumbai. <span class="credit">Ảnh: Rutiknatekar / <a href="https://commons.wikimedia.org/wiki/File:Mumbai_Bandra-Worli_Sea_Link.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Ai dễ bị say xe?
 

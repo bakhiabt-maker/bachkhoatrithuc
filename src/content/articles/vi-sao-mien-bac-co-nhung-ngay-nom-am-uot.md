@@ -15,6 +15,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Condensation
   - name: Wikipedia (English) – Climate of Vietnam
     url: https://en.wikipedia.org/wiki/Climate_of_Vietnam
+images:
+  - src: /images/vi-sao-mien-bac-co-nhung-ngay-nom-am-uot/1.jpg
+    alt: Fog in Ba Dinh Ward, Hanoi, Vietnam.
+    author: Banhtrung1
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Fog_in_Hanoi,_Vietnam_in_5_March_2012.jpg
 ---
 
 Cuối đông, đầu xuân, người dân miền Bắc quen với cảnh nền nhà ướt sũng như vừa lau, tường "đổ mồ hôi", quần áo phơi mãi không khô, gương mờ hơi nước. Đó là hiện tượng **nồm**, một đặc sản thời tiết của vùng đồng bằng Bắc Bộ và Bắc Trung Bộ.
