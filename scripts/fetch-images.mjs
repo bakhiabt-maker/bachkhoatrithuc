@@ -86,9 +86,12 @@ export async function searchCommons(query, want) {
     const ratio = ii.width / ii.height; if (ratio < 1 || ratio > 2.4) continue;
     if (!OK_LICENSE.test(license) || BAD_TITLE.test(p.title)) continue;
     if (/^(true|yes)$/i.test(strip(m.Restrictions?.value)) ) continue;
+    const alt = firstSentence(strip(m.ImageDescription?.value || m.ObjectName?.value || p.title.replace(/^File:|\.\w+$/g, '')));
+    // bỏ ảnh gần trùng (cùng chú thích = thường là cùng bộ ảnh chụp liên tiếp)
+    if (out.some((o) => o.alt.slice(0, 40) === alt.slice(0, 40))) continue;
     out.push({
       download: ii.thumburl || ii.url,
-      alt: firstSentence(strip(m.ImageDescription?.value || m.ObjectName?.value || p.title.replace(/^File:|\.\w+$/g, ''))),
+      alt: alt || firstSentence(strip(m.ImageDescription?.value || m.ObjectName?.value || p.title.replace(/^File:|\.\w+$/g, ''))),
       author: strip(m.Artist?.value).slice(0, 80) || 'Không rõ',
       license,
       licenseUrl: strip(m.LicenseUrl?.value) || undefined,

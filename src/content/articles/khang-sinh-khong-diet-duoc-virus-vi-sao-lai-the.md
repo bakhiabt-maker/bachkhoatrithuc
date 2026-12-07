@@ -3,7 +3,7 @@ title: "Kháng sinh không diệt được virus – vì sao lại thế?"
 description: "Kháng sinh tấn công cấu trúc chỉ vi khuẩn mới có. Dùng kháng sinh khi bị cảm cúm do virus không có tác dụng mà còn làm tăng tình trạng kháng thuốc."
 date: 2026-11-29
 category: suc-khoe
-imageQuery: "antibiotic resistance bacteria petri dish"
+imageQuery: "bacteria culture agar plate"
 tags:
   - "kháng sinh"
   - "kháng thuốc"
