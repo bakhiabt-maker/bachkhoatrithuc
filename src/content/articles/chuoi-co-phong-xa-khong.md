@@ -13,21 +13,21 @@ sources:
     url: https://hps.org/publicinformation/ate/faqs/bananadose.html
 images:
   - src: /images/chuoi-co-phong-xa-khong/1.jpg
-    alt: Chuối bày bán ở chợ Maracaibo, Venezuela
+    alt: "Chuối bày bán ở chợ Maracaibo, Venezuela"
     author: Wilfredo Rodríguez (Wilfredor)
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Bunch_of_bananas_on_sale.jpg
   - src: /images/chuoi-co-phong-xa-khong/2.jpg
-    alt: Những nải chuối ở chợ Poorna, Ấn Độ
+    alt: "Những nải chuối ở chợ Poorna, Ấn Độ"
     author: రవిచంద్ర
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Bunch_of_Bananas_at_Poorna_market_vizag.jpg
   - src: /images/chuoi-co-phong-xa-khong/3.jpg
-    alt: Nải chuối của một người bán hàng ven đường
+    alt: "Nải chuối của một người bán hàng ven đường"
     author: Samsule2
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0

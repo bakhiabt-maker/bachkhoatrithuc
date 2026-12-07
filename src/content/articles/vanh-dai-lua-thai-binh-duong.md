@@ -13,14 +13,14 @@ sources:
     url: https://education.nationalgeographic.org/resource/ring-fire/
 images:
   - src: /images/vanh-dai-lua-thai-binh-duong/1.jpg
-    alt: Cột tro núi lửa nhìn từ vệ tinh Sentinel (2019)
+    alt: "Cột tro núi lửa nhìn từ vệ tinh Sentinel (2019)"
     author: Pierre Markuse from Hamm, Germany
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ubinas_stratovolcano_activity,_Moquegua,_Peru_-_June_24th,_2019_(48137238116).jpg
   - src: /images/vanh-dai-lua-thai-binh-duong/3.jpg
-    alt: Núi lửa Tavurvur phun tro ở Papua New Guinea, một điểm trên Vành đai lửa
+    alt: "Núi lửa Tavurvur phun tro ở Papua New Guinea, một điểm trên Vành đai lửa"
     author: Taro Taylor edit by Richard Bartz
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0

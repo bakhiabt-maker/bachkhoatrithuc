@@ -13,20 +13,20 @@ sources:
     url: https://www.britannica.com/topic/Pyramids-of-Giza
 images:
   - src: /images/kim-tu-thap-giza-xay-dung-the-nao/1.jpg
-    alt: Tượng Nhân sư và kim tự tháp ở Giza, Ai Cập
+    alt: "Tượng Nhân sư và kim tự tháp ở Giza, Ai Cập"
     author: Petar Milošević
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza_(%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84).jpg
   - src: /images/kim-tu-thap-giza-xay-dung-the-nao/2.jpg
-    alt: Tranh vẽ thế kỷ 19: tượng Nhân sư bị cát vùi một phần, phía sau là hai kim tự tháp
+    alt: "Tranh vẽ thế kỷ 19: tượng Nhân sư bị cát vùi một phần, phía sau là hai kim tự tháp"
     author: David Roberts
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:The_Great_Sphinx,_Pyramids_of_Gizeh-1839)_by_David_Roberts,_RA.jpg
   - src: /images/kim-tu-thap-giza-xay-dung-the-nao/3.jpg
-    alt: Cận cảnh những khối đá trên sườn Đại kim tự tháp Kheops
+    alt: "Cận cảnh những khối đá trên sườn Đại kim tự tháp Kheops"
     author: kallerna
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0

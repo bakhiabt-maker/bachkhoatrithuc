@@ -13,21 +13,21 @@ sources:
     url: https://spaceplace.nasa.gov/blue-sky/
 images:
   - src: /images/vi-sao-bau-troi-mau-xanh/1.jpg
-    alt: Thuyền trên sông Mê Kông lúc hoàng hôn, mây ửng hồng
+    alt: "Thuyền trên sông Mê Kông lúc hoàng hôn, mây ửng hồng"
     author: Basile Morin
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Pirogue_running_on_the_Mekong_at_sunset_with_pink_clouds_in_Don_Det_Laos.jpg
   - src: /images/vi-sao-bau-troi-mau-xanh/2.jpg
-    alt: Bầu trời hoàng hôn rực cam phản chiếu trên ruộng lúa mùa mưa
+    alt: "Bầu trời hoàng hôn rực cam phản chiếu trên ruộng lúa mùa mưa"
     author: Basile Morin
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Colorful_sky_with_orange_clouds_reflecting_in_the_water_of_a_paddy_field,_at_sunset,_Vang_Vieng,_Laos.jpg
   - src: /images/vi-sao-bau-troi-mau-xanh/3.jpg
-    alt: Hoàng hôn trên sông Xe Don ở Pakse, Lào
+    alt: "Hoàng hôn trên sông Xe Don ở Pakse, Lào"
     author: Basile Morin
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0

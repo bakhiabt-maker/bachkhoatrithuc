@@ -13,20 +13,20 @@ sources:
     url: https://www.nrel.gov/pv/perovskite-solar-cells.html
 images:
   - src: /images/pin-mat-troi-perovskite/1.jpg
-    alt: Một tấm pin mặt trời perovskite trong phòng thí nghiệm
+    alt: "Một tấm pin mặt trời perovskite trong phòng thí nghiệm"
     author: Dennis Schroeder / National Renewable Energy Laboratory
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Perovskite_solar_cell.jpg
   - src: /images/pin-mat-troi-perovskite/2.png
-    alt: Sơ đồ cấu tạo hai loại pin mặt trời perovskite
+    alt: "Sơ đồ cấu tạo hai loại pin mặt trời perovskite"
     author: Sevhab
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Perovskite_solar_cell_architectures_1.png
   - src: /images/pin-mat-troi-perovskite/3.jpg
-    alt: Các mẫu pin mặt trời perovskite gốc thiếc
+    alt: "Các mẫu pin mặt trời perovskite gốc thiếc"
     author: University of Oxford Press Office
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0

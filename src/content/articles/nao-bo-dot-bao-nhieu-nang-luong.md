@@ -13,21 +13,21 @@ sources:
     url: https://www.scientificamerican.com/article/why-does-the-brain-need-s/
 images:
   - src: /images/nao-bo-dot-bao-nhieu-nang-luong/1.png
-    alt: Bản đồ các vùng sâu trong não người dựng từ ảnh chụp MRI
+    alt: "Bản đồ các vùng sâu trong não người dựng từ ảnh chụp MRI"
     author: Brian L. Edlow, Azma Mareyam, Andreas Horn, Jonathan R. Polimeni, Thomas Witzel,
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:7_Tesla_MRI_of_the_ex_vivo_human_brain_at_100_micron_resolution.png
   - src: /images/nao-bo-dot-bao-nhieu-nang-luong/2.png
-    alt: Ảnh chụp MRI não theo lát cắt ngang
+    alt: "Ảnh chụp MRI não theo lát cắt ngang"
     author: author of article (Mansoor, S., De Klerk, L., Lineen, J. et al.)
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:MRI_Brain_axial_FLAIR_sequence_showing_lentiform_fork_sign.png
   - src: /images/nao-bo-dot-bao-nhieu-nang-luong/3.png
-    alt: Ảnh MRI não người nhìn từ bên, thấy rõ vỏ não và thân não
+    alt: "Ảnh MRI não người nhìn từ bên, thấy rõ vỏ não và thân não"
     author: https://en.wikipedia.org/wiki/User:TheBrain
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0

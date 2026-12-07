@@ -13,21 +13,21 @@ sources:
     url: https://ocean.si.edu/ocean-life/invertebrates/octopuses
 images:
   - src: /images/vi-sao-bach-tuoc-co-ba-trai-tim/1.jpg
-    alt: Bạch tuộc thường (Octopus vulgaris) ngụy trang dưới đáy biển Tenerife, Tây Ban Nha
+    alt: "Bạch tuộc thường (Octopus vulgaris) ngụy trang dưới đáy biển Tenerife, Tây Ban Nha"
     author: Diego Delso
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Pulpo_com%C3%BAn_(Octopus_vulgaris),_franja_marina_Teno-Rasca,_Tenerife,_Espa%C3%B1a,_2022-01-08,_DD_53.jpg
   - src: /images/vi-sao-bach-tuoc-co-ba-trai-tim/2.jpg
-    alt: Bạch tuộc thường (Octopus vulgaris) ở Công viên tự nhiên Arrábida, Bồ Đào Nha
+    alt: "Bạch tuộc thường (Octopus vulgaris) ở Công viên tự nhiên Arrábida, Bồ Đào Nha"
     author: Diego Delso
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Pulpo_com%C3%BAn_(Octopus_vulgaris),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-21,_DD_33.jpg
   - src: /images/vi-sao-bach-tuoc-co-ba-trai-tim/3.jpg
-    alt: Bạch tuộc thường (Octopus vulgaris) ở Công viên tự nhiên Arrábida, Bồ Đào Nha
+    alt: "Bạch tuộc thường (Octopus vulgaris) ở Công viên tự nhiên Arrábida, Bồ Đào Nha"
     author: Diego Delso
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0

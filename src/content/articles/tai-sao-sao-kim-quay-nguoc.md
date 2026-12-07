@@ -14,19 +14,19 @@ sources:
     url: https://science.nasa.gov/venus/venus-facts/
 images:
   - src: /images/tai-sao-sao-kim-quay-nguoc/1.jpg
-    alt: Sao Kim chụp từ tàu thăm dò Mariner 10 của NASA
+    alt: "Sao Kim chụp từ tàu thăm dò Mariner 10 của NASA"
     author: NASA/JPL-Caltech
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:PIA23791-Venus-RealAndEnhancedContrastViews-20200608_(cropped).jpg
   - src: /images/tai-sao-sao-kim-quay-nguoc/2.jpg
-    alt: Bề mặt Sao Kim dựng từ dữ liệu radar của tàu Magellan
+    alt: "Bề mặt Sao Kim dựng từ dữ liệu radar của tàu Magellan"
     author: NASA/JPL
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Venus_globe.jpg
   - src: /images/tai-sao-sao-kim-quay-nguoc/3.jpg
-    alt: Bắc bán cầu Sao Kim nhìn từ dữ liệu radar của tàu Magellan
+    alt: "Bắc bán cầu Sao Kim nhìn từ dữ liệu radar của tàu Magellan"
     author: NASA/JPL
     license: Public domain
     source: Wikimedia Commons
