@@ -13,6 +13,26 @@ import { readdirSync, readFileSync, writeFileSync, mkdirSync, rmSync, existsSync
 import { join, extname } from 'node:path';
 import YAML from 'yaml';
 
+// Dịch chú thích ảnh sang tiếng Việt bằng Claude (chỉ khi có ANTHROPIC_API_KEY)
+async function translateAlts(images, title) {
+  if (!process.env.ANTHROPIC_API_KEY || FIXTURE) return images;
+  try {
+    const { default: Anthropic } = await import('@anthropic-ai/sdk');
+    const { zodOutputFormat } = await import('@anthropic-ai/sdk/helpers/zod');
+    const z = await import('zod/v4');
+    const client = new Anthropic();
+    const res = await client.beta.messages.parse({
+      model: 'claude-opus-5-5', max_tokens: 4000,
+      betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default',
+      output_config: { effort: 'low', format: zodOutputFormat(z.object({ captions: z.array(z.string()) })) },
+      messages: [{ role: 'user', content: `Bài viết: "${title}". Dịch từng chú thích ảnh sau sang tiếng Việt tự nhiên, ngắn gọn (dưới 120 ký tự), bỏ mã số, đường link và chi tiết kỹ thuật thừa. Giữ đúng thứ tự, trả về đúng ${images.length} chú thích.\n` + images.map((x, i) => `${i + 1}. ${x.alt}`).join('\n') }],
+    });
+    const caps = res.parsed_output?.captions;
+    if (caps?.length === images.length) return images.map((x, i) => ({ ...x, alt: caps[i] }));
+  } catch (e) { console.warn('Không dịch được chú thích:', e.message); }
+  return images;
+}
+
 const ARTICLES = 'src/content/articles';
 const IMG_DIR = 'public/images';
 const UA = 'BachKhoaTriThucImageBot/1.0 (static site image credits)';
@@ -143,8 +163,8 @@ async function processFile(file) {
     images.push({ src: `/images/${slug}/${name}`, ...meta });
   }
   if (!images.length) return;
-  fm.images = images;
-  const body = insertFigures(m[2], images);
+  fm.images = await translateAlts(images, fm.title);
+  const body = insertFigures(m[2], fm.images);
   writeFileSync(join(ARTICLES, file), `---\n${YAML.stringify(fm, { lineWidth: 0 }).trimEnd()}\n---\n${body}`);
   console.log(`✓ ${slug}: ${images.length} ảnh (${images.map((x) => x.source).join(', ')})`);
 }

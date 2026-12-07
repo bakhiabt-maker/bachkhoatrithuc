@@ -36,3 +36,20 @@ Chuyên mục: `vu-tru`, `khoa-hoc`, `cong-nghe`, `sinh-hoc`, `suc-khoe`, `lich-
 ## Có sẵn
 
 Trang chủ, 8 chuyên mục, trang bài viết (mục lục nguồn, bài liên quan, nút chia sẻ Facebook/Zalo), tìm kiếm tiếng Việt không dấu, RSS (`/rss.xml`), sitemap, thẻ Open Graph cho Facebook, dữ liệu có cấu trúc (schema.org) cho Google.
+
+## AI tự viết bài mỗi ngày
+
+`scripts/write-article.mjs` dùng Claude (Anthropic) để chọn đề tài cho chuyên mục lâu chưa có bài, tra cứu trên web,
+viết bài tiếng Việt 600–900 từ và ghi nguồn. Chỉ giữ những nguồn mà AI thực sự đọc được khi tìm kiếm (chống bịa link).
+Sau đó `fetch-images.mjs` lấy 1–3 ảnh thật và dịch chú thích ảnh sang tiếng Việt.
+
+- Chạy tự động mỗi sáng 6h (giờ Việt Nam) trong `.github/workflows/deploy.yml`.
+- Cần secret `ANTHROPIC_API_KEY` (GitHub → Settings → Secrets and variables → Actions).
+- Số bài mỗi ngày: biến `ARTICLES_PER_DAY` (mặc định 1). Muốn duyệt trước khi đăng: biến `PUBLISH_MODE=draft`.
+- Chạy tay: tab Actions → "Cập nhật website" → Run workflow (chọn số bài).
+
+## Chuyển sang WordPress
+
+`scripts/publish-wordpress.mjs` đẩy bài (kèm ảnh, chú thích, nguồn, chuyên mục, thẻ, ảnh đại diện) sang WordPress qua REST API.
+Cần `WP_URL`, `WP_USER`, `WP_APP_PASSWORD` (Application Password tạo trong trang Hồ sơ của WordPress).
+Bài đã đăng được ghi vào `wordpress-published.json` để không đăng trùng.
