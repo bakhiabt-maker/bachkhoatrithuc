@@ -11,6 +11,21 @@ tags:
 sources:
   - name: Wikipedia (English) – Eyebrow
     url: https://en.wikipedia.org/wiki/Eyebrow
+images:
+  - src: /images/long-may-de-lam-gi/1.jpg
+    alt: Face from coffin lid with inlaid eyes and eyebrows title QS:P1476,en:"Face from coffin lid with inlaid eyes and eyebrows " label QS:Len,"Fac
+    author: Không rõ
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Face_from_coffin_lid_with_inlaid_eyes_and_eyebrows,_broad-leaved_wood_-_Museo_Egizio,_Turin_P_126_p01.jpg
+  - src: /images/long-may-de-lam-gi/2.jpg
+    alt: The glabella illustrated on a computer-generated image The original picture was a computer image published at File:StyleGAN2 Example 3.jpg T
+    author: JonRichfield
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Computer-generated_human_face_illustrating_the_glabella.jpg
 ---
 
 Con người đã mất gần hết lớp lông dày của tổ tiên, nhưng vẫn giữ lại đôi **lông mày** trên mắt. Hẳn là chúng phải có công dụng quan trọng.
@@ -26,6 +41,10 @@ Lông mày cũng giúp **giảm bớt ánh nắng** chiếu từ trên xuống v
 
 
 
+
+<!-- auto-img -->
+<figure><img src="/images/long-may-de-lam-gi/2.jpg" alt="The glabella illustrated on a computer-generated image The original picture was a computer image published at File:StyleGAN2 Example 3.jpg T" loading="lazy" /><figcaption>The glabella illustrated on a computer-generated image The original picture was a computer image published at File:StyleGAN2 Example 3.jpg T. <span class="credit">Ảnh: JonRichfield / <a href="https://commons.wikimedia.org/wiki/File:Computer-generated_human_face_illustrating_the_glabella.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Công cụ biểu lộ cảm xúc
 

@@ -13,6 +13,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Low_back_pain
   - name: Wikipedia (English) – Sedentary lifestyle
     url: https://en.wikipedia.org/wiki/Sedentary_lifestyle
+images:
+  - src: /images/ngoi-nhieu-dau-lung-nguyen-nhan-va-bai-tap-don-gian-tai-cho/1.png
+    alt: Litiasis, cólico nefrítico, cólico, dolor de espalda, cálculos renales, cintura, dolor lumbar.
+    author: madartzgraphics
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Dolor_espalda.png
+  - src: /images/ngoi-nhieu-dau-lung-nguyen-nhan-va-bai-tap-don-gian-tai-cho/2.png
+    alt: Depiction of a person suffering from back pain.
+    author: https://www.myupchar.com/en
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Depiction_of_a_person_suffering_from_back_pain.png
+  - src: /images/ngoi-nhieu-dau-lung-nguyen-nhan-va-bai-tap-don-gian-tai-cho/3.jpg
+    alt: CT Spine Imaging – Diagnostic Evaluation for Back Pain (Navi Mumbai) High-resolution Computed Tomography (CT) scan of the human spine used t
+    author: Goleisureintl
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:CT_Spine_Back_Pain_Scan_Imaging_Navi_Mumbai.jpg
 ---
 
 **Đau lưng dưới** là một trong những nguyên nhân hàng đầu khiến người ta phải nghỉ làm trên toàn thế giới. Với dân văn phòng ngồi 8–10 tiếng mỗi ngày, cảm giác ê ẩm, cứng đờ vùng thắt lưng gần như là chuyện thường ngày.
@@ -25,6 +47,10 @@ sources:
 - **Tư thế sai:** ngồi đổ người về trước, vươn cổ nhìn màn hình, ngồi vắt chéo chân, ngồi lệch một bên.
 
 
+<!-- auto-img -->
+<figure><img src="/images/ngoi-nhieu-dau-lung-nguyen-nhan-va-bai-tap-don-gian-tai-cho/2.png" alt="Depiction of a person suffering from back pain." loading="lazy" /><figcaption>Depiction of a person suffering from back pain. <span class="credit">Ảnh: https://www.myupchar.com/en / <a href="https://commons.wikimedia.org/wiki/File:Depiction_of_a_person_suffering_from_back_pain.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Ngồi đúng tư thế
 
 - **Bàn chân** đặt phẳng trên sàn, đầu gối vuông góc hoặc thấp hơn hông một chút.
@@ -33,6 +59,10 @@ sources:
 - **Khuỷu tay** gần thân, vuông góc khi gõ phím.
 - Laptop nên được kê cao và dùng bàn phím rời.
 
+
+<!-- auto-img -->
+<figure><img src="/images/ngoi-nhieu-dau-lung-nguyen-nhan-va-bai-tap-don-gian-tai-cho/3.jpg" alt="CT Spine Imaging – Diagnostic Evaluation for Back Pain (Navi Mumbai) High-resolution Computed Tomography (CT) scan of the human spine used t" loading="lazy" /><figcaption>CT Spine Imaging – Diagnostic Evaluation for Back Pain (Navi Mumbai) High-resolution Computed Tomography (CT) scan of the human spine used t. <span class="credit">Ảnh: Goleisureintl / <a href="https://commons.wikimedia.org/wiki/File:CT_Spine_Back_Pain_Scan_Imaging_Navi_Mumbai.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Quy tắc 30 phút
 

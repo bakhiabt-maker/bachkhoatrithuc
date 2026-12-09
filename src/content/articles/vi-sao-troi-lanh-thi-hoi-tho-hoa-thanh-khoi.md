@@ -13,6 +13,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Condensation
   - name: Wikipedia (English) – Dew point
     url: https://en.wikipedia.org/wiki/Dew_point
+images:
+  - src: /images/vi-sao-troi-lanh-thi-hoi-tho-hoa-thanh-khoi/1.jpg
+    alt: Anna Halprin
+    author: DLambertNJ
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Anna_Halprin_Breath_Made_Visible.jpg
+  - src: /images/vi-sao-troi-lanh-thi-hoi-tho-hoa-thanh-khoi/2.jpg
+    alt: Eminent vore, seemingly by a giant snake, depicted through a reflection in the human prey's eye.
+    author: ancestorsrelic
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Scream_your_last_breath_by_ancestorsrelic_d228w6m.jpg
+  - src: /images/vi-sao-troi-lanh-thi-hoi-tho-hoa-thanh-khoi/3.jpg
+    alt: Saint-Adolphe-d'Howard, Canada
+    author: Alain Wong alainwong
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Snowboarders_breath_on_a_cold_day_(Unsplash).jpg
 ---
 
 Vào những buổi sáng mùa đông ở miền Bắc hay trên Đà Lạt, chỉ cần thở ra là thấy một làn khói trắng. Nhưng giữa trưa hè, cùng hơi thở đó lại vô hình. Vì sao?
@@ -22,6 +44,10 @@ Vào những buổi sáng mùa đông ở miền Bắc hay trên Đà Lạt, ch�
 Phổi của chúng ta ẩm ướt. Không khí ta thở ra được làm ấm tới khoảng **35°C** và gần như **bão hòa hơi nước**. Hơi nước này là chất khí trong suốt, mắt ta không nhìn thấy được.
 
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-troi-lanh-thi-hoi-tho-hoa-thanh-khoi/2.jpg" alt="Eminent vore, seemingly by a giant snake, depicted through a reflection in the human prey's eye." loading="lazy" /><figcaption>Eminent vore, seemingly by a giant snake, depicted through a reflection in the human prey's eye. <span class="credit">Ảnh: ancestorsrelic / <a href="https://commons.wikimedia.org/wiki/File:Scream_your_last_breath_by_ancestorsrelic_d228w6m.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Không khí lạnh "chứa" được ít hơi nước
 
 Lượng hơi nước tối đa mà không khí giữ được phụ thuộc vào nhiệt độ. Không khí càng ấm thì chứa được càng nhiều. Khi hơi thở ấm gặp không khí lạnh bên ngoài, nó bị **làm lạnh rất nhanh**.
@@ -30,6 +56,10 @@ Lúc nhiệt độ hạ xuống dưới **điểm sương**, phần hơi nước
 
 Nói cách khác, bạn vừa tạo ra một **đám mây mini**. Mây trên trời hình thành theo đúng nguyên lý này.
 
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-troi-lanh-thi-hoi-tho-hoa-thanh-khoi/3.jpg" alt="Saint-Adolphe-d'Howard, Canada" loading="lazy" /><figcaption>Saint-Adolphe-d'Howard, Canada. <span class="credit">Ảnh: Alain Wong alainwong / <a href="https://commons.wikimedia.org/wiki/File:Snowboarders_breath_on_a_cold_day_(Unsplash).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Cùng một nguyên lý quanh ta
 

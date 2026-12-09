@@ -15,6 +15,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Mona_Lisa
   - name: Wikipedia (English) – Vitruvian Man
     url: https://en.wikipedia.org/wiki/Vitruvian_Man
+images:
+  - src: /images/leonardo-da-vinci-thien-tai-di-truoc-thoi-dai-hang-tram-nam/1.jpg
+    alt: A painted plate with an image of the Mona Lisa in the Munich Residenz , Germany
+    author: Wilfredo Rodríguez (Wilfredor)
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:A_painted_plate_with_an_image_of_the_%22Mona_Lisa%22_in_the_Munich_Residenz,_Germany.jpg
+  - src: /images/leonardo-da-vinci-thien-tai-di-truoc-thoi-dai-hang-tram-nam/2.jpg
+    alt: Mural by Hugo, detail.
+    author: Luis Miguel Bugallo Sánchez
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:2026._Detalle_do_mural_de_Hugo._Mona_Lisa_vestida_con_camiseta_de_Pepe._R%C3%BAa_do_Casti%C3%B1eiri%C3%B1o.jpg
+  - src: /images/leonardo-da-vinci-thien-tai-di-truoc-thoi-dai-hang-tram-nam/3.jpg
+    alt: Leonardo da Vinci 1499 – Isabella d’Este (Louvre, Paris) Leonardo da Vinci 1502-06 – Mona Lisa (Louvre, Paris) Leonardo da Vinci (Werkstatt)
+    author: Mitglied5
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Leonarda_da_Vinci_-_Isabella_d%27Este_und_Mona_Lisa_II.jpg
 ---
 
 Nếu chọn một người đại diện cho khái niệm **"thiên tài toàn năng"**, nhiều người sẽ nghĩ ngay đến **Leonardo da Vinci** (1452–1519). Ông là họa sĩ, nhà điêu khắc, kiến trúc sư, kỹ sư, nhà giải phẫu học, nhà thực vật học, nhà phát minh...
@@ -27,6 +49,10 @@ Vì là con ngoài giá thú, Leonardo **không được học** ở các trư�
 
 Khoảng 14 tuổi, ông học việc tại xưởng của họa sĩ nổi tiếng **Andrea del Verrocchio** ở Florence.
 
+<!-- auto-img -->
+<figure><img src="/images/leonardo-da-vinci-thien-tai-di-truoc-thoi-dai-hang-tram-nam/2.jpg" alt="Mural by Hugo, detail." loading="lazy" /><figcaption>Mural by Hugo, detail. <span class="credit">Ảnh: Luis Miguel Bugallo Sánchez / <a href="https://commons.wikimedia.org/wiki/File:2026._Detalle_do_mural_de_Hugo._Mona_Lisa_vestida_con_camiseta_de_Pepe._R%C3%BAa_do_Casti%C3%B1eiri%C3%B1o.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Họa sĩ bậc thầy
 
 Leonardo để lại **không nhiều tranh**, chỉ khoảng 15–20 bức được xác nhận, vì ông thường bỏ dở nhiều tác phẩm. Nhưng nhiều bức trong số đó là kiệt tác:
@@ -36,6 +62,10 @@ Leonardo để lại **không nhiều tranh**, chỉ khoảng 15–20 bức đư
 - **Salvator Mundi**: năm 2017 được bán đấu giá với giá kỷ lục khoảng **450 triệu USD**, dù việc xác nhận tác giả vẫn còn tranh cãi.
 
 Ông là bậc thầy của kỹ thuật **sfumato**, làm mờ đường nét và chuyển màu mềm mại như làn khói.
+
+<!-- auto-img -->
+<figure><img src="/images/leonardo-da-vinci-thien-tai-di-truoc-thoi-dai-hang-tram-nam/3.jpg" alt="Leonardo da Vinci 1499 – Isabella d’Este (Louvre, Paris) Leonardo da Vinci 1502-06 – Mona Lisa (Louvre, Paris) Leonardo da Vinci (Werkstatt)" loading="lazy" /><figcaption>Leonardo da Vinci 1499 – Isabella d’Este (Louvre, Paris) Leonardo da Vinci 1502-06 – Mona Lisa (Louvre, Paris) Leonardo da Vinci (Werkstatt). <span class="credit">Ảnh: Mitglied5 / <a href="https://commons.wikimedia.org/wiki/File:Leonarda_da_Vinci_-_Isabella_d%27Este_und_Mona_Lisa_II.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Những cuốn sổ tay kỳ diệu
 
