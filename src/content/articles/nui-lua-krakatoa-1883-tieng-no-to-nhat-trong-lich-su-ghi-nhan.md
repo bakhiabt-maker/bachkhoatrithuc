@@ -3,7 +3,7 @@ title: "Núi lửa Krakatoa 1883: tiếng nổ to nhất trong lịch sử ghi n
 description: Vụ phun trào Krakatoa ở Indonesia tạo ra tiếng nổ nghe thấy cách gần 5.000 km, sóng thần cao hơn 30 m và khiến bầu trời khắp thế giới đỏ rực suốt nhiều tháng.
 date: 2026-12-05
 category: trai-dat
-imageQuery: Krakatoa 1883 eruption lithograph
+imageQuery: Krakatoa eruption lithograph 1888
 tags:
   - núi lửa
   - Indonesia
@@ -16,14 +16,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Krakatoa
   - name: Wikipedia (English) – Anak Krakatau
     url: https://en.wikipedia.org/wiki/Anak_Krakatau
-images:
-  - src: /images/nui-lua-krakatoa-1883-tieng-no-to-nhat-trong-lich-su-ghi-nhan/1.jpg
-    alt: "Clockwise: 1883 eruption of Krakatoa Tonkin campaign 1883 Casamicciola earthquake Orient Express Cimbria (ship, 1867) Victoria Hall disaster"
-    author: From a variety of images credited above.
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:1883_Events_Collage_V_1.0.jpg
 ---
 
 Sáng ngày **27 tháng 8 năm 1883**, đảo núi lửa **Krakatoa** nằm ở eo biển Sunda, giữa hai đảo Java và Sumatra (Indonesia), phát nổ. Đây được xem là **âm thanh to nhất** từng được ghi nhận trong lịch sử loài người.
