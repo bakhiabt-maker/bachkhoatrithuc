@@ -1,0 +1,54 @@
+---
+title: "Xâm nhập mặn ở Đồng bằng sông Cửu Long: vì sao ngày càng sâu vào đất liền?"
+description: "Mùa khô, nước biển có thể lấn sâu 50–90 km vào các con sông miền Tây, làm cháy ruộng lúa và thiếu nước ngọt sinh hoạt. Vì sao hiện tượng này ngày càng nghiêm trọng?"
+date: 2026-12-09
+category: trai-dat
+imageQuery: "Mekong Delta rice field drought"
+tags:
+  - "xâm nhập mặn"
+  - "Đồng bằng sông Cửu Long"
+  - "biến đổi khí hậu"
+  - "nước ngọt"
+sources:
+  - name: "Wikipedia – Đồng bằng sông Cửu Long"
+    url: "https://vi.wikipedia.org/wiki/Đồng_bằng_sông_Cửu_Long"
+  - name: "Wikipedia (English) – Saltwater intrusion"
+    url: "https://en.wikipedia.org/wiki/Saltwater_intrusion"
+  - name: "Wikipedia (English) – Mekong Delta"
+    url: "https://en.wikipedia.org/wiki/Mekong_Delta"
+---
+
+Mỗi mùa khô, người dân nhiều tỉnh miền Tây như **Bến Tre, Trà Vinh, Sóc Trăng, Cà Mau, Kiên Giang** lại lo lắng theo dõi bản tin độ mặn. Nước biển theo các cửa sông tràn sâu vào đất liền, khiến lúa cháy lá, cây ăn trái chết và nhiều hộ dân phải mua từng can nước ngọt.
+
+## Xâm nhập mặn là gì?
+
+**Xâm nhập mặn** là hiện tượng nước biển (nước mặn) lấn vào sông ngòi, kênh rạch và tầng nước ngầm ở vùng ven biển. Bình thường, dòng nước ngọt từ thượng nguồn đủ mạnh để đẩy nước mặn ra xa. Khi nước ngọt yếu đi, nước biển – nặng hơn – sẽ theo thủy triều len sâu vào.
+
+Lúa thường bắt đầu bị ảnh hưởng khi độ mặn vượt khoảng **2–4‰** (phần nghìn), trong khi nước biển có độ mặn khoảng 30–35‰.
+
+## Vì sao ngày càng nghiêm trọng?
+
+Trong các đợt hạn mặn lịch sử mùa khô **2015–2016** và **2019–2020**, ranh mặn 4‰ có nơi vào sâu **50–90 km** tính từ cửa sông. Có nhiều nguyên nhân cộng dồn:
+
+- **Lượng nước thượng nguồn giảm**: mùa khô ít mưa, đặc biệt những năm có **El Niño**. Các hồ thủy điện trên dòng Mê Kông cũng làm thay đổi chế độ dòng chảy.
+- **Lòng sông bị hạ thấp** do khai thác cát quá mức, tạo đường cho nước mặn tiến vào dễ hơn.
+- **Đất lún**: khai thác nước ngầm quá mức khiến mặt đất nhiều nơi lún vài centimet mỗi năm, nhanh hơn cả nước biển dâng.
+- **Nước biển dâng** do biến đổi khí hậu.
+
+## Tác động
+
+- **Nông nghiệp**: lúa, cây ăn trái (sầu riêng, bưởi…) bị thiệt hại nặng.
+- **Nước sinh hoạt**: giếng khoan nhiễm mặn, người dân phải trữ nước mưa hoặc mua nước.
+- **Sức khỏe**: dùng nước nhiễm mặn lâu dài không tốt, nhất là với người có bệnh thận, tăng huyết áp.
+
+## Thích ứng thay vì chống lại
+
+Nhiều giải pháp đang được áp dụng:
+
+- Xây **cống ngăn mặn**, trữ nước ngọt khi mặn lên.
+- **Chuyển đổi mô hình**: vùng ven biển chuyển sang **lúa – tôm**, nuôi trồng thủy sản nước lợ, thay vì cố giữ lúa ba vụ.
+- **Dự báo sớm** độ mặn để nông dân chủ động lịch xuống giống.
+- Hộ gia đình trữ nước mưa bằng lu, bồn, túi chứa.
+- Hạn chế khai thác cát và nước ngầm để giảm lún.
+
+Xâm nhập mặn không thể chấm dứt hoàn toàn, vì đó là một phần tự nhiên của vùng châu thổ ven biển. Điều quan trọng là sống chung và thích ứng một cách thông minh.
