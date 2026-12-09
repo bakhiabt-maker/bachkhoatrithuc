@@ -18,20 +18,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Anak_Krakatau
 images:
   - src: /images/nui-lua-krakatoa-1883-tieng-no-to-nhat-trong-lich-su-ghi-nhan/1.jpg
-    alt: Contains modified Copernicus Sentinel data [2023], processed by Pierre Markuse Anak Krakatau (Anak Krakatoa), Indonesia - 12 May 2023 Image
+    alt: Anak Krakatau – "đứa con của Krakatoa" – nhìn từ vệ tinh Sentinel năm 2023
     author: Pierre Markuse
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Anak_Krakatau_(Anak_Krakatoa),_Indonesia_-_12_May_2023_(52891922902).jpg
   - src: /images/nui-lua-krakatoa-1883-tieng-no-to-nhat-trong-lich-su-ghi-nhan/2.jpg
-    alt: On Friday, 15 December 2023, at 00:39 UTC, a new eruption started at the Anak Krakatau volcano in Indonesia.
+    alt: Anak Krakatau phun trào ngày 15/12/2023
     author: European Union, Copernicus Sentinel-2 imagery
     license: Attribution
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Anak_Krakatau_erupts_in_Indonesia_(Copernicus_2023-12-16).jpg
   - src: /images/nui-lua-krakatoa-1883-tieng-no-to-nhat-trong-lich-su-ghi-nhan/3.jpg
-    alt: Pemandangan aktivitas erupsi gunung anak krakatau satu bulan sebelum runtuh dan menyebabkan tsunami di Lampung.
+    alt: Anak Krakatau phun trào một tháng trước khi sườn núi sụp xuống biển gây sóng thần năm 2018
     author: Adhari Arief
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -47,8 +47,9 @@ Sáng ngày **27 tháng 8 năm 1883**, đảo núi lửa **Krakatoa** nằm ở 
 - Một thuyền trưởng cách khoảng 64 km ghi lại rằng màng nhĩ của **hơn một nửa thủy thủ** bị thủng.
 - Sóng áp suất của vụ nổ được các **khí áp kế** khắp thế giới ghi nhận, đi vòng quanh Trái Đất **nhiều lần** trong 5 ngày.
 
+
 <!-- auto-img -->
-<figure><img src="/images/nui-lua-krakatoa-1883-tieng-no-to-nhat-trong-lich-su-ghi-nhan/2.jpg" alt="On Friday, 15 December 2023, at 00:39 UTC, a new eruption started at the Anak Krakatau volcano in Indonesia." loading="lazy" /><figcaption>On Friday, 15 December 2023, at 00:39 UTC, a new eruption started at the Anak Krakatau volcano in Indonesia. <span class="credit">Ảnh: European Union, Copernicus Sentinel-2 imagery / <a href="https://commons.wikimedia.org/wiki/File:Anak_Krakatau_erupts_in_Indonesia_(Copernicus_2023-12-16).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
+<figure><img src="/images/nui-lua-krakatoa-1883-tieng-no-to-nhat-trong-lich-su-ghi-nhan/2.jpg" alt="Anak Krakatau phun trào ngày 15/12/2023" loading="lazy" /><figcaption>Anak Krakatau phun trào ngày 15/12/2023. <span class="credit">Ảnh: European Union, Copernicus Sentinel-2 imagery / <a href="https://commons.wikimedia.org/wiki/File:Anak_Krakatau_erupts_in_Indonesia_(Copernicus_2023-12-16).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Sóng thần cướp đi hàng chục nghìn sinh mạng
@@ -57,8 +58,9 @@ Phần lớn hòn đảo **sụp xuống** biển, tạo ra những đợt **só
 
 Khoảng **2/3 diện tích đảo** biến mất, để lại một hõm lớn dưới biển gọi là **hõm chảo** (caldera).
 
+
 <!-- auto-img -->
-<figure><img src="/images/nui-lua-krakatoa-1883-tieng-no-to-nhat-trong-lich-su-ghi-nhan/3.jpg" alt="Pemandangan aktivitas erupsi gunung anak krakatau satu bulan sebelum runtuh dan menyebabkan tsunami di Lampung." loading="lazy" /><figcaption>Pemandangan aktivitas erupsi gunung anak krakatau satu bulan sebelum runtuh dan menyebabkan tsunami di Lampung. <span class="credit">Ảnh: Adhari Arief / <a href="https://commons.wikimedia.org/wiki/File:Anak_krakatau_sebelum_tsunami.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/nui-lua-krakatoa-1883-tieng-no-to-nhat-trong-lich-su-ghi-nhan/3.jpg" alt="Anak Krakatau phun trào một tháng trước khi sườn núi sụp xuống biển gây sóng thần năm 2018" loading="lazy" /><figcaption>Anak Krakatau phun trào một tháng trước khi sườn núi sụp xuống biển gây sóng thần năm 2018. <span class="credit">Ảnh: Adhari Arief / <a href="https://commons.wikimedia.org/wiki/File:Anak_krakatau_sebelum_tsunami.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bầu trời đỏ rực khắp thế giới

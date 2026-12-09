@@ -17,22 +17,15 @@ sources:
   - name: Wikipedia (English) – Ascorbic acid
     url: https://en.wikipedia.org/wiki/Ascorbic_acid
 images:
-  - src: /images/vi-sao-tao-chuoi-cat-ra-de-lau-lai-bi-tham/1.jpg
-    alt: Simple and easy apple pie served with vanilla ice cream, on a gingham tablecloth in Lysekil, Sweden.
-    author: W.carter
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Apple_cake_with_vanilla_ice_cream_2.jpg
   - src: /images/vi-sao-tao-chuoi-cat-ra-de-lau-lai-bi-tham/2.jpg
-    alt: Vorbereitete Apfelscheiben (Apfelringe) – geschälte, vom Kerngehäuse befreite und in gleichmäßige, etwa 1 cm dicke Scheiben geschnittene Äpf
+    alt: Những lát táo vừa gọt, cắt khoanh – bề mặt sẽ ngả nâu nếu để lâu ngoài không khí
     author: cogdogblog (Alan Levine)
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Apple_slices,_2013_(01).jpg
   - src: /images/vi-sao-tao-chuoi-cat-ra-de-lau-lai-bi-tham/3.jpg
-    alt: Dried apple slices
+    alt: Lát táo sấy khô chuyển màu nâu do phản ứng hóa nâu
     author: Fumikas Sagisavas
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -56,8 +49,9 @@ Vì vậy, chỗ nào bị **dập** trên quả chuối cũng thâm đen dù v�
 
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-tao-chuoi-cat-ra-de-lau-lai-bi-tham/2.jpg" alt="Vorbereitete Apfelscheiben (Apfelringe) – geschälte, vom Kerngehäuse befreite und in gleichmäßige, etwa 1 cm dicke Scheiben geschnittene Äpf" loading="lazy" /><figcaption>Vorbereitete Apfelscheiben (Apfelringe) – geschälte, vom Kerngehäuse befreite und in gleichmäßige, etwa 1 cm dicke Scheiben geschnittene Äpf. <span class="credit">Ảnh: cogdogblog (Alan Levine) / <a href="https://commons.wikimedia.org/wiki/File:Apple_slices,_2013_(01).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-tao-chuoi-cat-ra-de-lau-lai-bi-tham/3.jpg" alt="Lát táo sấy khô chuyển màu nâu do phản ứng hóa nâu" loading="lazy" /><figcaption>Lát táo sấy khô chuyển màu nâu do phản ứng hóa nâu. <span class="credit">Ảnh: Fumikas Sagisavas / <a href="https://commons.wikimedia.org/wiki/File:Dried_apple_slices.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thâm có ăn được không?
@@ -69,9 +63,6 @@ Thú vị là con người lại **cố tình** dùng chính phản ứng này: 
 
 
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-tao-chuoi-cat-ra-de-lau-lai-bi-tham/3.jpg" alt="Dried apple slices" loading="lazy" /><figcaption>Dried apple slices. <span class="credit">Ảnh: Fumikas Sagisavas / <a href="https://commons.wikimedia.org/wiki/File:Dried_apple_slices.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Mẹo giữ trái cây không bị thâm
 
