@@ -1,20 +1,42 @@
 ---
 title: "Đuối nước: cách nhận biết và sơ cứu đúng có thể cứu một mạng người"
-description: "Người đuối nước thường không la hét vẫy tay như trong phim mà chìm lặng lẽ. Biết dấu hiệu, cách cứu an toàn và hồi sức tim phổi là kỹ năng sống quan trọng."
+description: Người đuối nước thường không la hét vẫy tay như trong phim mà chìm lặng lẽ. Biết dấu hiệu, cách cứu an toàn và hồi sức tim phổi là kỹ năng sống quan trọng.
 date: 2026-12-07
 category: suc-khoe
-imageQuery: "lifeguard beach"
+imageQuery: lifeguard beach
 tags:
-  - "đuối nước"
-  - "sơ cứu"
-  - "trẻ em"
+  - đuối nước
+  - sơ cứu
+  - trẻ em
 sources:
-  - name: "Wikipedia (English) – Drowning"
-    url: "https://en.wikipedia.org/wiki/Drowning"
-  - name: "Wikipedia (English) – Cardiopulmonary resuscitation"
-    url: "https://en.wikipedia.org/wiki/Cardiopulmonary_resuscitation"
-  - name: "WHO – Drowning"
-    url: "https://www.who.int/news-room/fact-sheets/detail/drowning"
+  - name: Wikipedia (English) – Drowning
+    url: https://en.wikipedia.org/wiki/Drowning
+  - name: Wikipedia (English) – Cardiopulmonary resuscitation
+    url: https://en.wikipedia.org/wiki/Cardiopulmonary_resuscitation
+  - name: WHO – Drowning
+    url: https://www.who.int/news-room/fact-sheets/detail/drowning
+images:
+  - src: /images/duoi-nuoc-cach-nhan-biet-va-so-cuu-dung-co-the-cuu-mot-mang-nguoi/1.jpg
+    alt: View from south to a lifeguard stand in South Beach, Florida .
+    author: Radomianin
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Lifeguard_stand,_Miami_Beach.jpg
+  - src: /images/duoi-nuoc-cach-nhan-biet-va-so-cuu-dung-co-the-cuu-mot-mang-nguoi/2.jpg
+    alt: Lifeguard at Praia Grande ('Large Beach').
+    author: Alvesgaspar
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Lifeguard_August_2010-2.jpg
+  - src: /images/duoi-nuoc-cach-nhan-biet-va-so-cuu-dung-co-the-cuu-mot-mang-nguoi/3.jpg
+    alt: Lifeguard at the Praia Grande ('Large Beach').
+    author: Alvesgaspar
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Lifeguard_August_2010-3.jpg
 ---
 
 Theo Tổ chức Y tế Thế giới, đuối nước là một trong những nguyên nhân hàng đầu gây tử vong ở **trẻ em** trên toàn cầu. Tại Việt Nam, mỗi năm có khoảng **2.000 trẻ em** tử vong do đuối nước, nhất là vào **mùa hè** và **mùa mưa lũ**.
@@ -32,6 +54,10 @@ Dấu hiệu nhận biết:
 
 Quá trình này có thể chỉ kéo dài **20–60 giây** trước khi chìm hẳn. Với trẻ nhỏ, đuối nước có thể xảy ra **chỉ trong vài phút** ở một chậu nước, xô nước hay bể chứa nông.
 
+<!-- auto-img -->
+<figure><img src="/images/duoi-nuoc-cach-nhan-biet-va-so-cuu-dung-co-the-cuu-mot-mang-nguoi/2.jpg" alt="Lifeguard at Praia Grande ('Large Beach')." loading="lazy" /><figcaption>Lifeguard at Praia Grande ('Large Beach'). <span class="credit">Ảnh: Alvesgaspar / <a href="https://commons.wikimedia.org/wiki/File:Lifeguard_August_2010-2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Cứu người an toàn: "Ném – Đưa – Không nhảy"
 
 Nhiều người đã tử vong khi lao xuống cứu người mà không biết bơi cứu hộ. Nguyên tắc:
@@ -40,6 +66,10 @@ Nhiều người đã tử vong khi lao xuống cứu người mà không biết
 2. **Ném** cho nạn nhân vật nổi: phao, can nhựa rỗng, chai nhựa, thùng xốp, quả bóng.
 3. **Đưa** sào, cành cây dài, dây thừng, áo cho nạn nhân bám, trong khi bạn **nằm thấp** hoặc bám chắc trên bờ để không bị kéo xuống.
 4. **Chỉ xuống nước** nếu bạn được huấn luyện cứu đuối và có dụng cụ hỗ trợ.
+
+<!-- auto-img -->
+<figure><img src="/images/duoi-nuoc-cach-nhan-biet-va-so-cuu-dung-co-the-cuu-mot-mang-nguoi/3.jpg" alt="Lifeguard at the Praia Grande ('Large Beach')." loading="lazy" /><figcaption>Lifeguard at the Praia Grande ('Large Beach'). <span class="credit">Ảnh: Alvesgaspar / <a href="https://commons.wikimedia.org/wiki/File:Lifeguard_August_2010-3.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Sơ cứu sau khi đưa lên bờ
 

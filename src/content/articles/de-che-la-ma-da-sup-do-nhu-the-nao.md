@@ -1,20 +1,40 @@
 ---
-title: "Đế chế La Mã đã sụp đổ như thế nào?"
-description: "Đế chế La Mã phương Tây không sụp đổ trong một ngày. Nó suy yếu qua hàng thế kỷ vì nội chiến, khủng hoảng kinh tế, áp lực từ các tộc người bên ngoài, rồi chấm dứt năm 476."
+title: Đế chế La Mã đã sụp đổ như thế nào?
+description: Đế chế La Mã phương Tây không sụp đổ trong một ngày. Nó suy yếu qua hàng thế kỷ vì nội chiến, khủng hoảng kinh tế, áp lực từ các tộc người bên ngoài, rồi chấm dứt năm 476.
 date: 2026-12-08
 category: lich-su
-imageQuery: "Roman Forum ruins"
+imageQuery: Roman Forum ruins
 tags:
-  - "La Mã"
-  - "lịch sử thế giới"
-  - "đế chế"
+  - La Mã
+  - lịch sử thế giới
+  - đế chế
 sources:
-  - name: "Wikipedia (English) – Fall of the Western Roman Empire"
-    url: "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire"
-  - name: "Wikipedia (English) – Romulus Augustulus"
-    url: "https://en.wikipedia.org/wiki/Romulus_Augustulus"
-  - name: "Wikipedia (English) – Byzantine Empire"
-    url: "https://en.wikipedia.org/wiki/Byzantine_Empire"
+  - name: Wikipedia (English) – Fall of the Western Roman Empire
+    url: https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire
+  - name: Wikipedia (English) – Romulus Augustulus
+    url: https://en.wikipedia.org/wiki/Romulus_Augustulus
+  - name: Wikipedia (English) – Byzantine Empire
+    url: https://en.wikipedia.org/wiki/Byzantine_Empire
+images:
+  - src: /images/de-che-la-ma-da-sup-do-nhu-the-nao/1.jpg
+    alt: Ruins of the Roman Forum title QS:P1476,en:"Ruins of the Roman Forum " label QS:Len,"Ruins of the Roman Forum "
+    author: David Roberts
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:David_Roberts_(1796-1864)_-_Ruins_of_the_Roman_Forum_-_OP212_-_Wolverhampton_Art_Gallery.jpg
+  - src: /images/de-che-la-ma-da-sup-do-nhu-the-nao/2.jpg
+    alt: Capriccio with ruins of the Roman Forum title QS:P1476,en:"Capriccio with ruins of the Roman Forum" label QS:Len,"Capriccio with ruins of th
+    author: Claude Lorrain
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Claude_Lorrain_-_Capriccio_with_ruins_of_the_Roman_Forum_-_Google_Art_Project.jpg
+  - src: /images/de-che-la-ma-da-sup-do-nhu-the-nao/3.jpg
+    alt: Ruins of the ancient Roman forum - Assisi
+    author: José Luiz
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ruins_of_the_ancient_Roman_forum_-_Assisi_2016.jpg
 ---
 
 Ở thời cực thịnh vào thế kỷ 2, **Đế chế La Mã** trải dài từ nước Anh đến Ai Cập, từ Tây Ban Nha đến Iraq, với khoảng **50–70 triệu** dân. Vậy mà vài thế kỷ sau, đế chế hùng mạnh nhất thế giới cổ đại phương Tây đã sụp đổ. Chuyện gì đã xảy ra?
@@ -24,6 +44,10 @@ sources:
 Năm **476**, thủ lĩnh người German **Odoacer** phế truất **Romulus Augustulus**, vị hoàng đế cuối cùng của **Đế chế Tây La Mã**, khi đó mới khoảng 16 tuổi. Các nhà sử học thường lấy mốc này đánh dấu sự kết thúc của Đế chế La Mã ở phương Tây.
 
 Nhưng thực tế, sự sụp đổ là một **quá trình dài**, với nhiều nguyên nhân đan xen.
+
+<!-- auto-img -->
+<figure><img src="/images/de-che-la-ma-da-sup-do-nhu-the-nao/2.jpg" alt="Capriccio with ruins of the Roman Forum title QS:P1476,en:&quot;Capriccio with ruins of the Roman Forum&quot; label QS:Len,&quot;Capriccio with ruins of th" loading="lazy" /><figcaption>Capriccio with ruins of the Roman Forum title QS:P1476,en:&quot;Capriccio with ruins of the Roman Forum&quot; label QS:Len,&quot;Capriccio with ruins of th. <span class="credit">Ảnh: Claude Lorrain / <a href="https://commons.wikimedia.org/wiki/File:Claude_Lorrain_-_Capriccio_with_ruins_of_the_Roman_Forum_-_Google_Art_Project.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Những nguyên nhân chính
 
@@ -48,6 +72,10 @@ Thế kỷ 4–5, người **Hung** từ thảo nguyên châu Á tràn vào châ
 
 **5. Phụ thuộc vào lính đánh thuê**
 Quân đội La Mã ngày càng dựa vào các binh sĩ gốc German, nhiều tướng lĩnh người German nắm thực quyền.
+
+<!-- auto-img -->
+<figure><img src="/images/de-che-la-ma-da-sup-do-nhu-the-nao/3.jpg" alt="Ruins of the ancient Roman forum - Assisi" loading="lazy" /><figcaption>Ruins of the ancient Roman forum - Assisi. <span class="credit">Ảnh: José Luiz / <a href="https://commons.wikimedia.org/wiki/File:Ruins_of_the_ancient_Roman_forum_-_Assisi_2016.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Phía Đông vẫn tồn tại thêm 1.000 năm
 

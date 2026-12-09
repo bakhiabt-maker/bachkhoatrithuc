@@ -1,20 +1,42 @@
 ---
 title: "Mất ngủ: 10 thói quen khoa học giúp ngủ ngon hơn"
-description: "Khoảng một phần ba người trưởng thành từng gặp vấn đề về giấc ngủ. Thay đổi thói quen hằng ngày, gọi là vệ sinh giấc ngủ, thường hiệu quả hơn thuốc ngủ."
+description: Khoảng một phần ba người trưởng thành từng gặp vấn đề về giấc ngủ. Thay đổi thói quen hằng ngày, gọi là vệ sinh giấc ngủ, thường hiệu quả hơn thuốc ngủ.
 date: 2026-12-08
 category: suc-khoe
-imageQuery: "bedroom sleep night"
+imageQuery: bedroom sleep night
 tags:
-  - "mất ngủ"
-  - "giấc ngủ"
-  - "sức khỏe tinh thần"
+  - mất ngủ
+  - giấc ngủ
+  - sức khỏe tinh thần
 sources:
-  - name: "Wikipedia (English) – Insomnia"
-    url: "https://en.wikipedia.org/wiki/Insomnia"
-  - name: "Wikipedia (English) – Sleep hygiene"
-    url: "https://en.wikipedia.org/wiki/Sleep_hygiene"
-  - name: "Wikipedia (English) – Cognitive behavioral therapy for insomnia"
-    url: "https://en.wikipedia.org/wiki/Cognitive_behavioral_therapy_for_insomnia"
+  - name: Wikipedia (English) – Insomnia
+    url: https://en.wikipedia.org/wiki/Insomnia
+  - name: Wikipedia (English) – Sleep hygiene
+    url: https://en.wikipedia.org/wiki/Sleep_hygiene
+  - name: Wikipedia (English) – Cognitive behavioral therapy for insomnia
+    url: https://en.wikipedia.org/wiki/Cognitive_behavioral_therapy_for_insomnia
+images:
+  - src: /images/mat-ngu-10-thoi-quen-khoa-hoc-giup-ngu-ngon-hon/1.jpg
+    alt: Original bedroom of the last farmer of the "Vogtsbauernhof", Barbara Aberl; Black Forest Open Air Museum, Gutach, Germany.
+    author: H. Zell
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Vogtsbauernhof_-_Bedroom_01.JPG
+  - src: /images/mat-ngu-10-thoi-quen-khoa-hoc-giup-ngu-ngon-hon/2.jpg
+    alt: Historical bedroom in the farm house "Vogtsbauernhof" (built in 1612), Black Forest Open Air Museum, Gutach, Germany.
+    author: H. Zell
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Vogtsbauernhof_-_Bedroom_02.JPG
+  - src: /images/mat-ngu-10-thoi-quen-khoa-hoc-giup-ngu-ngon-hon/3.jpg
+    alt: Reconstruction of the bedchamber of Mary, Queen of Scots at Bolton Castle .
+    author: Martinvl
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:MaryQueenOfScots_bedchamber_Bolton.jpg
 ---
 
 Trằn trọc mãi không ngủ được, thức giấc giữa đêm rồi không ngủ lại, sáng dậy mệt mỏi như chưa ngủ. Đó là những biểu hiện của **mất ngủ**, vấn đề ngày càng phổ biến trong cuộc sống hiện đại.
@@ -28,6 +50,10 @@ Bạn có thể bị **mất ngủ** nếu:
 - Ban ngày mệt mỏi, khó tập trung, cáu gắt.
 
 Mất ngủ **mạn tính** là khi tình trạng này xảy ra ít nhất **3 đêm mỗi tuần**, kéo dài trên **3 tháng**.
+
+<!-- auto-img -->
+<figure><img src="/images/mat-ngu-10-thoi-quen-khoa-hoc-giup-ngu-ngon-hon/2.jpg" alt="Historical bedroom in the farm house &quot;Vogtsbauernhof&quot; (built in 1612), Black Forest Open Air Museum, Gutach, Germany." loading="lazy" /><figcaption>Historical bedroom in the farm house &quot;Vogtsbauernhof&quot; (built in 1612), Black Forest Open Air Museum, Gutach, Germany. <span class="credit">Ảnh: H. Zell / <a href="https://commons.wikimedia.org/wiki/File:Vogtsbauernhof_-_Bedroom_02.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## 10 thói quen giúp ngủ ngon
 
@@ -50,6 +76,10 @@ Mất ngủ **mạn tính** là khi tình trạng này xảy ra ít nhất **3 �
 **9. Nếu không ngủ được sau khoảng 20 phút, hãy rời giường.** Ra ngoài làm việc nhẹ nhàng trong ánh sáng dịu, như đọc sách giấy, và chỉ quay lại khi thấy buồn ngủ. Nằm trằn trọc càng làm bạn lo lắng hơn.
 
 **10. Tập thể dục đều đặn**, nhưng tránh vận động mạnh sát giờ ngủ.
+
+<!-- auto-img -->
+<figure><img src="/images/mat-ngu-10-thoi-quen-khoa-hoc-giup-ngu-ngon-hon/3.jpg" alt="Reconstruction of the bedchamber of Mary, Queen of Scots at Bolton Castle ." loading="lazy" /><figcaption>Reconstruction of the bedchamber of Mary, Queen of Scots at Bolton Castle. <span class="credit">Ảnh: Martinvl / <a href="https://commons.wikimedia.org/wiki/File:MaryQueenOfScots_bedchamber_Bolton.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Có nên dùng thuốc ngủ?
 

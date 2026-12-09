@@ -1,20 +1,28 @@
 ---
-title: "Lăng mộ Tutankhamun và \"lời nguyền xác ướp\" có thật không?"
-description: "Năm 1922, Howard Carter tìm thấy lăng mộ gần như nguyên vẹn của vị pharaoh trẻ Tutankhamun. Cái chết của người tài trợ sau đó đã khai sinh truyền thuyết về lời nguyền."
+title: Lăng mộ Tutankhamun và "lời nguyền xác ướp" có thật không?
+description: Năm 1922, Howard Carter tìm thấy lăng mộ gần như nguyên vẹn của vị pharaoh trẻ Tutankhamun. Cái chết của người tài trợ sau đó đã khai sinh truyền thuyết về lời nguyền.
 date: 2026-12-08
 category: lich-su
-imageQuery: "Tutankhamun mask"
+imageQuery: Tutankhamun mask
 tags:
-  - "Tutankhamun"
-  - "Ai Cập cổ đại"
-  - "khảo cổ"
+  - Tutankhamun
+  - Ai Cập cổ đại
+  - khảo cổ
 sources:
-  - name: "Wikipedia (English) – Tutankhamun"
-    url: "https://en.wikipedia.org/wiki/Tutankhamun"
-  - name: "Wikipedia (English) – Howard Carter"
-    url: "https://en.wikipedia.org/wiki/Howard_Carter"
-  - name: "Wikipedia (English) – Curse of the pharaohs"
-    url: "https://en.wikipedia.org/wiki/Curse_of_the_pharaohs"
+  - name: Wikipedia (English) – Tutankhamun
+    url: https://en.wikipedia.org/wiki/Tutankhamun
+  - name: Wikipedia (English) – Howard Carter
+    url: https://en.wikipedia.org/wiki/Howard_Carter
+  - name: Wikipedia (English) – Curse of the pharaohs
+    url: https://en.wikipedia.org/wiki/Curse_of_the_pharaohs
+images:
+  - src: /images/lang-mo-tutankhamun-va-loi-nguyen-xac-uop-co-that-khong/1.jpg
+    alt: Replica of the funerary mask of Tutankhamun.
+    author: -Merce- from Madrid, España
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Replica_of_the_funerary_mask_of_Tutankhamun_(4888400644).jpg
 ---
 
 Ngày **4/11/1922**, tại **Thung lũng các vị vua** ở Ai Cập, đội khai quật của nhà khảo cổ người Anh **Howard Carter** phát hiện một bậc thang đá dẫn xuống lòng đất. Đó là lối vào lăng mộ của **Tutankhamun**, phát hiện khảo cổ nổi tiếng nhất thế kỷ 20.

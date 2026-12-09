@@ -1,19 +1,27 @@
 ---
-title: "Chế độ máy bay trên điện thoại để làm gì? Không bật có nguy hiểm không?"
-description: "Tiếp viên luôn nhắc hành khách bật chế độ máy bay. Điện thoại khó có thể làm rơi máy bay, nhưng sóng điện thoại có thể gây tiếng ồn khó chịu cho phi công."
+title: Chế độ máy bay trên điện thoại để làm gì? Không bật có nguy hiểm không?
+description: Tiếp viên luôn nhắc hành khách bật chế độ máy bay. Điện thoại khó có thể làm rơi máy bay, nhưng sóng điện thoại có thể gây tiếng ồn khó chịu cho phi công.
 date: 2026-12-08
 category: kham-pha
-imageQuery: "airplane mode smartphone"
+imageQuery: airplane mode smartphone
 tags:
-  - "chế độ máy bay"
-  - "điện thoại"
-  - "an toàn hàng không"
-  - "sóng vô tuyến"
+  - chế độ máy bay
+  - điện thoại
+  - an toàn hàng không
+  - sóng vô tuyến
 sources:
-  - name: "Wikipedia (English) – Airplane mode"
-    url: "https://en.wikipedia.org/wiki/Airplane_mode"
-  - name: "Wikipedia (English) – Mobile phones on aircraft"
-    url: "https://en.wikipedia.org/wiki/Mobile_phones_on_aircraft"
+  - name: Wikipedia (English) – Airplane mode
+    url: https://en.wikipedia.org/wiki/Airplane_mode
+  - name: Wikipedia (English) – Mobile phones on aircraft
+    url: https://en.wikipedia.org/wiki/Mobile_phones_on_aircraft
+images:
+  - src: /images/che-do-may-bay-tren-dien-thoai-de-lam-gi-khong-bat-co-nguy-hiem-khong/1.jpg
+    alt: Smartphone display screen with time and icons
+    author: Skitterphoto
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Smartphone_display_screen.jpg
 ---
 
 "Quý khách vui lòng tắt nguồn hoặc chuyển điện thoại sang **chế độ máy bay**." Câu nhắc nhở quen thuộc này vang lên trên mọi chuyến bay. Nhưng nếu quên không bật thì sao? Máy bay có gặp nguy hiểm không?

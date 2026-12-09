@@ -1,18 +1,33 @@
 ---
-title: "Bà Triệu – \"muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ\""
-description: "Năm 248, người con gái đất Cửu Chân Triệu Thị Trinh dựng cờ khởi nghĩa chống quân Đông Ngô. Câu nói bất hủ của bà trở thành biểu tượng cho ý chí của phụ nữ Việt."
+title: Bà Triệu – "muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ"
+description: Năm 248, người con gái đất Cửu Chân Triệu Thị Trinh dựng cờ khởi nghĩa chống quân Đông Ngô. Câu nói bất hủ của bà trở thành biểu tượng cho ý chí của phụ nữ Việt.
 date: 2026-12-09
 category: lich-su
-imageQuery: "Ba Trieu temple Thanh Hoa"
+imageQuery: Ba Trieu temple Thanh Hoa
 tags:
-  - "Bà Triệu"
-  - "khởi nghĩa"
-  - "lịch sử Việt Nam"
+  - Bà Triệu
+  - khởi nghĩa
+  - lịch sử Việt Nam
 sources:
-  - name: "Wikipedia – Bà Triệu"
-    url: "https://vi.wikipedia.org/wiki/Bà_Triệu"
-  - name: "Wikipedia (English) – Lady Triệu"
-    url: "https://en.wikipedia.org/wiki/Lady_Triệu"
+  - name: Wikipedia – Bà Triệu
+    url: https://vi.wikipedia.org/wiki/Bà_Triệu
+  - name: Wikipedia (English) – Lady Triệu
+    url: https://en.wikipedia.org/wiki/Lady_Triệu
+images:
+  - src: /images/ba-trieu-muon-cuoi-con-gio-manh-dap-luong-song-du/1.jpeg
+    alt: Ba Trieu 2 Temple, Trieu Loc, Hau Loc, Thanh Hoa
+    author: Linhcandng ( thảo luận )
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_B%C3%A0_Tri%E1%BB%87u_2,_Tri%E1%BB%87u_L%E1%BB%99c,_H%E1%BA%ADu_L%E1%BB%99c,_Thanh_H%C3%B3a.jpeg
+  - src: /images/ba-trieu-muon-cuoi-con-gio-manh-dap-luong-song-du/2.jpg
+    alt: Statue of Ba Trieu at the temple on Nua mountain in Tan Ninh commune, in Trieu Son district, in Thanh Hoa province.
+    author: Doãn Hiệu
+    license: CC BY-SA 3.0
+    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:TuongBaTrieu.jpg
 ---
 
 "Tôi muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ, chém cá kình ở biển Đông, đánh đuổi quân Ngô, giành lại giang sơn, cởi ách nô lệ, chứ không chịu khom lưng làm tì thiếp cho người!"
@@ -24,6 +39,10 @@ Câu nói nổi tiếng ấy được lưu truyền là của **Bà Triệu** (T
 Sau thất bại của khởi nghĩa Hai Bà Trưng (năm 43), nước ta tiếp tục chịu sự đô hộ của phương Bắc. Đến thế kỷ 3, Trung Quốc chia ba thời Tam Quốc, vùng đất nước ta khi ấy (Giao Châu) thuộc quyền cai trị của nhà **Đông Ngô**.
 
 Chính quyền đô hộ áp đặt sưu cao thuế nặng, bắt dân cống nạp sản vật quý, khiến nhân dân vô cùng khổ cực.
+
+<!-- auto-img -->
+<figure><img src="/images/ba-trieu-muon-cuoi-con-gio-manh-dap-luong-song-du/2.jpg" alt="Statue of Ba Trieu at the temple on Nua mountain in Tan Ninh commune, in Trieu Son district, in Thanh Hoa province." loading="lazy" /><figcaption>Statue of Ba Trieu at the temple on Nua mountain in Tan Ninh commune, in Trieu Son district, in Thanh Hoa province. <span class="credit">Ảnh: Doãn Hiệu / <a href="https://commons.wikimedia.org/wiki/File:TuongBaTrieu.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Người con gái đất Cửu Chân
 

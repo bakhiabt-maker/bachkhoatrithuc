@@ -1,21 +1,42 @@
 ---
-title: "Vì sao mặc áo đen ngoài nắng lại nóng hơn áo trắng?"
-description: "Hai chiếc áo cùng chất liệu, phơi nắng như nhau, chiếc đen nóng hơn rõ rệt. Nguyên nhân là màu sắc quyết định vật hấp thụ hay phản xạ ánh sáng."
+title: Vì sao mặc áo đen ngoài nắng lại nóng hơn áo trắng?
+description: Hai chiếc áo cùng chất liệu, phơi nắng như nhau, chiếc đen nóng hơn rõ rệt. Nguyên nhân là màu sắc quyết định vật hấp thụ hay phản xạ ánh sáng.
 date: 2026-12-07
 category: khoa-hoc
-imageQuery: "black and white clothing sun"
+imageQuery: black and white clothing sun
 tags:
-  - "màu sắc"
-  - "hấp thụ ánh sáng"
-  - "nhiệt"
-  - "quần áo mùa hè"
+  - màu sắc
+  - hấp thụ ánh sáng
+  - nhiệt
+  - quần áo mùa hè
 sources:
-  - name: "Wikipedia (English) – Absorption (electromagnetic radiation)"
-    url: "https://en.wikipedia.org/wiki/Absorption_(electromagnetic_radiation)"
-  - name: "Wikipedia (English) – Albedo"
-    url: "https://en.wikipedia.org/wiki/Albedo"
-  - name: "Wikipedia (English) – Black body"
-    url: "https://en.wikipedia.org/wiki/Black_body"
+  - name: Wikipedia (English) – Absorption (electromagnetic radiation)
+    url: https://en.wikipedia.org/wiki/Absorption_(electromagnetic_radiation)
+  - name: Wikipedia (English) – Albedo
+    url: https://en.wikipedia.org/wiki/Albedo
+  - name: Wikipedia (English) – Black body
+    url: https://en.wikipedia.org/wiki/Black_body
+images:
+  - src: /images/vi-sao-mac-ao-den-ngoai-nang-lai-nong-hon-ao-trang/1.jpg
+    alt: Model Rosie Robinson photographed on a bed in her house.
+    author: Lies Thru a Lens 
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Model_Rosie_on_a_bed_-_In_Black_and_White_(14192377223).jpg
+  - src: /images/vi-sao-mac-ao-den-ngoai-nang-lai-nong-hon-ao-trang/2.jpg
+    alt: Southern Sun, an Avro 618 Ten, ca.
+    author: Không rõ
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:StateLibQld_1_112632_Southern_Sun,_an_Avro_618_Ten,_ca._1930.jpg
+  - src: /images/vi-sao-mac-ao-den-ngoai-nang-lai-nong-hon-ao-trang/3.jpg
+    alt: Run to the Sun is a swimsuit and women's fashion store in Anchorage, Alaska.
+    author: Frank Kovalchek from USA
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Scenes_from_the_Run_to_the_Sun_Fashion_Show,_Anchorage,_Alaska_(IMG_0199a)_(3515085567).jpg
 ---
 
 Đi ngoài trời nắng gắt mùa hè, nếu mặc áo màu đen, bạn sẽ thấy lưng nóng ran chỉ sau vài phút. Ô tô màu đen để ngoài nắng cũng nóng hơn ô tô màu trắng. Vì sao màu sắc lại ảnh hưởng tới nhiệt độ?
@@ -29,9 +50,17 @@ sources:
 
 Áo **trắng** phản xạ gần như mọi màu ánh sáng nhìn thấy, nên hấp thụ ít. Áo **đen** hấp thụ gần như toàn bộ ánh sáng nhìn thấy, nên năng lượng ấy biến thành nhiệt, làm áo nóng lên. Các màu khác nằm ở giữa: áo màu sẫm nóng hơn áo màu nhạt.
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-mac-ao-den-ngoai-nang-lai-nong-hon-ao-trang/2.jpg" alt="Southern Sun, an Avro 618 Ten, ca." loading="lazy" /><figcaption>Southern Sun, an Avro 618 Ten, ca. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:StateLibQld_1_112632_Southern_Sun,_an_Avro_618_Ten,_ca._1930.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Thí nghiệm đơn giản
 
 Đặt hai tờ giấy (một đen, một trắng) ra nắng, sau 10–15 phút sờ vào hoặc đo bằng nhiệt kế, tờ đen sẽ nóng hơn rõ rệt. Bạn cũng có thể đặt hai viên đá cùng cỡ lên hai tờ giấy – viên trên giấy đen sẽ tan nhanh hơn.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-mac-ao-den-ngoai-nang-lai-nong-hon-ao-trang/3.jpg" alt="Run to the Sun is a swimsuit and women's fashion store in Anchorage, Alaska." loading="lazy" /><figcaption>Run to the Sun is a swimsuit and women's fashion store in Anchorage, Alaska. <span class="credit">Ảnh: Frank Kovalchek from USA / <a href="https://commons.wikimedia.org/wiki/File:Scenes_from_the_Run_to_the_Sun_Fashion_Show,_Anchorage,_Alaska_(IMG_0199a)_(3515085567).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Vậy tại sao người sa mạc mặc áo đen?
 

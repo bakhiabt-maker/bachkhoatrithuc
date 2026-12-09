@@ -1,19 +1,40 @@
 ---
 title: "Đau mắt đỏ: lây thế nào và chăm sóc sao cho đúng?"
-description: "Đau mắt đỏ (viêm kết mạc) thường bùng phát vào mùa hè – thu, lây rất nhanh trong trường học, gia đình. Phần lớn tự khỏi, nhưng tự ý nhỏ thuốc sai có thể làm bệnh nặng thêm."
+description: Đau mắt đỏ (viêm kết mạc) thường bùng phát vào mùa hè – thu, lây rất nhanh trong trường học, gia đình. Phần lớn tự khỏi, nhưng tự ý nhỏ thuốc sai có thể làm bệnh nặng thêm.
 date: 2026-12-09
 category: suc-khoe
-imageQuery: "conjunctivitis eye"
+imageQuery: conjunctivitis eye
 tags:
-  - "đau mắt đỏ"
-  - "viêm kết mạc"
-  - "bệnh truyền nhiễm"
-  - "chăm sóc mắt"
+  - đau mắt đỏ
+  - viêm kết mạc
+  - bệnh truyền nhiễm
+  - chăm sóc mắt
 sources:
-  - name: "Wikipedia (English) – Conjunctivitis"
-    url: "https://en.wikipedia.org/wiki/Conjunctivitis"
-  - name: "Wikipedia – Viêm kết mạc"
-    url: "https://vi.wikipedia.org/wiki/Viêm_kết_mạc"
+  - name: Wikipedia (English) – Conjunctivitis
+    url: https://en.wikipedia.org/wiki/Conjunctivitis
+  - name: Wikipedia – Viêm kết mạc
+    url: https://vi.wikipedia.org/wiki/Viêm_kết_mạc
+images:
+  - src: /images/dau-mat-do-lay-the-nao-va-cham-soc-sao-cho-dung/1.jpg
+    alt: Conjunctivitis eye 2026
+    author: Aykhan Zayedzadeh
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Conjunctivitis_eye_2026_23.jpg
+  - src: /images/dau-mat-do-lay-the-nao-va-cham-soc-sao-cho-dung/2.png
+    alt: Conjunctivitis in the left eye .
+    author: Raimundo Pastor
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Conjuntivitis_(RPS_03-06-2015).png
+  - src: /images/dau-mat-do-lay-the-nao-va-cham-soc-sao-cho-dung/3.jpg
+    alt: Este caso de conjuntivitis por gonorrea como resultado la ceguera parcial debido a la propagación de bacterias de gonorrea.
+    author: Không rõ
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Conjunctivitis_5174.jpg
 ---
 
 Mắt đỏ, cộm như có cát, chảy nước mắt, sáng ngủ dậy hai mí dính chặt vì ghèn – đó là những dấu hiệu quen thuộc của **đau mắt đỏ**, tên y học là **viêm kết mạc**. Tại Việt Nam, bệnh thường bùng phát thành dịch vào khoảng **tháng 7 đến tháng 10**.
@@ -27,6 +48,10 @@ Mắt đỏ, cộm như có cát, chảy nước mắt, sáng ngủ dậy hai m�
 - **Dị ứng**: ngứa nhiều, thường cả hai mắt, không lây.
 - **Kích ứng** do khói bụi, hóa chất, nước hồ bơi.
 
+<!-- auto-img -->
+<figure><img src="/images/dau-mat-do-lay-the-nao-va-cham-soc-sao-cho-dung/2.png" alt="Conjunctivitis in the left eye ." loading="lazy" /><figcaption>Conjunctivitis in the left eye. <span class="credit">Ảnh: Raimundo Pastor / <a href="https://commons.wikimedia.org/wiki/File:Conjuntivitis_(RPS_03-06-2015).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Lây qua đường nào?
 
 Đau mắt đỏ do virus và vi khuẩn **không lây qua việc nhìn vào mắt người bệnh** như nhiều người vẫn nghĩ. Bệnh lây chủ yếu qua:
@@ -35,6 +60,10 @@ Mắt đỏ, cộm như có cát, chảy nước mắt, sáng ngủ dậy hai m�
 - **Dùng chung** khăn mặt, gối, chậu rửa mặt, kính, thuốc nhỏ mắt.
 - **Giọt bắn** khi người bệnh ho, hắt hơi (với loại virus đường hô hấp).
 - Bể bơi không đảm bảo vệ sinh.
+
+<!-- auto-img -->
+<figure><img src="/images/dau-mat-do-lay-the-nao-va-cham-soc-sao-cho-dung/3.jpg" alt="Este caso de conjuntivitis por gonorrea como resultado la ceguera parcial debido a la propagación de bacterias de gonorrea." loading="lazy" /><figcaption>Este caso de conjuntivitis por gonorrea como resultado la ceguera parcial debido a la propagación de bacterias de gonorrea. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:Conjunctivitis_5174.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Chăm sóc tại nhà
 

@@ -1,20 +1,42 @@
 ---
-title: "Thời đại Hùng Vương và nhà nước Văn Lang"
-description: "Nhà nước Văn Lang của các vua Hùng được coi là nhà nước đầu tiên của người Việt, gắn với văn hóa Đông Sơn rực rỡ và tín ngưỡng thờ cúng Hùng Vương."
+title: Thời đại Hùng Vương và nhà nước Văn Lang
+description: Nhà nước Văn Lang của các vua Hùng được coi là nhà nước đầu tiên của người Việt, gắn với văn hóa Đông Sơn rực rỡ và tín ngưỡng thờ cúng Hùng Vương.
 date: 2026-12-07
 category: lich-su
-imageQuery: "Hung Kings Temple Phu Tho"
+imageQuery: Hung Kings Temple Phu Tho
 tags:
-  - "Hùng Vương"
-  - "Văn Lang"
-  - "lịch sử Việt Nam"
+  - Hùng Vương
+  - Văn Lang
+  - lịch sử Việt Nam
 sources:
-  - name: "Wikipedia – Hùng Vương"
-    url: "https://vi.wikipedia.org/wiki/Hùng_Vương"
-  - name: "Wikipedia – Văn Lang"
-    url: "https://vi.wikipedia.org/wiki/Văn_Lang"
-  - name: "Wikipedia (English) – Hùng king"
-    url: "https://en.wikipedia.org/wiki/Hùng_king"
+  - name: Wikipedia – Hùng Vương
+    url: https://vi.wikipedia.org/wiki/Hùng_Vương
+  - name: Wikipedia – Văn Lang
+    url: https://vi.wikipedia.org/wiki/Văn_Lang
+  - name: Wikipedia (English) – Hùng king
+    url: https://en.wikipedia.org/wiki/Hùng_king
+images:
+  - src: /images/thoi-dai-hung-vuong-va-nha-nuoc-van-lang/1.jpg
+    alt: Với chủ đề “Trở về cội nguồn văn hóa dân tộc”, DLVH Suối Tiên đã xây dựng đền thờ Quốc Tổ Hùng Vương để thể hiện lòng biết ơn sâu sắc các vu
+    author: Xuannguyen1133
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_Th%E1%BB%9D_H%C3%B9ng_V%C6%B0%C6%A1ng_-_Su%E1%BB%91i_Ti%C3%AAn.jpg
+  - src: /images/thoi-dai-hung-vuong-va-nha-nuoc-van-lang/2.jpg
+    alt: Suoi Tien, den tho Vua Hung
+    author: trungydang
+    license: CC BY 3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Suoi_Tien,_den_tho_Vua_Hung_-_panoramio.jpg
+  - src: /images/thoi-dai-hung-vuong-va-nha-nuoc-van-lang/3.jpg
+    alt: Hùng Kings temples in Ho Chi Minh City
+    author: Phương Huy
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_H%C3%B9ng_%E1%BB%9F_Q4_n%C4%83m_2022_(ph%E1%BB%A7_th%E1%BB%9D_Th%C3%A1nh_m%E1%BA%ABu_S%C3%B2ng_S%C6%A1n-Li%E1%BB%85u_H%E1%BA%A1nh)_(1).jpg
 ---
 
 "Dù ai đi ngược về xuôi / Nhớ ngày giỗ Tổ mùng Mười tháng Ba." Mỗi năm, hàng triệu người Việt hướng về **Đền Hùng** (Phú Thọ) để tưởng nhớ các **vua Hùng**, những người được coi là có công dựng nước.
@@ -27,9 +49,17 @@ Truyền thuyết **"Con Rồng cháu Tiên"** kể rằng **Lạc Long Quân** 
 
 Sử cũ chép có **18 đời vua Hùng**, nhưng các nhà sử học hiện đại cho rằng con số này mang tính ước lệ, có thể chỉ 18 chi hoặc nhiều thế hệ.
 
+<!-- auto-img -->
+<figure><img src="/images/thoi-dai-hung-vuong-va-nha-nuoc-van-lang/2.jpg" alt="Suoi Tien, den tho Vua Hung" loading="lazy" /><figcaption>Suoi Tien, den tho Vua Hung. <span class="credit">Ảnh: trungydang / <a href="https://commons.wikimedia.org/wiki/File:Suoi_Tien,_den_tho_Vua_Hung_-_panoramio.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Thời gian tồn tại
 
 Theo các nhà nghiên cứu hiện đại, nhà nước Văn Lang hình thành vào khoảng **thế kỷ 7 TCN** và kết thúc khoảng năm **258 TCN** (theo một số tài liệu là 208 TCN), khi **Thục Phán An Dương Vương** hợp nhất Văn Lang với **Âu Việt**, lập ra nhà nước **Âu Lạc**.
+
+<!-- auto-img -->
+<figure><img src="/images/thoi-dai-hung-vuong-va-nha-nuoc-van-lang/3.jpg" alt="Hùng Kings temples in Ho Chi Minh City" loading="lazy" /><figcaption>Hùng Kings temples in Ho Chi Minh City. <span class="credit">Ảnh: Phương Huy / <a href="https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_H%C3%B9ng_%E1%BB%9F_Q4_n%C4%83m_2022_(ph%E1%BB%A7_th%E1%BB%9D_Th%C3%A1nh_m%E1%BA%ABu_S%C3%B2ng_S%C6%A1n-Li%E1%BB%85u_H%E1%BA%A1nh)_(1).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Tổ chức nhà nước
 

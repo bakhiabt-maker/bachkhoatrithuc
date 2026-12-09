@@ -1,18 +1,39 @@
 ---
-title: "Bình Ngô đại cáo – áng \"thiên cổ hùng văn\" của Nguyễn Trãi"
-description: "Năm 1428, Nguyễn Trãi thay lời Lê Lợi soạn Bình Ngô đại cáo, tổng kết cuộc kháng chiến mười năm và khẳng định nền độc lập của Đại Việt với tư tưởng nhân nghĩa sâu sắc."
+title: Bình Ngô đại cáo – áng "thiên cổ hùng văn" của Nguyễn Trãi
+description: Năm 1428, Nguyễn Trãi thay lời Lê Lợi soạn Bình Ngô đại cáo, tổng kết cuộc kháng chiến mười năm và khẳng định nền độc lập của Đại Việt với tư tưởng nhân nghĩa sâu sắc.
 date: 2026-12-09
 category: lich-su
-imageQuery: "Nguyen Trai statue"
+imageQuery: Nguyen Trai statue
 tags:
-  - "Nguyễn Trãi"
-  - "Bình Ngô đại cáo"
-  - "văn học"
+  - Nguyễn Trãi
+  - Bình Ngô đại cáo
+  - văn học
 sources:
-  - name: "Wikipedia – Bình Ngô đại cáo"
-    url: "https://vi.wikipedia.org/wiki/Bình_Ngô_đại_cáo"
-  - name: "Wikipedia (English) – Nguyễn Trãi"
-    url: "https://en.wikipedia.org/wiki/Nguyễn_Trãi"
+  - name: Wikipedia – Bình Ngô đại cáo
+    url: https://vi.wikipedia.org/wiki/Bình_Ngô_đại_cáo
+  - name: Wikipedia (English) – Nguyễn Trãi
+    url: https://en.wikipedia.org/wiki/Nguyễn_Trãi
+images:
+  - src: /images/binh-ngo-dai-cao-ang-thien-co-hung-van-cua-nguyen-trai/1.jpg
+    alt: Tượng ông Nguyễn Trãi ở Công viên Nguyễn Trãi, phường Kiến Hưng, nội thành Hà Nội.
+    author: vi:User:NHHP
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Statue_of_Nguyen_Trai.jpg
+  - src: /images/binh-ngo-dai-cao-ang-thien-co-hung-van-cua-nguyen-trai/2.jpg
+    alt: Statues of Trần Hưng Đạo in Ho Chi Minh City
+    author: Phương Huy
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Tu_vi%E1%BB%87n_V%C4%A9nh_Nghi%C3%AAm,_trong_Ph%E1%BA%ADt_%C4%91i%E1%BB%87n_(t%C6%B0%E1%BB%A3ng_th%E1%BB%9D_Tr%E1%BA%A7n_H%C6%B0ng_%C4%90%E1%BA%A1o_v%C3%A0_Nguy%E1%BB%85n_Tr%C3%A3i)_(1).jpg
+  - src: /images/binh-ngo-dai-cao-ang-thien-co-hung-van-cua-nguyen-trai/3.jpg
+    alt: This is the primary image of the goddess Thien Hau at Thien Hau Temple, Nguyen Trai Street, Cho Lon, Ho Chi Minh City.
+    author: DoktorMax
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Thien_Hau_portrait.jpg
 ---
 
 "Việc nhân nghĩa cốt ở yên dân / Quân điếu phạt trước lo trừ bạo..." Những câu mở đầu của **"Bình Ngô đại cáo"** đã trở nên quen thuộc với bao thế hệ học sinh Việt Nam. Tác phẩm được ví là **"thiên cổ hùng văn"**, áng văn hùng tráng muôn đời.
@@ -23,11 +44,19 @@ sources:
 
 "Cáo" là một thể văn chính luận cổ, thường được vua chúa dùng để công bố sự kiện trọng đại.
 
+<!-- auto-img -->
+<figure><img src="/images/binh-ngo-dai-cao-ang-thien-co-hung-van-cua-nguyen-trai/2.jpg" alt="Statues of Trần Hưng Đạo in Ho Chi Minh City" loading="lazy" /><figcaption>Statues of Trần Hưng Đạo in Ho Chi Minh City. <span class="credit">Ảnh: Phương Huy / <a href="https://commons.wikimedia.org/wiki/File:Tu_vi%E1%BB%87n_V%C4%A9nh_Nghi%C3%AAm,_trong_Ph%E1%BA%ADt_%C4%91i%E1%BB%87n_(t%C6%B0%E1%BB%A3ng_th%E1%BB%9D_Tr%E1%BA%A7n_H%C6%B0ng_%C4%90%E1%BA%A1o_v%C3%A0_Nguy%E1%BB%85n_Tr%C3%A3i)_(1).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Nguyễn Trãi là ai?
 
 **Nguyễn Trãi** (1380–1442) là nhà quân sự, chính trị, nhà thơ lớn. Ông là cháu ngoại của Trần Nguyên Đán và từng đỗ Thái học sinh (tiến sĩ) thời nhà Hồ.
 
 Ông tham gia nghĩa quân Lam Sơn, là **quân sư** đắc lực của Lê Lợi, soạn nhiều thư từ, văn bản ngoại giao giúp "đánh vào lòng địch". Ngoài Bình Ngô đại cáo, ông còn để lại **"Quân trung từ mệnh tập"**, **"Ức Trai thi tập"**, **"Quốc âm thi tập"** (một trong những tập thơ chữ Nôm sớm nhất còn lại).
+
+<!-- auto-img -->
+<figure><img src="/images/binh-ngo-dai-cao-ang-thien-co-hung-van-cua-nguyen-trai/3.jpg" alt="This is the primary image of the goddess Thien Hau at Thien Hau Temple, Nguyen Trai Street, Cho Lon, Ho Chi Minh City." loading="lazy" /><figcaption>This is the primary image of the goddess Thien Hau at Thien Hau Temple, Nguyen Trai Street, Cho Lon, Ho Chi Minh City. <span class="credit">Ảnh: DoktorMax / <a href="https://commons.wikimedia.org/wiki/File:Thien_Hau_portrait.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Nội dung chính
 

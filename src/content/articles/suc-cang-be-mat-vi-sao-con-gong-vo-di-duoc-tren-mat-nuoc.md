@@ -1,21 +1,43 @@
 ---
 title: "Sức căng bề mặt: vì sao con gọng vó đi được trên mặt nước?"
-description: "Kim khâu có thể nổi trên nước, giọt nước tròn như hạt ngọc, côn trùng chạy trên mặt ao. Tất cả nhờ một \"lớp màng\" vô hình gọi là sức căng bề mặt."
+description: Kim khâu có thể nổi trên nước, giọt nước tròn như hạt ngọc, côn trùng chạy trên mặt ao. Tất cả nhờ một "lớp màng" vô hình gọi là sức căng bề mặt.
 date: 2026-12-09
 category: khoa-hoc
-imageQuery: "water strider insect"
+imageQuery: water strider insect
 tags:
-  - "sức căng bề mặt"
-  - "phân tử nước"
-  - "gọng vó"
-  - "thí nghiệm"
+  - sức căng bề mặt
+  - phân tử nước
+  - gọng vó
+  - thí nghiệm
 sources:
-  - name: "Wikipedia (English) – Surface tension"
-    url: "https://en.wikipedia.org/wiki/Surface_tension"
-  - name: "Wikipedia – Sức căng bề mặt"
-    url: "https://vi.wikipedia.org/wiki/Sức_căng_bề_mặt"
-  - name: "Wikipedia (English) – Gerridae"
-    url: "https://en.wikipedia.org/wiki/Gerridae"
+  - name: Wikipedia (English) – Surface tension
+    url: https://en.wikipedia.org/wiki/Surface_tension
+  - name: Wikipedia – Sức căng bề mặt
+    url: https://vi.wikipedia.org/wiki/Sức_căng_bề_mặt
+  - name: Wikipedia (English) – Gerridae
+    url: https://en.wikipedia.org/wiki/Gerridae
+images:
+  - src: /images/suc-cang-be-mat-vi-sao-con-gong-vo-di-duoc-tren-mat-nuoc/1.jpg
+    alt: Water strider ( Gerridae sp.
+    author: Charles J. Sharp
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Water_strider_(Gerridae_sp.)_Makiling.jpg
+  - src: /images/suc-cang-be-mat-vi-sao-con-gong-vo-di-duoc-tren-mat-nuoc/2.jpg
+    alt: Pond skaters ( Gerris lacustris ), Crockford Stream, Hampshire
+    author: Charles J. Sharp
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Pond_skaters_(Gerris_lacustris).jpg
+  - src: /images/suc-cang-be-mat-vi-sao-con-gong-vo-di-duoc-tren-mat-nuoc/3.jpg
+    alt: This picture shows nicely how the animal can walk on water surface.
+    author: Vid Pogacnik
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Water_strider_on_Natisone_river.jpg
 ---
 
 Trên mặt ao hồ ở quê, bạn có thể bắt gặp những con **gọng vó** (còn gọi là con nhện nước) chạy thoăn thoắt trên mặt nước mà không chìm. Thả nhẹ một chiếc kim khâu lên mặt cốc nước, nó cũng có thể nổi. Bí mật là **sức căng bề mặt**.
@@ -26,12 +48,20 @@ Phân tử nước hút nhau rất mạnh nhờ **liên kết hydro**. Một ph�
 
 Kết quả là lớp phân tử bề mặt co lại, chặt hơn, hoạt động giống như một **tấm màng đàn hồi** căng ra. Nước có sức căng bề mặt **thuộc loại cao nhất** trong các chất lỏng thông thường (chỉ thua một số chất như thủy ngân).
 
+<!-- auto-img -->
+<figure><img src="/images/suc-cang-be-mat-vi-sao-con-gong-vo-di-duoc-tren-mat-nuoc/2.jpg" alt="Pond skaters ( Gerris lacustris ), Crockford Stream, Hampshire" loading="lazy" /><figcaption>Pond skaters ( Gerris lacustris ), Crockford Stream, Hampshire. <span class="credit">Ảnh: Charles J. Sharp / <a href="https://commons.wikimedia.org/wiki/File:Pond_skaters_(Gerris_lacustris).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Những hiện tượng quen thuộc
 
 - **Giọt nước tròn**: sức căng bề mặt kéo nước về hình dạng có diện tích nhỏ nhất – hình cầu.
 - **Cốc nước đầy "vồng" lên** trên miệng cốc mà chưa tràn.
 - **Kim khâu, kẹp giấy nổi**: nếu đặt nhẹ, chúng chỉ làm mặt nước lõm xuống mà không xuyên thủng "màng".
 - **Bong bóng xà phòng** giữ được hình dạng nhờ màng chất lỏng mỏng.
+
+<!-- auto-img -->
+<figure><img src="/images/suc-cang-be-mat-vi-sao-con-gong-vo-di-duoc-tren-mat-nuoc/3.jpg" alt="This picture shows nicely how the animal can walk on water surface." loading="lazy" /><figcaption>This picture shows nicely how the animal can walk on water surface. <span class="credit">Ảnh: Vid Pogacnik / <a href="https://commons.wikimedia.org/wiki/File:Water_strider_on_Natisone_river.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Con gọng vó có "bí kíp" gì?
 

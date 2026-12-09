@@ -13,6 +13,27 @@ sources:
     url: https://en.wikipedia.org/wiki/Library_of_Alexandria
   - name: Wikipedia (English) – Destruction of the Library of Alexandria
     url: https://en.wikipedia.org/wiki/Destruction_of_the_Library_of_Alexandria
+images:
+  - src: /images/thu-vien-alexandria-thuc-su-bi-pha-huy-nhu-the-nao/1.jpg
+    alt: The interior of the Bibliotheca Alexandrina
+    author: "Original: Mono Abo-Abda Derivative work: Radomianin"
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Bibliotiqa_Alexandria_9_edited.jpg
+  - src: /images/thu-vien-alexandria-thuc-su-bi-pha-huy-nhu-the-nao/2.jpg
+    alt: Bibliotheca Alexandrina outer pool elaborate art.
+    author: Vyacheslav Argenberg
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Egypt,_Alexandria,_Bibliotheca_Alexandrina_2.jpg
+  - src: /images/thu-vien-alexandria-thuc-su-bi-pha-huy-nhu-the-nao/3.jpg
+    alt: Exterior view of the Bibliotheca Alexandrina, showing the building’s distinctive facade and architectural design in Alexandria, Egypt.
+    author: Hassan Hamdy wahidy
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Bibliotheca_Alexandrina_GLAM_EGY_05.jpg
 ---
 
 Thư viện Alexandria là biểu tượng cho tri thức cổ đại. Câu chuyện nó bị thiêu rụi trong một ngày, cuốn theo hàng trăm nghìn cuộn sách, đã khiến bao thế hệ tiếc nuối. Nhưng sự thật phức tạp hơn nhiều.
@@ -27,6 +48,10 @@ Con số "400.000 – 700.000 cuộn" thường được nhắc tới, nhưng c�
 
 
 
+<!-- auto-img -->
+<figure><img src="/images/thu-vien-alexandria-thuc-su-bi-pha-huy-nhu-the-nao/2.jpg" alt="Bibliotheca Alexandrina outer pool elaborate art." loading="lazy" /><figcaption>Bibliotheca Alexandrina outer pool elaborate art. <span class="credit">Ảnh: Vyacheslav Argenberg / <a href="https://commons.wikimedia.org/wiki/File:Egypt,_Alexandria,_Bibliotheca_Alexandrina_2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Nơi hội tụ trí tuệ
 
 Nhiều học giả lừng danh đã làm việc tại đây:
@@ -36,6 +61,10 @@ Nhiều học giả lừng danh đã làm việc tại đây:
 - Các học giả dịch kinh Cựu Ước sang tiếng Hy Lạp.
 
 
+
+<!-- auto-img -->
+<figure><img src="/images/thu-vien-alexandria-thuc-su-bi-pha-huy-nhu-the-nao/3.jpg" alt="Exterior view of the Bibliotheca Alexandrina, showing the building’s distinctive facade and architectural design in Alexandria, Egypt." loading="lazy" /><figcaption>Exterior view of the Bibliotheca Alexandrina, showing the building’s distinctive facade and architectural design in Alexandria, Egypt. <span class="credit">Ảnh: Hassan Hamdy wahidy / <a href="https://commons.wikimedia.org/wiki/File:Bibliotheca_Alexandrina_GLAM_EGY_05.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Lụi tàn qua nhiều thế kỷ
 

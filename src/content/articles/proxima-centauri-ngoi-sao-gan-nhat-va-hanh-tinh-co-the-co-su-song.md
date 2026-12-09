@@ -1,21 +1,42 @@
 ---
-title: "Proxima Centauri – ngôi sao gần nhất và hành tinh có thể có sự sống?"
-description: "Cách chúng ta 4,24 năm ánh sáng, Proxima Centauri là ngôi sao gần Mặt Trời nhất. Quanh nó có ít nhất một hành tinh nằm trong \"vùng có thể sống được\"."
+title: Proxima Centauri – ngôi sao gần nhất và hành tinh có thể có sự sống?
+description: Cách chúng ta 4,24 năm ánh sáng, Proxima Centauri là ngôi sao gần Mặt Trời nhất. Quanh nó có ít nhất một hành tinh nằm trong "vùng có thể sống được".
 date: 2026-12-09
 category: vu-tru
-imageQuery: "Proxima Centauri Hubble"
+imageQuery: Proxima Centauri Hubble
 tags:
-  - "Proxima Centauri"
-  - "ngoại hành tinh"
-  - "Alpha Centauri"
-  - "sao lùn đỏ"
+  - Proxima Centauri
+  - ngoại hành tinh
+  - Alpha Centauri
+  - sao lùn đỏ
 sources:
-  - name: "Wikipedia (English) – Proxima Centauri"
-    url: "https://en.wikipedia.org/wiki/Proxima_Centauri"
-  - name: "Wikipedia (English) – Proxima Centauri b"
-    url: "https://en.wikipedia.org/wiki/Proxima_Centauri_b"
-  - name: "Wikipedia (English) – Alpha Centauri"
-    url: "https://en.wikipedia.org/wiki/Alpha_Centauri"
+  - name: Wikipedia (English) – Proxima Centauri
+    url: https://en.wikipedia.org/wiki/Proxima_Centauri
+  - name: Wikipedia (English) – Proxima Centauri b
+    url: https://en.wikipedia.org/wiki/Proxima_Centauri_b
+  - name: Wikipedia (English) – Alpha Centauri
+    url: https://en.wikipedia.org/wiki/Alpha_Centauri
+images:
+  - src: /images/proxima-centauri-ngoi-sao-gan-nhat-va-hanh-tinh-co-the-co-su-song/1.jpg
+    alt: "Shining brightly in this Hubble image is our closest stellar neighbour: Proxima Centauri."
+    author: Hubble ESA
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:New_shot_of_Proxima_Centauri,_our_nearest_neighbour_(10581847073).jpg
+  - src: /images/proxima-centauri-ngoi-sao-gan-nhat-va-hanh-tinh-co-the-co-su-song/2.jpg
+    alt: The closest star system to the Earth is the famous Alpha Centauri group.
+    author: ESA/Hubble & NASA
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Best_image_of_Alpha_Centauri_A_and_B.jpg
+  - src: /images/proxima-centauri-ngoi-sao-gan-nhat-va-hanh-tinh-co-the-co-su-song/3.png
+    alt: The nearest star system, the trinary star Alpha Centauri, hangs above the horizon of Saturn.
+    author: NASA/JPL/Space Science Institute
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Alpha_Centauri_AB_over_limb_of_Saturn_PIA10406.png
 ---
 
 Ngoài Mặt Trời, ngôi sao gần chúng ta nhất là **Proxima Centauri**, cách khoảng **4,24 năm ánh sáng** – tức hơn **40 nghìn tỷ km**. Dù "gần nhất", ta không thể nhìn thấy nó bằng mắt thường.
@@ -30,6 +51,10 @@ Proxima Centauri là một **sao lùn đỏ**, loại sao phổ biến nhất tr
 
 Proxima là thành viên thứ ba của hệ **Alpha Centauri**, cùng hai ngôi sao lớn hơn là Alpha Centauri A và B. Cặp A–B sáng rực trên bầu trời phương Nam, là một trong những "ngôi sao" sáng nhất mà mắt thường thấy được từ Nam bán cầu và vùng nhiệt đới như miền Nam Việt Nam.
 
+<!-- auto-img -->
+<figure><img src="/images/proxima-centauri-ngoi-sao-gan-nhat-va-hanh-tinh-co-the-co-su-song/2.jpg" alt="The closest star system to the Earth is the famous Alpha Centauri group." loading="lazy" /><figcaption>The closest star system to the Earth is the famous Alpha Centauri group. <span class="credit">Ảnh: ESA/Hubble &amp; NASA / <a href="https://commons.wikimedia.org/wiki/File:Best_image_of_Alpha_Centauri_A_and_B.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Hành tinh Proxima b
 
 Năm **2016**, các nhà thiên văn công bố phát hiện hành tinh **Proxima Centauri b**:
@@ -39,6 +64,10 @@ Năm **2016**, các nhà thiên văn công bố phát hiện hành tinh **Proxim
 - Nằm trong **"vùng có thể sống được"**: khoảng cách mà nước có thể tồn tại ở dạng lỏng trên bề mặt (nếu có khí quyển phù hợp).
 
 Sau đó, các nhà khoa học tìm thêm dấu hiệu về một hành tinh nhỏ khác là Proxima d.
+
+<!-- auto-img -->
+<figure><img src="/images/proxima-centauri-ngoi-sao-gan-nhat-va-hanh-tinh-co-the-co-su-song/3.png" alt="The nearest star system, the trinary star Alpha Centauri, hangs above the horizon of Saturn." loading="lazy" /><figcaption>The nearest star system, the trinary star Alpha Centauri, hangs above the horizon of Saturn. <span class="credit">Ảnh: NASA/JPL/Space Science Institute / <a href="https://commons.wikimedia.org/wiki/File:Alpha_Centauri_AB_over_limb_of_Saturn_PIA10406.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Nhưng có sống được không?
 

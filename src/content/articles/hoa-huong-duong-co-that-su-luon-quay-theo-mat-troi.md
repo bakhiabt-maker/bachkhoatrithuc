@@ -1,21 +1,43 @@
 ---
-title: "Hoa hướng dương có thật sự luôn quay theo Mặt Trời?"
-description: "Cây hướng dương non quay theo Mặt Trời từ đông sang tây mỗi ngày, nhưng khi hoa nở, chúng dừng lại và hầu hết quay về hướng đông. Điều đó có lý do rất thông minh."
+title: Hoa hướng dương có thật sự luôn quay theo Mặt Trời?
+description: Cây hướng dương non quay theo Mặt Trời từ đông sang tây mỗi ngày, nhưng khi hoa nở, chúng dừng lại và hầu hết quay về hướng đông. Điều đó có lý do rất thông minh.
 date: 2026-12-08
 category: sinh-hoc
-imageQuery: "sunflower field"
+imageQuery: sunflower field
 tags:
-  - "hướng dương"
-  - "thực vật"
-  - "đồng hồ sinh học"
-  - "hướng sáng"
+  - hướng dương
+  - thực vật
+  - đồng hồ sinh học
+  - hướng sáng
 sources:
-  - name: "Wikipedia (English) – Helianthus annuus"
-    url: "https://en.wikipedia.org/wiki/Helianthus_annuus"
-  - name: "Wikipedia (English) – Heliotropism"
-    url: "https://en.wikipedia.org/wiki/Heliotropism"
-  - name: "Wikipedia – Hướng dương"
-    url: "https://vi.wikipedia.org/wiki/Hướng_dương"
+  - name: Wikipedia (English) – Helianthus annuus
+    url: https://en.wikipedia.org/wiki/Helianthus_annuus
+  - name: Wikipedia (English) – Heliotropism
+    url: https://en.wikipedia.org/wiki/Heliotropism
+  - name: Wikipedia – Hướng dương
+    url: https://vi.wikipedia.org/wiki/Hướng_dương
+images:
+  - src: /images/hoa-huong-duong-co-that-su-luon-quay-theo-mat-troi/1.jpg
+    alt: Sunflower field in the Weddern hamlet, Kirchspiel, Dülmen , North Rhine-Westphalia , Germany
+    author: Dietmar Rabich
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Weddern,_Sonnenblumen_--_2026_--_2005.jpg
+  - src: /images/hoa-huong-duong-co-that-su-luon-quay-theo-mat-troi/2.jpg
+    alt: Sunflower field
+    author: Björn S.
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Sunflower_field_-_panoramio_(11).jpg
+  - src: /images/hoa-huong-duong-co-that-su-luon-quay-theo-mat-troi/3.jpg
+    alt: Sunflower field at sunset
+    author: Summer Stock
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Sunflower_field_at_sunset.jpg
 ---
 
 Tên gọi **hướng dương** (hướng về Mặt Trời) cho thấy niềm tin phổ biến: hoa này lúc nào cũng quay theo Mặt Trời. Điều này **đúng một nửa**.
@@ -30,6 +52,10 @@ Khi còn **non**, ngọn và nụ hướng dương thật sự xoay theo Mặt T
 
 Hiện tượng này gọi là **hướng dương động** (heliotropism).
 
+<!-- auto-img -->
+<figure><img src="/images/hoa-huong-duong-co-that-su-luon-quay-theo-mat-troi/2.jpg" alt="Sunflower field" loading="lazy" /><figcaption>Sunflower field. <span class="credit">Ảnh: Björn S. / <a href="https://commons.wikimedia.org/wiki/File:Sunflower_field_-_panoramio_(11).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Cơ chế: thân cây mọc lệch
 
 Năm **2016**, nhóm nghiên cứu tại Đại học California, Davis (Mỹ) công bố trên tạp chí *Science* lời giải thích:
@@ -40,6 +66,10 @@ Năm **2016**, nhóm nghiên cứu tại Đại học California, Davis (Mỹ) c
 Quá trình này được điều khiển bởi **đồng hồ sinh học** bên trong cây kết hợp với tín hiệu ánh sáng. Bằng chứng: khi đưa cây vào phòng có đèn cố định trên đầu, cây vẫn tiếp tục lắc lư theo nhịp ngày đêm trong vài ngày.
 
 Các nhà khoa học còn phát hiện cây non được phép "đuổi theo" Mặt Trời **lớn nhanh hơn** và có nhiều lá hơn so với cây bị cố định không cho xoay.
+
+<!-- auto-img -->
+<figure><img src="/images/hoa-huong-duong-co-that-su-luon-quay-theo-mat-troi/3.jpg" alt="Sunflower field at sunset" loading="lazy" /><figcaption>Sunflower field at sunset. <span class="credit">Ảnh: Summer Stock / <a href="https://commons.wikimedia.org/wiki/File:Sunflower_field_at_sunset.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Khi nở hoa, cây "đứng yên" quay về hướng đông
 

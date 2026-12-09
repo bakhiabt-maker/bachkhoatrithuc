@@ -13,6 +13,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Foehn_wind
   - name: Wikipedia – Gió phơn Tây Nam
     url: https://vi.wikipedia.org/wiki/Gió_phơn_Tây_Nam
+images:
+  - src: /images/gio-lao-gio-phon-kho-nong-cua-mien-trung/1.jpg
+    alt: French Village with impressive architecture in Ba Na Hills
+    author: Vivu Vietnam
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ba_Na_Hills_French_Village.jpg
+  - src: /images/gio-lao-gio-phon-kho-nong-cua-mien-trung/2.jpg
+    alt: Festive summer in Ba Na Hills alongside DIFF season happening in the city.
+    author: Vivu Vietnam
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ba_Na_Hills_during_the_festive_summer.jpg
+  - src: /images/gio-lao-gio-phon-kho-nong-cua-mien-trung/3.jpg
+    alt: Sun World Ba Na Hills Cable Car in the blue hour in Da Nang, Vietnam, developed by Sun Group.
+    author: Vivu Vietnam
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Cable_Car_at_Sun_World_Ba_Na_Hills_in_the_sunset.jpg
 ---
 
 "Gió Lào cát trắng" là hình ảnh gắn liền với miền Trung, đặc biệt là các tỉnh từ **Thanh Hóa đến Quảng Trị**. Mỗi khi gió Lào thổi, trời nắng như đổ lửa, nhiệt độ có thể vượt **40°C**, độ ẩm xuống rất thấp, cây cối héo rũ.
@@ -25,6 +47,10 @@ Người dân gọi là "gió Lào" vì gió thổi từ phía **nước Lào** 
 
 
 
+<!-- auto-img -->
+<figure><img src="/images/gio-lao-gio-phon-kho-nong-cua-mien-trung/2.jpg" alt="Festive summer in Ba Na Hills alongside DIFF season happening in the city." loading="lazy" /><figcaption>Festive summer in Ba Na Hills alongside DIFF season happening in the city. <span class="credit">Ảnh: Vivu Vietnam / <a href="https://commons.wikimedia.org/wiki/File:Ba_Na_Hills_during_the_festive_summer.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Gió nóng lên khi vượt núi như thế nào?
 
 Vào đầu mùa hè (khoảng **tháng 4 đến tháng 8**), gió mùa **tây nam** từ vịnh Bengal (Ấn Độ Dương) mang nhiều hơi ẩm thổi vào Đông Dương.
@@ -36,6 +62,10 @@ Vào đầu mùa hè (khoảng **tháng 4 đến tháng 8**), gió mùa **tây n
 Kết quả là khi xuống tới đồng bằng, không khí **nóng hơn và khô hơn** nhiều so với khi nó bắt đầu leo núi ở phía bên kia.
 
 
+
+<!-- auto-img -->
+<figure><img src="/images/gio-lao-gio-phon-kho-nong-cua-mien-trung/3.jpg" alt="Sun World Ba Na Hills Cable Car in the blue hour in Da Nang, Vietnam, developed by Sun Group." loading="lazy" /><figcaption>Sun World Ba Na Hills Cable Car in the blue hour in Da Nang, Vietnam, developed by Sun Group. <span class="credit">Ảnh: Vivu Vietnam / <a href="https://commons.wikimedia.org/wiki/File:Cable_Car_at_Sun_World_Ba_Na_Hills_in_the_sunset.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Ảnh hưởng của gió Lào
 

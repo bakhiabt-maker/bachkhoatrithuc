@@ -1,18 +1,26 @@
 ---
-title: "Loãng xương: \"kẻ cắp\" thầm lặng lấy đi canxi của xương"
-description: "Loãng xương làm xương xốp và giòn, dễ gãy chỉ sau một cú ngã nhẹ. Bệnh không có triệu chứng cho tới khi gãy xương, nên phòng ngừa từ sớm rất quan trọng."
+title: 'Loãng xương: "kẻ cắp" thầm lặng lấy đi canxi của xương'
+description: Loãng xương làm xương xốp và giòn, dễ gãy chỉ sau một cú ngã nhẹ. Bệnh không có triệu chứng cho tới khi gãy xương, nên phòng ngừa từ sớm rất quan trọng.
 date: 2026-12-09
 category: suc-khoe
-imageQuery: "osteoporosis bone comparison"
+imageQuery: osteoporosis bone comparison
 tags:
-  - "loãng xương"
-  - "canxi"
-  - "xương khớp"
+  - loãng xương
+  - canxi
+  - xương khớp
 sources:
-  - name: "Wikipedia (English) – Osteoporosis"
-    url: "https://en.wikipedia.org/wiki/Osteoporosis"
-  - name: "Wikipedia (English) – Bone density"
-    url: "https://en.wikipedia.org/wiki/Bone_density"
+  - name: Wikipedia (English) – Osteoporosis
+    url: https://en.wikipedia.org/wiki/Osteoporosis
+  - name: Wikipedia (English) – Bone density
+    url: https://en.wikipedia.org/wiki/Bone_density
+images:
+  - src: /images/loang-xuong-ke-cap-tham-lang-lay-di-canxi-cua-xuong/1.png
+    alt: This is a depiction of a woman suffering from Osteoporosis.
+    author: https://www.myupchar.com/en
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Depiction_of_an_Osteoporosis_patient.png
 ---
 
 Một bà cụ trượt chân ngã nhẹ trong nhà tắm và bị **gãy cổ xương đùi**. Một ông cụ bỗng thấy lưng còng dần, thấp đi vài centimet. Thủ phạm thường là **loãng xương**, căn bệnh được gọi là "kẻ cắp thầm lặng".

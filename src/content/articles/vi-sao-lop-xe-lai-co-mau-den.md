@@ -1,21 +1,43 @@
 ---
-title: "Vì sao lốp xe lại có màu đen?"
-description: "Cao su tự nhiên có màu trắng đục, nhưng lốp xe nào cũng đen. Bí mật nằm ở muội than – chất giúp lốp bền gấp nhiều lần và chống được tia nắng mặt trời."
+title: Vì sao lốp xe lại có màu đen?
+description: Cao su tự nhiên có màu trắng đục, nhưng lốp xe nào cũng đen. Bí mật nằm ở muội than – chất giúp lốp bền gấp nhiều lần và chống được tia nắng mặt trời.
 date: 2026-12-08
 category: kham-pha
-imageQuery: "car tire tread"
+imageQuery: car tire tread
 tags:
-  - "lốp xe"
-  - "cao su"
-  - "muội than"
-  - "vật liệu"
+  - lốp xe
+  - cao su
+  - muội than
+  - vật liệu
 sources:
-  - name: "Wikipedia (English) – Tire"
-    url: "https://en.wikipedia.org/wiki/Tire"
-  - name: "Wikipedia (English) – Carbon black"
-    url: "https://en.wikipedia.org/wiki/Carbon_black"
-  - name: "Wikipedia (English) – Vulcanization"
-    url: "https://en.wikipedia.org/wiki/Vulcanization"
+  - name: Wikipedia (English) – Tire
+    url: https://en.wikipedia.org/wiki/Tire
+  - name: Wikipedia (English) – Carbon black
+    url: https://en.wikipedia.org/wiki/Carbon_black
+  - name: Wikipedia (English) – Vulcanization
+    url: https://en.wikipedia.org/wiki/Vulcanization
+images:
+  - src: /images/vi-sao-lop-xe-lai-co-mau-den/1.jpg
+    alt: car tire
+    author: Jbobby
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Tire_tread_.jpg
+  - src: /images/vi-sao-lop-xe-lai-co-mau-den/2.jpg
+    alt: Finally got around to taking my car in to get the tires rotated, much overdue and a little out of alignment too.
+    author: Paul Heaberlin from Bellevue, NE, USA
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Tire_Tread_(4045722669).jpg
+  - src: /images/vi-sao-lop-xe-lai-co-mau-den/3.jpg
+    alt: New car tyres in a tyre shop
+    author: ProjectManhattan
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Tyres_2.jpg
 ---
 
 Ô tô, xe máy, xe đạp có đủ màu sắc, nhưng **lốp xe** thì gần như luôn màu **đen**. Trong khi đó, nhựa cây cao su vừa chảy ra có màu **trắng sữa**, và cao su tự nhiên sau khi chế biến có màu vàng nhạt, ngà ngà. Vậy màu đen từ đâu ra?
@@ -23,6 +45,10 @@ sources:
 ## Lốp xe thời đầu có màu trắng
 
 Những chiếc lốp xe đầu thế kỷ 20 thường có màu **trắng, xám hoặc kem** – màu của cao su tự nhiên trộn với **oxit kẽm** (chất giúp tăng độ bền). Chúng khá nhanh mòn, chỉ đi được vài nghìn km.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-lop-xe-lai-co-mau-den/2.jpg" alt="Finally got around to taking my car in to get the tires rotated, much overdue and a little out of alignment too." loading="lazy" /><figcaption>Finally got around to taking my car in to get the tires rotated, much overdue and a little out of alignment too. <span class="credit">Ảnh: Paul Heaberlin from Bellevue, NE, USA / <a href="https://commons.wikimedia.org/wiki/File:Tire_Tread_(4045722669).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Muội than – "thần dược" cho lốp xe
 
@@ -36,6 +62,10 @@ Muội than có nhiều tác dụng:
 - **Chống ozone**: ozone trong không khí cũng làm cao su lão hóa.
 
 Một chiếc lốp có thể chứa khoảng **25–30% muội than** theo khối lượng.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-lop-xe-lai-co-mau-den/3.jpg" alt="New car tyres in a tyre shop" loading="lazy" /><figcaption>New car tyres in a tyre shop. <span class="credit">Ảnh: ProjectManhattan / <a href="https://commons.wikimedia.org/wiki/File:Tyres_2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Còn lưu hóa thì sao?
 

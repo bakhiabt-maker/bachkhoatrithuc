@@ -1,20 +1,41 @@
 ---
-title: "Núi Phú Sĩ – ngọn núi lửa biểu tượng của Nhật Bản vẫn còn hoạt động"
-description: "Đỉnh núi phủ tuyết cân đối của Phú Sĩ thực chất là một núi lửa tầng còn hoạt động. Lần phun trào gần nhất là năm 1707 và các nhà khoa học vẫn theo dõi nó rất sát."
+title: Núi Phú Sĩ – ngọn núi lửa biểu tượng của Nhật Bản vẫn còn hoạt động
+description: Đỉnh núi phủ tuyết cân đối của Phú Sĩ thực chất là một núi lửa tầng còn hoạt động. Lần phun trào gần nhất là năm 1707 và các nhà khoa học vẫn theo dõi nó rất sát.
 date: 2026-12-07
 category: trai-dat
-imageQuery: "Mount Fuji"
+imageQuery: Mount Fuji
 tags:
-  - "núi Phú Sĩ"
-  - "núi lửa"
-  - "Nhật Bản"
+  - núi Phú Sĩ
+  - núi lửa
+  - Nhật Bản
 sources:
-  - name: "Wikipedia (English) – Mount Fuji"
-    url: "https://en.wikipedia.org/wiki/Mount_Fuji"
-  - name: "Wikipedia – Núi Phú Sĩ"
-    url: "https://vi.wikipedia.org/wiki/Núi_Phú_Sĩ"
-  - name: "Wikipedia (English) – Hōei eruption"
-    url: "https://en.wikipedia.org/wiki/Hōei_eruption"
+  - name: Wikipedia (English) – Mount Fuji
+    url: https://en.wikipedia.org/wiki/Mount_Fuji
+  - name: Wikipedia – Núi Phú Sĩ
+    url: https://vi.wikipedia.org/wiki/Núi_Phú_Sĩ
+  - name: Wikipedia (English) – Hōei eruption
+    url: https://en.wikipedia.org/wiki/Hōei_eruption
+images:
+  - src: /images/nui-phu-si-ngon-nui-lua-bieu-tuong-cua-nhat-ban-van-con-hoat-dong/1.jpg
+    alt: Two U.S. Navy Grumman E-2C Hawkeye (BuNo 164107, 165296) assigned to Carrier Airborne Early Warning Squadron 115 (VAW-115) "Liberty Bells" c
+    author: U.S. Navy photo by Lt. j.g. Andrew Leatherwood
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Grumman_E-2C_Hawkeyes_of_VAW-115_fly_past_Mount_Fuji_on_15_February_2007_(070215-N-2604L-024).jpg
+  - src: /images/nui-phu-si-ngon-nui-lua-bieu-tuong-cua-nhat-ban-van-con-hoat-dong/2.jpg
+    alt: Mount Fuji
+    author: Romain Guy from San Francisco, USA
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Mount_Fuji_at_sunset,_March_2025.jpg
+  - src: /images/nui-phu-si-ngon-nui-lua-bieu-tuong-cua-nhat-ban-van-con-hoat-dong/3.jpg
+    alt: Mount Fuji from Mount Aino
+    author: Alpsdake
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Mount_Fuji_from_Mount_Aino.jpg
 ---
 
 Với hình nón gần như hoàn hảo và đỉnh phủ tuyết, **núi Phú Sĩ** (Fujisan) là biểu tượng của Nhật Bản, xuất hiện trong tranh khắc gỗ, thơ ca và hàng triệu tấm ảnh du lịch. Nhưng đằng sau vẻ yên bình ấy là một **núi lửa còn hoạt động**.
@@ -25,9 +46,17 @@ Phú Sĩ cao **3.776 m**, là đỉnh núi cao nhất Nhật Bản, nằm cách 
 
 Phú Sĩ nằm ở nơi **ba mảng kiến tạo** gặp nhau: mảng Á – Âu, mảng Bắc Mỹ (phần Okhotsk) và mảng Philippines. Đây là một phần của **"Vành đai lửa" Thái Bình Dương**, nơi tập trung nhiều núi lửa và động đất.
 
+<!-- auto-img -->
+<figure><img src="/images/nui-phu-si-ngon-nui-lua-bieu-tuong-cua-nhat-ban-van-con-hoat-dong/2.jpg" alt="Mount Fuji" loading="lazy" /><figcaption>Mount Fuji. <span class="credit">Ảnh: Romain Guy from San Francisco, USA / <a href="https://commons.wikimedia.org/wiki/File:Mount_Fuji_at_sunset,_March_2025.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Núi "chồng" lên núi
 
 Các nhà địa chất cho rằng Phú Sĩ hiện nay được xây dựng trên ít nhất hai núi lửa cũ hơn. Phần núi trẻ mà ta thấy ngày nay bắt đầu hình thành khoảng **10.000 năm trước**.
+
+<!-- auto-img -->
+<figure><img src="/images/nui-phu-si-ngon-nui-lua-bieu-tuong-cua-nhat-ban-van-con-hoat-dong/3.jpg" alt="Mount Fuji from Mount Aino" loading="lazy" /><figcaption>Mount Fuji from Mount Aino. <span class="credit">Ảnh: Alpsdake / <a href="https://commons.wikimedia.org/wiki/File:Mount_Fuji_from_Mount_Aino.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Lần phun trào năm 1707
 

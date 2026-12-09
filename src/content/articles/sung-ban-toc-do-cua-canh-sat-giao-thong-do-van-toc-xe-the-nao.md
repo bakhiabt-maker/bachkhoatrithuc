@@ -1,22 +1,42 @@
 ---
-title: "Súng bắn tốc độ của cảnh sát giao thông đo vận tốc xe thế nào?"
-description: "Chỉ trong tích tắc, máy bắn tốc độ có thể biết xe bạn đang chạy bao nhiêu km/h từ khoảng cách hàng trăm mét. Thiết bị dùng radar Doppler hoặc tia laser."
+title: Súng bắn tốc độ của cảnh sát giao thông đo vận tốc xe thế nào?
+description: Chỉ trong tích tắc, máy bắn tốc độ có thể biết xe bạn đang chạy bao nhiêu km/h từ khoảng cách hàng trăm mét. Thiết bị dùng radar Doppler hoặc tia laser.
 date: 2026-12-08
 category: cong-nghe
-imageQuery: "police speed radar gun"
+imageQuery: police speed radar gun
 tags:
-  - "bắn tốc độ"
-  - "radar"
-  - "hiệu ứng Doppler"
-  - "lidar"
-  - "giao thông"
+  - bắn tốc độ
+  - radar
+  - hiệu ứng Doppler
+  - lidar
+  - giao thông
 sources:
-  - name: "Wikipedia (English) – Radar speed gun"
-    url: "https://en.wikipedia.org/wiki/Radar_speed_gun"
-  - name: "Wikipedia (English) – Doppler effect"
-    url: "https://en.wikipedia.org/wiki/Doppler_effect"
-  - name: "Wikipedia (English) – Lidar traffic enforcement"
-    url: "https://en.wikipedia.org/wiki/Lidar_traffic_enforcement"
+  - name: Wikipedia (English) – Radar speed gun
+    url: https://en.wikipedia.org/wiki/Radar_speed_gun
+  - name: Wikipedia (English) – Doppler effect
+    url: https://en.wikipedia.org/wiki/Doppler_effect
+  - name: Wikipedia (English) – Lidar traffic enforcement
+    url: https://en.wikipedia.org/wiki/Lidar_traffic_enforcement
+images:
+  - src: /images/sung-ban-toc-do-cua-canh-sat-giao-thong-do-van-toc-xe-the-nao/1.jpg
+    alt: Royal Australian Air Force Military police officer, Cpl.
+    author: U.S. Army photo by Sgt. Raven Jones
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Australian_and_U_S_Military_Police_Radar_Speed_Detection_Training_(9191348).jpg
+  - src: /images/sung-ban-toc-do-cua-canh-sat-giao-thong-do-van-toc-xe-the-nao/2.jpg
+    alt: Royal Australian Air Force military police officer, Cpl.
+    author: U.S. Army photo by Sgt. Raven Jones
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Australian_and_U_S_Military_Police_Radar_Speed_Detection_Training_(9191342).jpg
+  - src: /images/sung-ban-toc-do-cua-canh-sat-giao-thong-do-van-toc-xe-the-nao/3.jpg
+    alt: Applied Concepts, Inc.
+    author: Santeri Viinamäki
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Radar_speed_gun_in_police_car.jpg
 ---
 
 Trên các tuyến quốc lộ, cao tốc, cảnh sát giao thông thường dùng **máy bắn tốc độ** để phát hiện xe chạy quá tốc độ cho phép. Thiết bị này hoạt động dựa trên hai công nghệ chính: **radar** và **laser (lidar)**.
@@ -34,6 +54,10 @@ Súng radar áp dụng đúng nguyên lý này với **sóng vô tuyến**:
 
 Toàn bộ quá trình chỉ mất một phần nhỏ của giây. Nhược điểm: chùm radar khá **rộng**, nên khi nhiều xe đi gần nhau, cần kỹ năng để xác định xe nào bị đo.
 
+<!-- auto-img -->
+<figure><img src="/images/sung-ban-toc-do-cua-canh-sat-giao-thong-do-van-toc-xe-the-nao/2.jpg" alt="Royal Australian Air Force military police officer, Cpl." loading="lazy" /><figcaption>Royal Australian Air Force military police officer, Cpl. <span class="credit">Ảnh: U.S. Army photo by Sgt. Raven Jones / <a href="https://commons.wikimedia.org/wiki/File:Australian_and_U_S_Military_Police_Radar_Speed_Detection_Training_(9191342).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Súng laser (lidar) – chính xác từng xe
 
 Súng laser phát ra những **xung ánh sáng hồng ngoại** rất ngắn và đo thời gian xung đi tới xe rồi dội về:
@@ -42,6 +66,10 @@ Súng laser phát ra những **xung ánh sáng hồng ngoại** rất ngắn và
 - Bắn **hàng chục đến hàng trăm xung** trong chưa tới một giây, máy thấy khoảng cách thay đổi bao nhiêu và tính ra **tốc độ**.
 
 Chùm laser rất **hẹp** (chỉ vài chục cm ở khoảng cách vài trăm mét), nên có thể nhắm chính xác vào **một xe cụ thể**, thậm chí vào biển số. Nhiều máy hiện đại còn **chụp ảnh, quay video** kèm thông tin tốc độ, thời gian, vị trí để làm bằng chứng.
+
+<!-- auto-img -->
+<figure><img src="/images/sung-ban-toc-do-cua-canh-sat-giao-thong-do-van-toc-xe-the-nao/3.jpg" alt="Applied Concepts, Inc." loading="lazy" /><figcaption>Applied Concepts, Inc. <span class="credit">Ảnh: Santeri Viinamäki / <a href="https://commons.wikimedia.org/wiki/File:Radar_speed_gun_in_police_car.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Camera đo tốc độ trung bình
 

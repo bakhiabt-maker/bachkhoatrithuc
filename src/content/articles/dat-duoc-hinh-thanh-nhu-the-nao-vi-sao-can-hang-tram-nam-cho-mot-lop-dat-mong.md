@@ -1,21 +1,43 @@
 ---
-title: "Đất được hình thành như thế nào? Vì sao cần hàng trăm năm cho một lớp đất mỏng?"
-description: "Lớp đất dưới chân ta là kết quả của đá vỡ vụn, sinh vật và khí hậu tác động qua rất nhiều năm. Có nơi cần hàng trăm năm mới tạo được vài centimet đất."
+title: Đất được hình thành như thế nào? Vì sao cần hàng trăm năm cho một lớp đất mỏng?
+description: Lớp đất dưới chân ta là kết quả của đá vỡ vụn, sinh vật và khí hậu tác động qua rất nhiều năm. Có nơi cần hàng trăm năm mới tạo được vài centimet đất.
 date: 2026-12-07
 category: trai-dat
-imageQuery: "soil profile horizons"
+imageQuery: soil profile horizons
 tags:
-  - "đất"
-  - "thổ nhưỡng"
-  - "phong hóa"
-  - "nông nghiệp"
+  - đất
+  - thổ nhưỡng
+  - phong hóa
+  - nông nghiệp
 sources:
-  - name: "Wikipedia (English) – Soil"
-    url: "https://en.wikipedia.org/wiki/Soil"
-  - name: "Wikipedia – Đất"
-    url: "https://vi.wikipedia.org/wiki/Đất"
-  - name: "Wikipedia (English) – Pedogenesis"
-    url: "https://en.wikipedia.org/wiki/Pedogenesis"
+  - name: Wikipedia (English) – Soil
+    url: https://en.wikipedia.org/wiki/Soil
+  - name: Wikipedia – Đất
+    url: https://vi.wikipedia.org/wiki/Đất
+  - name: Wikipedia (English) – Pedogenesis
+    url: https://en.wikipedia.org/wiki/Pedogenesis
+images:
+  - src: /images/dat-duoc-hinh-thanh-nhu-the-nao-vi-sao-can-hang-tram-nam-cho-mot-lop-dat-mong/1.jpg
+    alt: Gombe State University Geography students go on field studies to an Escavated hill showing the various soil horizons at Waka biu, Borno stat
+    author: Csasavage
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Gombe_state_University_Geography_students_visits_an_Escavated_hill_showing_soil_profile_with_its_horizons_at_Waka_biu,_Borno_state_05.jpg
+  - src: /images/dat-duoc-hinh-thanh-nhu-the-nao-vi-sao-can-hang-tram-nam-cho-mot-lop-dat-mong/2.jpg
+    alt: The picture on the right shows a Petrocalcic, Sulfidic, Hypersalic Hydrosol soil profile in the Cooke Plains district of South Australia, sh
+    author: Rob Fitzpatrick, CSIRO
+    license: CC BY 3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3924_Petrocalcic_Sulfidic_Hypersalic_Hydrosol_soil_profile_in_the_Cooke_Plains_district_of_South_Australia.jpg
+  - src: /images/dat-duoc-hinh-thanh-nhu-the-nao-vi-sao-can-hang-tram-nam-cho-mot-lop-dat-mong/3.jpg
+    alt: The picture on the right shows a bleached-sodic, Sulfuric, Hypersalic, Hydrosol soil profile near Gillman, South Australia.
+    author: Rob Fitzpatrick, CSIRO
+    license: CC BY 3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2512_Bleachedsodic_Sulfuric_Hypersalic_Hydrosol_soil_profile_near_Gillman_South_Australia.jpg
 ---
 
 Chúng ta dẫm lên đất mỗi ngày mà ít khi nghĩ rằng đó là một trong những tài nguyên **quý và chậm hình thành** nhất trên Trái Đất. Theo Tổ chức Nông Lương Liên Hợp Quốc (FAO), có thể cần tới **hàng trăm đến hàng nghìn năm** để hình thành vài centimet đất.
@@ -30,6 +52,10 @@ Một nắm đất tốt gồm khoảng:
 
 Ngoài ra, một thìa đất có thể chứa **hàng tỷ vi sinh vật** – nhiều hơn số người trên Trái Đất.
 
+<!-- auto-img -->
+<figure><img src="/images/dat-duoc-hinh-thanh-nhu-the-nao-vi-sao-can-hang-tram-nam-cho-mot-lop-dat-mong/2.jpg" alt="The picture on the right shows a Petrocalcic, Sulfidic, Hypersalic Hydrosol soil profile in the Cooke Plains district of South Australia, sh" loading="lazy" /><figcaption>The picture on the right shows a Petrocalcic, Sulfidic, Hypersalic Hydrosol soil profile in the Cooke Plains district of South Australia, sh. <span class="credit">Ảnh: Rob Fitzpatrick, CSIRO / <a href="https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3924_Petrocalcic_Sulfidic_Hypersalic_Hydrosol_soil_profile_in_the_Cooke_Plains_district_of_South_Australia.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Quá trình hình thành đất
 
 **1. Phong hóa đá**: đá mẹ bị vỡ vụn bởi nắng, mưa, nhiệt độ thay đổi, nước đóng băng trong khe nứt, rễ cây đâm vào. Nước mưa (hơi axit) còn hòa tan và biến đổi khoáng vật trong đá.
@@ -37,6 +63,10 @@ Ngoài ra, một thìa đất có thể chứa **hàng tỷ vi sinh vật** – 
 **2. Sinh vật tham gia**: rêu, địa y bám lên đá, tiết axit và giữ ẩm. Khi chúng chết đi, tạo ra lớp mùn đầu tiên. Dần dần cây cỏ mọc lên, rễ cây và giun đất xới trộn, vi khuẩn và nấm phân hủy chất hữu cơ.
 
 **3. Phân tầng**: theo thời gian, đất chia thành nhiều **tầng** khác nhau – tầng mặt sẫm màu giàu mùn, tầng giữa tích tụ sét và khoáng chất, tầng dưới là đá mẹ đang phong hóa.
+
+<!-- auto-img -->
+<figure><img src="/images/dat-duoc-hinh-thanh-nhu-the-nao-vi-sao-can-hang-tram-nam-cho-mot-lop-dat-mong/3.jpg" alt="The picture on the right shows a bleached-sodic, Sulfuric, Hypersalic, Hydrosol soil profile near Gillman, South Australia." loading="lazy" /><figcaption>The picture on the right shows a bleached-sodic, Sulfuric, Hypersalic, Hydrosol soil profile near Gillman, South Australia. <span class="credit">Ảnh: Rob Fitzpatrick, CSIRO / <a href="https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2512_Bleachedsodic_Sulfuric_Hypersalic_Hydrosol_soil_profile_near_Gillman_South_Australia.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Năm yếu tố quyết định
 

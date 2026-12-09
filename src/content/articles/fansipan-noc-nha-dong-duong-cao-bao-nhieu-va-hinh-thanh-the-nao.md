@@ -1,21 +1,43 @@
 ---
-title: "Fansipan – \"nóc nhà Đông Dương\" cao bao nhiêu và hình thành thế nào?"
-description: "Với độ cao 3.143 m, Fansipan là đỉnh núi cao nhất Việt Nam, Lào và Campuchia. Ngọn núi này thuộc dãy Hoàng Liên Sơn, nơi có hệ sinh thái độc đáo bậc nhất miền Bắc."
+title: Fansipan – "nóc nhà Đông Dương" cao bao nhiêu và hình thành thế nào?
+description: Với độ cao 3.143 m, Fansipan là đỉnh núi cao nhất Việt Nam, Lào và Campuchia. Ngọn núi này thuộc dãy Hoàng Liên Sơn, nơi có hệ sinh thái độc đáo bậc nhất miền Bắc.
 date: 2026-12-08
 category: trai-dat
-imageQuery: "Fansipan summit"
+imageQuery: Fansipan summit
 tags:
-  - "Fansipan"
-  - "Hoàng Liên Sơn"
-  - "núi"
-  - "Sa Pa"
+  - Fansipan
+  - Hoàng Liên Sơn
+  - núi
+  - Sa Pa
 sources:
-  - name: "Wikipedia – Phan Xi Păng"
-    url: "https://vi.wikipedia.org/wiki/Phan_Xi_Păng"
-  - name: "Wikipedia (English) – Fansipan"
-    url: "https://en.wikipedia.org/wiki/Fansipan"
-  - name: "Wikipedia – Dãy Hoàng Liên Sơn"
-    url: "https://vi.wikipedia.org/wiki/Dãy_Hoàng_Liên_Sơn"
+  - name: Wikipedia – Phan Xi Păng
+    url: https://vi.wikipedia.org/wiki/Phan_Xi_Păng
+  - name: Wikipedia (English) – Fansipan
+    url: https://en.wikipedia.org/wiki/Fansipan
+  - name: Wikipedia – Dãy Hoàng Liên Sơn
+    url: https://vi.wikipedia.org/wiki/Dãy_Hoàng_Liên_Sơn
+images:
+  - src: /images/fansipan-noc-nha-dong-duong-cao-bao-nhieu-va-hinh-thanh-the-nao/1.jpg
+    alt: Fansipan Summit Mark
+    author: MinhVN123
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Fansipan_Summit_Mark.jpg
+  - src: /images/fansipan-noc-nha-dong-duong-cao-bao-nhieu-va-hinh-thanh-the-nao/2.jpg
+    alt: Fansipan original summit mark in 2024
+    author: MinhVN1863
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Fansipan_Summit_Mark_2024.jpg
+  - src: /images/fansipan-noc-nha-dong-duong-cao-bao-nhieu-va-hinh-thanh-the-nao/3.jpg
+    alt: The Fansipan spiritual complex on the summit of Fansipan above a sea of clouds, Sa Pa, Vietnam
+    author: Vivu Vietnam
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Fansipan_summit_pagoda_stupa_sea_of_clouds_aerial_view_Sa_Pa_Vietnam.jpg
 ---
 
 **Fansipan** (Phan Xi Păng) nằm ở dãy **Hoàng Liên Sơn**, trên ranh giới hai tỉnh **Lào Cai và Lai Châu**, cách thị xã Sa Pa khoảng 9 km. Với độ cao **3.143 m**, đây là đỉnh núi cao nhất ba nước Đông Dương, nên được gọi là **"nóc nhà Đông Dương"**.
@@ -26,6 +48,10 @@ Dãy Hoàng Liên Sơn là phần kéo dài về phía đông nam của khối n
 
 Đá ở Fansipan chủ yếu là **granit** và đá biến chất. Granit hình thành từ magma nguội dần sâu trong lòng đất, sau đó được nâng lên và lộ ra khi các lớp đá bên trên bị bào mòn. Granit cứng, ít bị xói mòn, nên tạo thành những đỉnh núi cao, sắc.
 
+<!-- auto-img -->
+<figure><img src="/images/fansipan-noc-nha-dong-duong-cao-bao-nhieu-va-hinh-thanh-the-nao/2.jpg" alt="Fansipan original summit mark in 2024" loading="lazy" /><figcaption>Fansipan original summit mark in 2024. <span class="credit">Ảnh: MinhVN1863 / <a href="https://commons.wikimedia.org/wiki/File:Fansipan_Summit_Mark_2024.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Khí hậu "bốn mùa trong một ngày"
 
 Do độ cao lớn, khí hậu trên Fansipan rất khác với vùng thấp:
@@ -33,6 +59,10 @@ Do độ cao lớn, khí hậu trên Fansipan rất khác với vùng thấp:
 - Nhiệt độ trung bình năm trên đỉnh chỉ khoảng **8–10°C**; mùa đông có thể xuống dưới 0°C, đôi khi có **tuyết và băng giá**.
 - Mưa nhiều, mây mù dày đặc quanh năm.
 - Thời tiết thay đổi rất nhanh: buổi sáng nắng, buổi chiều đã có thể mưa lạnh.
+
+<!-- auto-img -->
+<figure><img src="/images/fansipan-noc-nha-dong-duong-cao-bao-nhieu-va-hinh-thanh-the-nao/3.jpg" alt="The Fansipan spiritual complex on the summit of Fansipan above a sea of clouds, Sa Pa, Vietnam" loading="lazy" /><figcaption>The Fansipan spiritual complex on the summit of Fansipan above a sea of clouds, Sa Pa, Vietnam. <span class="credit">Ảnh: Vivu Vietnam / <a href="https://commons.wikimedia.org/wiki/File:Fansipan_summit_pagoda_stupa_sea_of_clouds_aerial_view_Sa_Pa_Vietnam.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Kho báu sinh học
 

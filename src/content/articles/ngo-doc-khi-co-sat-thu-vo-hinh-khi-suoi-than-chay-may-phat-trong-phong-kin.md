@@ -1,21 +1,43 @@
 ---
-title: "Ngộ độc khí CO: \"sát thủ vô hình\" khi sưởi than, chạy máy phát trong phòng kín"
-description: "Khí CO không màu, không mùi, có thể gây tử vong cả gia đình trong lúc ngủ. Mỗi mùa đông, nhiều thảm kịch xảy ra chỉ vì một lò than sưởi ấm trong phòng đóng kín."
+title: 'Ngộ độc khí CO: "sát thủ vô hình" khi sưởi than, chạy máy phát trong phòng kín'
+description: Khí CO không màu, không mùi, có thể gây tử vong cả gia đình trong lúc ngủ. Mỗi mùa đông, nhiều thảm kịch xảy ra chỉ vì một lò than sưởi ấm trong phòng đóng kín.
 date: 2026-12-07
 category: suc-khoe
-imageQuery: "carbon monoxide detector"
+imageQuery: carbon monoxide detector
 tags:
-  - "ngộ độc khí CO"
-  - "sưởi ấm mùa đông"
-  - "an toàn gia đình"
-  - "cấp cứu"
+  - ngộ độc khí CO
+  - sưởi ấm mùa đông
+  - an toàn gia đình
+  - cấp cứu
 sources:
-  - name: "Wikipedia (English) – Carbon monoxide poisoning"
-    url: "https://en.wikipedia.org/wiki/Carbon_monoxide_poisoning"
-  - name: "Wikipedia – Cacbon monoxit"
-    url: "https://vi.wikipedia.org/wiki/Cacbon_monoxit"
-  - name: "Wikipedia (English) – Carbon monoxide detector"
-    url: "https://en.wikipedia.org/wiki/Carbon_monoxide_detector"
+  - name: Wikipedia (English) – Carbon monoxide poisoning
+    url: https://en.wikipedia.org/wiki/Carbon_monoxide_poisoning
+  - name: Wikipedia – Cacbon monoxit
+    url: https://vi.wikipedia.org/wiki/Cacbon_monoxit
+  - name: Wikipedia (English) – Carbon monoxide detector
+    url: https://en.wikipedia.org/wiki/Carbon_monoxide_detector
+images:
+  - src: /images/ngo-doc-khi-co-sat-thu-vo-hinh-khi-suoi-than-chay-may-phat-trong-phong-kin/1.jpg
+    alt: An Electrochemical Carbon Monoxide Sensor from a Kidde Smoke+CO Detector (The horizontal cylinder with the yellow tape).
+    author: Aug wiki 1257
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Carbon_Monoxide_Sensor.jpg
+  - src: /images/ngo-doc-khi-co-sat-thu-vo-hinh-khi-suoi-than-chay-may-phat-trong-phong-kin/2.jpg
+    alt: A carbon monoxide detector inside of a home in the city of The Hague.
+    author: "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern"
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:FA370_Carbon_monoxide_detector,_The_Hague_(2019)_04.jpg
+  - src: /images/ngo-doc-khi-co-sat-thu-vo-hinh-khi-suoi-than-chay-may-phat-trong-phong-kin/3.jpg
+    alt: A carbon monoxide detector, that is located in the Haaglander capital city of The Hague, South Holland.
+    author: "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern"
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:FA370_Carbon_monoxide_detector,_The_Hague_(2023)_02.jpg
 ---
 
 Mỗi mùa đông, báo chí lại đưa tin về những gia đình **tử vong khi ngủ** vì đốt than sưởi ấm trong phòng kín, hoặc những người chết trong ô tô nổ máy, bật điều hòa trong gara đóng cửa. Thủ phạm chung là **khí carbon monoxide (CO)**.
@@ -30,9 +52,17 @@ CO là khí sinh ra khi nhiên liệu cháy **không hoàn toàn** do thiếu ox
 
 CO **không màu, không mùi, không vị, không gây kích ứng** – người hít phải không hề nhận ra.
 
+<!-- auto-img -->
+<figure><img src="/images/ngo-doc-khi-co-sat-thu-vo-hinh-khi-suoi-than-chay-may-phat-trong-phong-kin/2.jpg" alt="A carbon monoxide detector inside of a home in the city of The Hague." loading="lazy" /><figcaption>A carbon monoxide detector inside of a home in the city of The Hague. <span class="credit">Ảnh: Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern / <a href="https://commons.wikimedia.org/wiki/File:FA370_Carbon_monoxide_detector,_The_Hague_(2019)_04.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vì sao CO gây chết người?
 
 Trong máu, **hemoglobin** của hồng cầu có nhiệm vụ mang oxy đi nuôi cơ thể. CO gắn vào hemoglobin **mạnh hơn oxy khoảng 200–250 lần**, chiếm chỗ của oxy. Kết quả là não, tim và các cơ quan bị **thiếu oxy** dù người bệnh vẫn đang thở bình thường.
+
+<!-- auto-img -->
+<figure><img src="/images/ngo-doc-khi-co-sat-thu-vo-hinh-khi-suoi-than-chay-may-phat-trong-phong-kin/3.jpg" alt="A carbon monoxide detector, that is located in the Haaglander capital city of The Hague, South Holland." loading="lazy" /><figcaption>A carbon monoxide detector, that is located in the Haaglander capital city of The Hague, South Holland. <span class="credit">Ảnh: Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern / <a href="https://commons.wikimedia.org/wiki/File:FA370_Carbon_monoxide_detector,_The_Hague_(2023)_02.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Dấu hiệu ngộ độc
 

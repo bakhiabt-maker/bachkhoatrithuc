@@ -1,19 +1,33 @@
 ---
-title: "VPN là gì? Có thật sự giúp bạn ẩn danh hoàn toàn trên mạng?"
-description: "VPN tạo một \"đường hầm\" mã hóa giữa thiết bị của bạn và máy chủ VPN. Nó hữu ích khi dùng Wi-Fi công cộng, nhưng không phải tấm áo tàng hình như quảng cáo."
+title: VPN là gì? Có thật sự giúp bạn ẩn danh hoàn toàn trên mạng?
+description: VPN tạo một "đường hầm" mã hóa giữa thiết bị của bạn và máy chủ VPN. Nó hữu ích khi dùng Wi-Fi công cộng, nhưng không phải tấm áo tàng hình như quảng cáo.
 date: 2026-12-08
 category: cong-nghe
-imageQuery: "VPN network diagram"
+imageQuery: VPN network diagram
 tags:
-  - "VPN"
-  - "bảo mật"
-  - "quyền riêng tư"
-  - "Wi-Fi công cộng"
+  - VPN
+  - bảo mật
+  - quyền riêng tư
+  - Wi-Fi công cộng
 sources:
-  - name: "Wikipedia (English) – Virtual private network"
-    url: "https://en.wikipedia.org/wiki/Virtual_private_network"
-  - name: "Wikipedia – Mạng riêng ảo"
-    url: "https://vi.wikipedia.org/wiki/Mạng_riêng_ảo"
+  - name: Wikipedia (English) – Virtual private network
+    url: https://en.wikipedia.org/wiki/Virtual_private_network
+  - name: Wikipedia – Mạng riêng ảo
+    url: https://vi.wikipedia.org/wiki/Mạng_riêng_ảo
+images:
+  - src: /images/vpn-la-gi-co-that-su-giup-ban-an-danh-hoan-toan-tren-mang/1.jpg
+    alt: Anonyproz OpenVPN obscures your IP address by sending your traffic through an encrypted tunnel using OpenVPN Clients and Servers.
+    author: Smeago
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:OpenVPN.jpg
+  - src: /images/vpn-la-gi-co-that-su-giup-ban-an-danh-hoan-toan-tren-mang/2.png
+    alt: VPN төхөөрөмжүүд
+    author: DelgerM
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Devices.png
 ---
 
 Quảng cáo ứng dụng **VPN** xuất hiện khắp nơi, hứa hẹn "bảo mật tuyệt đối", "ẩn danh 100%". Vậy VPN thực sự là gì, làm được gì và không làm được gì?
@@ -29,6 +43,10 @@ Khi bật VPN:
 3. Máy chủ VPN thay mặt bạn truy cập trang web, rồi gửi kết quả về qua đường hầm.
 
 Trang web bạn truy cập chỉ thấy **địa chỉ IP của máy chủ VPN**, không thấy IP thật của bạn.
+
+<!-- auto-img -->
+<figure><img src="/images/vpn-la-gi-co-that-su-giup-ban-an-danh-hoan-toan-tren-mang/2.png" alt="VPN төхөөрөмжүүд" loading="lazy" /><figcaption>VPN төхөөрөмжүүд. <span class="credit">Ảnh: DelgerM / <a href="https://commons.wikimedia.org/wiki/File:Devices.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## VPN có ích khi nào?
 

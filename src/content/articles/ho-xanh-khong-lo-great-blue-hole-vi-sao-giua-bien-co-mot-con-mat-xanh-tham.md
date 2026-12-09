@@ -1,19 +1,27 @@
 ---
-title: "Hố xanh khổng lồ Great Blue Hole: vì sao giữa biển có một \"con mắt\" xanh thẫm?"
-description: "Ngoài khơi Belize có một hố tròn xanh thẫm rộng hơn 300 m, sâu khoảng 125 m. Đó là một hang động đá vôi bị ngập nước khi băng tan sau kỷ băng hà."
+title: 'Hố xanh khổng lồ Great Blue Hole: vì sao giữa biển có một "con mắt" xanh thẫm?'
+description: Ngoài khơi Belize có một hố tròn xanh thẫm rộng hơn 300 m, sâu khoảng 125 m. Đó là một hang động đá vôi bị ngập nước khi băng tan sau kỷ băng hà.
 date: 2026-12-08
 category: trai-dat
-imageQuery: "Great Blue Hole Belize aerial"
+imageQuery: Great Blue Hole Belize aerial
 tags:
-  - "hố xanh"
-  - "Great Blue Hole"
-  - "karst"
-  - "kỷ băng hà"
+  - hố xanh
+  - Great Blue Hole
+  - karst
+  - kỷ băng hà
 sources:
-  - name: "Wikipedia (English) – Great Blue Hole"
-    url: "https://en.wikipedia.org/wiki/Great_Blue_Hole"
-  - name: "Wikipedia (English) – Blue hole"
-    url: "https://en.wikipedia.org/wiki/Blue_hole"
+  - name: Wikipedia (English) – Great Blue Hole
+    url: https://en.wikipedia.org/wiki/Great_Blue_Hole
+  - name: Wikipedia (English) – Blue hole
+    url: https://en.wikipedia.org/wiki/Blue_hole
+images:
+  - src: /images/ho-xanh-khong-lo-great-blue-hole-vi-sao-giua-bien-co-mot-con-mat-xanh-tham/1.jpg
+    alt: New research from samples taken from Belize's famous "Blue Hole" suggests the collapse of the Mayan empire may have been caused by a century
+    author: The TerraMar Project
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Belize_Blue_Hole_(TMP)_(16912331906).jpg
 ---
 
 Nhìn từ trên cao, giữa vùng biển xanh ngọc của rạn san hô ngoài khơi **Belize** (Trung Mỹ) nổi lên một vòng tròn **xanh thẫm** gần như hoàn hảo, giống như một "con mắt" khổng lồ của đại dương. Đó là **Great Blue Hole** (Hố xanh lớn) – một trong những điểm lặn nổi tiếng nhất thế giới.

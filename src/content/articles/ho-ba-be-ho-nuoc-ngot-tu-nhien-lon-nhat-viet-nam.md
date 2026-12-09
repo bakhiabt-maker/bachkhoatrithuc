@@ -1,21 +1,43 @@
 ---
-title: "Hồ Ba Bể – hồ nước ngọt tự nhiên lớn nhất Việt Nam"
-description: "Nằm giữa núi rừng đá vôi Bắc Kạn, hồ Ba Bể gồm ba nhánh nối nhau, dài khoảng 8 km. Đây là hồ nước ngọt tự nhiên lớn nhất nước ta, gắn với truyền thuyết về bà góa và gói tro trấu."
+title: Hồ Ba Bể – hồ nước ngọt tự nhiên lớn nhất Việt Nam
+description: Nằm giữa núi rừng đá vôi Bắc Kạn, hồ Ba Bể gồm ba nhánh nối nhau, dài khoảng 8 km. Đây là hồ nước ngọt tự nhiên lớn nhất nước ta, gắn với truyền thuyết về bà góa và gói tro trấu.
 date: 2026-12-09
 category: trai-dat
-imageQuery: "Ba Be Lake"
+imageQuery: Ba Be Lake
 tags:
-  - "hồ Ba Bể"
-  - "Bắc Kạn"
-  - "karst"
-  - "Ramsar"
+  - hồ Ba Bể
+  - Bắc Kạn
+  - karst
+  - Ramsar
 sources:
-  - name: "Wikipedia – Hồ Ba Bể"
-    url: "https://vi.wikipedia.org/wiki/Hồ_Ba_Bể"
-  - name: "Wikipedia (English) – Ba Bể Lake"
-    url: "https://en.wikipedia.org/wiki/Ba_Bể_Lake"
-  - name: "Wikipedia – Vườn quốc gia Ba Bể"
-    url: "https://vi.wikipedia.org/wiki/Vườn_quốc_gia_Ba_Bể"
+  - name: Wikipedia – Hồ Ba Bể
+    url: https://vi.wikipedia.org/wiki/Hồ_Ba_Bể
+  - name: Wikipedia (English) – Ba Bể Lake
+    url: https://en.wikipedia.org/wiki/Ba_Bể_Lake
+  - name: Wikipedia – Vườn quốc gia Ba Bể
+    url: https://vi.wikipedia.org/wiki/Vườn_quốc_gia_Ba_Bể
+images:
+  - src: /images/ho-ba-be-ho-nuoc-ngot-tu-nhien-lon-nhat-viet-nam/1.jpg
+    alt: Hồ Ba Bể Parc national de Ba Be, nord Vietnam
+    author: Pilip
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ba_Be_Lake_7.jpg
+  - src: /images/ho-ba-be-ho-nuoc-ngot-tu-nhien-lon-nhat-viet-nam/2.jpg
+    alt: Ba Bể Lake
+    author: Pilip
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ba_Be_Lake_1.jpg
+  - src: /images/ho-ba-be-ho-nuoc-ngot-tu-nhien-lon-nhat-viet-nam/3.jpg
+    alt: Photograph of morning mist on Ba Bê Lake in Ba Bê National Park in Bắc Kạn Province , Northeast Vietnam during the dry season taken by Rolf
+    author: Rolf Müller ( User:Rolfmueller )
+    license: CC BY-SA 3.0
+    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Babenp_2007_01_3.jpg
 ---
 
 Giữa những dãy núi đá vôi trùng điệp của tỉnh **Bắc Kạn** (nay thuộc tỉnh Thái Nguyên sau sắp xếp hành chính năm 2025), có một mặt hồ xanh biếc dài khoảng **8 km**: **hồ Ba Bể** – hồ nước ngọt tự nhiên lớn nhất Việt Nam.
@@ -28,9 +50,17 @@ Giữa những dãy núi đá vôi trùng điệp của tỉnh **Bắc Kạn** (
 - Độ sâu trung bình khoảng **20–25 m**, nơi sâu nhất tới khoảng **30 m** hoặc hơn.
 - Độ cao mặt hồ khoảng **145 m** so với mực nước biển.
 
+<!-- auto-img -->
+<figure><img src="/images/ho-ba-be-ho-nuoc-ngot-tu-nhien-lon-nhat-viet-nam/2.jpg" alt="Ba Bể Lake" loading="lazy" /><figcaption>Ba Bể Lake. <span class="credit">Ảnh: Pilip / <a href="https://commons.wikimedia.org/wiki/File:Ba_Be_Lake_1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Hồ hình thành thế nào?
 
 Hồ Ba Bể nằm trong vùng **núi đá vôi (karst)** được hình thành từ đá vôi tuổi khoảng **200–300 triệu năm**. Các nhà địa chất cho rằng hồ được tạo ra khi nước mưa và nước ngầm **hòa tan đá vôi**, kết hợp với hoạt động đứt gãy kiến tạo làm sụt lún một vùng thung lũng, sau đó bị chắn lại và tích nước. Nguồn nước chính đến từ sông **Năng**, các suối và nước ngầm trong núi.
+
+<!-- auto-img -->
+<figure><img src="/images/ho-ba-be-ho-nuoc-ngot-tu-nhien-lon-nhat-viet-nam/3.jpg" alt="Photograph of morning mist on Ba Bê Lake in Ba Bê National Park in Bắc Kạn Province , Northeast Vietnam during the dry season taken by Rolf" loading="lazy" /><figcaption>Photograph of morning mist on Ba Bê Lake in Ba Bê National Park in Bắc Kạn Province , Northeast Vietnam during the dry season taken by Rolf. <span class="credit">Ảnh: Rolf Müller ( User:Rolfmueller ) / <a href="https://commons.wikimedia.org/wiki/File:Babenp_2007_01_3.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Truyền thuyết bà góa
 

@@ -1,20 +1,40 @@
 ---
-title: "Ngày phá ngục Bastille 14/7/1789 và Cách mạng Pháp"
-description: "Sáng 14/7/1789, dân chúng Paris tấn công nhà ngục Bastille, biểu tượng của chế độ quân chủ chuyên chế. Sự kiện mở đầu cuộc Cách mạng Pháp làm thay đổi lịch sử thế giới."
+title: Ngày phá ngục Bastille 14/7/1789 và Cách mạng Pháp
+description: Sáng 14/7/1789, dân chúng Paris tấn công nhà ngục Bastille, biểu tượng của chế độ quân chủ chuyên chế. Sự kiện mở đầu cuộc Cách mạng Pháp làm thay đổi lịch sử thế giới.
 date: 2026-12-07
 category: lich-su
-imageQuery: "Storming of the Bastille"
+imageQuery: Storming of the Bastille
 tags:
-  - "Cách mạng Pháp"
-  - "Bastille"
-  - "lịch sử thế giới"
+  - Cách mạng Pháp
+  - Bastille
+  - lịch sử thế giới
 sources:
-  - name: "Wikipedia (English) – Storming of the Bastille"
-    url: "https://en.wikipedia.org/wiki/Storming_of_the_Bastille"
-  - name: "Wikipedia (English) – French Revolution"
-    url: "https://en.wikipedia.org/wiki/French_Revolution"
-  - name: "Wikipedia (English) – Declaration of the Rights of Man and of the Citizen"
-    url: "https://en.wikipedia.org/wiki/Declaration_of_the_Rights_of_Man_and_of_the_Citizen"
+  - name: Wikipedia (English) – Storming of the Bastille
+    url: https://en.wikipedia.org/wiki/Storming_of_the_Bastille
+  - name: Wikipedia (English) – French Revolution
+    url: https://en.wikipedia.org/wiki/French_Revolution
+  - name: Wikipedia (English) – Declaration of the Rights of Man and of the Citizen
+    url: https://en.wikipedia.org/wiki/Declaration_of_the_Rights_of_Man_and_of_the_Citizen
+images:
+  - src: /images/ngay-pha-nguc-bastille-14-7-1789-va-cach-mang-phap/1.jpg
+    alt: Visible in the center is the arrest of Bernard René Jourdan, marquis de Launay (1740-1789).
+    author: Jean-Pierre Houël
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille_clean.jpg
+  - src: /images/ngay-pha-nguc-bastille-14-7-1789-va-cach-mang-phap/2.jpg
+    alt: The Storming of the Bastille , 14 july 1789.
+    author: Léopold Morice
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Prise_de_la_storming_of_the_Bastille_14_july_1789.jpg
+  - src: /images/ngay-pha-nguc-bastille-14-7-1789-va-cach-mang-phap/3.jpg
+    alt: Prise de la Bastille by Jean-Pierre-Louis-Laurent Houel.
+    author: Jean-Pierre Houël
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille.jpg
 ---
 
 Ngày **14/7** hằng năm là **Quốc khánh Pháp**, với lễ duyệt binh hoành tráng trên đại lộ Champs-Élysées. Ngày này kỷ niệm sự kiện **phá ngục Bastille** năm **1789**, mở đầu cho **Cách mạng Pháp**.
@@ -29,6 +49,10 @@ Cuối thế kỷ 18, xã hội Pháp chia thành ba **"đẳng cấp"**:
 
 Hai đẳng cấp đầu hưởng nhiều đặc quyền, gần như **không phải đóng thuế**. Gánh nặng thuế đè lên vai đẳng cấp thứ ba.
 
+<!-- auto-img -->
+<figure><img src="/images/ngay-pha-nguc-bastille-14-7-1789-va-cach-mang-phap/2.jpg" alt="The Storming of the Bastille , 14 july 1789." loading="lazy" /><figcaption>The Storming of the Bastille , 14 july 1789. <span class="credit">Ảnh: Léopold Morice / <a href="https://commons.wikimedia.org/wiki/File:Prise_de_la_storming_of_the_Bastille_14_july_1789.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Ngòi nổ
 
 - **Nước Pháp gần như phá sản** sau nhiều cuộc chiến tranh tốn kém, trong đó có việc hỗ trợ cuộc Cách mạng Mỹ.
@@ -36,6 +60,10 @@ Hai đẳng cấp đầu hưởng nhiều đặc quyền, gần như **không ph
 - Tư tưởng **Khai sáng** của Voltaire, Rousseau, Montesquieu về tự do, bình đẳng, chủ quyền nhân dân lan rộng.
 
 Tháng **5/1789**, vua **Louis XVI** triệu tập **Hội nghị Ba đẳng cấp** để tìm cách tăng thuế. Đẳng cấp thứ ba tuyên bố thành lập **Quốc hội** và thề không giải tán cho đến khi soạn xong hiến pháp.
+
+<!-- auto-img -->
+<figure><img src="/images/ngay-pha-nguc-bastille-14-7-1789-va-cach-mang-phap/3.jpg" alt="Prise de la Bastille by Jean-Pierre-Louis-Laurent Houel." loading="lazy" /><figcaption>Prise de la Bastille by Jean-Pierre-Louis-Laurent Houel. <span class="credit">Ảnh: Jean-Pierre Houël / <a href="https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Ngày 14/7/1789
 

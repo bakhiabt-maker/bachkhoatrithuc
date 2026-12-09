@@ -1,18 +1,40 @@
 ---
 title: "Bệnh tay chân miệng ở trẻ: dấu hiệu nguy hiểm cha mẹ cần biết"
-description: "Tay chân miệng là bệnh truyền nhiễm hay gặp ở trẻ dưới 5 tuổi. Đa số tự khỏi, nhưng chủng EV71 có thể gây biến chứng thần kinh và tim mạch nguy hiểm."
+description: Tay chân miệng là bệnh truyền nhiễm hay gặp ở trẻ dưới 5 tuổi. Đa số tự khỏi, nhưng chủng EV71 có thể gây biến chứng thần kinh và tim mạch nguy hiểm.
 date: 2026-12-08
 category: suc-khoe
-imageQuery: "hand foot mouth disease rash"
+imageQuery: hand foot mouth disease rash
 tags:
-  - "tay chân miệng"
-  - "trẻ em"
-  - "bệnh truyền nhiễm"
+  - tay chân miệng
+  - trẻ em
+  - bệnh truyền nhiễm
 sources:
-  - name: "Wikipedia (English) – Hand, foot, and mouth disease"
-    url: "https://en.wikipedia.org/wiki/Hand,_foot,_and_mouth_disease"
-  - name: "Wikipedia (English) – Enterovirus 71"
-    url: "https://en.wikipedia.org/wiki/Enterovirus_71"
+  - name: Wikipedia (English) – Hand, foot, and mouth disease
+    url: https://en.wikipedia.org/wiki/Hand,_foot,_and_mouth_disease
+  - name: Wikipedia (English) – Enterovirus 71
+    url: https://en.wikipedia.org/wiki/Enterovirus_71
+images:
+  - src: /images/benh-tay-chan-mieng-o-tre-dau-hieu-nguy-hiem-cha-me-can-biet/1.jpg
+    alt: The rash of hands foot and mouth disease.
+    author: James Heilman, MD
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Characteristic_rash_of_hand,_foot,_and_mouth_disease,_on_human_hands.jpg
+  - src: /images/benh-tay-chan-mieng-o-tre-dau-hieu-nguy-hiem-cha-me-can-biet/2.jpg
+    alt: Lesions caused by the Hand, Foot and Mouth Virus on a 36 year old male.
+    author: KlatschmohnAcker
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Hand_Foot_Mouth_Disease_Adult_36Years.jpg
+  - src: /images/benh-tay-chan-mieng-o-tre-dau-hieu-nguy-hiem-cha-me-can-biet/3.jpg
+    alt: Hand foot and mouth
+    author: James Heilman, MD
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Characteristic_rash_of_hand,_foot,_and_mouth_disease,_on_a_human_foot.jpg
 ---
 
 Mỗi năm, Việt Nam ghi nhận hàng chục nghìn ca **tay chân miệng**, chủ yếu ở trẻ **dưới 5 tuổi**. Bệnh thường bùng phát vào khoảng **tháng 3–5** và **tháng 9–12**.
@@ -28,6 +50,10 @@ Bệnh lây qua:
 
 Virus có thể tồn tại trong phân **nhiều tuần** sau khi trẻ đã khỏi bệnh.
 
+<!-- auto-img -->
+<figure><img src="/images/benh-tay-chan-mieng-o-tre-dau-hieu-nguy-hiem-cha-me-can-biet/2.jpg" alt="Lesions caused by the Hand, Foot and Mouth Virus on a 36 year old male." loading="lazy" /><figcaption>Lesions caused by the Hand, Foot and Mouth Virus on a 36 year old male. <span class="credit">Ảnh: KlatschmohnAcker / <a href="https://commons.wikimedia.org/wiki/File:Hand_Foot_Mouth_Disease_Adult_36Years.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Triệu chứng điển hình
 
 1. **Sốt nhẹ**, mệt mỏi, biếng ăn, đau họng.
@@ -35,6 +61,10 @@ Virus có thể tồn tại trong phân **nhiều tuần** sau khi trẻ đã kh
 3. **Phát ban dạng bóng nước:** nổi ở **lòng bàn tay, lòng bàn chân, đầu gối, mông**. Bóng nước thường không ngứa, không đau.
 
 Bệnh thường tự khỏi sau **7–10 ngày**.
+
+<!-- auto-img -->
+<figure><img src="/images/benh-tay-chan-mieng-o-tre-dau-hieu-nguy-hiem-cha-me-can-biet/3.jpg" alt="Hand foot and mouth" loading="lazy" /><figcaption>Hand foot and mouth. <span class="credit">Ảnh: James Heilman, MD / <a href="https://commons.wikimedia.org/wiki/File:Characteristic_rash_of_hand,_foot,_and_mouth_disease,_on_a_human_foot.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Dấu hiệu nguy hiểm: đưa trẻ đến viện ngay
 

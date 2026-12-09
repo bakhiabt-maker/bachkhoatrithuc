@@ -1,22 +1,30 @@
 ---
-title: "Việt Nam có núi lửa không? Dấu tích ở Lý Sơn, Chư Đăng Ya và Krông Nô"
-description: "Việt Nam không có núi lửa đang phun, nhưng có hàng trăm miệng núi lửa đã tắt. Chính chúng tạo nên đảo tỏi Lý Sơn, đất đỏ bazan Tây Nguyên và hang động núi lửa dài nhất Đông Nam Á."
+title: Việt Nam có núi lửa không? Dấu tích ở Lý Sơn, Chư Đăng Ya và Krông Nô
+description: Việt Nam không có núi lửa đang phun, nhưng có hàng trăm miệng núi lửa đã tắt. Chính chúng tạo nên đảo tỏi Lý Sơn, đất đỏ bazan Tây Nguyên và hang động núi lửa dài nhất Đông Nam Á.
 date: 2026-12-09
 category: trai-dat
-imageQuery: "Ly Son island volcanic"
+imageQuery: Ly Son island volcanic
 tags:
-  - "núi lửa"
-  - "Lý Sơn"
-  - "Chư Đăng Ya"
-  - "Tây Nguyên"
-  - "đất bazan"
+  - núi lửa
+  - Lý Sơn
+  - Chư Đăng Ya
+  - Tây Nguyên
+  - đất bazan
 sources:
-  - name: "Wikipedia – Đảo Lý Sơn"
-    url: "https://vi.wikipedia.org/wiki/Đảo_Lý_Sơn"
-  - name: "Wikipedia – Núi lửa Chư Đăng Ya"
-    url: "https://vi.wikipedia.org/wiki/Núi_lửa_Chư_Đăng_Ya"
-  - name: "Wikipedia – Công viên địa chất toàn cầu UNESCO Đắk Nông"
-    url: "https://vi.wikipedia.org/wiki/Công_viên_địa_chất_toàn_cầu_UNESCO_Đắk_Nông"
+  - name: Wikipedia – Đảo Lý Sơn
+    url: https://vi.wikipedia.org/wiki/Đảo_Lý_Sơn
+  - name: Wikipedia – Núi lửa Chư Đăng Ya
+    url: https://vi.wikipedia.org/wiki/Núi_lửa_Chư_Đăng_Ya
+  - name: Wikipedia – Công viên địa chất toàn cầu UNESCO Đắk Nông
+    url: https://vi.wikipedia.org/wiki/Công_viên_địa_chất_toàn_cầu_UNESCO_Đắk_Nông
+images:
+  - src: /images/viet-nam-co-nui-lua-khong-dau-tich-o-ly-son-chu-dang-ya-va-krong-no/1.jpg
+    alt: Hồ Thới Lới (An Hải-Lý Sơn-Quảng Ngãi)
+    author: Nghiem DangVi
+    license: CC BY 3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:H%E1%BB%93_Th%E1%BB%9Bi_L%E1%BB%9Bi_(An_H%E1%BA%A3i-L%C3%BD_S%C6%A1n-Qu%E1%BA%A3ng_Ng%C3%A3i)_-_panoramio.jpg
 ---
 
 Nhắc đến núi lửa, ta thường nghĩ tới Nhật Bản, Indonesia hay Iceland. Nhưng ít người biết rằng Việt Nam cũng có **hàng trăm miệng núi lửa** – tất cả đã **ngừng hoạt động** – rải rác ở Tây Nguyên, Nam Trung Bộ và Đông Nam Bộ.

@@ -1,21 +1,43 @@
 ---
-title: "Sóng biển được tạo ra như thế nào và vì sao lại vỗ vào bờ?"
-description: "Phần lớn sóng biển ta thấy được sinh ra từ gió thổi trên mặt nước, có khi cách bờ hàng nghìn km. Nhưng nước không hề \"chạy\" theo sóng như ta tưởng."
+title: Sóng biển được tạo ra như thế nào và vì sao lại vỗ vào bờ?
+description: Phần lớn sóng biển ta thấy được sinh ra từ gió thổi trên mặt nước, có khi cách bờ hàng nghìn km. Nhưng nước không hề "chạy" theo sóng như ta tưởng.
 date: 2026-12-07
 category: trai-dat
-imageQuery: "ocean waves breaking beach"
+imageQuery: ocean waves breaking beach
 tags:
-  - "sóng biển"
-  - "đại dương"
-  - "gió"
-  - "dòng rip"
+  - sóng biển
+  - đại dương
+  - gió
+  - dòng rip
 sources:
-  - name: "Wikipedia (English) – Wind wave"
-    url: "https://en.wikipedia.org/wiki/Wind_wave"
-  - name: "Wikipedia – Sóng biển"
-    url: "https://vi.wikipedia.org/wiki/Sóng_biển"
-  - name: "Wikipedia (English) – Rip current"
-    url: "https://en.wikipedia.org/wiki/Rip_current"
+  - name: Wikipedia (English) – Wind wave
+    url: https://en.wikipedia.org/wiki/Wind_wave
+  - name: Wikipedia – Sóng biển
+    url: https://vi.wikipedia.org/wiki/Sóng_biển
+  - name: Wikipedia (English) – Rip current
+    url: https://en.wikipedia.org/wiki/Rip_current
+images:
+  - src: /images/song-bien-duoc-tao-ra-nhu-the-nao-va-vi-sao-lai-vo-vao-bo/1.jpg
+    alt: View of the Seal Rocks at the north end of Ocean Beach , San Francisco, California, USA
+    author: Radomianin
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Seal_Rocks,_Ocean_Beach,_San_Francisco.jpg
+  - src: /images/song-bien-duoc-tao-ra-nhu-the-nao-va-vi-sao-lai-vo-vao-bo/2.jpg
+    alt: Limosa fedoa is walking at Ocean Beach at low tide against the sun.
+    author: Brocken Inaglory
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ocean_beach_at_low_tide_against_the_sun.jpg
+  - src: /images/song-bien-duoc-tao-ra-nhu-the-nao-va-vi-sao-lai-vo-vao-bo/3.jpg
+    alt: Andaman archipelago is a juicy blend of tropical flavors, trees, sunny and exotic.
+    author: Vyacheslav Argenberg
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Havelock_Island,_Mangrove_tree_on_the_beach,_Andaman_Islands.jpg
 ---
 
 Ngồi trên bãi biển, ta thấy sóng nối tiếp nhau vỗ vào bờ không ngừng. Những con sóng ấy có thể đã được sinh ra từ một cơn bão cách đó **hàng nghìn km**, đi qua đại dương nhiều ngày mới tới được chân ta.
@@ -30,9 +52,17 @@ Phần lớn sóng biển là **sóng gió**. Khi gió thổi trên mặt nướ
 
 Khi rời khỏi vùng gió, sóng trở nên đều đặn, gọi là **sóng lừng**, có thể đi rất xa mà ít mất năng lượng.
 
+<!-- auto-img -->
+<figure><img src="/images/song-bien-duoc-tao-ra-nhu-the-nao-va-vi-sao-lai-vo-vao-bo/2.jpg" alt="Limosa fedoa is walking at Ocean Beach at low tide against the sun." loading="lazy" /><figcaption>Limosa fedoa is walking at Ocean Beach at low tide against the sun. <span class="credit">Ảnh: Brocken Inaglory / <a href="https://commons.wikimedia.org/wiki/File:Ocean_beach_at_low_tide_against_the_sun.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Nước không chạy theo sóng
 
 Điều thú vị là **năng lượng** di chuyển chứ không phải nước. Khi sóng đi qua, các phần tử nước chỉ chuyển động theo **vòng tròn**, gần như quay về vị trí cũ. Bạn có thể thấy điều này khi một chiếc phao chỉ nhấp nhô lên xuống chứ không bị sóng cuốn vào bờ ngay.
+
+<!-- auto-img -->
+<figure><img src="/images/song-bien-duoc-tao-ra-nhu-the-nao-va-vi-sao-lai-vo-vao-bo/3.jpg" alt="Andaman archipelago is a juicy blend of tropical flavors, trees, sunny and exotic." loading="lazy" /><figcaption>Andaman archipelago is a juicy blend of tropical flavors, trees, sunny and exotic. <span class="credit">Ảnh: Vyacheslav Argenberg / <a href="https://commons.wikimedia.org/wiki/File:Havelock_Island,_Mangrove_tree_on_the_beach,_Andaman_Islands.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Vì sao sóng "vỡ" khi gần bờ?
 
