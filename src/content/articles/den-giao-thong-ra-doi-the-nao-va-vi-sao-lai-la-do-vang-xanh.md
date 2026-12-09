@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Garrett_Morgan
 images:
   - src: /images/den-giao-thong-ra-doi-the-nao-va-vi-sao-lai-la-do-vang-xanh/1.png
-    alt: Traffic Light in New Configuration.
+    alt: Đèn giao thông
     author: Tolerant-21
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Traffic_Light_in_New_Configuration_-_Figure_1.png
   - src: /images/den-giao-thong-ra-doi-the-nao-va-vi-sao-lai-la-do-vang-xanh/2.jpg
-    alt: Traffic Light, Vienna
+    alt: Đèn giao thông ở Vienna, Áo
     author: John Samuel
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Traffic_Light,_Vienna.jpg
   - src: /images/den-giao-thong-ra-doi-the-nao-va-vi-sao-lai-la-do-vang-xanh/3.jpg
-    alt: Yellow traffic signal at the intersection of North Sheffield Avenue and West North Avenue in Chicago, Illinois.
+    alt: Đèn vàng tại một ngã tư ở Chicago, Mỹ
     author: Ben Schumin from Montgomery Village, Maryland, USA
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
@@ -50,8 +50,9 @@ Ngày **10/12/1868**, một chiếc đèn tín hiệu được lắp trước t�
 
 Chỉ khoảng một tháng sau, đèn bị **rò khí và phát nổ**, làm bị thương viên cảnh sát điều khiển. Dự án bị dừng lại.
 
+
 <!-- auto-img -->
-<figure><img src="/images/den-giao-thong-ra-doi-the-nao-va-vi-sao-lai-la-do-vang-xanh/2.jpg" alt="Traffic Light, Vienna" loading="lazy" /><figcaption>Traffic Light, Vienna. <span class="credit">Ảnh: John Samuel / <a href="https://commons.wikimedia.org/wiki/File:Traffic_Light,_Vienna.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/den-giao-thong-ra-doi-the-nao-va-vi-sao-lai-la-do-vang-xanh/2.jpg" alt="Đèn giao thông ở Vienna, Áo" loading="lazy" /><figcaption>Đèn giao thông ở Vienna, Áo. <span class="credit">Ảnh: John Samuel / <a href="https://commons.wikimedia.org/wiki/File:Traffic_Light,_Vienna.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đèn điện và đèn ba màu
@@ -61,8 +62,9 @@ Chỉ khoảng một tháng sau, đèn bị **rò khí và phát nổ**, làm b�
 - Năm **1920**, cảnh sát **William Potts** ở Detroit tạo ra đèn **ba màu** có thêm **màu vàng** để báo hiệu "chuẩn bị dừng".
 - Năm **1923**, nhà phát minh **Garrett Morgan** được cấp bằng sáng chế cho một thiết bị tín hiệu có vị trí "dừng tất cả các hướng" – ý tưởng giúp giảm va chạm ở ngã tư.
 
+
 <!-- auto-img -->
-<figure><img src="/images/den-giao-thong-ra-doi-the-nao-va-vi-sao-lai-la-do-vang-xanh/3.jpg" alt="Yellow traffic signal at the intersection of North Sheffield Avenue and West North Avenue in Chicago, Illinois." loading="lazy" /><figcaption>Yellow traffic signal at the intersection of North Sheffield Avenue and West North Avenue in Chicago, Illinois. <span class="credit">Ảnh: Ben Schumin from Montgomery Village, Maryland, USA / <a href="https://commons.wikimedia.org/wiki/File:Yellow_traffic_signal_(9722336142).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/den-giao-thong-ra-doi-the-nao-va-vi-sao-lai-la-do-vang-xanh/3.jpg" alt="Đèn vàng tại một ngã tư ở Chicago, Mỹ" loading="lazy" /><figcaption>Đèn vàng tại một ngã tư ở Chicago, Mỹ. <span class="credit">Ảnh: Ben Schumin from Montgomery Village, Maryland, USA / <a href="https://commons.wikimedia.org/wiki/File:Yellow_traffic_signal_(9722336142).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao chọn đỏ, vàng, xanh?

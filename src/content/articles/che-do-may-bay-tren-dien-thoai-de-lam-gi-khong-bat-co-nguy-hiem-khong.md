@@ -16,7 +16,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Mobile_phones_on_aircraft
 images:
   - src: /images/che-do-may-bay-tren-dien-thoai-de-lam-gi-khong-bat-co-nguy-hiem-khong/1.jpg
-    alt: Smartphone display screen with time and icons
+    alt: Màn hình điện thoại thông minh với giờ và các biểu tượng
     author: Skitterphoto
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en

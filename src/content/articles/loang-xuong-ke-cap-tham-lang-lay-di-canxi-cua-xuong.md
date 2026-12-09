@@ -15,7 +15,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Bone_density
 images:
   - src: /images/loang-xuong-ke-cap-tham-lang-lay-di-canxi-cua-xuong/1.png
-    alt: This is a depiction of a woman suffering from Osteoporosis.
+    alt: Minh họa người phụ nữ bị loãng xương, lưng còng
     author: https://www.myupchar.com/en
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0

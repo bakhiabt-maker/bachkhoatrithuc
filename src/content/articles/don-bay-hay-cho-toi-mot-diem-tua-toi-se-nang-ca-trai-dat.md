@@ -18,20 +18,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Archimedes
 images:
   - src: /images/don-bay-hay-cho-toi-mot-diem-tua-toi-se-nang-ca-trai-dat/1.png
-    alt: "Shows the parts of a lever: fulcrum, load and effort"
+    alt: "Các phần của đòn bẩy: điểm tựa, vật nặng và lực tác dụng"
     author: Biologymama53
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Parts_of_a_Lever.png
   - src: /images/don-bay-hay-cho-toi-mot-diem-tua-toi-se-nang-ca-trai-dat/2.png
-    alt: Della Architettura - 1590 - G A Rusconi - pg.138 https://archive.org/details/dellaarchitettvr00rusc/page/138/mode/2up Rusconi, Giovanni Anto
+    alt: Hình minh họa đòn bẩy trong sách kiến trúc năm 1590
     author: Giovanni Antonio Rusconi [1520-1587]
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Architettura_1590_GA_Rusconi_p138.png
   - src: /images/don-bay-hay-cho-toi-mot-diem-tua-toi-se-nang-ca-trai-dat/3.png
-    alt: artistic representation of the quote "Give me the place to stand, and I shall move the earth." by Archimedes of Syracuse (c.
+    alt: "Tranh minh họa câu nói của Archimedes: cho tôi một điểm tựa"
     author: "ZDF/Terra X/Gruppe 5/ Susanne Utzt, Cristina Trebbi/ Jens Boeck, Dieter Stürmer "
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -48,8 +48,9 @@ images:
 - **Lực tác dụng** (lực ta bỏ ra).
 - **Lực cản** (vật cần nâng, cần cắt, cần bẩy).
 
+
 <!-- auto-img -->
-<figure><img src="/images/don-bay-hay-cho-toi-mot-diem-tua-toi-se-nang-ca-trai-dat/2.png" alt="Della Architettura - 1590 - G A Rusconi - pg.138 https://archive.org/details/dellaarchitettvr00rusc/page/138/mode/2up Rusconi, Giovanni Anto" loading="lazy" /><figcaption>Della Architettura - 1590 - G A Rusconi - pg.138 https://archive.org/details/dellaarchitettvr00rusc/page/138/mode/2up Rusconi, Giovanni Anto. <span class="credit">Ảnh: Giovanni Antonio Rusconi [1520-1587] / <a href="https://commons.wikimedia.org/wiki/File:Architettura_1590_GA_Rusconi_p138.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/don-bay-hay-cho-toi-mot-diem-tua-toi-se-nang-ca-trai-dat/2.png" alt="Hình minh họa đòn bẩy trong sách kiến trúc năm 1590" loading="lazy" /><figcaption>Hình minh họa đòn bẩy trong sách kiến trúc năm 1590. <span class="credit">Ảnh: Giovanni Antonio Rusconi [1520-1587] / <a href="https://commons.wikimedia.org/wiki/File:Architettura_1590_GA_Rusconi_p138.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nguyên lý vàng
@@ -60,8 +61,9 @@ Archimedes phát hiện ra quy luật:
 
 Nghĩa là nếu khoảng cách từ tay ta đến điểm tựa **dài gấp 10 lần** khoảng cách từ vật đến điểm tựa, ta chỉ cần dùng lực bằng **1/10** trọng lượng vật. Đổi lại, tay ta phải di chuyển **quãng đường dài gấp 10 lần**. Đòn bẩy không tạo ra năng lượng miễn phí – nó **đổi quãng đường lấy lực**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/don-bay-hay-cho-toi-mot-diem-tua-toi-se-nang-ca-trai-dat/3.png" alt="artistic representation of the quote &quot;Give me the place to stand, and I shall move the earth.&quot; by Archimedes of Syracuse (c." loading="lazy" /><figcaption>artistic representation of the quote &quot;Give me the place to stand, and I shall move the earth.&quot; by Archimedes of Syracuse (c. <span class="credit">Ảnh: ZDF/Terra X/Gruppe 5/ Susanne Utzt, Cristina Trebbi/ Jens Boeck, Dieter Stürmer  / <a href="https://commons.wikimedia.org/wiki/File:Archimedes%27-Lever.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/don-bay-hay-cho-toi-mot-diem-tua-toi-se-nang-ca-trai-dat/3.png" alt="Tranh minh họa câu nói của Archimedes: cho tôi một điểm tựa" loading="lazy" /><figcaption>Tranh minh họa câu nói của Archimedes: cho tôi một điểm tựa. <span class="credit">Ảnh: ZDF/Terra X/Gruppe 5/ Susanne Utzt, Cristina Trebbi/ Jens Boeck, Dieter Stürmer  / <a href="https://commons.wikimedia.org/wiki/File:Archimedes%27-Lever.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ba loại đòn bẩy

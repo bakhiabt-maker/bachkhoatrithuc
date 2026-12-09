@@ -18,25 +18,18 @@ sources:
     url: https://en.wikipedia.org/wiki/Columbian_exchange
 images:
   - src: /images/columbus-nam-1492-tim-ra-chau-my-hay-mot-su-nham-lan-vi-dai/1.jpg
-    alt: Columbus taking possession of the new country
+    alt: Tranh Columbus đặt chân lên vùng đất mới
     author: L. Prang & Co., Boston
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Columbus_Taking_Possession.jpg
   - src: /images/columbus-nam-1492-tim-ra-chau-my-hay-mot-su-nham-lan-vi-dai/2.jpg
-    alt: Barcelona, old harbor office with harbor and a replica of Santa María, the ship of Christopher Columbus - 1971
+    alt: Bản sao tàu Santa María của Columbus ở cảng cũ Barcelona
     author: Buonasera
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Barcelona,_altes_Hafenamt_mit_Hafen_und_Santa_Maria,_dem_Schiff_von_Christof_Columbus_-_1971.jpg
-  - src: /images/columbus-nam-1492-tim-ra-chau-my-hay-mot-su-nham-lan-vi-dai/3.jpg
-    alt: Old Warehouse of the Cistercian Monastery of "Santa María de Huerta" in the province of Soria ( Castile-Leon ), Spain .
-    author: Willtron
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Santa_Maria_de_Huerta_Almacen.jpg
 ---
 
 Ngày **12 tháng 10 năm 1492**, sau hơn hai tháng lênh đênh trên Đại Tây Dương, đoàn thuyền của **Christopher Columbus** (Cristoforo Colombo) cập vào một hòn đảo ở vùng biển Caribe. Sự kiện này thường được gọi là "**tìm ra châu Mỹ**", nhưng câu chuyện phức tạp hơn nhiều.
@@ -49,8 +42,9 @@ Trái với lời đồn, người có học thời đó **đã biết Trái Đ�
 
 Sau nhiều lần bị từ chối, Columbus được **Vua Ferdinand và Nữ hoàng Isabella** của Tây Ban Nha tài trợ.
 
+
 <!-- auto-img -->
-<figure><img src="/images/columbus-nam-1492-tim-ra-chau-my-hay-mot-su-nham-lan-vi-dai/2.jpg" alt="Barcelona, old harbor office with harbor and a replica of Santa María, the ship of Christopher Columbus - 1971" loading="lazy" /><figcaption>Barcelona, old harbor office with harbor and a replica of Santa María, the ship of Christopher Columbus - 1971. <span class="credit">Ảnh: Buonasera / <a href="https://commons.wikimedia.org/wiki/File:Barcelona,_altes_Hafenamt_mit_Hafen_und_Santa_Maria,_dem_Schiff_von_Christof_Columbus_-_1971.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/columbus-nam-1492-tim-ra-chau-my-hay-mot-su-nham-lan-vi-dai/2.jpg" alt="Bản sao tàu Santa María của Columbus ở cảng cũ Barcelona" loading="lazy" /><figcaption>Bản sao tàu Santa María của Columbus ở cảng cũ Barcelona. <span class="credit">Ảnh: Buonasera / <a href="https://commons.wikimedia.org/wiki/File:Barcelona,_altes_Hafenamt_mit_Hafen_und_Santa_Maria,_dem_Schiff_von_Christof_Columbus_-_1971.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chuyến hải hành năm 1492
@@ -61,9 +55,6 @@ Sau nhiều lần bị từ chối, Columbus được **Vua Ferdinand và Nữ h
 
 Columbus tin rằng mình đã tới vùng đất ngoài khơi châu Á, nên gọi người bản địa là "**người Indio**" (người Ấn Độ) – sự nhầm lẫn để lại cái tên "người Da đỏ" cho đến ngày nay. Ông thực hiện tổng cộng **bốn chuyến đi**, và đến khi qua đời năm 1506 vẫn tin rằng mình đã tới châu Á.
 
-<!-- auto-img -->
-<figure><img src="/images/columbus-nam-1492-tim-ra-chau-my-hay-mot-su-nham-lan-vi-dai/3.jpg" alt="Old Warehouse of the Cistercian Monastery of &quot;Santa María de Huerta&quot; in the province of Soria ( Castile-Leon ), Spain ." loading="lazy" /><figcaption>Old Warehouse of the Cistercian Monastery of &quot;Santa María de Huerta&quot; in the province of Soria ( Castile-Leon ), Spain. <span class="credit">Ảnh: Willtron / <a href="https://commons.wikimedia.org/wiki/File:Santa_Maria_de_Huerta_Almacen.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Không phải người đầu tiên
 

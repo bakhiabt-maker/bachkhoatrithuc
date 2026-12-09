@@ -18,20 +18,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Petroleum_geology
 images:
   - src: /images/dau-mo-duoc-hinh-thanh-nhu-the-nao-duoi-long-dat/1.jpg
-    alt: Platform supply vessels battle the blazing remnants of the off shore oil rig Deepwater Horizon.
+    alt: Tàu dập lửa giàn khoan Deepwater Horizon năm 2010
     author: Unknown author Unknown author
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg
   - src: /images/dau-mo-duoc-hinh-thanh-nhu-the-nao-duoi-long-dat/2.jpg
-    alt: Brazil - The first 100% Brazilian oil platform, the P-51 will produce about 180 thousand barrels of oil and 6 million cubic meters of gas pe
+    alt: Giàn khoan dầu P-51 ngoài khơi Brazil
     author: Divulgação Petrobras / ABr
     license: CC BY 3.0 br
     licenseUrl: https://creativecommons.org/licenses/by/3.0/br/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Oil_platform_P-51_(Brazil).jpg
   - src: /images/dau-mo-duoc-hinh-thanh-nhu-the-nao-duoi-long-dat/3.jpg
-    alt: Personnel transfer being conducted between offshore oil platform Holstein and offshore supply vessel HOS Black Rock.
+    alt: Giàn khoan dầu Holstein ngoài khơi vịnh Mexico
     author: GuavaTrain
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -45,8 +45,9 @@ Nhiều người tưởng dầu mỏ hình thành từ xác khủng long. Thực
 
 Sinh vật phù du sống ở lớp nước mặt. Khi chết, xác của chúng chìm xuống đáy biển hoặc đáy hồ. Ở những nơi **thiếu oxy**, xác không bị phân hủy hết mà trộn lẫn với bùn, tạo thành lớp trầm tích giàu chất hữu cơ.
 
+
 <!-- auto-img -->
-<figure><img src="/images/dau-mo-duoc-hinh-thanh-nhu-the-nao-duoi-long-dat/2.jpg" alt="Brazil - The first 100% Brazilian oil platform, the P-51 will produce about 180 thousand barrels of oil and 6 million cubic meters of gas pe" loading="lazy" /><figcaption>Brazil - The first 100% Brazilian oil platform, the P-51 will produce about 180 thousand barrels of oil and 6 million cubic meters of gas pe. <span class="credit">Ảnh: Divulgação Petrobras / ABr / <a href="https://commons.wikimedia.org/wiki/File:Oil_platform_P-51_(Brazil).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en" rel="nofollow noopener" target="_blank">CC BY 3.0 br</a></span></figcaption></figure>
+<figure><img src="/images/dau-mo-duoc-hinh-thanh-nhu-the-nao-duoi-long-dat/2.jpg" alt="Giàn khoan dầu P-51 ngoài khơi Brazil" loading="lazy" /><figcaption>Giàn khoan dầu P-51 ngoài khơi Brazil. <span class="credit">Ảnh: Divulgação Petrobras / ABr / <a href="https://commons.wikimedia.org/wiki/File:Oil_platform_P-51_(Brazil).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en" rel="nofollow noopener" target="_blank">CC BY 3.0 br</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bước 2: bị chôn vùi và "nấu chín"
@@ -59,8 +60,9 @@ Qua hàng triệu năm, các lớp trầm tích mới tiếp tục phủ lên. L
 
 Lớp đá chứa chất hữu cơ ban đầu gọi là **đá mẹ** (thường là đá phiến sét).
 
+
 <!-- auto-img -->
-<figure><img src="/images/dau-mo-duoc-hinh-thanh-nhu-the-nao-duoi-long-dat/3.jpg" alt="Personnel transfer being conducted between offshore oil platform Holstein and offshore supply vessel HOS Black Rock." loading="lazy" /><figcaption>Personnel transfer being conducted between offshore oil platform Holstein and offshore supply vessel HOS Black Rock. <span class="credit">Ảnh: GuavaTrain / <a href="https://commons.wikimedia.org/wiki/File:Oil_Platform_Crew_Transfer.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/dau-mo-duoc-hinh-thanh-nhu-the-nao-duoi-long-dat/3.jpg" alt="Giàn khoan dầu Holstein ngoài khơi vịnh Mexico" loading="lazy" /><figcaption>Giàn khoan dầu Holstein ngoài khơi vịnh Mexico. <span class="credit">Ảnh: GuavaTrain / <a href="https://commons.wikimedia.org/wiki/File:Oil_Platform_Crew_Transfer.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bước 3: di chuyển và bị "bẫy" lại

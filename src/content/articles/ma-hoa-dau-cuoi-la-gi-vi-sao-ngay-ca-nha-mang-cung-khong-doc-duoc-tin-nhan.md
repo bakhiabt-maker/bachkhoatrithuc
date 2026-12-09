@@ -15,21 +15,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Public-key_cryptography
 images:
   - src: /images/ma-hoa-dau-cuoi-la-gi-vi-sao-ngay-ca-nha-mang-cung-khong-doc-duoc-tin-nhan/1.png
-    alt: Diagram presenting the encryption and the decryption of a document using asymmetric cryptography.
+    alt: Mã hóa và giải mã tài liệu bằng mật mã bất đối xứng (khóa công khai)
     author: MarcT0K (icons by JGraph)
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Asymmetric_encryption_scheme.png
-  - src: /images/ma-hoa-dau-cuoi-la-gi-vi-sao-ngay-ca-nha-mang-cung-khong-doc-duoc-tin-nhan/2.jpg
-    alt: Skema qe tregon se si behet enkripti dhe nenshkrimi digjital i nje dokumenti ne public-key kriptosistem.
-    author: Aristonlipa
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Enkriptimi_dhe_nenshkrimi_ne_public-key_kriptosistem.jpg
   - src: /images/ma-hoa-dau-cuoi-la-gi-vi-sao-ngay-ca-nha-mang-cung-khong-doc-duoc-tin-nhan/3.jpg
-    alt: "Asymmetrical cryptography is cryptographic system that uses pairs of keys: public key which may be spread widely, and private key which are"
+    alt: "Mật mã bất đối xứng dùng cặp khóa: khóa công khai và khóa bí mật"
     author: Exey Panteleev from Moscow, Russia
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -45,8 +38,9 @@ Nhiều ứng dụng nhắn tin hiện ghi dòng chữ "Tin nhắn được mã 
 
 **Mã hóa đầu cuối (E2EE):** tin nhắn được khóa ngay trên máy người gửi và chỉ được mở trên máy người nhận. Máy chủ ở giữa chỉ thấy **chuỗi ký tự vô nghĩa**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ma-hoa-dau-cuoi-la-gi-vi-sao-ngay-ca-nha-mang-cung-khong-doc-duoc-tin-nhan/2.jpg" alt="Skema qe tregon se si behet enkripti dhe nenshkrimi digjital i nje dokumenti ne public-key kriptosistem." loading="lazy" /><figcaption>Skema qe tregon se si behet enkripti dhe nenshkrimi digjital i nje dokumenti ne public-key kriptosistem. <span class="credit">Ảnh: Aristonlipa / <a href="https://commons.wikimedia.org/wiki/File:Enkriptimi_dhe_nenshkrimi_ne_public-key_kriptosistem.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/ma-hoa-dau-cuoi-la-gi-vi-sao-ngay-ca-nha-mang-cung-khong-doc-duoc-tin-nhan/3.jpg" alt="Mật mã bất đối xứng dùng cặp khóa: khóa công khai và khóa bí mật" loading="lazy" /><figcaption>Mật mã bất đối xứng dùng cặp khóa: khóa công khai và khóa bí mật. <span class="credit">Ảnh: Exey Panteleev from Moscow, Russia / <a href="https://commons.wikimedia.org/wiki/File:Asymmetrical_cryptography_(36848396625).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bí quyết: cặp chìa khóa công khai và riêng tư
@@ -60,9 +54,6 @@ Khi bạn nhắn tin cho bạn bè, ứng dụng dùng khóa công khai của h�
 
 Nhiều ứng dụng như WhatsApp và Signal dùng **giao thức Signal**, còn liên tục thay khóa mới cho từng tin nhắn. Nếu một khóa bị lộ, các tin nhắn cũ vẫn an toàn.
 
-<!-- auto-img -->
-<figure><img src="/images/ma-hoa-dau-cuoi-la-gi-vi-sao-ngay-ca-nha-mang-cung-khong-doc-duoc-tin-nhan/3.jpg" alt="Asymmetrical cryptography is cryptographic system that uses pairs of keys: public key which may be spread widely, and private key which are" loading="lazy" /><figcaption>Asymmetrical cryptography is cryptographic system that uses pairs of keys: public key which may be spread widely, and private key which are. <span class="credit">Ảnh: Exey Panteleev from Moscow, Russia / <a href="https://commons.wikimedia.org/wiki/File:Asymmetrical_cryptography_(36848396625).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## E2EE không bảo vệ được gì?
 

@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Destruction_of_the_Library_of_Alexandria
 images:
   - src: /images/thu-vien-alexandria-thuc-su-bi-pha-huy-nhu-the-nao/1.jpg
-    alt: The interior of the Bibliotheca Alexandrina
+    alt: Bên trong thư viện Bibliotheca Alexandrina hiện đại
     author: "Original: Mono Abo-Abda Derivative work: Radomianin"
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Bibliotiqa_Alexandria_9_edited.jpg
   - src: /images/thu-vien-alexandria-thuc-su-bi-pha-huy-nhu-the-nao/2.jpg
-    alt: Bibliotheca Alexandrina outer pool elaborate art.
+    alt: Hồ nước và tường khắc chữ của Bibliotheca Alexandrina
     author: Vyacheslav Argenberg
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Egypt,_Alexandria,_Bibliotheca_Alexandrina_2.jpg
   - src: /images/thu-vien-alexandria-thuc-su-bi-pha-huy-nhu-the-nao/3.jpg
-    alt: Exterior view of the Bibliotheca Alexandrina, showing the building’s distinctive facade and architectural design in Alexandria, Egypt.
+    alt: Mặt tiền thư viện Bibliotheca Alexandrina ở Ai Cập
     author: Hassan Hamdy wahidy
     license: Public domain
     source: Wikimedia Commons
@@ -48,8 +48,9 @@ Con số "400.000 – 700.000 cuộn" thường được nhắc tới, nhưng c�
 
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/thu-vien-alexandria-thuc-su-bi-pha-huy-nhu-the-nao/2.jpg" alt="Bibliotheca Alexandrina outer pool elaborate art." loading="lazy" /><figcaption>Bibliotheca Alexandrina outer pool elaborate art. <span class="credit">Ảnh: Vyacheslav Argenberg / <a href="https://commons.wikimedia.org/wiki/File:Egypt,_Alexandria,_Bibliotheca_Alexandrina_2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/thu-vien-alexandria-thuc-su-bi-pha-huy-nhu-the-nao/2.jpg" alt="Hồ nước và tường khắc chữ của Bibliotheca Alexandrina" loading="lazy" /><figcaption>Hồ nước và tường khắc chữ của Bibliotheca Alexandrina. <span class="credit">Ảnh: Vyacheslav Argenberg / <a href="https://commons.wikimedia.org/wiki/File:Egypt,_Alexandria,_Bibliotheca_Alexandrina_2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nơi hội tụ trí tuệ
@@ -62,8 +63,9 @@ Nhiều học giả lừng danh đã làm việc tại đây:
 
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/thu-vien-alexandria-thuc-su-bi-pha-huy-nhu-the-nao/3.jpg" alt="Exterior view of the Bibliotheca Alexandrina, showing the building’s distinctive facade and architectural design in Alexandria, Egypt." loading="lazy" /><figcaption>Exterior view of the Bibliotheca Alexandrina, showing the building’s distinctive facade and architectural design in Alexandria, Egypt. <span class="credit">Ảnh: Hassan Hamdy wahidy / <a href="https://commons.wikimedia.org/wiki/File:Bibliotheca_Alexandrina_GLAM_EGY_05.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/thu-vien-alexandria-thuc-su-bi-pha-huy-nhu-the-nao/3.jpg" alt="Mặt tiền thư viện Bibliotheca Alexandrina ở Ai Cập" loading="lazy" /><figcaption>Mặt tiền thư viện Bibliotheca Alexandrina ở Ai Cập. <span class="credit">Ảnh: Hassan Hamdy wahidy / <a href="https://commons.wikimedia.org/wiki/File:Bibliotheca_Alexandrina_GLAM_EGY_05.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Lụi tàn qua nhiều thế kỷ

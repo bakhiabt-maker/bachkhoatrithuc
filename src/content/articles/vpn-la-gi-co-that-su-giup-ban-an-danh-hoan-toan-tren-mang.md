@@ -16,18 +16,11 @@ sources:
     url: https://vi.wikipedia.org/wiki/Mạng_riêng_ảo
 images:
   - src: /images/vpn-la-gi-co-that-su-giup-ban-an-danh-hoan-toan-tren-mang/1.jpg
-    alt: Anonyproz OpenVPN obscures your IP address by sending your traffic through an encrypted tunnel using OpenVPN Clients and Servers.
+    alt: VPN che địa chỉ IP bằng cách gửi dữ liệu qua đường hầm mã hóa
     author: Smeago
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:OpenVPN.jpg
-  - src: /images/vpn-la-gi-co-that-su-giup-ban-an-danh-hoan-toan-tren-mang/2.png
-    alt: VPN төхөөрөмжүүд
-    author: DelgerM
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Devices.png
 ---
 
 Quảng cáo ứng dụng **VPN** xuất hiện khắp nơi, hứa hẹn "bảo mật tuyệt đối", "ẩn danh 100%". Vậy VPN thực sự là gì, làm được gì và không làm được gì?
@@ -44,9 +37,6 @@ Khi bật VPN:
 
 Trang web bạn truy cập chỉ thấy **địa chỉ IP của máy chủ VPN**, không thấy IP thật của bạn.
 
-<!-- auto-img -->
-<figure><img src="/images/vpn-la-gi-co-that-su-giup-ban-an-danh-hoan-toan-tren-mang/2.png" alt="VPN төхөөрөмжүүд" loading="lazy" /><figcaption>VPN төхөөрөмжүүд. <span class="credit">Ảnh: DelgerM / <a href="https://commons.wikimedia.org/wiki/File:Devices.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## VPN có ích khi nào?
 

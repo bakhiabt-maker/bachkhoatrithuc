@@ -3,7 +3,7 @@ title: Mụn trứng cá hình thành thế nào? Những hiểu lầm thường
 description: Khoảng 85% người từ 12 đến 24 tuổi từng bị mụn trứng cá. Mụn không phải do "bẩn" hay "nóng gan", và nặn mụn sai cách có thể để lại sẹo suốt đời.
 date: 2026-12-08
 category: suc-khoe
-imageQuery: acne skin care
+imageQuery: acne vulgaris
 tags:
   - mụn trứng cá
   - chăm sóc da
@@ -14,14 +14,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Acne
   - name: Wikipedia – Mụn trứng cá
     url: https://vi.wikipedia.org/wiki/Mụn_trứng_cá
-images:
-  - src: /images/mun-trung-ca-hinh-thanh-the-nao-nhung-hieu-lam-thuong-gap/1.jpg
-    alt: Wound Healing & Skin Care, Fresh leaves can be crushed into a paste or processed into oil to soothe skin irritation, treat minor wounds, cut
-    author: Pragathi. BH
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Teak_tree_leafs(Tectona_grandis).jpg
 ---
 
 Mụn trứng cá là bệnh da phổ biến nhất ở tuổi dậy thì: khoảng **85%** người trong độ tuổi **12–24** từng bị ở mức độ nào đó. Mụn cũng có thể kéo dài hoặc xuất hiện ở người trưởng thành. Dù không nguy hiểm tới tính mạng, mụn có thể ảnh hưởng nhiều tới sự tự tin và tâm lý.

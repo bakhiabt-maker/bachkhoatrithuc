@@ -1,18 +1,18 @@
 ---
 title: "Ngồi nhiều đau lưng: nguyên nhân và bài tập đơn giản tại chỗ"
-description: "Ngồi lâu khiến cột sống thắt lưng chịu áp lực lớn hơn cả khi đứng. Thay đổi tư thế mỗi 30 phút và vài động tác giãn cơ giúp giảm đau rõ rệt."
+description: Ngồi lâu khiến cột sống thắt lưng chịu áp lực lớn hơn cả khi đứng. Thay đổi tư thế mỗi 30 phút và vài động tác giãn cơ giúp giảm đau rõ rệt.
 date: 2026-12-09
 category: suc-khoe
-imageQuery: "office posture back pain"
+imageQuery: office chair posture
 tags:
-  - "đau lưng"
-  - "dân văn phòng"
-  - "tư thế"
+  - đau lưng
+  - dân văn phòng
+  - tư thế
 sources:
-  - name: "Wikipedia (English) – Low back pain"
-    url: "https://en.wikipedia.org/wiki/Low_back_pain"
-  - name: "Wikipedia (English) – Sedentary lifestyle"
-    url: "https://en.wikipedia.org/wiki/Sedentary_lifestyle"
+  - name: Wikipedia (English) – Low back pain
+    url: https://en.wikipedia.org/wiki/Low_back_pain
+  - name: Wikipedia (English) – Sedentary lifestyle
+    url: https://en.wikipedia.org/wiki/Sedentary_lifestyle
 ---
 
 **Đau lưng dưới** là một trong những nguyên nhân hàng đầu khiến người ta phải nghỉ làm trên toàn thế giới. Với dân văn phòng ngồi 8–10 tiếng mỗi ngày, cảm giác ê ẩm, cứng đờ vùng thắt lưng gần như là chuyện thường ngày.

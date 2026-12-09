@@ -1,21 +1,21 @@
 ---
-title: "Đồng hồ thông minh đo nhịp tim bằng cách nào? Có chính xác không?"
-description: "Đèn xanh lục nhấp nháy dưới mặt đồng hồ thông minh chính là \"bí mật\" đo nhịp tim. Công nghệ này khá chính xác khi nghỉ ngơi, nhưng không thể thay máy y tế."
+title: Đồng hồ thông minh đo nhịp tim bằng cách nào? Có chính xác không?
+description: Đèn xanh lục nhấp nháy dưới mặt đồng hồ thông minh chính là "bí mật" đo nhịp tim. Công nghệ này khá chính xác khi nghỉ ngơi, nhưng không thể thay máy y tế.
 date: 2026-12-09
 category: cong-nghe
-imageQuery: "smartwatch heart rate sensor green light"
+imageQuery: smartwatch
 tags:
-  - "đồng hồ thông minh"
-  - "nhịp tim"
-  - "PPG"
-  - "thiết bị đeo"
+  - đồng hồ thông minh
+  - nhịp tim
+  - PPG
+  - thiết bị đeo
 sources:
-  - name: "Wikipedia (English) – Photoplethysmogram"
-    url: "https://en.wikipedia.org/wiki/Photoplethysmogram"
-  - name: "Wikipedia (English) – Smartwatch"
-    url: "https://en.wikipedia.org/wiki/Smartwatch"
-  - name: "Wikipedia (English) – Pulse oximetry"
-    url: "https://en.wikipedia.org/wiki/Pulse_oximetry"
+  - name: Wikipedia (English) – Photoplethysmogram
+    url: https://en.wikipedia.org/wiki/Photoplethysmogram
+  - name: Wikipedia (English) – Smartwatch
+    url: https://en.wikipedia.org/wiki/Smartwatch
+  - name: Wikipedia (English) – Pulse oximetry
+    url: https://en.wikipedia.org/wiki/Pulse_oximetry
 ---
 
 Lật mặt sau chiếc đồng hồ thông minh hay vòng đeo tay thể thao, bạn sẽ thấy vài **đèn LED xanh lục** nhấp nháy liên tục cùng những ô cảm biến nhỏ. Đó là bộ phận đo nhịp tim dựa trên công nghệ **PPG** (photoplethysmography – quang thể tích ký).

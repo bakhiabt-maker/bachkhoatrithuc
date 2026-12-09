@@ -15,26 +15,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Enterovirus_71
 images:
   - src: /images/benh-tay-chan-mieng-o-tre-dau-hieu-nguy-hiem-cha-me-can-biet/1.jpg
-    alt: The rash of hands foot and mouth disease.
+    alt: Phát ban ở bàn tay do bệnh tay chân miệng
     author: James Heilman, MD
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Characteristic_rash_of_hand,_foot,_and_mouth_disease,_on_human_hands.jpg
   - src: /images/benh-tay-chan-mieng-o-tre-dau-hieu-nguy-hiem-cha-me-can-biet/2.jpg
-    alt: Lesions caused by the Hand, Foot and Mouth Virus on a 36 year old male.
+    alt: Tổn thương da do virus tay chân miệng ở một người lớn
     author: KlatschmohnAcker
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Hand_Foot_Mouth_Disease_Adult_36Years.jpg
-  - src: /images/benh-tay-chan-mieng-o-tre-dau-hieu-nguy-hiem-cha-me-can-biet/3.jpg
-    alt: Hand foot and mouth
-    author: James Heilman, MD
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Characteristic_rash_of_hand,_foot,_and_mouth_disease,_on_a_human_foot.jpg
 ---
 
 Mỗi năm, Việt Nam ghi nhận hàng chục nghìn ca **tay chân miệng**, chủ yếu ở trẻ **dưới 5 tuổi**. Bệnh thường bùng phát vào khoảng **tháng 3–5** và **tháng 9–12**.
@@ -50,8 +43,9 @@ Bệnh lây qua:
 
 Virus có thể tồn tại trong phân **nhiều tuần** sau khi trẻ đã khỏi bệnh.
 
+
 <!-- auto-img -->
-<figure><img src="/images/benh-tay-chan-mieng-o-tre-dau-hieu-nguy-hiem-cha-me-can-biet/2.jpg" alt="Lesions caused by the Hand, Foot and Mouth Virus on a 36 year old male." loading="lazy" /><figcaption>Lesions caused by the Hand, Foot and Mouth Virus on a 36 year old male. <span class="credit">Ảnh: KlatschmohnAcker / <a href="https://commons.wikimedia.org/wiki/File:Hand_Foot_Mouth_Disease_Adult_36Years.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/benh-tay-chan-mieng-o-tre-dau-hieu-nguy-hiem-cha-me-can-biet/2.jpg" alt="Tổn thương da do virus tay chân miệng ở một người lớn" loading="lazy" /><figcaption>Tổn thương da do virus tay chân miệng ở một người lớn. <span class="credit">Ảnh: KlatschmohnAcker / <a href="https://commons.wikimedia.org/wiki/File:Hand_Foot_Mouth_Disease_Adult_36Years.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Triệu chứng điển hình
@@ -62,9 +56,6 @@ Virus có thể tồn tại trong phân **nhiều tuần** sau khi trẻ đã kh
 
 Bệnh thường tự khỏi sau **7–10 ngày**.
 
-<!-- auto-img -->
-<figure><img src="/images/benh-tay-chan-mieng-o-tre-dau-hieu-nguy-hiem-cha-me-can-biet/3.jpg" alt="Hand foot and mouth" loading="lazy" /><figcaption>Hand foot and mouth. <span class="credit">Ảnh: James Heilman, MD / <a href="https://commons.wikimedia.org/wiki/File:Characteristic_rash_of_hand,_foot,_and_mouth_disease,_on_a_human_foot.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Dấu hiệu nguy hiểm: đưa trẻ đến viện ngay
 

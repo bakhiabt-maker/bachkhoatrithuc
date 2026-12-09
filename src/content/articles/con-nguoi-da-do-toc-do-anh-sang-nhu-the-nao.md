@@ -17,20 +17,8 @@ sources:
   - name: Wikipedia (English) – Rømer's determination of the speed of light
     url: https://en.wikipedia.org/wiki/Rømer%27s_determination_of_the_speed_of_light
 images:
-  - src: /images/con-nguoi-da-do-toc-do-anh-sang-nhu-the-nao/1.png
-    alt: Daguerrotype image of the Sun using a 1/60 second exposure, taken on 2 April 1845 at 9:45 AM by Hippolyte Fizeau and Léon Foucault.
-    author: François Arago
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:ARAGO_Francois_Astronomie_Populaire_T2_djvu_0201_Fig163.png
-  - src: /images/con-nguoi-da-do-toc-do-anh-sang-nhu-the-nao/2.png
-    alt: Fig. 339. — Appareil de M.
-    author: François Arago
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:ARAGO_Francois_Astronomie_Populaire_T4_djvu_0427_Fig339.png
   - src: /images/con-nguoi-da-do-toc-do-anh-sang-nhu-the-nao/3.png
-    alt: In Foucault's experiment, lens L forms an image of slit S at spherical mirror M.
+    alt: Thí nghiệm Foucault đo tốc độ ánh sáng bằng gương quay
     author: Albert A. Michelson
     license: Public domain
     source: Wikimedia Commons
@@ -43,9 +31,6 @@ Bật đèn lên, căn phòng sáng ngay lập tức. Trong hàng nghìn năm, n
 
 Đầu thế kỷ 17, **Galileo Galilei** thử đo bằng cách cho hai người đứng trên hai ngọn đồi cách nhau khoảng 1–2 km, mỗi người cầm một chiếc đèn có nắp che. Người thứ nhất mở đèn; người thứ hai thấy ánh sáng thì mở đèn của mình. Galileo không phát hiện được độ trễ nào đáng kể – vì ánh sáng đi quãng đường đó chỉ mất vài phần triệu giây, nhanh hơn rất nhiều so với phản xạ của con người.
 
-<!-- auto-img -->
-<figure><img src="/images/con-nguoi-da-do-toc-do-anh-sang-nhu-the-nao/2.png" alt="Fig. 339. — Appareil de M." loading="lazy" /><figcaption>Fig. 339. — Appareil de M. <span class="credit">Ảnh: François Arago / <a href="https://commons.wikimedia.org/wiki/File:ARAGO_Francois_Astronomie_Populaire_T4_djvu_0427_Fig339.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Rømer và mặt trăng của Sao Mộc (1676)
 
@@ -53,9 +38,6 @@ Nhà thiên văn Đan Mạch **Ole Rømer** quan sát mặt trăng **Io** của 
 
 Rømer kết luận rằng ánh sáng cần **thời gian** để vượt quãng đường chênh lệch đó. Đây là bằng chứng đầu tiên cho thấy ánh sáng có tốc độ hữu hạn. Từ dữ liệu của ông, nhà khoa học Christiaan Huygens ước tính tốc độ ánh sáng khoảng **220.000 km/s** – sai số đáng kể nhưng đúng bậc độ lớn.
 
-<!-- auto-img -->
-<figure><img src="/images/con-nguoi-da-do-toc-do-anh-sang-nhu-the-nao/3.png" alt="In Foucault's experiment, lens L forms an image of slit S at spherical mirror M." loading="lazy" /><figcaption>In Foucault's experiment, lens L forms an image of slit S at spherical mirror M. <span class="credit">Ảnh: Albert A. Michelson / <a href="https://commons.wikimedia.org/wiki/File:Michelson%27s_illustration_of_the_Foucault_experiment_-_annotated.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Fizeau và bánh răng quay (1849)
 

@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/American_cockroach
 images:
   - src: /images/vi-sao-gian-song-dai-den-vay-co-that-song-sot-sau-tham-hoa-hat-nhan/1.jpg
-    alt: Dying American cockroach ( Periplaneta americana )
+    alt: Gián Mỹ (Periplaneta americana)
     author: Alvesgaspar
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Cockroach_July_2013-1.jpg
   - src: /images/vi-sao-gian-song-dai-den-vay-co-that-song-sot-sau-tham-hoa-hat-nhan/2.jpg
-    alt: American cockroach - Periplaneta americana USA, TX, Travis Co.
+    alt: Gián Mỹ ở Texas
     author: Insects Unlocked
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Periplaneta_americana_(25585111140).jpg
   - src: /images/vi-sao-gian-song-dai-den-vay-co-that-song-sot-sau-tham-hoa-hat-nhan/3.jpg
-    alt: The american cockroach, Periplaneta americana.
+    alt: Gián Mỹ
     author: Gary Alpert
     license: CC BY 2.5
     licenseUrl: https://creativecommons.org/licenses/by/2.5
@@ -46,8 +46,9 @@ Gián là loài côn trùng bị ghét bậc nhất trong nhà, và cũng nổi 
 
 Tổ tiên của gián đã xuất hiện từ khoảng **300 triệu năm trước**, thời kỳ Than đá – rất lâu trước khi có khủng long. Ngày nay có khoảng **4.600 loài gián**, nhưng chỉ khoảng **30 loài** sống gần con người và bị coi là loài gây hại, như gián Mỹ, gián Đức.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-gian-song-dai-den-vay-co-that-song-sot-sau-tham-hoa-hat-nhan/2.jpg" alt="American cockroach - Periplaneta americana USA, TX, Travis Co." loading="lazy" /><figcaption>American cockroach - Periplaneta americana USA, TX, Travis Co. <span class="credit">Ảnh: Insects Unlocked / <a href="https://commons.wikimedia.org/wiki/File:Periplaneta_americana_(25585111140).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-gian-song-dai-den-vay-co-that-song-sot-sau-tham-hoa-hat-nhan/2.jpg" alt="Gián Mỹ ở Texas" loading="lazy" /><figcaption>Gián Mỹ ở Texas. <span class="credit">Ảnh: Insects Unlocked / <a href="https://commons.wikimedia.org/wiki/File:Periplaneta_americana_(25585111140).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những "siêu năng lực" của gián
@@ -59,8 +60,9 @@ Tổ tiên của gián đã xuất hiện từ khoảng **300 triệu năm trư�
 - **Chui qua khe hẹp**: gián có thể ép bộ xương ngoài dẹt lại để lọt qua khe chỉ cao vài milimét.
 - **Ăn tạp**: thức ăn thừa, giấy, keo dán, xà phòng, thậm chí tóc.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-gian-song-dai-den-vay-co-that-song-sot-sau-tham-hoa-hat-nhan/3.jpg" alt="The american cockroach, Periplaneta americana." loading="lazy" /><figcaption>The american cockroach, Periplaneta americana. <span class="credit">Ảnh: Gary Alpert / <a href="https://commons.wikimedia.org/wiki/File:American-cockroach.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5" rel="nofollow noopener" target="_blank">CC BY 2.5</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-gian-song-dai-den-vay-co-that-song-sot-sau-tham-hoa-hat-nhan/3.jpg" alt="Gián Mỹ" loading="lazy" /><figcaption>Gián Mỹ. <span class="credit">Ảnh: Gary Alpert / <a href="https://commons.wikimedia.org/wiki/File:American-cockroach.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5" rel="nofollow noopener" target="_blank">CC BY 2.5</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Có sống sót sau bom nguyên tử?

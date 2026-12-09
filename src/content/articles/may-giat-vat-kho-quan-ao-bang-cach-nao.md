@@ -1,21 +1,21 @@
 ---
-title: "Máy giặt vắt khô quần áo bằng cách nào?"
-description: "Khi máy giặt vắt, lồng giặt quay hơn nghìn vòng mỗi phút. Nước bị \"văng\" ra ngoài qua các lỗ nhỏ, còn quần áo bị giữ lại. Đây là ứng dụng quen thuộc của quán tính trong chuyển động tròn."
+title: Máy giặt vắt khô quần áo bằng cách nào?
+description: Khi máy giặt vắt, lồng giặt quay hơn nghìn vòng mỗi phút. Nước bị "văng" ra ngoài qua các lỗ nhỏ, còn quần áo bị giữ lại. Đây là ứng dụng quen thuộc của quán tính trong chuyển động tròn.
 date: 2026-12-08
 category: khoa-hoc
-imageQuery: "washing machine drum spinning"
+imageQuery: washing machine
 tags:
-  - "máy giặt"
-  - "lực ly tâm"
-  - "quán tính"
-  - "chuyển động tròn"
+  - máy giặt
+  - lực ly tâm
+  - quán tính
+  - chuyển động tròn
 sources:
-  - name: "Wikipedia (English) – Centrifugal force"
-    url: "https://en.wikipedia.org/wiki/Centrifugal_force"
-  - name: "Wikipedia (English) – Washing machine"
-    url: "https://en.wikipedia.org/wiki/Washing_machine"
-  - name: "Wikipedia (English) – Centrifuge"
-    url: "https://en.wikipedia.org/wiki/Centrifuge"
+  - name: Wikipedia (English) – Centrifugal force
+    url: https://en.wikipedia.org/wiki/Centrifugal_force
+  - name: Wikipedia (English) – Washing machine
+    url: https://en.wikipedia.org/wiki/Washing_machine
+  - name: Wikipedia (English) – Centrifuge
+    url: https://en.wikipedia.org/wiki/Centrifuge
 ---
 
 Sau khi giặt xả, máy giặt chuyển sang chế độ **vắt**: lồng giặt quay nhanh dần, tiếng ù lớn lên, và vài phút sau quần áo đã gần khô. Nước đã đi đâu, và vì sao quay nhanh lại làm khô được quần áo?

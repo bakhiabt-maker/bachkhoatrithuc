@@ -18,20 +18,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Bee_hummingbird
 images:
   - src: /images/chim-ruoi-loai-chim-nho-nhat-co-the-bay-lui-va-tim-dap-1-200-lan-moi-phut/1.jpg
-    alt: A close-up of a hummingbird visiting a Rocky Mountain bee plant won first place in 2013.
+    alt: Chim ruồi bên hoa
     author: USFWS Mountain-Prairie
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Hovering_Hummingbird_(14900025010).jpg
   - src: /images/chim-ruoi-loai-chim-nho-nhat-co-the-bay-lui-va-tim-dap-1-200-lan-moi-phut/2.jpg
-    alt: Ruby throated hummingbird hovering near a red flower while sucking up the nectar
+    alt: Chim ruồi họng đỏ bay lượn hút mật hoa
     author: Jack Nevitt
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ruby-Throated_hummingbird_on_red_flower.jpg
   - src: /images/chim-ruoi-loai-chim-nho-nhat-co-the-bay-lui-va-tim-dap-1-200-lan-moi-phut/3.jpg
-    alt: Captured in the gardens of the Machu Picchu Sanctuary Lodge hotel in Peru using Jae's 70-200mm zoom lens.
+    alt: Chim ruồi ở Machu Picchu, Peru
     author: Sascha Wenninger
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
@@ -45,8 +45,9 @@ images:
 
 Có hơn **360 loài chim ruồi**, tất cả sống ở **châu Mỹ**. Loài nhỏ nhất là **chim ruồi ong** (bee hummingbird) ở Cuba: dài khoảng **5–6 cm**, nặng chưa tới **2 gram** – nhẹ hơn một đồng xu. Đây cũng là **loài chim nhỏ nhất thế giới**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/chim-ruoi-loai-chim-nho-nhat-co-the-bay-lui-va-tim-dap-1-200-lan-moi-phut/2.jpg" alt="Ruby throated hummingbird hovering near a red flower while sucking up the nectar" loading="lazy" /><figcaption>Ruby throated hummingbird hovering near a red flower while sucking up the nectar. <span class="credit">Ảnh: Jack Nevitt / <a href="https://commons.wikimedia.org/wiki/File:Ruby-Throated_hummingbird_on_red_flower.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/chim-ruoi-loai-chim-nho-nhat-co-the-bay-lui-va-tim-dap-1-200-lan-moi-phut/2.jpg" alt="Chim ruồi họng đỏ bay lượn hút mật hoa" loading="lazy" /><figcaption>Chim ruồi họng đỏ bay lượn hút mật hoa. <span class="credit">Ảnh: Jack Nevitt / <a href="https://commons.wikimedia.org/wiki/File:Ruby-Throated_hummingbird_on_red_flower.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bậc thầy bay lượn
@@ -59,8 +60,9 @@ Chim ruồi có kiểu bay độc nhất vô nhị:
 
 Bí mật nằm ở **khớp vai** đặc biệt, cho phép cánh xoay gần như 180 độ. Cánh của chúng vẽ hình **số 8 nằm ngang** trong không trung, tạo lực nâng ở cả nhịp vỗ xuống lẫn nhịp vỗ lên – giống côn trùng hơn là chim khác.
 
+
 <!-- auto-img -->
-<figure><img src="/images/chim-ruoi-loai-chim-nho-nhat-co-the-bay-lui-va-tim-dap-1-200-lan-moi-phut/3.jpg" alt="Captured in the gardens of the Machu Picchu Sanctuary Lodge hotel in Peru using Jae's 70-200mm zoom lens." loading="lazy" /><figcaption>Captured in the gardens of the Machu Picchu Sanctuary Lodge hotel in Peru using Jae's 70-200mm zoom lens. <span class="credit">Ảnh: Sascha Wenninger / <a href="https://commons.wikimedia.org/wiki/File:Hovering_Hummingbird.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/chim-ruoi-loai-chim-nho-nhat-co-the-bay-lui-va-tim-dap-1-200-lan-moi-phut/3.jpg" alt="Chim ruồi ở Machu Picchu, Peru" loading="lazy" /><figcaption>Chim ruồi ở Machu Picchu, Peru. <span class="credit">Ảnh: Sascha Wenninger / <a href="https://commons.wikimedia.org/wiki/File:Hovering_Hummingbird.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Động cơ chạy hết công suất

@@ -1,21 +1,21 @@
 ---
 title: "Xâm nhập mặn ở Đồng bằng sông Cửu Long: vì sao ngày càng sâu vào đất liền?"
-description: "Mùa khô, nước biển có thể lấn sâu 50–90 km vào các con sông miền Tây, làm cháy ruộng lúa và thiếu nước ngọt sinh hoạt. Vì sao hiện tượng này ngày càng nghiêm trọng?"
+description: Mùa khô, nước biển có thể lấn sâu 50–90 km vào các con sông miền Tây, làm cháy ruộng lúa và thiếu nước ngọt sinh hoạt. Vì sao hiện tượng này ngày càng nghiêm trọng?
 date: 2026-12-09
 category: trai-dat
-imageQuery: "Mekong Delta rice field drought"
+imageQuery: Mekong Delta
 tags:
-  - "xâm nhập mặn"
-  - "Đồng bằng sông Cửu Long"
-  - "biến đổi khí hậu"
-  - "nước ngọt"
+  - xâm nhập mặn
+  - Đồng bằng sông Cửu Long
+  - biến đổi khí hậu
+  - nước ngọt
 sources:
-  - name: "Wikipedia – Đồng bằng sông Cửu Long"
-    url: "https://vi.wikipedia.org/wiki/Đồng_bằng_sông_Cửu_Long"
-  - name: "Wikipedia (English) – Saltwater intrusion"
-    url: "https://en.wikipedia.org/wiki/Saltwater_intrusion"
-  - name: "Wikipedia (English) – Mekong Delta"
-    url: "https://en.wikipedia.org/wiki/Mekong_Delta"
+  - name: Wikipedia – Đồng bằng sông Cửu Long
+    url: https://vi.wikipedia.org/wiki/Đồng_bằng_sông_Cửu_Long
+  - name: Wikipedia (English) – Saltwater intrusion
+    url: https://en.wikipedia.org/wiki/Saltwater_intrusion
+  - name: Wikipedia (English) – Mekong Delta
+    url: https://en.wikipedia.org/wiki/Mekong_Delta
 ---
 
 Mỗi mùa khô, người dân nhiều tỉnh miền Tây như **Bến Tre, Trà Vinh, Sóc Trăng, Cà Mau, Kiên Giang** lại lo lắng theo dõi bản tin độ mặn. Nước biển theo các cửa sông tràn sâu vào đất liền, khiến lúa cháy lá, cây ăn trái chết và nhiều hộ dân phải mua từng can nước ngọt.

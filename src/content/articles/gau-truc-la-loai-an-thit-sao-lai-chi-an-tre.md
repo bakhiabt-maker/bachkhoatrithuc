@@ -16,21 +16,21 @@ sources:
     url: https://vi.wikipedia.org/wiki/Gấu_trúc_lớn
 images:
   - src: /images/gau-truc-la-loai-an-thit-sao-lai-chi-an-tre/1.jpg
-    alt: Giant panda eating bamboo at Taipei Zoo
+    alt: Gấu trúc ăn tre ở vườn thú Đài Bắc
     author: KQuhen
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Giant_panda_eating_bamboo_Taipei_Zoo.jpg
   - src: /images/gau-truc-la-loai-an-thit-sao-lai-chi-an-tre/2.jpg
-    alt: A giant panda eats bamboo in the San Diego Zoo.
+    alt: Gấu trúc ăn tre ở vườn thú San Diego
     author: Kevin Dooley
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Giant_panda_eating_bamboo.jpg
   - src: /images/gau-truc-la-loai-an-thit-sao-lai-chi-an-tre/3.jpg
-    alt: Male giant panda Bei Bei in the Asia Trail exhibit of the Smithsonian's National Zoo.
+    alt: Gấu trúc đực Bei Bei ở vườn thú quốc gia Smithsonian
     author: Skip Brown
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -46,8 +46,9 @@ Gấu trúc thuộc **bộ Ăn thịt** (Carnivora), họ Gấu – cùng họ v
 
 Thế nhưng khoảng **99% thức ăn** của gấu trúc hoang dã là **tre, trúc**. Thỉnh thoảng, chúng mới ăn thêm chút trứng, côn trùng hay động vật nhỏ.
 
+
 <!-- auto-img -->
-<figure><img src="/images/gau-truc-la-loai-an-thit-sao-lai-chi-an-tre/2.jpg" alt="A giant panda eats bamboo in the San Diego Zoo." loading="lazy" /><figcaption>A giant panda eats bamboo in the San Diego Zoo. <span class="credit">Ảnh: Kevin Dooley / <a href="https://commons.wikimedia.org/wiki/File:Giant_panda_eating_bamboo.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/gau-truc-la-loai-an-thit-sao-lai-chi-an-tre/2.jpg" alt="Gấu trúc ăn tre ở vườn thú San Diego" loading="lazy" /><figcaption>Gấu trúc ăn tre ở vườn thú San Diego. <span class="credit">Ảnh: Kevin Dooley / <a href="https://commons.wikimedia.org/wiki/File:Giant_panda_eating_bamboo.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ăn nhiều mà hấp thụ ít
@@ -58,8 +59,9 @@ Vì không tiêu hóa tốt, gấu trúc chỉ hấp thụ được khoảng **1
 - Hạn chế vận động, ngủ nhiều để **tiết kiệm năng lượng**. Nghiên cứu cho thấy mức tiêu hao năng lượng hằng ngày của gấu trúc thấp đáng kinh ngạc so với kích thước cơ thể.
 - Vi khuẩn trong ruột giúp phân giải một phần thức ăn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/gau-truc-la-loai-an-thit-sao-lai-chi-an-tre/3.jpg" alt="Male giant panda Bei Bei in the Asia Trail exhibit of the Smithsonian's National Zoo." loading="lazy" /><figcaption>Male giant panda Bei Bei in the Asia Trail exhibit of the Smithsonian's National Zoo. <span class="credit">Ảnh: Skip Brown / <a href="https://commons.wikimedia.org/wiki/File:Giant_Panda_(Ailuropoda_melanoleuca)_Feeding_on_Bamboo_in_an_Arboreal_Perch.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/gau-truc-la-loai-an-thit-sao-lai-chi-an-tre/3.jpg" alt="Gấu trúc đực Bei Bei ở vườn thú quốc gia Smithsonian" loading="lazy" /><figcaption>Gấu trúc đực Bei Bei ở vườn thú quốc gia Smithsonian. <span class="credit">Ảnh: Skip Brown / <a href="https://commons.wikimedia.org/wiki/File:Giant_Panda_(Ailuropoda_melanoleuca)_Feeding_on_Bamboo_in_an_Arboreal_Perch.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## "Ngón tay cái thứ sáu"

@@ -18,21 +18,21 @@ sources:
     url: https://vi.wikipedia.org/wiki/Sen
 images:
   - src: /images/vi-sao-la-sen-khong-bao-gio-uot-bi-mat-hieu-ung-la-sen/1.jpg
-    alt: water droplets in a lotus leaf
+    alt: Giọt nước lăn tròn trên lá sen
     author: Aathavan jaffna
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Water_droplets_in_a_lotus_leaf.JPG
   - src: /images/vi-sao-la-sen-khong-bao-gio-uot-bi-mat-hieu-ung-la-sen/2.jpg
-    alt: Lotus, New Taipei
+    alt: Hoa sen ở Tân Bắc, Đài Loan
     author: Pai-Shih Lee
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Shadows_on_Lotus_Leaf.jpg
   - src: /images/vi-sao-la-sen-khong-bao-gio-uot-bi-mat-hieu-ung-la-sen/3.jpg
-    alt: Lotus leaves holding dew on them look amazing.
+    alt: Giọt sương đọng trên lá sen
     author: Koushik Roy
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -50,8 +50,9 @@ Nhìn bằng mắt thường, lá sen trông nhẵn mịn. Nhưng dưới **kín
 - Diện tích tiếp xúc giữa nước và lá cực nhỏ, nên nước không thể "bám" và loang ra.
 - Giọt nước co thành hình cầu, góc tiếp xúc có thể **trên 150 độ** – được gọi là bề mặt **siêu kỵ nước**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-la-sen-khong-bao-gio-uot-bi-mat-hieu-ung-la-sen/2.jpg" alt="Lotus, New Taipei" loading="lazy" /><figcaption>Lotus, New Taipei. <span class="credit">Ảnh: Pai-Shih Lee / <a href="https://commons.wikimedia.org/wiki/File:Shadows_on_Lotus_Leaf.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-la-sen-khong-bao-gio-uot-bi-mat-hieu-ung-la-sen/2.jpg" alt="Hoa sen ở Tân Bắc, Đài Loan" loading="lazy" /><figcaption>Hoa sen ở Tân Bắc, Đài Loan. <span class="credit">Ảnh: Pai-Shih Lee / <a href="https://commons.wikimedia.org/wiki/File:Shadows_on_Lotus_Leaf.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tự làm sạch
@@ -63,8 +64,9 @@ Khả năng này giúp cây sen:
 - Giữ bề mặt lá sạch để **quang hợp** tốt.
 - Hạn chế **nấm, vi khuẩn** bám vào và phát triển trên lá ẩm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-la-sen-khong-bao-gio-uot-bi-mat-hieu-ung-la-sen/3.jpg" alt="Lotus leaves holding dew on them look amazing." loading="lazy" /><figcaption>Lotus leaves holding dew on them look amazing. <span class="credit">Ảnh: Koushik Roy / <a href="https://commons.wikimedia.org/wiki/File:Dew_on_Lotus_Leaf.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-la-sen-khong-bao-gio-uot-bi-mat-hieu-ung-la-sen/3.jpg" alt="Giọt sương đọng trên lá sen" loading="lazy" /><figcaption>Giọt sương đọng trên lá sen. <span class="credit">Ảnh: Koushik Roy / <a href="https://commons.wikimedia.org/wiki/File:Dew_on_Lotus_Leaf.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ai phát hiện ra bí mật này?

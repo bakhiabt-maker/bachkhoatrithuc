@@ -1,18 +1,18 @@
 ---
-title: "Vì sao thức ăn bị ôi thiu và tủ lạnh giữ được bao lâu?"
-description: "Thức ăn hỏng chủ yếu do vi khuẩn, nấm mốc và phản ứng oxy hóa. Tủ lạnh làm chậm chúng lại, nhưng không ngăn chặn được hoàn toàn."
+title: Vì sao thức ăn bị ôi thiu và tủ lạnh giữ được bao lâu?
+description: Thức ăn hỏng chủ yếu do vi khuẩn, nấm mốc và phản ứng oxy hóa. Tủ lạnh làm chậm chúng lại, nhưng không ngăn chặn được hoàn toàn.
 date: 2026-12-08
 category: khoa-hoc
-imageQuery: "food spoilage mold bread"
+imageQuery: mold bread
 tags:
-  - "an toàn thực phẩm"
-  - "vi khuẩn"
-  - "tủ lạnh"
+  - an toàn thực phẩm
+  - vi khuẩn
+  - tủ lạnh
 sources:
-  - name: "Wikipedia (English) – Food spoilage"
-    url: "https://en.wikipedia.org/wiki/Food_spoilage"
-  - name: "Wikipedia (English) – Danger zone (food safety)"
-    url: "https://en.wikipedia.org/wiki/Danger_zone_(food_safety)"
+  - name: Wikipedia (English) – Food spoilage
+    url: https://en.wikipedia.org/wiki/Food_spoilage
+  - name: Wikipedia (English) – Danger zone (food safety)
+    url: https://en.wikipedia.org/wiki/Danger_zone_(food_safety)
 ---
 
 Nồi canh để qua đêm giữa mùa hè có mùi chua, ổ bánh mì sau vài ngày lốm đốm mốc xanh. Thức ăn hỏng không phải chuyện ngẫu nhiên, mà là kết quả của những "vị khách không mời" và các phản ứng hóa học.

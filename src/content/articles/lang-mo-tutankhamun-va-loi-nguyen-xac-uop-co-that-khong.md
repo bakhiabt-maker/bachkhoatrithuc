@@ -17,7 +17,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Curse_of_the_pharaohs
 images:
   - src: /images/lang-mo-tutankhamun-va-loi-nguyen-xac-uop-co-that-khong/1.jpg
-    alt: Replica of the funerary mask of Tutankhamun.
+    alt: Bản sao mặt nạ tang lễ của Tutankhamun
     author: -Merce- from Madrid, España
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0

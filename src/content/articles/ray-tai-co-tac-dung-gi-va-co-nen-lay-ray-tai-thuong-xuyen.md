@@ -1,18 +1,18 @@
 ---
-title: "Ráy tai có tác dụng gì và có nên lấy ráy tai thường xuyên?"
-description: "Ráy tai không phải chất bẩn. Nó là lớp bảo vệ tự nhiên giúp tai sạch, chống vi khuẩn và côn trùng. Ngoáy tai thường xuyên còn gây hại nhiều hơn."
+title: Ráy tai có tác dụng gì và có nên lấy ráy tai thường xuyên?
+description: Ráy tai không phải chất bẩn. Nó là lớp bảo vệ tự nhiên giúp tai sạch, chống vi khuẩn và côn trùng. Ngoáy tai thường xuyên còn gây hại nhiều hơn.
 date: 2026-12-07
 category: kham-pha
-imageQuery: "ear canal cotton swab"
+imageQuery: earwax
 tags:
-  - "ráy tai"
-  - "tai"
-  - "vệ sinh"
+  - ráy tai
+  - tai
+  - vệ sinh
 sources:
-  - name: "Wikipedia (English) – Earwax"
-    url: "https://en.wikipedia.org/wiki/Earwax"
-  - name: "Wikipedia (English) – Cotton swab"
-    url: "https://en.wikipedia.org/wiki/Cotton_swab"
+  - name: Wikipedia (English) – Earwax
+    url: https://en.wikipedia.org/wiki/Earwax
+  - name: Wikipedia (English) – Cotton swab
+    url: https://en.wikipedia.org/wiki/Cotton_swab
 ---
 
 Nhiều người có thói quen lấy ráy tai hằng ngày bằng tăm bông, thậm chí ra tiệm để "ngoáy tai" cho sạch. Nhưng các bác sĩ tai mũi họng lại khuyên: **đừng làm vậy**.

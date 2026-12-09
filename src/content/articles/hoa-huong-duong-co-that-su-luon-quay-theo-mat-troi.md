@@ -18,21 +18,21 @@ sources:
     url: https://vi.wikipedia.org/wiki/Hướng_dương
 images:
   - src: /images/hoa-huong-duong-co-that-su-luon-quay-theo-mat-troi/1.jpg
-    alt: Sunflower field in the Weddern hamlet, Kirchspiel, Dülmen , North Rhine-Westphalia , Germany
+    alt: Cánh đồng hoa hướng dương ở Đức
     author: Dietmar Rabich
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Weddern,_Sonnenblumen_--_2026_--_2005.jpg
   - src: /images/hoa-huong-duong-co-that-su-luon-quay-theo-mat-troi/2.jpg
-    alt: Sunflower field
+    alt: Cánh đồng hoa hướng dương
     author: Björn S.
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Sunflower_field_-_panoramio_(11).jpg
   - src: /images/hoa-huong-duong-co-that-su-luon-quay-theo-mat-troi/3.jpg
-    alt: Sunflower field at sunset
+    alt: Cánh đồng hoa hướng dương lúc hoàng hôn
     author: Summer Stock
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -52,8 +52,9 @@ Khi còn **non**, ngọn và nụ hướng dương thật sự xoay theo Mặt T
 
 Hiện tượng này gọi là **hướng dương động** (heliotropism).
 
+
 <!-- auto-img -->
-<figure><img src="/images/hoa-huong-duong-co-that-su-luon-quay-theo-mat-troi/2.jpg" alt="Sunflower field" loading="lazy" /><figcaption>Sunflower field. <span class="credit">Ảnh: Björn S. / <a href="https://commons.wikimedia.org/wiki/File:Sunflower_field_-_panoramio_(11).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/hoa-huong-duong-co-that-su-luon-quay-theo-mat-troi/2.jpg" alt="Cánh đồng hoa hướng dương" loading="lazy" /><figcaption>Cánh đồng hoa hướng dương. <span class="credit">Ảnh: Björn S. / <a href="https://commons.wikimedia.org/wiki/File:Sunflower_field_-_panoramio_(11).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Cơ chế: thân cây mọc lệch
@@ -67,8 +68,9 @@ Quá trình này được điều khiển bởi **đồng hồ sinh học** bên
 
 Các nhà khoa học còn phát hiện cây non được phép "đuổi theo" Mặt Trời **lớn nhanh hơn** và có nhiều lá hơn so với cây bị cố định không cho xoay.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hoa-huong-duong-co-that-su-luon-quay-theo-mat-troi/3.jpg" alt="Sunflower field at sunset" loading="lazy" /><figcaption>Sunflower field at sunset. <span class="credit">Ảnh: Summer Stock / <a href="https://commons.wikimedia.org/wiki/File:Sunflower_field_at_sunset.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/hoa-huong-duong-co-that-su-luon-quay-theo-mat-troi/3.jpg" alt="Cánh đồng hoa hướng dương lúc hoàng hôn" loading="lazy" /><figcaption>Cánh đồng hoa hướng dương lúc hoàng hôn. <span class="credit">Ảnh: Summer Stock / <a href="https://commons.wikimedia.org/wiki/File:Sunflower_field_at_sunset.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Khi nở hoa, cây "đứng yên" quay về hướng đông

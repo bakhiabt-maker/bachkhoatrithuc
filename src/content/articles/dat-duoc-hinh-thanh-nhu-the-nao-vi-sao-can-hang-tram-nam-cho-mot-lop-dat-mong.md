@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Pedogenesis
 images:
   - src: /images/dat-duoc-hinh-thanh-nhu-the-nao-vi-sao-can-hang-tram-nam-cho-mot-lop-dat-mong/1.jpg
-    alt: Gombe State University Geography students go on field studies to an Escavated hill showing the various soil horizons at Waka biu, Borno stat
+    alt: Vách đồi lộ rõ các tầng đất khác nhau
     author: Csasavage
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Gombe_state_University_Geography_students_visits_an_Escavated_hill_showing_soil_profile_with_its_horizons_at_Waka_biu,_Borno_state_05.jpg
   - src: /images/dat-duoc-hinh-thanh-nhu-the-nao-vi-sao-can-hang-tram-nam-cho-mot-lop-dat-mong/2.jpg
-    alt: The picture on the right shows a Petrocalcic, Sulfidic, Hypersalic Hydrosol soil profile in the Cooke Plains district of South Australia, sh
+    alt: Phẫu diện đất cho thấy các tầng đất xếp chồng
     author: Rob Fitzpatrick, CSIRO
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3924_Petrocalcic_Sulfidic_Hypersalic_Hydrosol_soil_profile_in_the_Cooke_Plains_district_of_South_Australia.jpg
   - src: /images/dat-duoc-hinh-thanh-nhu-the-nao-vi-sao-can-hang-tram-nam-cho-mot-lop-dat-mong/3.jpg
-    alt: The picture on the right shows a bleached-sodic, Sulfuric, Hypersalic, Hydrosol soil profile near Gillman, South Australia.
+    alt: Một phẫu diện đất khác với tầng trên bị tẩy trắng
     author: Rob Fitzpatrick, CSIRO
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0
@@ -52,8 +52,9 @@ Một nắm đất tốt gồm khoảng:
 
 Ngoài ra, một thìa đất có thể chứa **hàng tỷ vi sinh vật** – nhiều hơn số người trên Trái Đất.
 
+
 <!-- auto-img -->
-<figure><img src="/images/dat-duoc-hinh-thanh-nhu-the-nao-vi-sao-can-hang-tram-nam-cho-mot-lop-dat-mong/2.jpg" alt="The picture on the right shows a Petrocalcic, Sulfidic, Hypersalic Hydrosol soil profile in the Cooke Plains district of South Australia, sh" loading="lazy" /><figcaption>The picture on the right shows a Petrocalcic, Sulfidic, Hypersalic Hydrosol soil profile in the Cooke Plains district of South Australia, sh. <span class="credit">Ảnh: Rob Fitzpatrick, CSIRO / <a href="https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3924_Petrocalcic_Sulfidic_Hypersalic_Hydrosol_soil_profile_in_the_Cooke_Plains_district_of_South_Australia.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<figure><img src="/images/dat-duoc-hinh-thanh-nhu-the-nao-vi-sao-can-hang-tram-nam-cho-mot-lop-dat-mong/2.jpg" alt="Phẫu diện đất cho thấy các tầng đất xếp chồng" loading="lazy" /><figcaption>Phẫu diện đất cho thấy các tầng đất xếp chồng. <span class="credit">Ảnh: Rob Fitzpatrick, CSIRO / <a href="https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3924_Petrocalcic_Sulfidic_Hypersalic_Hydrosol_soil_profile_in_the_Cooke_Plains_district_of_South_Australia.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Quá trình hình thành đất
@@ -64,8 +65,9 @@ Ngoài ra, một thìa đất có thể chứa **hàng tỷ vi sinh vật** – 
 
 **3. Phân tầng**: theo thời gian, đất chia thành nhiều **tầng** khác nhau – tầng mặt sẫm màu giàu mùn, tầng giữa tích tụ sét và khoáng chất, tầng dưới là đá mẹ đang phong hóa.
 
+
 <!-- auto-img -->
-<figure><img src="/images/dat-duoc-hinh-thanh-nhu-the-nao-vi-sao-can-hang-tram-nam-cho-mot-lop-dat-mong/3.jpg" alt="The picture on the right shows a bleached-sodic, Sulfuric, Hypersalic, Hydrosol soil profile near Gillman, South Australia." loading="lazy" /><figcaption>The picture on the right shows a bleached-sodic, Sulfuric, Hypersalic, Hydrosol soil profile near Gillman, South Australia. <span class="credit">Ảnh: Rob Fitzpatrick, CSIRO / <a href="https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2512_Bleachedsodic_Sulfuric_Hypersalic_Hydrosol_soil_profile_near_Gillman_South_Australia.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<figure><img src="/images/dat-duoc-hinh-thanh-nhu-the-nao-vi-sao-can-hang-tram-nam-cho-mot-lop-dat-mong/3.jpg" alt="Một phẫu diện đất khác với tầng trên bị tẩy trắng" loading="lazy" /><figcaption>Một phẫu diện đất khác với tầng trên bị tẩy trắng. <span class="credit">Ảnh: Rob Fitzpatrick, CSIRO / <a href="https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2512_Bleachedsodic_Sulfuric_Hypersalic_Hydrosol_soil_profile_near_Gillman_South_Australia.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Năm yếu tố quyết định

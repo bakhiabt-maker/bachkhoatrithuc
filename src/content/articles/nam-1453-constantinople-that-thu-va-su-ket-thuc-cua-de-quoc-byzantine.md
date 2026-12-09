@@ -1,22 +1,22 @@
 ---
 title: "Năm 1453: Constantinople thất thủ và sự kết thúc của Đế quốc Byzantine"
-description: "Những bức tường thành đứng vững hơn 1.000 năm đã bị những khẩu đại bác khổng lồ của Sultan Mehmed II phá vỡ. Sự kiện này thường được coi là cột mốc khép lại thời Trung cổ."
+description: Những bức tường thành đứng vững hơn 1.000 năm đã bị những khẩu đại bác khổng lồ của Sultan Mehmed II phá vỡ. Sự kiện này thường được coi là cột mốc khép lại thời Trung cổ.
 date: 2026-12-08
 category: lich-su
-imageQuery: "Walls of Constantinople Theodosian"
+imageQuery: Walls of Constantinople
 tags:
-  - "Constantinople"
-  - "Byzantine"
-  - "Ottoman"
-  - "Istanbul"
-  - "Trung cổ"
+  - Constantinople
+  - Byzantine
+  - Ottoman
+  - Istanbul
+  - Trung cổ
 sources:
-  - name: "Wikipedia (English) – Fall of Constantinople"
-    url: "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
-  - name: "Wikipedia – Sự sụp đổ của Constantinopolis"
-    url: "https://vi.wikipedia.org/wiki/Sự_sụp_đổ_của_Constantinopolis"
-  - name: "Wikipedia (English) – Mehmed II"
-    url: "https://en.wikipedia.org/wiki/Mehmed_II"
+  - name: Wikipedia (English) – Fall of Constantinople
+    url: https://en.wikipedia.org/wiki/Fall_of_Constantinople
+  - name: Wikipedia – Sự sụp đổ của Constantinopolis
+    url: https://vi.wikipedia.org/wiki/Sự_sụp_đổ_của_Constantinopolis
+  - name: Wikipedia (English) – Mehmed II
+    url: https://en.wikipedia.org/wiki/Mehmed_II
 ---
 
 Sáng ngày **29 tháng 5 năm 1453**, quân đội **Ottoman** của Sultan **Mehmed II** tràn qua tường thành **Constantinople**. Đế quốc **Byzantine** – phần còn lại của Đế quốc La Mã ở phía đông – chính thức sụp đổ sau hơn **1.000 năm** tồn tại.

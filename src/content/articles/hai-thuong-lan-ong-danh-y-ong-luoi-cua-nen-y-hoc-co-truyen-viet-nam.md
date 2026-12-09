@@ -1,19 +1,19 @@
 ---
-title: "Hải Thượng Lãn Ông – danh y \"ông lười\" của nền y học cổ truyền Việt Nam"
-description: "Từ bỏ con đường quan trường để làm thầy thuốc, Lê Hữu Trác để lại bộ sách y học đồ sộ và những lời dạy về y đức vẫn còn nguyên giá trị."
+title: Hải Thượng Lãn Ông – danh y "ông lười" của nền y học cổ truyền Việt Nam
+description: Từ bỏ con đường quan trường để làm thầy thuốc, Lê Hữu Trác để lại bộ sách y học đồ sộ và những lời dạy về y đức vẫn còn nguyên giá trị.
 date: 2026-12-07
 category: lich-su
-imageQuery: "Hai Thuong Lan Ong statue"
+imageQuery: Hai Thuong Lan Ong
 tags:
-  - "Hải Thượng Lãn Ông"
-  - "Lê Hữu Trác"
-  - "y học cổ truyền"
-  - "y đức"
+  - Hải Thượng Lãn Ông
+  - Lê Hữu Trác
+  - y học cổ truyền
+  - y đức
 sources:
-  - name: "Wikipedia – Hải Thượng Lãn Ông"
-    url: "https://vi.wikipedia.org/wiki/Hải_Thượng_Lãn_Ông"
-  - name: "Wikipedia (English) – Lê Hữu Trác"
-    url: "https://en.wikipedia.org/wiki/Lê_Hữu_Trác"
+  - name: Wikipedia – Hải Thượng Lãn Ông
+    url: https://vi.wikipedia.org/wiki/Hải_Thượng_Lãn_Ông
+  - name: Wikipedia (English) – Lê Hữu Trác
+    url: https://en.wikipedia.org/wiki/Lê_Hữu_Trác
 ---
 
 Nhắc tới y học cổ truyền Việt Nam, người ta nghĩ ngay tới hai danh y: **Tuệ Tĩnh** thời Trần và **Hải Thượng Lãn Ông Lê Hữu Trác** thời Lê trung hưng. Ngày nay, tên ông được đặt cho nhiều con đường, bệnh viện, và ông được tôn vinh là bậc thầy về **y đức**.

@@ -18,21 +18,21 @@ sources:
     url: https://vi.wikipedia.org/wiki/Phù_Nam
 images:
   - src: /images/oc-eo-dau-tich-vuong-quoc-phu-nam-tung-la-thuong-cang-quoc-te/1.png
-    alt: Chợ thị trấn Óc Eo; thuộc huyện Thoại Sơn, An Giang,Việt Nam.
+    alt: Chợ thị trấn Óc Eo, Thoại Sơn, An Giang
     author: Bùi Thụy Đào Nguyên
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ch%E1%BB%A3_%C3%93c_Eo.png
   - src: /images/oc-eo-dau-tich-vuong-quoc-phu-nam-tung-la-thuong-cang-quoc-te/2.jpg
-    alt: Ruins of Funan culture in Nam Linh Son archaeological site, Oc Eo, Vietnam.
+    alt: Phế tích văn hóa Phù Nam ở di chỉ Nam Linh Sơn, Óc Eo
     author: Sgnpkd
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ruins_of_Nam_Linh_Son_archaeological_site,_Oc_Eo.jpg
   - src: /images/oc-eo-dau-tich-vuong-quoc-phu-nam-tung-la-thuong-cang-quoc-te/3.jpg
-    alt: Phố chợ Óc Eo (tện cũ Ba Thê) ở huyện Thoại Sơn, An Giang, Việt Nam.
+    alt: Phố chợ Óc Eo, huyện Thoại Sơn, An Giang
     author: Bùi Thụy Đào Nguyên
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -48,8 +48,9 @@ Năm **1944**, nhà khảo cổ học người Pháp **Louis Malleret** tiến h
 
 Tên **Óc Eo** được cho là bắt nguồn từ tiếng Khmer, nghĩa là "**kho báu**" hoặc "kênh nước ngọt".
 
+
 <!-- auto-img -->
-<figure><img src="/images/oc-eo-dau-tich-vuong-quoc-phu-nam-tung-la-thuong-cang-quoc-te/2.jpg" alt="Ruins of Funan culture in Nam Linh Son archaeological site, Oc Eo, Vietnam." loading="lazy" /><figcaption>Ruins of Funan culture in Nam Linh Son archaeological site, Oc Eo, Vietnam. <span class="credit">Ảnh: Sgnpkd / <a href="https://commons.wikimedia.org/wiki/File:Ruins_of_Nam_Linh_Son_archaeological_site,_Oc_Eo.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/oc-eo-dau-tich-vuong-quoc-phu-nam-tung-la-thuong-cang-quoc-te/2.jpg" alt="Phế tích văn hóa Phù Nam ở di chỉ Nam Linh Sơn, Óc Eo" loading="lazy" /><figcaption>Phế tích văn hóa Phù Nam ở di chỉ Nam Linh Sơn, Óc Eo. <span class="credit">Ảnh: Sgnpkd / <a href="https://commons.wikimedia.org/wiki/File:Ruins_of_Nam_Linh_Son_archaeological_site,_Oc_Eo.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Văn hóa Óc Eo và vương quốc Phù Nam
@@ -62,8 +63,9 @@ Tên **Óc Eo** được cho là bắt nguồn từ tiếng Khmer, nghĩa là "*
 - **Thủ công phát triển**: chế tác vàng, đá quý, thủy tinh, gốm, đúc kim loại.
 - **Tôn giáo**: chịu ảnh hưởng mạnh của **Ấn Độ giáo và Phật giáo**, với nhiều tượng thần, tượng Phật bằng gỗ, đá, đồng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/oc-eo-dau-tich-vuong-quoc-phu-nam-tung-la-thuong-cang-quoc-te/3.jpg" alt="Phố chợ Óc Eo (tện cũ Ba Thê) ở huyện Thoại Sơn, An Giang, Việt Nam." loading="lazy" /><figcaption>Phố chợ Óc Eo (tện cũ Ba Thê) ở huyện Thoại Sơn, An Giang, Việt Nam. <span class="credit">Ảnh: Bùi Thụy Đào Nguyên / <a href="https://commons.wikimedia.org/wiki/File:Ph%E1%BB%91_ch%E1%BB%A3_%C3%93c_Eo.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/oc-eo-dau-tich-vuong-quoc-phu-nam-tung-la-thuong-cang-quoc-te/3.jpg" alt="Phố chợ Óc Eo, huyện Thoại Sơn, An Giang" loading="lazy" /><figcaption>Phố chợ Óc Eo, huyện Thoại Sơn, An Giang. <span class="credit">Ảnh: Bùi Thụy Đào Nguyên / <a href="https://commons.wikimedia.org/wiki/File:Ph%E1%BB%91_ch%E1%BB%A3_%C3%93c_Eo.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Một "thương cảng quốc tế"

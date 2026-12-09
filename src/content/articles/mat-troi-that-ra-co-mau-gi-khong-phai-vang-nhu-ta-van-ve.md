@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Rayleigh_scattering
 images:
   - src: /images/mat-troi-that-ra-co-mau-gi-khong-phai-vang-nhu-ta-van-ve/1.jpg
-    alt: Five years into its mission, Solar Orbiter stuns again with this detailed view of the Sun.
+    alt: Mặt Trời qua ảnh chụp chi tiết của tàu Solar Orbiter
     author: European Space Agency
     license: CC BY-SA 3.0 igo
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Solar_Orbiter%E2%80%99s_widest_high-res_view_of_the_Sun_ESA508430.jpg
   - src: /images/mat-troi-that-ra-co-mau-gi-khong-phai-vang-nhu-ta-van-ve/2.jpg
-    alt: On August 31, 2012 a long filament of solar material that had been hovering in the sun's atmosphere, the corona, erupted out into space at 4
+    alt: Dải vật chất Mặt Trời phóng ra ngoài không gian ngày 31/8/2012
     author: NASA Goddard Space Flight Center
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Magnificent_CME_Erupts_on_the_Sun_-_August_31.jpg
   - src: /images/mat-troi-that-ra-co-mau-gi-khong-phai-vang-nhu-ta-van-ve/3.jpg
-    alt: The Sun photographed at 304 angstroms by the Atmospheric Imaging Assembly (AIA 304) of NASA 's Solar Dynamics Observatory (SDO).
+    alt: Mặt Trời chụp ở bước sóng tử ngoại 304 angstrom (màu giả)
     author: NASA/SDO (AIA)
     license: Public domain
     source: Wikimedia Commons
@@ -47,8 +47,9 @@ Mặt Trời phát ra ánh sáng ở **mọi màu** của cầu vồng, từ tí
 
 Mặt Trời phát mạnh nhất ở vùng ánh sáng **lục – lam**, nhưng điều đó không làm nó "màu xanh lá", vì mắt người cảm nhận tổng hợp toàn bộ dải quang phổ, và kết quả là trắng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/mat-troi-that-ra-co-mau-gi-khong-phai-vang-nhu-ta-van-ve/2.jpg" alt="On August 31, 2012 a long filament of solar material that had been hovering in the sun's atmosphere, the corona, erupted out into space at 4" loading="lazy" /><figcaption>On August 31, 2012 a long filament of solar material that had been hovering in the sun's atmosphere, the corona, erupted out into space at 4. <span class="credit">Ảnh: NASA Goddard Space Flight Center / <a href="https://commons.wikimedia.org/wiki/File:Magnificent_CME_Erupts_on_the_Sun_-_August_31.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/mat-troi-that-ra-co-mau-gi-khong-phai-vang-nhu-ta-van-ve/2.jpg" alt="Dải vật chất Mặt Trời phóng ra ngoài không gian ngày 31/8/2012" loading="lazy" /><figcaption>Dải vật chất Mặt Trời phóng ra ngoài không gian ngày 31/8/2012. <span class="credit">Ảnh: NASA Goddard Space Flight Center / <a href="https://commons.wikimedia.org/wiki/File:Magnificent_CME_Erupts_on_the_Sun_-_August_31.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bầu khí quyển "nhuộm vàng" Mặt Trời
@@ -59,8 +60,9 @@ Khi ánh sáng đi qua khí quyển Trái Đất, các phân tử khí **tán x�
 - Phần ánh sáng đi thẳng từ Mặt Trời tới mắt ta bị **bớt đi một ít màu xanh**, nên Mặt Trời trông hơi **vàng**.
 - Lúc bình minh và hoàng hôn, ánh sáng phải đi qua lớp khí quyển dày hơn nhiều lần, màu xanh bị tán xạ gần hết, nên Mặt Trời chuyển **cam, đỏ**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/mat-troi-that-ra-co-mau-gi-khong-phai-vang-nhu-ta-van-ve/3.jpg" alt="The Sun photographed at 304 angstroms by the Atmospheric Imaging Assembly (AIA 304) of NASA 's Solar Dynamics Observatory (SDO)." loading="lazy" /><figcaption>The Sun photographed at 304 angstroms by the Atmospheric Imaging Assembly (AIA 304) of NASA 's Solar Dynamics Observatory (SDO). <span class="credit">Ảnh: NASA/SDO (AIA) / <a href="https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/mat-troi-that-ra-co-mau-gi-khong-phai-vang-nhu-ta-van-ve/3.jpg" alt="Mặt Trời chụp ở bước sóng tử ngoại 304 angstrom (màu giả)" loading="lazy" /><figcaption>Mặt Trời chụp ở bước sóng tử ngoại 304 angstrom (màu giả). <span class="credit">Ảnh: NASA/SDO (AIA) / <a href="https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao ảnh NASA có Mặt Trời màu khác nhau?

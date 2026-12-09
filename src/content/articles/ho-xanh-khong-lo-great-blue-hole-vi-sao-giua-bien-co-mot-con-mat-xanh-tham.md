@@ -16,7 +16,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Blue_hole
 images:
   - src: /images/ho-xanh-khong-lo-great-blue-hole-vi-sao-giua-bien-co-mot-con-mat-xanh-tham/1.jpg
-    alt: New research from samples taken from Belize's famous "Blue Hole" suggests the collapse of the Mayan empire may have been caused by a century
+    alt: Hố xanh Great Blue Hole ngoài khơi Belize
     author: The TerraMar Project
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0

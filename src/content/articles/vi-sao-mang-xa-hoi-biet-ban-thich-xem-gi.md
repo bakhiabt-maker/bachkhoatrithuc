@@ -1,18 +1,18 @@
 ---
-title: "Vì sao mạng xã hội \"biết\" bạn thích xem gì?"
-description: "Mỗi lượt xem, thích, dừng lại vài giây đều được ghi nhận. Thuật toán gợi ý dùng những tín hiệu đó để chọn nội dung giữ bạn lại lâu nhất."
+title: Vì sao mạng xã hội "biết" bạn thích xem gì?
+description: Mỗi lượt xem, thích, dừng lại vài giây đều được ghi nhận. Thuật toán gợi ý dùng những tín hiệu đó để chọn nội dung giữ bạn lại lâu nhất.
 date: 2026-12-08
 category: cong-nghe
-imageQuery: "social media feed smartphone"
+imageQuery: social media
 tags:
-  - "mạng xã hội"
-  - "thuật toán"
-  - "trí tuệ nhân tạo"
+  - mạng xã hội
+  - thuật toán
+  - trí tuệ nhân tạo
 sources:
-  - name: "Wikipedia (English) – Recommender system"
-    url: "https://en.wikipedia.org/wiki/Recommender_system"
-  - name: "Wikipedia (English) – Filter bubble"
-    url: "https://en.wikipedia.org/wiki/Filter_bubble"
+  - name: Wikipedia (English) – Recommender system
+    url: https://en.wikipedia.org/wiki/Recommender_system
+  - name: Wikipedia (English) – Filter bubble
+    url: https://en.wikipedia.org/wiki/Filter_bubble
 ---
 
 Bạn vừa xem vài video về nấu ăn, và ngay lập tức bảng tin tràn ngập món ngon. Bạn dừng lại lâu hơn một chút ở video chú mèo, và hôm sau toàn là mèo. Đó là thành quả của **hệ thống gợi ý**, trái tim của mọi mạng xã hội hiện đại.

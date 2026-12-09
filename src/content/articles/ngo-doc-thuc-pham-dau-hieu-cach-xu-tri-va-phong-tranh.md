@@ -18,23 +18,17 @@ sources:
     url: https://en.wikipedia.org/wiki/Oral_rehydration_therapy
 images:
   - src: /images/ngo-doc-thuc-pham-dau-hieu-cach-xu-tri-va-phong-tranh/1.jpg
-    alt: Never thaw foods in a garage, basement, car, dishwasher or plastic garbage bag; out on the kitchen counter, outdoors or on the porch.
+    alt: Không rã đông thực phẩm ở ngoài tủ lạnh như trên bàn bếp
     author: USDAgov
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Food_Safety_-_Cut_Waste_in_Refrigerators_(20120106-OC-AMW-0071).jpg
   - src: /images/ngo-doc-thuc-pham-dau-hieu-cach-xu-tri-va-phong-tranh/2.jpg
-    alt: "Title: Women preparing food in outdoor kitchen in Dhaka, Bangladesh Subject: Women Outdoor cookery Pots & pans Fences Villages Photographer'"
+    alt: Nấu ăn ngoài trời ở Dhaka, Bangladesh
     author: Khaleq
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Women_preparing_food_in_outdoor_kitchen_in_Dhaka,_Bangladesh.jpg
-  - src: /images/ngo-doc-thuc-pham-dau-hieu-cach-xu-tri-va-phong-tranh/3.jpg
-    alt: Food trucks BunBao, The Waffle Roost, Oaxacan Kitchen, and PopNation (out of view) at the Caltrain Electric Train Tour in San Jose, Californ
-    author: Caltrain
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Food_trucks_at_Caltrain_Electric_Train_Tour,_San_Jose,_California.jpg
 ---
 
 Một bữa liên hoan, vài tiếng sau cả nhóm cùng đau bụng, nôn mửa, đi ngoài liên tục – đó là kịch bản quen thuộc của **ngộ độc thực phẩm**. Theo WHO, mỗi năm có khoảng **600 triệu người** trên thế giới bị bệnh do thực phẩm không an toàn.
@@ -46,8 +40,9 @@ Một bữa liên hoan, vài tiếng sau cả nhóm cùng đau bụng, nôn mử
 - **Độc tố tự nhiên**: cá nóc, nấm độc, cóc, mầm khoai tây, măng tươi chưa luộc kỹ.
 - **Hóa chất**: thuốc trừ sâu tồn dư, chất phụ gia cấm, methanol trong rượu giả.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ngo-doc-thuc-pham-dau-hieu-cach-xu-tri-va-phong-tranh/2.jpg" alt="Title: Women preparing food in outdoor kitchen in Dhaka, Bangladesh Subject: Women Outdoor cookery Pots &amp; pans Fences Villages Photographer'" loading="lazy" /><figcaption>Title: Women preparing food in outdoor kitchen in Dhaka, Bangladesh Subject: Women Outdoor cookery Pots &amp; pans Fences Villages Photographer'. <span class="credit">Ảnh: Khaleq / <a href="https://commons.wikimedia.org/wiki/File:Women_preparing_food_in_outdoor_kitchen_in_Dhaka,_Bangladesh.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/ngo-doc-thuc-pham-dau-hieu-cach-xu-tri-va-phong-tranh/2.jpg" alt="Nấu ăn ngoài trời ở Dhaka, Bangladesh" loading="lazy" /><figcaption>Nấu ăn ngoài trời ở Dhaka, Bangladesh. <span class="credit">Ảnh: Khaleq / <a href="https://commons.wikimedia.org/wiki/File:Women_preparing_food_in_outdoor_kitchen_in_Dhaka,_Bangladesh.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Dấu hiệu
@@ -58,9 +53,6 @@ Thường xuất hiện từ **vài giờ đến 1–2 ngày** sau khi ăn:
 - Đau bụng, tiêu chảy.
 - Có thể sốt, mệt mỏi, đau đầu.
 
-<!-- auto-img -->
-<figure><img src="/images/ngo-doc-thuc-pham-dau-hieu-cach-xu-tri-va-phong-tranh/3.jpg" alt="Food trucks BunBao, The Waffle Roost, Oaxacan Kitchen, and PopNation (out of view) at the Caltrain Electric Train Tour in San Jose, Californ" loading="lazy" /><figcaption>Food trucks BunBao, The Waffle Roost, Oaxacan Kitchen, and PopNation (out of view) at the Caltrain Electric Train Tour in San Jose, Californ. <span class="credit">Ảnh: Caltrain / <a href="https://commons.wikimedia.org/wiki/File:Food_trucks_at_Caltrain_Electric_Train_Tour,_San_Jose,_California.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Xử trí tại nhà với trường hợp nhẹ
 

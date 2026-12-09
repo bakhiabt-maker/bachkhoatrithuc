@@ -15,20 +15,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Paranasal_sinuses
 images:
   - src: /images/viem-xoang-vi-sao-hay-tai-phat-va-cham-soc-the-nao-cho-dung/1.png
-    alt: The four pairs of paranasal sinuses are colour-coded the same in both views.
+    alt: Bốn cặp xoang cạnh mũi, tô màu
     author: RWhitwam
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Paranasal_Sinuses_labelled.png
   - src: /images/viem-xoang-vi-sao-hay-tai-phat-va-cham-soc-the-nao-cho-dung/2.png
-    alt: The bony sinuses of the head.
+    alt: Các xoang xương ở đầu
     author: Frederick Henry Gerrish (1845-1920)
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Gerrish%27s_Text-book_of_Anatomy_(1902)_-_Fig._240.png
   - src: /images/viem-xoang-vi-sao-hay-tai-phat-va-cham-soc-the-nao-cho-dung/3.png
-    alt: A simplified schematic illustration of the human paranasal sinuses and surrounding nasal anatomy, shown from a frontal view.
+    alt: Sơ đồ các xoang cạnh mũi
     author: Courtesy of NIAID Ryan Kissinger
     license: Public domain
     source: Wikimedia Commons
@@ -43,8 +43,9 @@ Với khí hậu nóng ẩm, ô nhiễm không khí và thời tiết thay đổ
 
 Xoang giúp làm **nhẹ hộp sọ**, làm ấm và ẩm không khí, và tạo **âm vang** cho giọng nói. Chất nhầy trong xoang liên tục được các lông chuyển đẩy ra mũi qua những **lỗ thông** nhỏ.
 
+
 <!-- auto-img -->
-<figure><img src="/images/viem-xoang-vi-sao-hay-tai-phat-va-cham-soc-the-nao-cho-dung/2.png" alt="The bony sinuses of the head." loading="lazy" /><figcaption>The bony sinuses of the head. <span class="credit">Ảnh: Frederick Henry Gerrish (1845-1920) / <a href="https://commons.wikimedia.org/wiki/File:Gerrish%27s_Text-book_of_Anatomy_(1902)_-_Fig._240.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/viem-xoang-vi-sao-hay-tai-phat-va-cham-soc-the-nao-cho-dung/2.png" alt="Các xoang xương ở đầu" loading="lazy" /><figcaption>Các xoang xương ở đầu. <span class="credit">Ảnh: Frederick Henry Gerrish (1845-1920) / <a href="https://commons.wikimedia.org/wiki/File:Gerrish%27s_Text-book_of_Anatomy_(1902)_-_Fig._240.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Viêm xoang xảy ra thế nào?
@@ -58,8 +59,9 @@ Nguyên nhân thường gặp:
 - **Lệch vách ngăn mũi**, polyp mũi.
 - Sâu răng hàm trên có thể gây viêm xoang hàm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/viem-xoang-vi-sao-hay-tai-phat-va-cham-soc-the-nao-cho-dung/3.png" alt="A simplified schematic illustration of the human paranasal sinuses and surrounding nasal anatomy, shown from a frontal view." loading="lazy" /><figcaption>A simplified schematic illustration of the human paranasal sinuses and surrounding nasal anatomy, shown from a frontal view. <span class="credit">Ảnh: Courtesy of NIAID Ryan Kissinger / <a href="https://commons.wikimedia.org/wiki/File:Sinuses_(NIH_BioArt_769_-_792530).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/viem-xoang-vi-sao-hay-tai-phat-va-cham-soc-the-nao-cho-dung/3.png" alt="Sơ đồ các xoang cạnh mũi" loading="lazy" /><figcaption>Sơ đồ các xoang cạnh mũi. <span class="credit">Ảnh: Courtesy of NIAID Ryan Kissinger / <a href="https://commons.wikimedia.org/wiki/File:Sinuses_(NIH_BioArt_769_-_792530).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Triệu chứng

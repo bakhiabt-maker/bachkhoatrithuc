@@ -15,26 +15,19 @@ sources:
     url: https://vi.wikipedia.org/wiki/Nhiệt_miệng
 images:
   - src: /images/nhiet-mieng-vi-sao-hay-bi-va-khi-nao-can-lo-lang/1.jpg
-    alt: Mouth ulcer on the lining of lower lip
+    alt: Vết loét nhiệt miệng ở môi dưới
     author: Dominiqueflores0514
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Canker_sore_mouth_ulcer_(cropped).jpg
   - src: /images/nhiet-mieng-vi-sao-hay-bi-va-khi-nao-can-lo-lang/2.jpg
-    alt: Image of ulcer in mouth
+    alt: Vết loét trong miệng
     author: FaizSubri2017
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Mouth_ulcer_2.jpg
-  - src: /images/nhiet-mieng-vi-sao-hay-bi-va-khi-nao-can-lo-lang/3.jpg
-    alt: Watercolour drawing of a tubercular ulcer on the mucous membrane lining the lower lip.
-    author: Mark, Leonard Portal
-    license: CC BY 4.0
-    licenseUrl: https://creativecommons.org/licenses/by/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Tubercular_ulcer_on_the_lower_lip_Wellcome_L0062240.jpg
 ---
 
 **Nhiệt miệng** (tên y học: **loét áp-tơ**) là những vết loét nhỏ, tròn hoặc bầu dục, có đáy màu **trắng hoặc vàng nhạt** và viền **đỏ**, thường xuất hiện ở mặt trong má, môi, lưỡi. Dù nhỏ, chúng gây đau rát đến mức ăn uống, nói chuyện cũng khó khăn.
@@ -53,8 +46,9 @@ Dân gian cho rằng nhiệt miệng do "**nóng trong người**". Thực tế,
 
 Nhiệt miệng **không lây** từ người này sang người khác – khác với **mụn rộp môi** (do virus herpes) thường mọc ở bên ngoài môi.
 
+
 <!-- auto-img -->
-<figure><img src="/images/nhiet-mieng-vi-sao-hay-bi-va-khi-nao-can-lo-lang/2.jpg" alt="Image of ulcer in mouth" loading="lazy" /><figcaption>Image of ulcer in mouth. <span class="credit">Ảnh: FaizSubri2017 / <a href="https://commons.wikimedia.org/wiki/File:Mouth_ulcer_2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/nhiet-mieng-vi-sao-hay-bi-va-khi-nao-can-lo-lang/2.jpg" alt="Vết loét trong miệng" loading="lazy" /><figcaption>Vết loét trong miệng. <span class="credit">Ảnh: FaizSubri2017 / <a href="https://commons.wikimedia.org/wiki/File:Mouth_ulcer_2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chăm sóc giúp mau lành
@@ -69,9 +63,6 @@ Phần lớn vết nhiệt miệng nhỏ **tự lành sau 7–14 ngày** mà kh�
 
 Hạn chế tự bôi những chất gây bỏng rát như chanh, muối hạt, phèn chua trực tiếp lên vết loét – có thể khiến vết thương đau và lâu lành hơn.
 
-<!-- auto-img -->
-<figure><img src="/images/nhiet-mieng-vi-sao-hay-bi-va-khi-nao-can-lo-lang/3.jpg" alt="Watercolour drawing of a tubercular ulcer on the mucous membrane lining the lower lip." loading="lazy" /><figcaption>Watercolour drawing of a tubercular ulcer on the mucous membrane lining the lower lip. <span class="credit">Ảnh: Mark, Leonard Portal / <a href="https://commons.wikimedia.org/wiki/File:Tubercular_ulcer_on_the_lower_lip_Wellcome_L0062240.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Khi nào cần đi khám?
 

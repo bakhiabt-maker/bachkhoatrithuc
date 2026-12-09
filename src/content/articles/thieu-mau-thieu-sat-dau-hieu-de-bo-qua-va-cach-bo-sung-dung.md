@@ -1,18 +1,18 @@
 ---
 title: "Thiếu máu thiếu sắt: dấu hiệu dễ bỏ qua và cách bổ sung đúng"
-description: "Mệt mỏi, da xanh, móng tay giòn, hay chóng mặt có thể là dấu hiệu thiếu máu do thiếu sắt, tình trạng rất phổ biến ở phụ nữ và trẻ em."
+description: Mệt mỏi, da xanh, móng tay giòn, hay chóng mặt có thể là dấu hiệu thiếu máu do thiếu sắt, tình trạng rất phổ biến ở phụ nữ và trẻ em.
 date: 2026-12-09
 category: suc-khoe
-imageQuery: "iron rich foods spinach liver"
+imageQuery: iron deficiency anemia
 tags:
-  - "thiếu máu"
-  - "sắt"
-  - "dinh dưỡng"
+  - thiếu máu
+  - sắt
+  - dinh dưỡng
 sources:
-  - name: "Wikipedia (English) – Iron-deficiency anemia"
-    url: "https://en.wikipedia.org/wiki/Iron-deficiency_anemia"
-  - name: "WHO – Anaemia"
-    url: "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+  - name: Wikipedia (English) – Iron-deficiency anemia
+    url: https://en.wikipedia.org/wiki/Iron-deficiency_anemia
+  - name: WHO – Anaemia
+    url: https://www.who.int/news-room/fact-sheets/detail/anaemia
 ---
 
 Theo Tổ chức Y tế Thế giới, **thiếu máu** ảnh hưởng tới khoảng **một phần tư dân số** toàn cầu, trong đó nguyên nhân phổ biến nhất là **thiếu sắt**. Phụ nữ tuổi sinh đẻ, phụ nữ mang thai và trẻ nhỏ là những nhóm dễ mắc nhất.

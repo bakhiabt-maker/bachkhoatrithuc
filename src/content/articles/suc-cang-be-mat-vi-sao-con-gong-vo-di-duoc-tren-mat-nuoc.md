@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Gerridae
 images:
   - src: /images/suc-cang-be-mat-vi-sao-con-gong-vo-di-duoc-tren-mat-nuoc/1.jpg
-    alt: Water strider ( Gerridae sp.
+    alt: Con gọng vó đứng trên mặt nước
     author: Charles J. Sharp
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Water_strider_(Gerridae_sp.)_Makiling.jpg
   - src: /images/suc-cang-be-mat-vi-sao-con-gong-vo-di-duoc-tren-mat-nuoc/2.jpg
-    alt: Pond skaters ( Gerris lacustris ), Crockford Stream, Hampshire
+    alt: Gọng vó trên mặt suối ở Anh
     author: Charles J. Sharp
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Pond_skaters_(Gerris_lacustris).jpg
   - src: /images/suc-cang-be-mat-vi-sao-con-gong-vo-di-duoc-tren-mat-nuoc/3.jpg
-    alt: This picture shows nicely how the animal can walk on water surface.
+    alt: Chân gọng vó làm lõm mặt nước mà không chìm
     author: Vid Pogacnik
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -48,8 +48,9 @@ Phân tử nước hút nhau rất mạnh nhờ **liên kết hydro**. Một ph�
 
 Kết quả là lớp phân tử bề mặt co lại, chặt hơn, hoạt động giống như một **tấm màng đàn hồi** căng ra. Nước có sức căng bề mặt **thuộc loại cao nhất** trong các chất lỏng thông thường (chỉ thua một số chất như thủy ngân).
 
+
 <!-- auto-img -->
-<figure><img src="/images/suc-cang-be-mat-vi-sao-con-gong-vo-di-duoc-tren-mat-nuoc/2.jpg" alt="Pond skaters ( Gerris lacustris ), Crockford Stream, Hampshire" loading="lazy" /><figcaption>Pond skaters ( Gerris lacustris ), Crockford Stream, Hampshire. <span class="credit">Ảnh: Charles J. Sharp / <a href="https://commons.wikimedia.org/wiki/File:Pond_skaters_(Gerris_lacustris).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/suc-cang-be-mat-vi-sao-con-gong-vo-di-duoc-tren-mat-nuoc/2.jpg" alt="Gọng vó trên mặt suối ở Anh" loading="lazy" /><figcaption>Gọng vó trên mặt suối ở Anh. <span class="credit">Ảnh: Charles J. Sharp / <a href="https://commons.wikimedia.org/wiki/File:Pond_skaters_(Gerris_lacustris).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những hiện tượng quen thuộc
@@ -59,8 +60,9 @@ Kết quả là lớp phân tử bề mặt co lại, chặt hơn, hoạt độn
 - **Kim khâu, kẹp giấy nổi**: nếu đặt nhẹ, chúng chỉ làm mặt nước lõm xuống mà không xuyên thủng "màng".
 - **Bong bóng xà phòng** giữ được hình dạng nhờ màng chất lỏng mỏng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/suc-cang-be-mat-vi-sao-con-gong-vo-di-duoc-tren-mat-nuoc/3.jpg" alt="This picture shows nicely how the animal can walk on water surface." loading="lazy" /><figcaption>This picture shows nicely how the animal can walk on water surface. <span class="credit">Ảnh: Vid Pogacnik / <a href="https://commons.wikimedia.org/wiki/File:Water_strider_on_Natisone_river.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/suc-cang-be-mat-vi-sao-con-gong-vo-di-duoc-tren-mat-nuoc/3.jpg" alt="Chân gọng vó làm lõm mặt nước mà không chìm" loading="lazy" /><figcaption>Chân gọng vó làm lõm mặt nước mà không chìm. <span class="credit">Ảnh: Vid Pogacnik / <a href="https://commons.wikimedia.org/wiki/File:Water_strider_on_Natisone_river.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Con gọng vó có "bí kíp" gì?

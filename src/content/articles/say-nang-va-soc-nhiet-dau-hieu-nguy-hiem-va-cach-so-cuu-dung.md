@@ -1,21 +1,21 @@
 ---
 title: "Say nắng và sốc nhiệt: dấu hiệu nguy hiểm và cách sơ cứu đúng"
-description: "Những ngày nắng nóng trên 37°C, sốc nhiệt có thể gây tử vong chỉ trong vài giờ. Nhận biết sớm và làm mát nhanh là chìa khóa cứu sống người bệnh."
+description: Những ngày nắng nóng trên 37°C, sốc nhiệt có thể gây tử vong chỉ trong vài giờ. Nhận biết sớm và làm mát nhanh là chìa khóa cứu sống người bệnh.
 date: 2026-12-09
 category: suc-khoe
-imageQuery: "heat stroke sun hot weather"
+imageQuery: heat stroke
 tags:
-  - "sốc nhiệt"
-  - "say nắng"
-  - "nắng nóng"
-  - "sơ cứu"
+  - sốc nhiệt
+  - say nắng
+  - nắng nóng
+  - sơ cứu
 sources:
-  - name: "Wikipedia (English) – Heat stroke"
-    url: "https://en.wikipedia.org/wiki/Heat_stroke"
-  - name: "Wikipedia (English) – Heat exhaustion"
-    url: "https://en.wikipedia.org/wiki/Heat_exhaustion"
-  - name: "Wikipedia – Sốc nhiệt"
-    url: "https://vi.wikipedia.org/wiki/Sốc_nhiệt"
+  - name: Wikipedia (English) – Heat stroke
+    url: https://en.wikipedia.org/wiki/Heat_stroke
+  - name: Wikipedia (English) – Heat exhaustion
+    url: https://en.wikipedia.org/wiki/Heat_exhaustion
+  - name: Wikipedia – Sốc nhiệt
+    url: https://vi.wikipedia.org/wiki/Sốc_nhiệt
 ---
 
 Mỗi mùa hè, các bệnh viện lại tiếp nhận nhiều ca **say nắng, sốc nhiệt**, có trường hợp tử vong. Người lao động ngoài trời, người cao tuổi, trẻ nhỏ và người vận động mạnh dưới nắng là những đối tượng dễ gặp nguy hiểm nhất.

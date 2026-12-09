@@ -18,24 +18,18 @@ sources:
     url: https://en.wikipedia.org/wiki/Colorado_River
 images:
   - src: /images/hem-nui-grand-canyon-dong-song-da-khac-nen-ky-quan-the-nao/1.jpg
-    alt: Grand Canyon photographed from Mather Point.
+    alt: Hẻm núi Grand Canyon nhìn từ điểm ngắm Mather
     author: Tuxyso
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Grand_Canyon_Mather_Point_2013.jpg
   - src: /images/hem-nui-grand-canyon-dong-song-da-khac-nen-ky-quan-the-nao/2.jpg
-    alt: View from Mather Point.
+    alt: Toàn cảnh Grand Canyon từ điểm ngắm Mather
     author: Michael Quinn (National Park Service)
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:View_from_Mather_Point.jpg
-  - src: /images/hem-nui-grand-canyon-dong-song-da-khac-nen-ky-quan-the-nao/3.jpg
-    alt: Monday, February 11, 2013.
-    author: Grand Canyon National Park
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Grand_Canyon_National_Park,_Recording_View_from_Mather_Point_1760_-_Flickr_-_Grand_Canyon_NPS.jpg
 ---
 
 Đứng trên vách **Grand Canyon** (bang Arizona, Mỹ), du khách nhìn xuống một vực sâu thăm thẳm với những vách đá đỏ, cam, nâu xếp lớp như bánh. Hẻm núi này dài khoảng **446 km**, rộng tới **29 km** ở nơi rộng nhất và sâu khoảng **1.800 m**. Điều kỳ lạ là "người thợ" tạo nên nó chỉ là một dòng sông.
@@ -46,8 +40,9 @@ Grand Canyon được khoét chủ yếu bởi **sông Colorado** trong khoảng
 
 Nhưng sông chỉ đào xuống được sâu như vậy nhờ một yếu tố khác: **cao nguyên Colorado bị nâng lên**. Khi mặt đất từ từ trồi cao, dòng sông giữ nguyên dòng chảy và tiếp tục cắt sâu vào, giống như một lưỡi cưa đứng yên trong khi khúc gỗ bị đẩy lên.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hem-nui-grand-canyon-dong-song-da-khac-nen-ky-quan-the-nao/2.jpg" alt="View from Mather Point." loading="lazy" /><figcaption>View from Mather Point. <span class="credit">Ảnh: Michael Quinn (National Park Service) / <a href="https://commons.wikimedia.org/wiki/File:View_from_Mather_Point.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/hem-nui-grand-canyon-dong-song-da-khac-nen-ky-quan-the-nao/2.jpg" alt="Toàn cảnh Grand Canyon từ điểm ngắm Mather" loading="lazy" /><figcaption>Toàn cảnh Grand Canyon từ điểm ngắm Mather. <span class="credit">Ảnh: Michael Quinn (National Park Service) / <a href="https://commons.wikimedia.org/wiki/File:View_from_Mather_Point.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao hẻm núi lại rộng như vậy?
@@ -59,9 +54,6 @@ Nếu chỉ có sông, ta sẽ có một khe hẹp và sâu. Grand Canyon rộng
 - **Trọng lực**: đá vụn sụt lở xuống, rồi được sông cuốn đi.
 - Các lớp đá **mềm** (như đá phiến sét) bị xói nhanh, tạo thành sườn thoải; lớp đá **cứng** (đá vôi, sa thạch) tạo thành vách dựng đứng. Đó là lý do vách hẻm núi có dạng bậc thang.
 
-<!-- auto-img -->
-<figure><img src="/images/hem-nui-grand-canyon-dong-song-da-khac-nen-ky-quan-the-nao/3.jpg" alt="Monday, February 11, 2013." loading="lazy" /><figcaption>Monday, February 11, 2013. <span class="credit">Ảnh: Grand Canyon National Park / <a href="https://commons.wikimedia.org/wiki/File:Grand_Canyon_National_Park,_Recording_View_from_Mather_Point_1760_-_Flickr_-_Grand_Canyon_NPS.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Cuốn sách lịch sử gần 2 tỷ năm
 

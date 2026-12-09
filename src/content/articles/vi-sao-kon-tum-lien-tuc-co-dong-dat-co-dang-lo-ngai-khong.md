@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Reservoir-induced_seismicity
 images:
   - src: /images/vi-sao-kon-tum-lien-tuc-co-dong-dat-co-dang-lo-ngai-khong/1.jpg
-    alt: In der Erdbebenwarte Kandilli in Istanbul ausgestellter historischer Seismograph der Marke Helicorder /RV-301, heute nicht mehr benutzt (201
+    alt: Máy đo địa chấn cổ ở đài quan sát Kandilli, Istanbul
     author: Ilyacadiz
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Historischer_Seismograph.jpg
   - src: /images/vi-sao-kon-tum-lien-tuc-co-dong-dat-co-dang-lo-ngai-khong/2.jpg
-    alt: This is a copy of the Seismograph printout at the Griffith Observatory, showing the Landers and Big Bear earthquakes on June 28th 1992.
+    alt: Bản ghi địa chấn ở đài thiên văn Griffith
     author: Griffith Observatory seismograph, Griffith Observatory, Los Angeles, California.
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Griffith_Observatory_Seismograph_June_28_1992.jpg
   - src: /images/vi-sao-kon-tum-lien-tuc-co-dong-dat-co-dang-lo-ngai-khong/3.jpg
-    alt: QUIVERINGS—Dr. Charles Richter, one of the world's leading earthquake experts, studies seismograph log upon which earth movements are record
+    alt: Nhà địa chấn học Charles Richter xem bản ghi địa chấn
     author: Gil Cooper, Los Angeles Times
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -46,8 +46,9 @@ Từ năm **2021**, người dân huyện **Kon Plông** (tỉnh Kon Tum) liên 
 
 Việt Nam nằm **ngoài** các ranh giới mảng kiến tạo lớn, nên ít có động đất mạnh như Nhật Bản hay Indonesia. Tuy nhiên, nước ta vẫn có nhiều **đứt gãy địa chất** đang hoạt động, đặc biệt ở **Tây Bắc** (như đứt gãy sông Đà, sông Mã). Trận động đất mạnh nhất từng ghi nhận bằng máy ở Việt Nam là trận **Tuần Giáo (Điện Biên) năm 1983**, khoảng **6,7 độ**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-kon-tum-lien-tuc-co-dong-dat-co-dang-lo-ngai-khong/2.jpg" alt="This is a copy of the Seismograph printout at the Griffith Observatory, showing the Landers and Big Bear earthquakes on June 28th 1992." loading="lazy" /><figcaption>This is a copy of the Seismograph printout at the Griffith Observatory, showing the Landers and Big Bear earthquakes on June 28th 1992. <span class="credit">Ảnh: Griffith Observatory seismograph, Griffith Observatory, Los Angeles, California. / <a href="https://commons.wikimedia.org/wiki/File:Griffith_Observatory_Seismograph_June_28_1992.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-kon-tum-lien-tuc-co-dong-dat-co-dang-lo-ngai-khong/2.jpg" alt="Bản ghi địa chấn ở đài thiên văn Griffith" loading="lazy" /><figcaption>Bản ghi địa chấn ở đài thiên văn Griffith. <span class="credit">Ảnh: Griffith Observatory seismograph, Griffith Observatory, Los Angeles, California. / <a href="https://commons.wikimedia.org/wiki/File:Griffith_Observatory_Seismograph_June_28_1992.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nguyên nhân ở Kon Tum
@@ -60,8 +61,9 @@ Các nhà khoa học của **Viện Vật lý Địa cầu** cho rằng động 
 
 Hiện tượng **động đất do hồ chứa** đã được ghi nhận ở nhiều nơi trên thế giới, như đập **Koyna** (Ấn Độ). Ở Việt Nam, khu vực thủy điện **Sông Tranh 2** (Quảng Nam) cũng từng có chuỗi động đất tương tự từ năm 2012.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-kon-tum-lien-tuc-co-dong-dat-co-dang-lo-ngai-khong/3.jpg" alt="QUIVERINGS—Dr. Charles Richter, one of the world's leading earthquake experts, studies seismograph log upon which earth movements are record" loading="lazy" /><figcaption>QUIVERINGS—Dr. Charles Richter, one of the world's leading earthquake experts, studies seismograph log upon which earth movements are record. <span class="credit">Ảnh: Gil Cooper, Los Angeles Times / <a href="https://commons.wikimedia.org/wiki/File:Charles_Richter_analyzing_a_seismograph_log.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-kon-tum-lien-tuc-co-dong-dat-co-dang-lo-ngai-khong/3.jpg" alt="Nhà địa chấn học Charles Richter xem bản ghi địa chấn" loading="lazy" /><figcaption>Nhà địa chấn học Charles Richter xem bản ghi địa chấn. <span class="credit">Ảnh: Gil Cooper, Los Angeles Times / <a href="https://commons.wikimedia.org/wiki/File:Charles_Richter_analyzing_a_seismograph_log.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Có nguy hiểm không?

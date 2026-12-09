@@ -16,20 +16,20 @@ sources:
     url: https://vi.wikipedia.org/wiki/Pha_Mặt_Trăng
 images:
   - src: /images/vi-sao-mat-trang-co-luc-tron-luc-khuyet/1.jpg
-    alt: Illustration of different phases of the moon , from manuscript of the Kitab al-Tafhim by Al-Biruni (973-1048).
+    alt: Các tuần trăng trong bản thảo của Al-Biruni (thế kỷ 11)
     author: Al-Biruni
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Lunar_phases_al-Biruni.jpg
   - src: /images/vi-sao-mat-trang-co-luc-tron-luc-khuyet/2.png
-    alt: The relation of the phases of the Moon with its revolution around Earth.
+    alt: Tuần trăng và vị trí Mặt Trăng khi quay quanh Trái Đất
     author: "Moon_phases_ru.jpg : Orion 8 derivative work: Plaga med"
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Moon_phases_bel.png
   - src: /images/vi-sao-mat-trang-co-luc-tron-luc-khuyet/3.jpg
-    alt: Schets van de schijngestalten van de maan
+    alt: Phác họa các pha của Mặt Trăng
     author: AbvanG
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -45,8 +45,9 @@ Mặt Trăng **không tự phát sáng**, nó chỉ phản chiếu ánh sáng M�
 
 Mặt Trăng quay quanh Trái Đất khoảng **29,5 ngày** (tính từ trăng non tới trăng non). Trong hành trình đó, góc nhìn của ta tới nửa được chiếu sáng thay đổi liên tục, nên ta thấy phần sáng **lớn dần rồi nhỏ dần**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-mat-trang-co-luc-tron-luc-khuyet/2.png" alt="The relation of the phases of the Moon with its revolution around Earth." loading="lazy" /><figcaption>The relation of the phases of the Moon with its revolution around Earth. <span class="credit">Ảnh: Moon_phases_ru.jpg : Orion 8 derivative work: Plaga med / <a href="https://commons.wikimedia.org/wiki/File:Moon_phases_bel.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-mat-trang-co-luc-tron-luc-khuyet/2.png" alt="Tuần trăng và vị trí Mặt Trăng khi quay quanh Trái Đất" loading="lazy" /><figcaption>Tuần trăng và vị trí Mặt Trăng khi quay quanh Trái Đất. <span class="credit">Ảnh: Moon_phases_ru.jpg : Orion 8 derivative work: Plaga med / <a href="https://commons.wikimedia.org/wiki/File:Moon_phases_bel.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Các tuần trăng
@@ -59,8 +60,9 @@ Mặt Trăng quay quanh Trái Đất khoảng **29,5 ngày** (tính từ trăng 
 
 Một mẹo nhỏ ở Bắc bán cầu: phần sáng ở **bên phải** là trăng đang **lớn dần**, phần sáng ở **bên trái** là trăng đang **khuyết dần**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-mat-trang-co-luc-tron-luc-khuyet/3.jpg" alt="Schets van de schijngestalten van de maan" loading="lazy" /><figcaption>Schets van de schijngestalten van de maan. <span class="credit">Ảnh: AbvanG / <a href="https://commons.wikimedia.org/wiki/File:Phases_moon_avg2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-mat-trang-co-luc-tron-luc-khuyet/3.jpg" alt="Phác họa các pha của Mặt Trăng" loading="lazy" /><figcaption>Phác họa các pha của Mặt Trăng. <span class="credit">Ảnh: AbvanG / <a href="https://commons.wikimedia.org/wiki/File:Phases_moon_avg2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Không phải do bóng Trái Đất

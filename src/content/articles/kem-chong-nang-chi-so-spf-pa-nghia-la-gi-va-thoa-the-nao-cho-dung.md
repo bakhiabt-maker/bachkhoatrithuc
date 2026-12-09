@@ -1,20 +1,20 @@
 ---
 title: "Kem chống nắng: chỉ số SPF, PA nghĩa là gì và thoa thế nào cho đúng?"
-description: "SPF đo khả năng chống tia UVB gây cháy nắng, còn PA đo khả năng chống tia UVA gây lão hóa da. Thoa đủ lượng và thoa lại thường xuyên quan trọng không kém chỉ số."
+description: SPF đo khả năng chống tia UVB gây cháy nắng, còn PA đo khả năng chống tia UVA gây lão hóa da. Thoa đủ lượng và thoa lại thường xuyên quan trọng không kém chỉ số.
 date: 2026-12-07
 category: suc-khoe
-imageQuery: "sunscreen application"
+imageQuery: sunscreen
 tags:
-  - "kem chống nắng"
-  - "da"
-  - "tia UV"
+  - kem chống nắng
+  - da
+  - tia UV
 sources:
-  - name: "Wikipedia (English) – Sunscreen"
-    url: "https://en.wikipedia.org/wiki/Sunscreen"
-  - name: "Wikipedia (English) – Sun protection factor"
-    url: "https://en.wikipedia.org/wiki/Sun_protection_factor"
-  - name: "Wikipedia (English) – Ultraviolet"
-    url: "https://en.wikipedia.org/wiki/Ultraviolet"
+  - name: Wikipedia (English) – Sunscreen
+    url: https://en.wikipedia.org/wiki/Sunscreen
+  - name: Wikipedia (English) – Sun protection factor
+    url: https://en.wikipedia.org/wiki/Sun_protection_factor
+  - name: Wikipedia (English) – Ultraviolet
+    url: https://en.wikipedia.org/wiki/Ultraviolet
 ---
 
 Với khí hậu nhiệt đới và **chỉ số UV** thường ở mức cao đến rất cao, người Việt cần chống nắng gần như quanh năm. Nhưng nhìn vào hàng loạt con số SPF 30, SPF 50+, PA+++, nhiều người không biết nên chọn loại nào.

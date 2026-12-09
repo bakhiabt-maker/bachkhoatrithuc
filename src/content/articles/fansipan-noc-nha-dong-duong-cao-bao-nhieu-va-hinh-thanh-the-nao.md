@@ -18,21 +18,21 @@ sources:
     url: https://vi.wikipedia.org/wiki/Dãy_Hoàng_Liên_Sơn
 images:
   - src: /images/fansipan-noc-nha-dong-duong-cao-bao-nhieu-va-hinh-thanh-the-nao/1.jpg
-    alt: Fansipan Summit Mark
+    alt: Cột mốc đỉnh Fansipan
     author: MinhVN123
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Fansipan_Summit_Mark.jpg
   - src: /images/fansipan-noc-nha-dong-duong-cao-bao-nhieu-va-hinh-thanh-the-nao/2.jpg
-    alt: Fansipan original summit mark in 2024
+    alt: Cột mốc đỉnh Fansipan nguyên bản, năm 2024
     author: MinhVN1863
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Fansipan_Summit_Mark_2024.jpg
   - src: /images/fansipan-noc-nha-dong-duong-cao-bao-nhieu-va-hinh-thanh-the-nao/3.jpg
-    alt: The Fansipan spiritual complex on the summit of Fansipan above a sea of clouds, Sa Pa, Vietnam
+    alt: Quần thể tâm linh trên đỉnh Fansipan giữa biển mây, Sa Pa
     author: Vivu Vietnam
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -48,8 +48,9 @@ Dãy Hoàng Liên Sơn là phần kéo dài về phía đông nam của khối n
 
 Đá ở Fansipan chủ yếu là **granit** và đá biến chất. Granit hình thành từ magma nguội dần sâu trong lòng đất, sau đó được nâng lên và lộ ra khi các lớp đá bên trên bị bào mòn. Granit cứng, ít bị xói mòn, nên tạo thành những đỉnh núi cao, sắc.
 
+
 <!-- auto-img -->
-<figure><img src="/images/fansipan-noc-nha-dong-duong-cao-bao-nhieu-va-hinh-thanh-the-nao/2.jpg" alt="Fansipan original summit mark in 2024" loading="lazy" /><figcaption>Fansipan original summit mark in 2024. <span class="credit">Ảnh: MinhVN1863 / <a href="https://commons.wikimedia.org/wiki/File:Fansipan_Summit_Mark_2024.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/fansipan-noc-nha-dong-duong-cao-bao-nhieu-va-hinh-thanh-the-nao/2.jpg" alt="Cột mốc đỉnh Fansipan nguyên bản, năm 2024" loading="lazy" /><figcaption>Cột mốc đỉnh Fansipan nguyên bản, năm 2024. <span class="credit">Ảnh: MinhVN1863 / <a href="https://commons.wikimedia.org/wiki/File:Fansipan_Summit_Mark_2024.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Khí hậu "bốn mùa trong một ngày"
@@ -60,8 +61,9 @@ Do độ cao lớn, khí hậu trên Fansipan rất khác với vùng thấp:
 - Mưa nhiều, mây mù dày đặc quanh năm.
 - Thời tiết thay đổi rất nhanh: buổi sáng nắng, buổi chiều đã có thể mưa lạnh.
 
+
 <!-- auto-img -->
-<figure><img src="/images/fansipan-noc-nha-dong-duong-cao-bao-nhieu-va-hinh-thanh-the-nao/3.jpg" alt="The Fansipan spiritual complex on the summit of Fansipan above a sea of clouds, Sa Pa, Vietnam" loading="lazy" /><figcaption>The Fansipan spiritual complex on the summit of Fansipan above a sea of clouds, Sa Pa, Vietnam. <span class="credit">Ảnh: Vivu Vietnam / <a href="https://commons.wikimedia.org/wiki/File:Fansipan_summit_pagoda_stupa_sea_of_clouds_aerial_view_Sa_Pa_Vietnam.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/fansipan-noc-nha-dong-duong-cao-bao-nhieu-va-hinh-thanh-the-nao/3.jpg" alt="Quần thể tâm linh trên đỉnh Fansipan giữa biển mây, Sa Pa" loading="lazy" /><figcaption>Quần thể tâm linh trên đỉnh Fansipan giữa biển mây, Sa Pa. <span class="credit">Ảnh: Vivu Vietnam / <a href="https://commons.wikimedia.org/wiki/File:Fansipan_summit_pagoda_stupa_sea_of_clouds_aerial_view_Sa_Pa_Vietnam.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Kho báu sinh học

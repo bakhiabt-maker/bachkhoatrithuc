@@ -15,22 +15,15 @@ sources:
   - name: Wikipedia (English) – Clear ice
     url: https://en.wikipedia.org/wiki/Clear_ice
 images:
-  - src: /images/vi-sao-da-vien-lam-trong-tu-lanh-thuong-bi-duc-o-giua/1.jpg
-    alt: IceCube Neutrino Observatory in 2023 by Christopher Michel
-    author: Christopher Michel
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:IceCube_Neutrino_Observatory_in_2023_02.jpg
   - src: /images/vi-sao-da-vien-lam-trong-tu-lanh-thuong-bi-duc-o-giua/2.jpg
-    alt: Ice cubes with ice shovel / ice scoop.
+    alt: Đá viên và xẻng xúc đá
     author: Achim Schleuning
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ice_cubes_with_shovel.jpg
   - src: /images/vi-sao-da-vien-lam-trong-tu-lanh-thuong-bi-duc-o-giua/3.jpg
-    alt: ice cubes from the mold
+    alt: Đá viên lấy từ khuôn
     author: Pauloleong2002
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -46,8 +39,9 @@ Nước máy hay nước lọc đều chứa một lượng nhỏ **khí hòa ta
 
 Khi nước đóng băng, các phân tử nước xếp thành **mạng tinh thể** đều đặn. Mạng tinh thể này "không có chỗ" cho khí và tạp chất, nên chúng bị **đẩy ra** vào phần nước còn lỏng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-da-vien-lam-trong-tu-lanh-thuong-bi-duc-o-giua/2.jpg" alt="Ice cubes with ice shovel / ice scoop." loading="lazy" /><figcaption>Ice cubes with ice shovel / ice scoop. <span class="credit">Ảnh: Achim Schleuning / <a href="https://commons.wikimedia.org/wiki/File:Ice_cubes_with_shovel.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-da-vien-lam-trong-tu-lanh-thuong-bi-duc-o-giua/3.jpg" alt="Đá viên lấy từ khuôn" loading="lazy" /><figcaption>Đá viên lấy từ khuôn. <span class="credit">Ảnh: Pauloleong2002 / <a href="https://commons.wikimedia.org/wiki/File:Ice_cubes_from_the_mold.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đóng băng từ ngoài vào trong
@@ -60,9 +54,6 @@ Trong khay đá, nước tiếp xúc với không khí lạnh từ **mọi phía
 
 Các bọt khí và vết nứt nhỏ làm **ánh sáng tán xạ** theo mọi hướng, nên ta thấy lõi viên đá có màu trắng đục – giống như lý do bọt bia hay tuyết có màu trắng.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-da-vien-lam-trong-tu-lanh-thuong-bi-duc-o-giua/3.jpg" alt="ice cubes from the mold" loading="lazy" /><figcaption>ice cubes from the mold. <span class="credit">Ảnh: Pauloleong2002 / <a href="https://commons.wikimedia.org/wiki/File:Ice_cubes_from_the_mold.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Làm sao có đá trong suốt?
 

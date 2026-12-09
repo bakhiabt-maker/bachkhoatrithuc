@@ -16,21 +16,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Acoustic_resonance
 images:
   - src: /images/ap-vo-oc-vao-tai-co-phai-ta-dang-nghe-tieng-bien/1.jpg
-    alt: "Conch (instrument) ( Charonia lampas ) Period : Magdalenian (from 17 000 to 10 000 Before the Current Era) Locality : Marsoulas cave , Marso"
+    alt: Tù và làm từ vỏ ốc, thời đồ đá cũ (khoảng 17.000 năm trước)
     author: Didier Descouens
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Conque_Magdalenienne_de_Marsoulas.jpg
   - src: /images/ap-vo-oc-vao-tai-co-phai-ta-dang-nghe-tieng-bien/2.jpg
-    alt: "Antsiva Conch Population : Betsileo people Collector and collection : Gustave Julien Date of collection : 1898 Materials : Shell Size : 18 x"
+    alt: Tù và vỏ ốc của người Betsileo (Madagascar), sưu tầm năm 1898
     author: Didier Descouens
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:31_-_Toulouse_-_Etritonium_gigas_-_Conque_d%27Appel_-_G.Julien_1898_-_Antsiva_Madagascar_-_MHNT_ETH.AC.MD.50.jpg
   - src: /images/ap-vo-oc-vao-tai-co-phai-ta-dang-nghe-tieng-bien/3.jpg
-    alt: The view of conch
+    alt: Một chiếc vỏ ốc xà cừ
     author: Gausanchennai
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -48,8 +48,9 @@ Khoang rỗng cong bên trong vỏ ốc hoạt động như một **hộp cộng
 
 Đây cũng là nguyên lý của thùng đàn guitar hay hộp đàn violin.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ap-vo-oc-vao-tai-co-phai-ta-dang-nghe-tieng-bien/2.jpg" alt="Antsiva Conch Population : Betsileo people Collector and collection : Gustave Julien Date of collection : 1898 Materials : Shell Size : 18 x" loading="lazy" /><figcaption>Antsiva Conch Population : Betsileo people Collector and collection : Gustave Julien Date of collection : 1898 Materials : Shell Size : 18 x. <span class="credit">Ảnh: Didier Descouens / <a href="https://commons.wikimedia.org/wiki/File:31_-_Toulouse_-_Etritonium_gigas_-_Conque_d%27Appel_-_G.Julien_1898_-_Antsiva_Madagascar_-_MHNT_ETH.AC.MD.50.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/ap-vo-oc-vao-tai-co-phai-ta-dang-nghe-tieng-bien/2.jpg" alt="Tù và vỏ ốc của người Betsileo (Madagascar), sưu tầm năm 1898" loading="lazy" /><figcaption>Tù và vỏ ốc của người Betsileo (Madagascar), sưu tầm năm 1898. <span class="credit">Ảnh: Didier Descouens / <a href="https://commons.wikimedia.org/wiki/File:31_-_Toulouse_-_Etritonium_gigas_-_Conque_d%27Appel_-_G.Julien_1898_-_Antsiva_Madagascar_-_MHNT_ETH.AC.MD.50.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thử nghiệm đơn giản
@@ -60,8 +61,9 @@ Bạn có thể tự kiểm chứng:
 - **Vào phòng thật yên tĩnh** (như phòng cách âm): tiếng "biển" trong vỏ ốc gần như biến mất.
 - **Thử nhiều vỏ ốc khác cỡ**: vỏ lớn cho âm trầm hơn, vỏ nhỏ cho âm cao hơn, vì khoang cộng hưởng khác nhau.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ap-vo-oc-vao-tai-co-phai-ta-dang-nghe-tieng-bien/3.jpg" alt="The view of conch" loading="lazy" /><figcaption>The view of conch. <span class="credit">Ảnh: Gausanchennai / <a href="https://commons.wikimedia.org/wiki/File:Conch_gs1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/ap-vo-oc-vao-tai-co-phai-ta-dang-nghe-tieng-bien/3.jpg" alt="Một chiếc vỏ ốc xà cừ" loading="lazy" /><figcaption>Một chiếc vỏ ốc xà cừ. <span class="credit">Ảnh: Gausanchennai / <a href="https://commons.wikimedia.org/wiki/File:Conch_gs1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Có phải là tiếng máu chảy?

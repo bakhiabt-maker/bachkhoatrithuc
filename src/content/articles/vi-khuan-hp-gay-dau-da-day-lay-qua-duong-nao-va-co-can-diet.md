@@ -17,25 +17,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Peptic_ulcer_disease
 images:
   - src: /images/vi-khuan-hp-gay-dau-da-day-lay-qua-duong-nao-va-co-can-diet/1.jpg
-    alt: Dozens of the curved bacteria fill the lumen of a gastric foveola.
+    alt: Vi khuẩn hình xoắn đầy trong hốc dạ dày
     author: Ed Uthman from Houston, TX, USA
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Helicobacter_pylori,_Gastric_Mucosa,_H%26E_(390307642).jpg
-  - src: /images/vi-khuan-hp-gay-dau-da-day-lay-qua-duong-nao-va-co-can-diet/2.jpg
-    alt: Scanning electron micrograph of en:Helicobacter bilis bacteria (originally classified as Flexispira rappini , now deprecated).
-    author: Không rõ
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Helicobacter_sp_01.jpg
-  - src: /images/vi-khuan-hp-gay-dau-da-day-lay-qua-duong-nao-va-co-can-diet/3.png
-    alt: "Organization of the trp operon in three different species of bacteria: Escherichia coli, Haemophilus influenzae, Helicobacter pylori."
-    author: Rayesd
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Trp_operon_organization_across_three_different_bacterial_species.png
 ---
 
 Trước những năm 1980, các bác sĩ tin rằng **loét dạ dày** là do **căng thẳng**, ăn cay và axit dạ dày quá nhiều. Họ cũng tin rằng không vi khuẩn nào sống nổi trong dạ dày đầy axit. Rồi hai nhà khoa học Úc đã thay đổi tất cả.
@@ -48,9 +35,6 @@ Giới y khoa hoài nghi. Năm **1984**, để chứng minh, Marshall đã **t�
 
 Hai ông nhận **giải Nobel Y học năm 2005**. Nhờ phát hiện này, loét dạ dày từ một bệnh mạn tính tái đi tái lại trở thành bệnh **có thể chữa khỏi** bằng kháng sinh.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-khuan-hp-gay-dau-da-day-lay-qua-duong-nao-va-co-can-diet/2.jpg" alt="Scanning electron micrograph of en:Helicobacter bilis bacteria (originally classified as Flexispira rappini , now deprecated)." loading="lazy" /><figcaption>Scanning electron micrograph of en:Helicobacter bilis bacteria (originally classified as Flexispira rappini , now deprecated). <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:Helicobacter_sp_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## HP sống trong axit thế nào?
 
@@ -58,9 +42,6 @@ HP có những "vũ khí" đặc biệt:
 - Tiết ra enzyme **urease** chuyển urê thành **amoniac**, trung hòa axit quanh nó.
 - Dùng **roi** xoắn để chui sâu vào lớp chất nhầy bảo vệ niêm mạc, nơi ít axit hơn.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-khuan-hp-gay-dau-da-day-lay-qua-duong-nao-va-co-can-diet/3.png" alt="Organization of the trp operon in three different species of bacteria: Escherichia coli, Haemophilus influenzae, Helicobacter pylori." loading="lazy" /><figcaption>Organization of the trp operon in three different species of bacteria: Escherichia coli, Haemophilus influenzae, Helicobacter pylori. <span class="credit">Ảnh: Rayesd / <a href="https://commons.wikimedia.org/wiki/File:Trp_operon_organization_across_three_different_bacterial_species.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Nhiễm phổ biến đến đâu?
 

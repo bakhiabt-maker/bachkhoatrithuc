@@ -17,19 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Byzantine_Empire
 images:
   - src: /images/de-che-la-ma-da-sup-do-nhu-the-nao/1.jpg
-    alt: Ruins of the Roman Forum title QS:P1476,en:"Ruins of the Roman Forum " label QS:Len,"Ruins of the Roman Forum "
+    alt: Tàn tích Quảng trường La Mã (Forum Romanum)
     author: David Roberts
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:David_Roberts_(1796-1864)_-_Ruins_of_the_Roman_Forum_-_OP212_-_Wolverhampton_Art_Gallery.jpg
   - src: /images/de-che-la-ma-da-sup-do-nhu-the-nao/2.jpg
-    alt: Capriccio with ruins of the Roman Forum title QS:P1476,en:"Capriccio with ruins of the Roman Forum" label QS:Len,"Capriccio with ruins of th
+    alt: Tranh vẽ tàn tích Quảng trường La Mã
     author: Claude Lorrain
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Claude_Lorrain_-_Capriccio_with_ruins_of_the_Roman_Forum_-_Google_Art_Project.jpg
   - src: /images/de-che-la-ma-da-sup-do-nhu-the-nao/3.jpg
-    alt: Ruins of the ancient Roman forum - Assisi
+    alt: Tàn tích quảng trường La Mã cổ ở Assisi, Ý
     author: José Luiz
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -45,8 +45,9 @@ Năm **476**, thủ lĩnh người German **Odoacer** phế truất **Romulus Au
 
 Nhưng thực tế, sự sụp đổ là một **quá trình dài**, với nhiều nguyên nhân đan xen.
 
+
 <!-- auto-img -->
-<figure><img src="/images/de-che-la-ma-da-sup-do-nhu-the-nao/2.jpg" alt="Capriccio with ruins of the Roman Forum title QS:P1476,en:&quot;Capriccio with ruins of the Roman Forum&quot; label QS:Len,&quot;Capriccio with ruins of th" loading="lazy" /><figcaption>Capriccio with ruins of the Roman Forum title QS:P1476,en:&quot;Capriccio with ruins of the Roman Forum&quot; label QS:Len,&quot;Capriccio with ruins of th. <span class="credit">Ảnh: Claude Lorrain / <a href="https://commons.wikimedia.org/wiki/File:Claude_Lorrain_-_Capriccio_with_ruins_of_the_Roman_Forum_-_Google_Art_Project.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/de-che-la-ma-da-sup-do-nhu-the-nao/2.jpg" alt="Tranh vẽ tàn tích Quảng trường La Mã" loading="lazy" /><figcaption>Tranh vẽ tàn tích Quảng trường La Mã. <span class="credit">Ảnh: Claude Lorrain / <a href="https://commons.wikimedia.org/wiki/File:Claude_Lorrain_-_Capriccio_with_ruins_of_the_Roman_Forum_-_Google_Art_Project.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những nguyên nhân chính
@@ -73,8 +74,9 @@ Thế kỷ 4–5, người **Hung** từ thảo nguyên châu Á tràn vào châ
 **5. Phụ thuộc vào lính đánh thuê**
 Quân đội La Mã ngày càng dựa vào các binh sĩ gốc German, nhiều tướng lĩnh người German nắm thực quyền.
 
+
 <!-- auto-img -->
-<figure><img src="/images/de-che-la-ma-da-sup-do-nhu-the-nao/3.jpg" alt="Ruins of the ancient Roman forum - Assisi" loading="lazy" /><figcaption>Ruins of the ancient Roman forum - Assisi. <span class="credit">Ảnh: José Luiz / <a href="https://commons.wikimedia.org/wiki/File:Ruins_of_the_ancient_Roman_forum_-_Assisi_2016.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/de-che-la-ma-da-sup-do-nhu-the-nao/3.jpg" alt="Tàn tích quảng trường La Mã cổ ở Assisi, Ý" loading="lazy" /><figcaption>Tàn tích quảng trường La Mã cổ ở Assisi, Ý. <span class="credit">Ảnh: José Luiz / <a href="https://commons.wikimedia.org/wiki/File:Ruins_of_the_ancient_Roman_forum_-_Assisi_2016.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Phía Đông vẫn tồn tại thêm 1.000 năm

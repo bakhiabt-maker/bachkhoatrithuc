@@ -3,7 +3,7 @@ title: Vì sao đứng dậy quá nhanh lại bị tối sầm mắt, chóng m�
 description: Đang ngồi xổm đứng phắt dậy, mắt tối sầm, đầu choáng váng vài giây. Hiện tượng này liên quan đến trọng lực và cách mạch máu phản ứng với tư thế.
 date: 2026-12-07
 category: kham-pha
-imageQuery: dizziness standing up
+imageQuery: dizziness
 tags:
   - chóng mặt
   - hạ huyết áp tư thế
@@ -14,21 +14,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Orthostatic_hypotension
   - name: Wikipedia (English) – Baroreflex
     url: https://en.wikipedia.org/wiki/Baroreflex
-images:
-  - src: /images/vi-sao-dung-day-qua-nhanh-lai-bi-toi-sam-mat-chong-mat/1.jpg
-    alt: (1 of a 15-picture set) As you turn a full 360 degrees you see massive rocks pushed up from the depths of the earth and wonder at the forces
-    author: inkknife_2000 (7.5 million views +)
-    license: CC BY-SA 2.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:San_Rafael_Swell,_Spotted_Wolf_Pass,_Utah_I-70E_(6003186378).jpg
-  - src: /images/vi-sao-dung-day-qua-nhanh-lai-bi-toi-sam-mat-chong-mat/2.jpg
-    alt: Where to begin, this time, Jason?
-    author: Jason M. C., Han
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Scotti-highlands_Travel_Series_with_John_Thompson%27s_beautiful_piano_views_6th_Player_Jason_M._C.,_Han.jpg
 ---
 
 Ai cũng từng gặp cảm giác này: đang ngồi lâu hoặc ngồi xổm, bất ngờ đứng phắt dậy, mắt bỗng **tối sầm** hoặc thấy **đom đóm**, đầu choáng váng, có khi phải vịn tay vào tường vài giây. Hiện tượng này có tên y học là **hạ huyết áp tư thế đứng**.
@@ -39,9 +24,6 @@ Khi ta nằm hoặc ngồi, máu phân bố tương đối đều. Khi đứng d
 
 Não là cơ quan rất nhạy với việc thiếu máu. Chỉ cần lưu lượng máu lên não giảm trong vài giây, ta sẽ thấy choáng, mờ mắt. Mắt – nơi tiêu thụ nhiều oxy – thường là cơ quan "báo động" đầu tiên, nên ta thấy tối sầm.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-dung-day-qua-nhanh-lai-bi-toi-sam-mat-chong-mat/2.jpg" alt="Where to begin, this time, Jason?" loading="lazy" /><figcaption>Where to begin, this time, Jason?. <span class="credit">Ảnh: Jason M. C., Han / <a href="https://commons.wikimedia.org/wiki/File:Scotti-highlands_Travel_Series_with_John_Thompson%27s_beautiful_piano_views_6th_Player_Jason_M._C.,_Han.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Cơ thể sửa lỗi rất nhanh
 

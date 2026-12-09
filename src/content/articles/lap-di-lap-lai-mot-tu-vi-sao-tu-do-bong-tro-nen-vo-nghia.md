@@ -3,7 +3,7 @@ title: Lặp đi lặp lại một từ, vì sao từ đó bỗng trở nên vô
 description: Hãy nói "cái bàn" thật nhanh 30 lần. Chẳng mấy chốc từ quen thuộc ấy nghe như một âm thanh lạ hoắc. Hiện tượng này có tên là "bão hòa ngữ nghĩa".
 date: 2026-12-07
 category: kham-pha
-imageQuery: dictionary page words
+imageQuery: dictionary
 tags:
   - ngôn ngữ
   - tâm lý

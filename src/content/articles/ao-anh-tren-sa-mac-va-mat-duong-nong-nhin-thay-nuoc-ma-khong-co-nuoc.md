@@ -1,18 +1,18 @@
 ---
 title: "Ảo ảnh trên sa mạc và mặt đường nóng: nhìn thấy nước mà không có nước"
-description: "Giữa trưa hè, đoạn đường nhựa phía xa như có vũng nước loang loáng, đến gần lại biến mất. Đó là ảo ảnh do ánh sáng bị bẻ cong khi đi qua các lớp không khí nóng lạnh khác nhau."
+description: Giữa trưa hè, đoạn đường nhựa phía xa như có vũng nước loang loáng, đến gần lại biến mất. Đó là ảo ảnh do ánh sáng bị bẻ cong khi đi qua các lớp không khí nóng lạnh khác nhau.
 date: 2026-12-07
 category: khoa-hoc
-imageQuery: "mirage road heat"
+imageQuery: mirage
 tags:
-  - "ảo ảnh"
-  - "ánh sáng"
-  - "khúc xạ"
+  - ảo ảnh
+  - ánh sáng
+  - khúc xạ
 sources:
-  - name: "Wikipedia (English) – Mirage"
-    url: "https://en.wikipedia.org/wiki/Mirage"
-  - name: "Wikipedia (English) – Fata Morgana (mirage)"
-    url: "https://en.wikipedia.org/wiki/Fata_Morgana_(mirage)"
+  - name: Wikipedia (English) – Mirage
+    url: https://en.wikipedia.org/wiki/Mirage
+  - name: Wikipedia (English) – Fata Morgana (mirage)
+    url: https://en.wikipedia.org/wiki/Fata_Morgana_(mirage)
 ---
 
 Lái xe trên đường cao tốc vào trưa hè, bạn thấy phía xa như có **vũng nước** loang loáng phản chiếu bầu trời và những chiếc xe. Nhưng khi tới gần, mặt đường lại khô ráo. Đây không phải ảo giác của mắt, mà là một hiện tượng quang học có thật: **ảo ảnh**.

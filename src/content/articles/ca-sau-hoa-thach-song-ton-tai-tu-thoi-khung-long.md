@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Siamese_crocodile
 images:
   - src: /images/ca-sau-hoa-thach-song-ton-tai-tu-thoi-khung-long/1.jpg
-    alt: Saltwater crocodile ( Crocodylus porosus , Crocodylidae , Crocodilia ) with food ( Chital ) in Sundarbans National Park , West Bengal , Indi
+    alt: Cá sấu nước mặn ngoạm con mồi ở rừng Sundarbans
     author: Tisha Mukherjee
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Saltwater_crocodile_in_Sundarbans_National_Park_November_2024_by_Tisha_Mukherjee_03.jpg
   - src: /images/ca-sau-hoa-thach-song-ton-tai-tu-thoi-khung-long/2.jpg
-    alt: Crocodylus porosus Schneider, 1801 , Saltwater crocodile, female; Wilhelma , Stuttgart , Germany .
+    alt: Cá sấu nước mặn cái ở vườn thú Wilhelma, Đức
     author: H. Zell
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Crocodylus_porosus_-_Wilhelma.jpg
   - src: /images/ca-sau-hoa-thach-song-ton-tai-tu-thoi-khung-long/3.jpg
-    alt: Crocodylus porosus
+    alt: Cá sấu nước mặn (Crocodylus porosus)
     author: Không rõ
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -54,8 +54,9 @@ Tổ tiên của cá sấu hiện đại xuất hiện từ hơn **200 triệu n
 
 Thiết kế cơ thể của cá sấu "đủ tốt" nên thay đổi rất ít qua hàng triệu năm, dù chúng vẫn tiếp tục tiến hóa.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ca-sau-hoa-thach-song-ton-tai-tu-thoi-khung-long/2.jpg" alt="Crocodylus porosus Schneider, 1801 , Saltwater crocodile, female; Wilhelma , Stuttgart , Germany ." loading="lazy" /><figcaption>Crocodylus porosus Schneider, 1801 , Saltwater crocodile, female; Wilhelma , Stuttgart , Germany. <span class="credit">Ảnh: H. Zell / <a href="https://commons.wikimedia.org/wiki/File:Crocodylus_porosus_-_Wilhelma.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/ca-sau-hoa-thach-song-ton-tai-tu-thoi-khung-long/2.jpg" alt="Cá sấu nước mặn cái ở vườn thú Wilhelma, Đức" loading="lazy" /><figcaption>Cá sấu nước mặn cái ở vườn thú Wilhelma, Đức. <span class="credit">Ảnh: H. Zell / <a href="https://commons.wikimedia.org/wiki/File:Crocodylus_porosus_-_Wilhelma.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những đặc điểm ấn tượng
@@ -66,8 +67,9 @@ Thiết kế cơ thể của cá sấu "đủ tốt" nên thay đổi rất ít 
 - Có **màng mắt trong suốt** bảo vệ khi lặn.
 - **Giới tính con non** phụ thuộc vào **nhiệt độ ấp trứng**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ca-sau-hoa-thach-song-ton-tai-tu-thoi-khung-long/3.jpg" alt="Crocodylus porosus" loading="lazy" /><figcaption>Crocodylus porosus. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:Crocodylus_porosus_(AM_LH622-2a).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/ca-sau-hoa-thach-song-ton-tai-tu-thoi-khung-long/3.jpg" alt="Cá sấu nước mặn (Crocodylus porosus)" loading="lazy" /><figcaption>Cá sấu nước mặn (Crocodylus porosus). <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:Crocodylus_porosus_(AM_LH622-2a).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## "Nước mắt cá sấu" có thật không?

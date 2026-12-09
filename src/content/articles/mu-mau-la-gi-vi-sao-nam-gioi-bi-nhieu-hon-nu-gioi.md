@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Ishihara_test
 images:
   - src: /images/mu-mau-la-gi-vi-sao-nam-gioi-bi-nhieu-hon-nu-gioi/1.jpg
-    alt: Used to test for colour blindness, this test is named after its inventor, Shinobu Ishihara (1897 1963), a Japanese ophthalmologist.
+    alt: Bảng thử mù màu Ishihara, đặt theo tên bác sĩ Shinobu Ishihara
     author: Không rõ
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ishihara_colour_blindness_test,_London,_England,_1948_Wellcome_L0058975.jpg
   - src: /images/mu-mau-la-gi-vi-sao-nam-gioi-bi-nhieu-hon-nu-gioi/2.jpg
-    alt: Eight Ishihara charts for testing colour blindness, Europe, 1917-1959 Colour blindness is tested using these eight placards.
+    alt: Tám bảng Ishihara dùng để kiểm tra mù màu
     author: Không rõ
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Eight_Ishihara_charts_for_testing_colour_blindness,_Europe_Wellcome_L0059157.jpg
   - src: /images/mu-mau-la-gi-vi-sao-nam-gioi-bi-nhieu-hon-nu-gioi/3.png
-    alt: Ishihara Plate 23
+    alt: Bảng Ishihara số 23
     author: Shinobu Ishihara
     license: Public domain
     source: Wikimedia Commons
@@ -51,8 +51,9 @@ Võng mạc có ba loại **tế bào hình nón**, mỗi loại nhạy nhất v
 
 Não bộ so sánh tín hiệu từ ba loại nón để "tính ra" màu sắc. Nếu một loại nón **thiếu hoặc hoạt động sai lệch**, khả năng phân biệt một số màu sẽ giảm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/mu-mau-la-gi-vi-sao-nam-gioi-bi-nhieu-hon-nu-gioi/2.jpg" alt="Eight Ishihara charts for testing colour blindness, Europe, 1917-1959 Colour blindness is tested using these eight placards." loading="lazy" /><figcaption>Eight Ishihara charts for testing colour blindness, Europe, 1917-1959 Colour blindness is tested using these eight placards. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:Eight_Ishihara_charts_for_testing_colour_blindness,_Europe_Wellcome_L0059157.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/mu-mau-la-gi-vi-sao-nam-gioi-bi-nhieu-hon-nu-gioi/2.jpg" alt="Tám bảng Ishihara dùng để kiểm tra mù màu" loading="lazy" /><figcaption>Tám bảng Ishihara dùng để kiểm tra mù màu. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:Eight_Ishihara_charts_for_testing_colour_blindness,_Europe_Wellcome_L0059157.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Các dạng mù màu
@@ -61,8 +62,9 @@ Não bộ so sánh tín hiệu từ ba loại nón để "tính ra" màu sắc. 
 - **Mù màu xanh lam – vàng**: hiếm hơn, liên quan đến nón S.
 - **Mù màu hoàn toàn**: rất hiếm, chỉ thấy các sắc độ xám.
 
+
 <!-- auto-img -->
-<figure><img src="/images/mu-mau-la-gi-vi-sao-nam-gioi-bi-nhieu-hon-nu-gioi/3.png" alt="Ishihara Plate 23" loading="lazy" /><figcaption>Ishihara Plate 23. <span class="credit">Ảnh: Shinobu Ishihara / <a href="https://commons.wikimedia.org/wiki/File:Ishihara_23.PNG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/mu-mau-la-gi-vi-sao-nam-gioi-bi-nhieu-hon-nu-gioi/3.png" alt="Bảng Ishihara số 23" loading="lazy" /><figcaption>Bảng Ishihara số 23. <span class="credit">Ảnh: Shinobu Ishihara / <a href="https://commons.wikimedia.org/wiki/File:Ishihara_23.PNG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao nam giới bị nhiều hơn?

@@ -16,26 +16,19 @@ sources:
     url: https://en.wikipedia.org/wiki/TRPM8
 images:
   - src: /images/vi-sao-an-keo-bac-ha-lai-thay-mat-lanh-trong-mieng/1.jpg
-    alt: Mint leaves (Mentha spicata)
+    alt: Lá bạc hà
     author: Commonists
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Mint_leaves_(Mentha_spicata).jpg
   - src: /images/vi-sao-an-keo-bac-ha-lai-thay-mat-lanh-trong-mieng/2.jpg
-    alt: Mentha sp. (mint) in A Pobra do Caramiñal ( Corunna , Spain ).
+    alt: Cây bạc hà
     author: Fernando Losada Rodríguez
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Mentha_sp.001_-_A_Pobra_do_Carami%C3%B1al.JPG
-  - src: /images/vi-sao-an-keo-bac-ha-lai-thay-mat-lanh-trong-mieng/3.jpg
-    alt: lístky máty v rastrovém obrázku
-    author: Aviavlad
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Mint_leaves_raster.jpg
 ---
 
 Ngậm một viên kẹo bạc hà rồi hít vào, cảm giác mát lạnh lan khắp miệng và mũi. Uống thêm ngụm nước lạnh, miệng còn "buốt" hơn nữa. Thế nhưng nếu đo bằng nhiệt kế, miệng bạn **không hề lạnh đi**. Vậy cảm giác mát ấy từ đâu ra?
@@ -48,8 +41,9 @@ Da, lưỡi và niêm mạc miệng có những **thụ thể** đặc biệt gi
 - Các ion đi vào tế bào, tạo ra tín hiệu điện gửi lên não.
 - Não hiểu rằng: "**Đang lạnh!**"
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-an-keo-bac-ha-lai-thay-mat-lanh-trong-mieng/2.jpg" alt="Mentha sp. (mint) in A Pobra do Caramiñal ( Corunna , Spain )." loading="lazy" /><figcaption>Mentha sp. (mint) in A Pobra do Caramiñal ( Corunna , Spain ). <span class="credit">Ảnh: Fernando Losada Rodríguez / <a href="https://commons.wikimedia.org/wiki/File:Mentha_sp.001_-_A_Pobra_do_Carami%C3%B1al.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-an-keo-bac-ha-lai-thay-mat-lanh-trong-mieng/2.jpg" alt="Cây bạc hà" loading="lazy" /><figcaption>Cây bạc hà. <span class="credit">Ảnh: Fernando Losada Rodríguez / <a href="https://commons.wikimedia.org/wiki/File:Mentha_sp.001_-_A_Pobra_do_Carami%C3%B1al.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Menthol "mở khóa" cảm biến lạnh
@@ -60,9 +54,6 @@ Hơn nữa, menthol còn làm thụ thể **nhạy hơn** với lạnh thật. V
 
 Nhà khoa học **David Julius** (Mỹ) và **Ardem Patapoutian** đã nhận **giải Nobel Sinh lý học hoặc Y học năm 2021** cho các khám phá về thụ thể cảm nhận nhiệt độ và chạm. Nhóm của Julius dùng **capsaicin** (chất cay trong ớt) để tìm ra thụ thể cảm nhận nóng; cả Julius và Patapoutian đều đóng góp vào việc xác định TRPM8 bằng menthol.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-an-keo-bac-ha-lai-thay-mat-lanh-trong-mieng/3.jpg" alt="lístky máty v rastrovém obrázku" loading="lazy" /><figcaption>lístky máty v rastrovém obrázku. <span class="credit">Ảnh: Aviavlad / <a href="https://commons.wikimedia.org/wiki/File:Mint_leaves_raster.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Ớt cay "nóng", bạc hà "lạnh"
 

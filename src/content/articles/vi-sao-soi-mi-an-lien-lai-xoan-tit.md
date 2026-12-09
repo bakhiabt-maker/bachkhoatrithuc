@@ -16,21 +16,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Momofuku_Ando
 images:
   - src: /images/vi-sao-soi-mi-an-lien-lai-xoan-tit/1.jpg
-    alt: Packages of instant ramen and related noodle soups lining the aisle in H Mart
+    alt: Kệ mì ăn liền trong siêu thị
     author: Reconrabbit
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Instant_ramen_packages_in_H_Mart.jpg
   - src: /images/vi-sao-soi-mi-an-lien-lai-xoan-tit/2.jpg
-    alt: Ham and Mushrooms Ramen noodle with Cheesy Sauce
+    alt: Mì ramen với giăm bông và nấm
     author: Andy Li
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ham_and_Mushrooms_Ramen_noodle_with_Cheesy_Sauce_-_Snais%27s_Cafe_2026-05-16.jpg
   - src: /images/vi-sao-soi-mi-an-lien-lai-xoan-tit/3.jpg
-    alt: The noodle block of a Mama instant noodles, standard size.
+    alt: Vắt mì ăn liền xoăn
     author: Takeaway
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -46,8 +46,9 @@ Mì ăn liền được ông **Momofuku Ando**, một doanh nhân người Nhậ
 
 Sau nhiều thử nghiệm trong một xưởng nhỏ sau nhà, ông tìm ra phương pháp **chiên sợi mì trong dầu nóng** – lấy cảm hứng khi thấy vợ mình chiên **tempura**. Sản phẩm đầu tiên là **Chicken Ramen**. Năm **1971**, ông tiếp tục ra mắt **mì ly** (Cup Noodles).
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-soi-mi-an-lien-lai-xoan-tit/2.jpg" alt="Ham and Mushrooms Ramen noodle with Cheesy Sauce" loading="lazy" /><figcaption>Ham and Mushrooms Ramen noodle with Cheesy Sauce. <span class="credit">Ảnh: Andy Li / <a href="https://commons.wikimedia.org/wiki/File:Ham_and_Mushrooms_Ramen_noodle_with_Cheesy_Sauce_-_Snais%27s_Cafe_2026-05-16.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-soi-mi-an-lien-lai-xoan-tit/2.jpg" alt="Mì ramen với giăm bông và nấm" loading="lazy" /><figcaption>Mì ramen với giăm bông và nấm. <span class="credit">Ảnh: Andy Li / <a href="https://commons.wikimedia.org/wiki/File:Ham_and_Mushrooms_Ramen_noodle_with_Cheesy_Sauce_-_Snais%27s_Cafe_2026-05-16.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao sợi mì xoăn?
@@ -64,8 +65,9 @@ Hình dạng xoăn có nhiều lợi ích trong sản xuất:
 
 **5. Ăn ngon hơn.** Sợi xoăn **giữ nước súp** tốt hơn, tạo cảm giác dai, vui miệng khi ăn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-soi-mi-an-lien-lai-xoan-tit/3.jpg" alt="The noodle block of a Mama instant noodles, standard size." loading="lazy" /><figcaption>The noodle block of a Mama instant noodles, standard size. <span class="credit">Ảnh: Takeaway / <a href="https://commons.wikimedia.org/wiki/File:Mama_instant_noodle_block.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-soi-mi-an-lien-lai-xoan-tit/3.jpg" alt="Vắt mì ăn liền xoăn" loading="lazy" /><figcaption>Vắt mì ăn liền xoăn. <span class="credit">Ảnh: Takeaway / <a href="https://commons.wikimedia.org/wiki/File:Mama_instant_noodle_block.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Làm sao tạo ra sợi xoăn?

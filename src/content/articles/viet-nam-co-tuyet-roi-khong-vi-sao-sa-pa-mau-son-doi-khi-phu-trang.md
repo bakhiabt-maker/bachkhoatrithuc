@@ -18,22 +18,8 @@ sources:
   - name: Wikipedia (English) – Rime ice
     url: https://en.wikipedia.org/wiki/Rime_ice
 images:
-  - src: /images/viet-nam-co-tuyet-roi-khong-vi-sao-sa-pa-mau-son-doi-khi-phu-trang/1.jpg
-    alt: Sleigh at the Rifugio Friedrich August, in the background the Duron Valley , Trentino , Italy .
-    author: H. Zell
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Rifugio_Friedrich_August_-_Sleigh.jpg
-  - src: /images/viet-nam-co-tuyet-roi-khong-vi-sao-sa-pa-mau-son-doi-khi-phu-trang/2.jpg
-    alt: Background mountains at ATI Sa Pa Rose Valey Resort.
-    author: Kiếm Anh
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Background_mountains_at_ATI_Sa_Pa_Rose_Valey_Resort.jpg
   - src: /images/viet-nam-co-tuyet-roi-khong-vi-sao-sa-pa-mau-son-doi-khi-phu-trang/3.jpg
-    alt: Snowed trees on mount Brocken, Harz, Germany.
+    alt: Cây phủ tuyết trên núi Brocken, Đức
     author: Andreas Tille
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -52,9 +38,6 @@ Tháng 1/2016, hình ảnh **Sa Pa, Mẫu Sơn, Bình Liêu** phủ trắng tuy�
 
 Ở Việt Nam, rất hiếm khi hai điều kiện này gặp nhau: khi gió mùa đông bắc mạnh tràn về, trời lạnh nhưng thường **khô**; khi trời ẩm thì nhiệt độ lại không đủ thấp.
 
-<!-- auto-img -->
-<figure><img src="/images/viet-nam-co-tuyet-roi-khong-vi-sao-sa-pa-mau-son-doi-khi-phu-trang/2.jpg" alt="Background mountains at ATI Sa Pa Rose Valey Resort." loading="lazy" /><figcaption>Background mountains at ATI Sa Pa Rose Valey Resort. <span class="credit">Ảnh: Kiếm Anh / <a href="https://commons.wikimedia.org/wiki/File:Background_mountains_at_ATI_Sa_Pa_Rose_Valey_Resort.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao lại là Sa Pa, Mẫu Sơn?
 
@@ -66,9 +49,6 @@ Nhiệt độ giảm khoảng **0,6°C mỗi khi lên cao 100 m**. Nên nếu H�
 
 Tuyết rơi thường xảy ra khi một **đợt không khí lạnh rất mạnh** tràn về, kèm theo mây và mưa nhỏ.
 
-<!-- auto-img -->
-<figure><img src="/images/viet-nam-co-tuyet-roi-khong-vi-sao-sa-pa-mau-son-doi-khi-phu-trang/3.jpg" alt="Snowed trees on mount Brocken, Harz, Germany." loading="lazy" /><figcaption>Snowed trees on mount Brocken, Harz, Germany. <span class="credit">Ảnh: Andreas Tille / <a href="https://commons.wikimedia.org/wiki/File:BrockenSnowedTreesInSun.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Băng giá, sương muối và tuyết khác nhau thế nào?
 

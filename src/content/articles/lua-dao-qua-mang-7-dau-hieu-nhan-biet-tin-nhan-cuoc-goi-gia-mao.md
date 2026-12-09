@@ -1,18 +1,18 @@
 ---
 title: "Lừa đảo qua mạng: 7 dấu hiệu nhận biết tin nhắn, cuộc gọi giả mạo"
-description: "Kẻ gian giả danh ngân hàng, công an, nhà mạng, người thân để chiếm đoạt tiền. Nhận ra những dấu hiệu chung giúp bạn tránh bẫy."
+description: Kẻ gian giả danh ngân hàng, công an, nhà mạng, người thân để chiếm đoạt tiền. Nhận ra những dấu hiệu chung giúp bạn tránh bẫy.
 date: 2026-12-08
 category: cong-nghe
-imageQuery: "phishing email warning"
+imageQuery: phishing
 tags:
-  - "lừa đảo trực tuyến"
-  - "bảo mật"
-  - "an toàn mạng"
+  - lừa đảo trực tuyến
+  - bảo mật
+  - an toàn mạng
 sources:
-  - name: "Wikipedia (English) – Phishing"
-    url: "https://en.wikipedia.org/wiki/Phishing"
-  - name: "Wikipedia (English) – Social engineering (security)"
-    url: "https://en.wikipedia.org/wiki/Social_engineering_(security)"
+  - name: Wikipedia (English) – Phishing
+    url: https://en.wikipedia.org/wiki/Phishing
+  - name: Wikipedia (English) – Social engineering (security)
+    url: https://en.wikipedia.org/wiki/Social_engineering_(security)
 ---
 
 Mỗi năm, người dùng Internet ở Việt Nam mất hàng nghìn tỷ đồng vì lừa đảo trực tuyến. Thủ đoạn liên tục thay đổi, nhưng hầu hết đều có những **dấu hiệu chung**. Kỹ thuật lừa người dùng tự tay cung cấp thông tin được gọi là **phishing**, hay "câu cá".

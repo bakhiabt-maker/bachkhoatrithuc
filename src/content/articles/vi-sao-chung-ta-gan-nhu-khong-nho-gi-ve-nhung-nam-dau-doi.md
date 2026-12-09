@@ -16,26 +16,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Hippocampus
 images:
   - src: /images/vi-sao-chung-ta-gan-nhu-khong-nho-gi-ve-nhung-nam-dau-doi/1.jpg
-    alt: Playground
+    alt: Sân chơi trẻ em
     author: Không rõ
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Playground.JPG
   - src: /images/vi-sao-chung-ta-gan-nhu-khong-nho-gi-ve-nhung-nam-dau-doi/2.jpg
-    alt: A boy child playing on the beach.
+    alt: Bé trai chơi trên bãi biển
     author: DariuszSankowski
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Baby_playing_on_the_beach.jpg
-  - src: /images/vi-sao-chung-ta-gan-nhu-khong-nho-gi-ve-nhung-nam-dau-doi/3.jpg
-    alt: Playground in Arnulfpark, Munich, Germany - structure for balancing
-    author: Kritzolina
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Playground_in_Arnulfpark_05.jpg
 ---
 
 Hãy thử nhớ lại kỷ niệm sớm nhất của bạn. Với phần lớn người lớn, đó là một khoảnh khắc khi đã **3–4 tuổi**. Những năm trước đó – khi ta học đi, học nói, nhận ra bố mẹ – gần như là một khoảng trống. Các nhà tâm lý gọi hiện tượng này là **chứng quên thời thơ ấu** (childhood amnesia).
@@ -44,8 +37,9 @@ Hãy thử nhớ lại kỷ niệm sớm nhất của bạn. Với phần lớn 
 
 Điều kỳ lạ là trẻ nhỏ **có trí nhớ** rất tốt. Trẻ vài tháng tuổi đã nhận ra giọng mẹ, nhớ đồ chơi quen thuộc; trẻ 2 tuổi có thể kể lại chuyện xảy ra tuần trước. Nhưng những ký ức ấy dần **phai mờ** khi trẻ lớn lên.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-chung-ta-gan-nhu-khong-nho-gi-ve-nhung-nam-dau-doi/2.jpg" alt="A boy child playing on the beach." loading="lazy" /><figcaption>A boy child playing on the beach. <span class="credit">Ảnh: DariuszSankowski / <a href="https://commons.wikimedia.org/wiki/File:Baby_playing_on_the_beach.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-chung-ta-gan-nhu-khong-nho-gi-ve-nhung-nam-dau-doi/2.jpg" alt="Bé trai chơi trên bãi biển" loading="lazy" /><figcaption>Bé trai chơi trên bãi biển. <span class="credit">Ảnh: DariuszSankowski / <a href="https://commons.wikimedia.org/wiki/File:Baby_playing_on_the_beach.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao ký ức biến mất?
@@ -58,9 +52,6 @@ Có nhiều giả thuyết, có thể cùng góp phần:
 
 **3. Chưa có ý thức về "cái tôi".** Trẻ dưới 18–24 tháng thường chưa nhận ra mình trong gương. Ký ức tự truyện cần một "nhân vật chính" – chính là bản thân ta.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-chung-ta-gan-nhu-khong-nho-gi-ve-nhung-nam-dau-doi/3.jpg" alt="Playground in Arnulfpark, Munich, Germany - structure for balancing" loading="lazy" /><figcaption>Playground in Arnulfpark, Munich, Germany - structure for balancing. <span class="credit">Ảnh: Kritzolina / <a href="https://commons.wikimedia.org/wiki/File:Playground_in_Arnulfpark_05.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Những "ký ức" có thể là tưởng tượng
 

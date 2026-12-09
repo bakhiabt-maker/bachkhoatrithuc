@@ -15,14 +15,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Lady_Triệu
 images:
   - src: /images/ba-trieu-muon-cuoi-con-gio-manh-dap-luong-song-du/1.jpeg
-    alt: Ba Trieu 2 Temple, Trieu Loc, Hau Loc, Thanh Hoa
+    alt: Đền thờ Bà Triệu ở Triệu Lộc, Hậu Lộc, Thanh Hóa
     author: Linhcandng ( thảo luận )
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_B%C3%A0_Tri%E1%BB%87u_2,_Tri%E1%BB%87u_L%E1%BB%99c,_H%E1%BA%ADu_L%E1%BB%99c,_Thanh_H%C3%B3a.jpeg
   - src: /images/ba-trieu-muon-cuoi-con-gio-manh-dap-luong-song-du/2.jpg
-    alt: Statue of Ba Trieu at the temple on Nua mountain in Tan Ninh commune, in Trieu Son district, in Thanh Hoa province.
+    alt: Tượng Bà Triệu tại đền trên núi Nưa, Triệu Sơn, Thanh Hóa
     author: Doãn Hiệu
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
@@ -40,8 +40,9 @@ Sau thất bại của khởi nghĩa Hai Bà Trưng (năm 43), nước ta tiếp
 
 Chính quyền đô hộ áp đặt sưu cao thuế nặng, bắt dân cống nạp sản vật quý, khiến nhân dân vô cùng khổ cực.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ba-trieu-muon-cuoi-con-gio-manh-dap-luong-song-du/2.jpg" alt="Statue of Ba Trieu at the temple on Nua mountain in Tan Ninh commune, in Trieu Son district, in Thanh Hoa province." loading="lazy" /><figcaption>Statue of Ba Trieu at the temple on Nua mountain in Tan Ninh commune, in Trieu Son district, in Thanh Hoa province. <span class="credit">Ảnh: Doãn Hiệu / <a href="https://commons.wikimedia.org/wiki/File:TuongBaTrieu.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/ba-trieu-muon-cuoi-con-gio-manh-dap-luong-song-du/2.jpg" alt="Tượng Bà Triệu tại đền trên núi Nưa, Triệu Sơn, Thanh Hóa" loading="lazy" /><figcaption>Tượng Bà Triệu tại đền trên núi Nưa, Triệu Sơn, Thanh Hóa. <span class="credit">Ảnh: Doãn Hiệu / <a href="https://commons.wikimedia.org/wiki/File:TuongBaTrieu.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Người con gái đất Cửu Chân

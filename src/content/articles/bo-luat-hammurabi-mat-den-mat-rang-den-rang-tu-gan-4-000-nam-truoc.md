@@ -18,21 +18,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Hammurabi
 images:
   - src: /images/bo-luat-hammurabi-mat-den-mat-rang-den-rang-tu-gan-4-000-nam-truoc/1.jpg
-    alt: Code of Hammurabi-Sb 8-IMG 7753-gradient
+    alt: Bia đá khắc Bộ luật Hammurabi tại bảo tàng Louvre
     author: Rama
     license: CC BY-SA 3.0 fr
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi-Sb_8-IMG_7753-gradient.jpg
-  - src: /images/bo-luat-hammurabi-mat-den-mat-rang-den-rang-tu-gan-4-000-nam-truoc/2.jpg
-    alt: (Saint-Germain l'Auxerrois) Cour Napoléon The Louvre Museum is the world's largest museum.
-    author: Fred Romero from Paris, France
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_(Louvre_Sb_8)-31434550325.jpg
   - src: /images/bo-luat-hammurabi-mat-den-mat-rang-den-rang-tu-gan-4-000-nam-truoc/3.jpg
-    alt: Code of Hammurabi Louvre Sb8 - 08a
+    alt: "Phần trên bia luật Hammurabi: vua Hammurabi đứng trước thần Shamash"
     author: Georgezhao
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -46,8 +39,9 @@ Trong **Bảo tàng Louvre** (Paris) có một tấm bia đá màu đen cao kho�
 
 **Hammurabi** là vị vua thứ sáu của triều đại Babylon cổ, trị vì khoảng **1792–1750 TCN** ở vùng **Lưỡng Hà** (nay thuộc Iraq). Ông thống nhất phần lớn vùng Lưỡng Hà thành một vương quốc hùng mạnh. Để quản lý một vùng đất rộng lớn với nhiều dân tộc, ông cho ban hành một bộ luật chung.
 
+
 <!-- auto-img -->
-<figure><img src="/images/bo-luat-hammurabi-mat-den-mat-rang-den-rang-tu-gan-4-000-nam-truoc/2.jpg" alt="(Saint-Germain l'Auxerrois) Cour Napoléon The Louvre Museum is the world's largest museum." loading="lazy" /><figcaption>(Saint-Germain l'Auxerrois) Cour Napoléon The Louvre Museum is the world's largest museum. <span class="credit">Ảnh: Fred Romero from Paris, France / <a href="https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_(Louvre_Sb_8)-31434550325.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/bo-luat-hammurabi-mat-den-mat-rang-den-rang-tu-gan-4-000-nam-truoc/3.jpg" alt="Phần trên bia luật Hammurabi: vua Hammurabi đứng trước thần Shamash" loading="lazy" /><figcaption>Phần trên bia luật Hammurabi: vua Hammurabi đứng trước thần Shamash. <span class="credit">Ảnh: Georgezhao / <a href="https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_Louvre_Sb8_-_08a.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tấm bia kể chuyện gì?
@@ -58,9 +52,6 @@ Phần trên đỉnh tấm bia khắc hình **vua Hammurabi đứng trước th�
 - **Khoảng 282 điều luật**.
 - **Lời kết**: cảnh báo những ai dám sửa đổi hay phá hủy bộ luật.
 
-<!-- auto-img -->
-<figure><img src="/images/bo-luat-hammurabi-mat-den-mat-rang-den-rang-tu-gan-4-000-nam-truoc/3.jpg" alt="Code of Hammurabi Louvre Sb8 - 08a" loading="lazy" /><figcaption>Code of Hammurabi Louvre Sb8 - 08a. <span class="credit">Ảnh: Georgezhao / <a href="https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_Louvre_Sb8_-_08a.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Luật quy định những gì?
 

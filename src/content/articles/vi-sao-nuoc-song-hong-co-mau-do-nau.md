@@ -15,21 +15,21 @@ sources:
     url: https://vi.wikipedia.org/wiki/Sông_Hồng
 images:
   - src: /images/vi-sao-nuoc-song-hong-co-mau-do-nau/1.jpg
-    alt: https://en.wikipedia.org/wiki/Long_Biên_Bridge " rel="nofollow">Long Biên Bridge (Cầu Long Biên) is an historic cantilever bridge across the
+    alt: Cầu Long Biên bắc qua sông Hồng, Hà Nội
     author: David McKelvey from Brisbane, Australia
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Long_Bien_Bridge,_Red_River,_Hanoi,_Vietnam_(6914609830).jpg
   - src: /images/vi-sao-nuoc-song-hong-co-mau-do-nau/2.jpg
-    alt: RAILWAY BRIDGE OVER THE RED RIVER HANOI VIETNAM,,ALSO HAS MOTOBIKE LANES ON BOTH SIDES,ITS ALSO RUSTING VERY BADLY AND NEEDS ATTENTION SOON.
+    alt: Cầu đường sắt bắc qua sông Hồng ở Hà Nội
     author: calflier001
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:LONG_BIEN_BRIDGE_HANOI_VIETNAM_FEB_2012.jpg
   - src: /images/vi-sao-nuoc-song-hong-co-mau-do-nau/3.jpg
-    alt: SPANS THE RED RIVER IN HANOI
+    alt: Cầu bắc qua sông Hồng ở Hà Nội
     author: calflier001
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
@@ -47,8 +47,9 @@ Các phụ lưu lớn của sông Hồng là **sông Đà** và **sông Lô**, h
 
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-nuoc-song-hong-co-mau-do-nau/2.jpg" alt="RAILWAY BRIDGE OVER THE RED RIVER HANOI VIETNAM,,ALSO HAS MOTOBIKE LANES ON BOTH SIDES,ITS ALSO RUSTING VERY BADLY AND NEEDS ATTENTION SOON." loading="lazy" /><figcaption>RAILWAY BRIDGE OVER THE RED RIVER HANOI VIETNAM,,ALSO HAS MOTOBIKE LANES ON BOTH SIDES,ITS ALSO RUSTING VERY BADLY AND NEEDS ATTENTION SOON. <span class="credit">Ảnh: calflier001 / <a href="https://commons.wikimedia.org/wiki/File:LONG_BIEN_BRIDGE_HANOI_VIETNAM_FEB_2012.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-nuoc-song-hong-co-mau-do-nau/2.jpg" alt="Cầu đường sắt bắc qua sông Hồng ở Hà Nội" loading="lazy" /><figcaption>Cầu đường sắt bắc qua sông Hồng ở Hà Nội. <span class="credit">Ảnh: calflier001 / <a href="https://commons.wikimedia.org/wiki/File:LONG_BIEN_BRIDGE_HANOI_VIETNAM_FEB_2012.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Màu đỏ từ phù sa giàu sắt
@@ -61,8 +62,9 @@ Sông Hồng thuộc nhóm những con sông có **hàm lượng phù sa cao** t
 
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-nuoc-song-hong-co-mau-do-nau/3.jpg" alt="SPANS THE RED RIVER IN HANOI" loading="lazy" /><figcaption>SPANS THE RED RIVER IN HANOI. <span class="credit">Ảnh: calflier001 / <a href="https://commons.wikimedia.org/wiki/File:LONG_BIEN_BRIDGE_HANOI_VIETNAM_FEB_2012_(6865862586).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-nuoc-song-hong-co-mau-do-nau/3.jpg" alt="Cầu bắc qua sông Hồng ở Hà Nội" loading="lazy" /><figcaption>Cầu bắc qua sông Hồng ở Hà Nội. <span class="credit">Ảnh: calflier001 / <a href="https://commons.wikimedia.org/wiki/File:LONG_BIEN_BRIDGE_HANOI_VIETNAM_FEB_2012_(6865862586).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Mùa lũ và mùa cạn

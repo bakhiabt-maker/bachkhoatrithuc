@@ -1,19 +1,19 @@
 ---
-title: "Máy rửa bát rửa sạch chén đĩa bằng cách nào? Có tốn nước không?"
-description: "Nhiều người nghĩ máy rửa bát tốn nước và điện. Thực tế, một chu trình chỉ dùng khoảng 10–15 lít nước, ít hơn rửa tay. Bí mật nằm ở nước nóng, áp lực và hóa chất."
+title: Máy rửa bát rửa sạch chén đĩa bằng cách nào? Có tốn nước không?
+description: Nhiều người nghĩ máy rửa bát tốn nước và điện. Thực tế, một chu trình chỉ dùng khoảng 10–15 lít nước, ít hơn rửa tay. Bí mật nằm ở nước nóng, áp lực và hóa chất.
 date: 2026-12-09
 category: cong-nghe
-imageQuery: "dishwasher open loaded"
+imageQuery: dishwasher
 tags:
-  - "máy rửa bát"
-  - "đồ gia dụng"
-  - "tiết kiệm nước"
-  - "nhà bếp"
+  - máy rửa bát
+  - đồ gia dụng
+  - tiết kiệm nước
+  - nhà bếp
 sources:
-  - name: "Wikipedia (English) – Dishwasher"
-    url: "https://en.wikipedia.org/wiki/Dishwasher"
-  - name: "Wikipedia (English) – Josephine Cochrane"
-    url: "https://en.wikipedia.org/wiki/Josephine_Cochrane"
+  - name: Wikipedia (English) – Dishwasher
+    url: https://en.wikipedia.org/wiki/Dishwasher
+  - name: Wikipedia (English) – Josephine Cochrane
+    url: https://en.wikipedia.org/wiki/Josephine_Cochrane
 ---
 
 Máy rửa bát (máy rửa chén) ngày càng phổ biến trong các gia đình Việt. Nhưng bên trong cái hộp kín ấy, điều gì đã làm chén đĩa sạch bong?

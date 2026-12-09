@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Chromatophore
 images:
   - src: /images/muc-ong-phun-muc-va-doi-mau-de-tron-ke-thu-nhu-the-nao/1.jpg
-    alt: Sepioteuthis sepioidea (Caribbean Reef Squid).
+    alt: Mực ống rạn san hô vùng Caribe
     author: Nhobgood Nick Hobgood
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Sepioteuthis_sepioidea_(Caribbean_Reef_Squid).jpg
   - src: /images/muc-ong-phun-muc-va-doi-mau-de-tron-ke-thu-nhu-the-nao/2.jpg
-    alt: A Giant Squid (Architeuthis spp) carcass on display at Kelly Tarlton's Underwater World, Orakei, Auckland, New Zealand.
+    alt: Xác mực ống khổng lồ trưng bày ở Auckland, New Zealand
     author: Michael Zimmer from Cairns, Australia
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Giant_squid_display_at_Kelly_Tarltons_Underwater_World.jpg
   - src: /images/muc-ong-phun-muc-va-doi-mau-de-tron-ke-thu-nhu-the-nao/3.jpg
-    alt: movement of squid
+    alt: Mực ống đang bơi
     author: Diksha and akansha
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -53,8 +53,9 @@ Mực có thể dùng túi mực theo hai cách:
 
 Mực còn có thể chứa chất gây **kích ứng giác quan** của kẻ thù, khiến chúng khó đánh hơi.
 
+
 <!-- auto-img -->
-<figure><img src="/images/muc-ong-phun-muc-va-doi-mau-de-tron-ke-thu-nhu-the-nao/2.jpg" alt="A Giant Squid (Architeuthis spp) carcass on display at Kelly Tarlton's Underwater World, Orakei, Auckland, New Zealand." loading="lazy" /><figcaption>A Giant Squid (Architeuthis spp) carcass on display at Kelly Tarlton's Underwater World, Orakei, Auckland, New Zealand. <span class="credit">Ảnh: Michael Zimmer from Cairns, Australia / <a href="https://commons.wikimedia.org/wiki/File:Giant_squid_display_at_Kelly_Tarltons_Underwater_World.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/muc-ong-phun-muc-va-doi-mau-de-tron-ke-thu-nhu-the-nao/2.jpg" alt="Xác mực ống khổng lồ trưng bày ở Auckland, New Zealand" loading="lazy" /><figcaption>Xác mực ống khổng lồ trưng bày ở Auckland, New Zealand. <span class="credit">Ảnh: Michael Zimmer from Cairns, Australia / <a href="https://commons.wikimedia.org/wiki/File:Giant_squid_display_at_Kelly_Tarltons_Underwater_World.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đổi màu trong chớp mắt
@@ -68,8 +69,9 @@ Nhờ điều khiển bằng thần kinh (không phải hormone như nhiều lo�
 
 Mực đổi màu để **ngụy trang** hòa vào môi trường, để **giao tiếp**, tán tỉnh bạn tình, hoặc tạo những làn sóng màu chạy trên da khiến con mồi bối rối.
 
+
 <!-- auto-img -->
-<figure><img src="/images/muc-ong-phun-muc-va-doi-mau-de-tron-ke-thu-nhu-the-nao/3.jpg" alt="movement of squid" loading="lazy" /><figcaption>movement of squid. <span class="credit">Ảnh: Diksha and akansha / <a href="https://commons.wikimedia.org/wiki/File:Squid_underwater.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/muc-ong-phun-muc-va-doi-mau-de-tron-ke-thu-nhu-the-nao/3.jpg" alt="Mực ống đang bơi" loading="lazy" /><figcaption>Mực ống đang bơi. <span class="credit">Ảnh: Diksha and akansha / <a href="https://commons.wikimedia.org/wiki/File:Squid_underwater.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Động cơ phản lực tự nhiên

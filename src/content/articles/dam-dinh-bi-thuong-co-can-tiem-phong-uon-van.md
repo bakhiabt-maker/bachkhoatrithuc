@@ -1,20 +1,20 @@
 ---
-title: "Dẫm đinh, bị thương có cần tiêm phòng uốn ván?"
-description: "Vi khuẩn uốn ván sống trong đất, phân động vật và có thể xâm nhập qua vết thương nhỏ. Bệnh gây co cứng cơ nguy hiểm tính mạng nhưng hoàn toàn phòng được bằng vắc-xin."
+title: Dẫm đinh, bị thương có cần tiêm phòng uốn ván?
+description: Vi khuẩn uốn ván sống trong đất, phân động vật và có thể xâm nhập qua vết thương nhỏ. Bệnh gây co cứng cơ nguy hiểm tính mạng nhưng hoàn toàn phòng được bằng vắc-xin.
 date: 2026-12-07
 category: suc-khoe
-imageQuery: "rusty nail wound"
+imageQuery: tetanus
 tags:
-  - "uốn ván"
-  - "vắc-xin"
-  - "sơ cứu vết thương"
+  - uốn ván
+  - vắc-xin
+  - sơ cứu vết thương
 sources:
-  - name: "Wikipedia (English) – Tetanus"
-    url: "https://en.wikipedia.org/wiki/Tetanus"
-  - name: "Wikipedia (English) – Clostridium tetani"
-    url: "https://en.wikipedia.org/wiki/Clostridium_tetani"
-  - name: "Wikipedia (English) – Tetanus vaccine"
-    url: "https://en.wikipedia.org/wiki/Tetanus_vaccine"
+  - name: Wikipedia (English) – Tetanus
+    url: https://en.wikipedia.org/wiki/Tetanus
+  - name: Wikipedia (English) – Clostridium tetani
+    url: https://en.wikipedia.org/wiki/Clostridium_tetani
+  - name: Wikipedia (English) – Tetanus vaccine
+    url: https://en.wikipedia.org/wiki/Tetanus_vaccine
 ---
 
 Nhiều người nghĩ uốn ván chỉ do **dẫm phải đinh gỉ**. Thực ra, **gỉ sét** không gây uốn ván. Thủ phạm là một loại vi khuẩn sống phổ biến trong **đất, bụi** và **phân động vật**, có thể xâm nhập qua những vết thương tưởng chừng rất nhỏ.

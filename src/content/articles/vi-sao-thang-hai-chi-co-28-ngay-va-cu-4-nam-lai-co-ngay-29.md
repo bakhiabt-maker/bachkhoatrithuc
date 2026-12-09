@@ -18,20 +18,13 @@ sources:
     url: https://en.wikipedia.org/wiki/Gregorian_calendar
 images:
   - src: /images/vi-sao-thang-hai-chi-co-28-ngay-va-cu-4-nam-lai-co-ngay-29/1.jpg
-    alt: Calendar of Wurmprecht, February and March, Rein (Steiermark), Stiftsbibliothek, Cod.
+    alt: Lịch tháng Hai và tháng Ba trong một bản chép tay thời Trung cổ
     author: Wurmprecht
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Calendar_of_Wurmprecht,_February_and_March.jpg
-  - src: /images/vi-sao-thang-hai-chi-co-28-ngay-va-cu-4-nam-lai-co-ngay-29/2.jpg
-    alt: ꯐꯥꯏꯔꯦꯜ (ফাইরেল) — Phairel (pʰāi.rel) or ꯐꯥꯏꯔꯦꯟ (ফাইরেন) — Phairen (pʰāi.ren) — name of the eleventh month of the Classical Meitei calendar —
-    author: Haoreima
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:%EA%AF%90%EA%AF%A5%EA%AF%8F%EA%AF%94%EA%AF%A6%EA%AF%9C_(%E0%A6%AB%E0%A6%BE%E0%A6%87%E0%A6%B0%E0%A7%87%E0%A6%B2)_%E2%80%94_Phairel_(p%CA%B0%C4%81i.rel)_or_%EA%AF%90%EA%AF%A5%EA%AF%8F%EA%AF%94%EA%AF%A6%EA%AF%9F_(%E0%A6%AB%E0%A6%BE%E0%A6%87%E0%A6%B0%E0%A7%87%E0%A6%A8)_%E2%80%94_Phairen_(p%CA%B0%C4%81i.ren)_%E2%80%94_name_of_the_eleventh_month_of_the_Classical_Meitei_calendar_%E2%80%94_during_February_and_March.jpg
   - src: /images/vi-sao-thang-hai-chi-co-28-ngay-va-cu-4-nam-lai-co-ngay-29/3.png
-    alt: 30th February in Swedish Calendar (Chinese characters)
+    alt: Ngày 30 tháng Hai trên lịch Thụy Điển năm 1712
     author: Sanmosa
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -47,8 +40,9 @@ Theo truyền thuyết, lịch La Mã đầu tiên (được gán cho vua **Romu
 
 Dấu vết còn lại đến ngày nay: tên **September, October, November, December** có gốc từ các số **7, 8, 9, 10** trong tiếng Latin – vì chúng từng là tháng thứ 7–10.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-thang-hai-chi-co-28-ngay-va-cu-4-nam-lai-co-ngay-29/2.jpg" alt="ꯐꯥꯏꯔꯦꯜ (ফাইরেল) — Phairel (pʰāi.rel) or ꯐꯥꯏꯔꯦꯟ (ফাইরেন) — Phairen (pʰāi.ren) — name of the eleventh month of the Classical Meitei calendar —" loading="lazy" /><figcaption>ꯐꯥꯏꯔꯦꯜ (ফাইরেল) — Phairel (pʰāi.rel) or ꯐꯥꯏꯔꯦꯟ (ফাইরেন) — Phairen (pʰāi.ren) — name of the eleventh month of the Classical Meitei calendar —. <span class="credit">Ảnh: Haoreima / <a href="https://commons.wikimedia.org/wiki/File:%EA%AF%90%EA%AF%A5%EA%AF%8F%EA%AF%94%EA%AF%A6%EA%AF%9C_(%E0%A6%AB%E0%A6%BE%E0%A6%87%E0%A6%B0%E0%A7%87%E0%A6%B2)_%E2%80%94_Phairel_(p%CA%B0%C4%81i.rel)_or_%EA%AF%90%EA%AF%A5%EA%AF%8F%EA%AF%94%EA%AF%A6%EA%AF%9F_(%E0%A6%AB%E0%A6%BE%E0%A6%87%E0%A6%B0%E0%A7%87%E0%A6%A8)_%E2%80%94_Phairen_(p%CA%B0%C4%81i.ren)_%E2%80%94_name_of_the_eleventh_month_of_the_Classical_Meitei_calendar_%E2%80%94_during_February_and_March.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-thang-hai-chi-co-28-ngay-va-cu-4-nam-lai-co-ngay-29/3.png" alt="Ngày 30 tháng Hai trên lịch Thụy Điển năm 1712" loading="lazy" /><figcaption>Ngày 30 tháng Hai trên lịch Thụy Điển năm 1712. <span class="credit">Ảnh: Sanmosa / <a href="https://commons.wikimedia.org/wiki/File:30th_February_in_Swedish_Calendar_(Chinese_characters).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vua Numa thêm hai tháng
@@ -57,9 +51,6 @@ Khoảng năm **713 TCN**, vua **Numa Pompilius** cải cách lịch, thêm hai 
 
 Người La Mã tin rằng **số chẵn là không may mắn**, nên các tháng được cho số ngày lẻ (29 hoặc 31). Nhưng để tổng số ngày khớp, phải có **một tháng có số ngày chẵn**: đó là tháng Hai với **28 ngày**. Tháng Hai cũng là tháng dành cho các nghi lễ **tẩy uế** và tưởng nhớ người chết, nên việc nó trở thành tháng "xui xẻo", ngắn nhất được xem là hợp lý.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-thang-hai-chi-co-28-ngay-va-cu-4-nam-lai-co-ngay-29/3.png" alt="30th February in Swedish Calendar (Chinese characters)" loading="lazy" /><figcaption>30th February in Swedish Calendar (Chinese characters). <span class="credit">Ảnh: Sanmosa / <a href="https://commons.wikimedia.org/wiki/File:30th_February_in_Swedish_Calendar_(Chinese_characters).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Julius Caesar và năm nhuận
 

@@ -1,21 +1,21 @@
 ---
-title: "Nước ngầm ở đâu ra và vì sao khai thác quá mức làm đất lún?"
-description: "Dưới chân ta có một kho nước khổng lồ lẩn trong các khe đá và lớp cát sỏi. Nước ngầm cung cấp nước sinh hoạt cho hàng tỷ người, nhưng bơm hút quá nhiều có thể khiến cả thành phố lún xuống."
+title: Nước ngầm ở đâu ra và vì sao khai thác quá mức làm đất lún?
+description: Dưới chân ta có một kho nước khổng lồ lẩn trong các khe đá và lớp cát sỏi. Nước ngầm cung cấp nước sinh hoạt cho hàng tỷ người, nhưng bơm hút quá nhiều có thể khiến cả thành phố lún xuống.
 date: 2026-12-08
 category: trai-dat
-imageQuery: "groundwater well pump"
+imageQuery: groundwater
 tags:
-  - "nước ngầm"
-  - "tầng chứa nước"
-  - "sụt lún"
-  - "tài nguyên nước"
+  - nước ngầm
+  - tầng chứa nước
+  - sụt lún
+  - tài nguyên nước
 sources:
-  - name: "Wikipedia (English) – Groundwater"
-    url: "https://en.wikipedia.org/wiki/Groundwater"
-  - name: "Wikipedia – Nước ngầm"
-    url: "https://vi.wikipedia.org/wiki/Nước_ngầm"
-  - name: "Wikipedia (English) – Subsidence"
-    url: "https://en.wikipedia.org/wiki/Subsidence"
+  - name: Wikipedia (English) – Groundwater
+    url: https://en.wikipedia.org/wiki/Groundwater
+  - name: Wikipedia – Nước ngầm
+    url: https://vi.wikipedia.org/wiki/Nước_ngầm
+  - name: Wikipedia (English) – Subsidence
+    url: https://en.wikipedia.org/wiki/Subsidence
 ---
 
 Khi đào giếng hay khoan giếng, ta lấy nước từ **nước ngầm** – nguồn nước nằm dưới mặt đất. Theo các ước tính, nước ngầm chiếm khoảng **30%** lượng **nước ngọt** trên Trái Đất (phần lớn còn lại nằm trong băng ở hai cực), nhiều gấp hàng chục lần nước trong sông hồ.

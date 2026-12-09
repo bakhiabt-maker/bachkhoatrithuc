@@ -1,21 +1,21 @@
 ---
-title: "CAPTCHA là gì? Vì sao trang web bắt bạn chọn ảnh có đèn giao thông?"
-description: "\"Tôi không phải người máy\" – ô vuông quen thuộc ấy là một bài kiểm tra Turing thu nhỏ giúp phân biệt người thật với phần mềm tự động."
+title: CAPTCHA là gì? Vì sao trang web bắt bạn chọn ảnh có đèn giao thông?
+description: '"Tôi không phải người máy" – ô vuông quen thuộc ấy là một bài kiểm tra Turing thu nhỏ giúp phân biệt người thật với phần mềm tự động.'
 date: 2026-12-07
 category: cong-nghe
-imageQuery: "reCAPTCHA checkbox"
+imageQuery: CAPTCHA
 tags:
-  - "CAPTCHA"
-  - "bảo mật web"
-  - "bot"
-  - "trí tuệ nhân tạo"
+  - CAPTCHA
+  - bảo mật web
+  - bot
+  - trí tuệ nhân tạo
 sources:
-  - name: "Wikipedia (English) – CAPTCHA"
-    url: "https://en.wikipedia.org/wiki/CAPTCHA"
-  - name: "Wikipedia (English) – ReCAPTCHA"
-    url: "https://en.wikipedia.org/wiki/ReCAPTCHA"
-  - name: "Wikipedia (English) – Turing test"
-    url: "https://en.wikipedia.org/wiki/Turing_test"
+  - name: Wikipedia (English) – CAPTCHA
+    url: https://en.wikipedia.org/wiki/CAPTCHA
+  - name: Wikipedia (English) – ReCAPTCHA
+    url: https://en.wikipedia.org/wiki/ReCAPTCHA
+  - name: Wikipedia (English) – Turing test
+    url: https://en.wikipedia.org/wiki/Turing_test
 ---
 
 Khi đăng ký tài khoản hay đăng nhập nhiều lần, bạn có thể bị yêu cầu gõ lại những chữ cái méo mó, hoặc **chọn tất cả ô có đèn giao thông, xe buýt, vạch qua đường**. Đó là **CAPTCHA**.

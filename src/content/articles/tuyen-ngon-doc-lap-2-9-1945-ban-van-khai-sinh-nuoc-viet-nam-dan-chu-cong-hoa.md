@@ -18,26 +18,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Proclamation_of_Independence_of_the_Democratic_Republic_of_Vietnam
 images:
   - src: /images/tuyen-ngon-doc-lap-2-9-1945-ban-van-khai-sinh-nuoc-viet-nam-dan-chu-cong-hoa/1.jpg
-    alt: The Ho Chi Minh Mausoleum is as a resting place of Vietnamese President Ho Chi Minh in Hanoi, Vietnam.
+    alt: Lăng Chủ tịch Hồ Chí Minh ở Hà Nội
     author: Vyacheslav Argenberg
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Ho_Chi_Minh_Mausoleum_on_Ba_Dinh_Square.jpg
   - src: /images/tuyen-ngon-doc-lap-2-9-1945-ban-van-khai-sinh-nuoc-viet-nam-dan-chu-cong-hoa/2.jpg
-    alt: Ba Đình Square in Hanoi.
+    alt: Quảng trường Ba Đình, nơi đọc Tuyên ngôn Độc lập ngày 2/9/1945
     author: Vyacheslav Argenberg
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Ba_Dinh_Square.jpg
-  - src: /images/tuyen-ngon-doc-lap-2-9-1945-ban-van-khai-sinh-nuoc-viet-nam-dan-chu-cong-hoa/3.jpg
-    alt: Ba Dinh Square, Hanoi
-    author: Richard Mortel from Riyadh, Saudi Arabia
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Ba_Dinh_Square,_Hanoi_(37609038445).jpg
 ---
 
 Chiều ngày **2 tháng 9 năm 1945**, tại **Quảng trường Ba Đình** (Hà Nội), trước hàng chục vạn đồng bào, Chủ tịch **Hồ Chí Minh** đọc bản **Tuyên ngôn Độc lập**, khai sinh nước **Việt Nam Dân chủ Cộng hòa**. Từ đó, ngày 2/9 trở thành ngày **Quốc khánh** của Việt Nam.
@@ -52,17 +45,15 @@ Tháng 8/1945, Chiến tranh Thế giới thứ hai đi vào hồi kết, **Nh�
 
 Chỉ trong khoảng hai tuần, chính quyền về tay nhân dân trên cả nước.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tuyen-ngon-doc-lap-2-9-1945-ban-van-khai-sinh-nuoc-viet-nam-dan-chu-cong-hoa/2.jpg" alt="Ba Đình Square in Hanoi." loading="lazy" /><figcaption>Ba Đình Square in Hanoi. <span class="credit">Ảnh: Vyacheslav Argenberg / <a href="https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Ba_Dinh_Square.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/tuyen-ngon-doc-lap-2-9-1945-ban-van-khai-sinh-nuoc-viet-nam-dan-chu-cong-hoa/2.jpg" alt="Quảng trường Ba Đình, nơi đọc Tuyên ngôn Độc lập ngày 2/9/1945" loading="lazy" /><figcaption>Quảng trường Ba Đình, nơi đọc Tuyên ngôn Độc lập ngày 2/9/1945. <span class="credit">Ảnh: Vyacheslav Argenberg / <a href="https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Ba_Dinh_Square.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bản Tuyên ngôn được soạn thảo ở đâu?
 
 Chủ tịch Hồ Chí Minh soạn thảo bản Tuyên ngôn tại căn nhà số **48 phố Hàng Ngang**, Hà Nội, vào cuối tháng 8/1945. Căn nhà này ngày nay là một di tích lịch sử, mở cửa cho công chúng tham quan.
 
-<!-- auto-img -->
-<figure><img src="/images/tuyen-ngon-doc-lap-2-9-1945-ban-van-khai-sinh-nuoc-viet-nam-dan-chu-cong-hoa/3.jpg" alt="Ba Dinh Square, Hanoi" loading="lazy" /><figcaption>Ba Dinh Square, Hanoi. <span class="credit">Ảnh: Richard Mortel from Riyadh, Saudi Arabia / <a href="https://commons.wikimedia.org/wiki/File:Ba_Dinh_Square,_Hanoi_(37609038445).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Nội dung chính
 

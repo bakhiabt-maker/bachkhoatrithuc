@@ -18,21 +18,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Sleep
 images:
   - src: /images/vi-sao-nghe-tieng-mua-roi-lai-de-ngu-den-vay/1.jpg
-    alt: A composition of four photos of a halogen floodlight far away as seen through heavy rain hammering on and pouring down a double-glazed windo
+    alt: Mưa lớn quất vào cửa kính trong đêm
     author: W.carter
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Four_versions_of_a_floodlight_through_rain_on_a_window.jpg
-  - src: /images/vi-sao-nghe-tieng-mua-roi-lai-de-ngu-den-vay/2.jpg
-    alt: Slush deposited on the lower part of a window pane during snowing mixed with rain on a night in Gåseberg, Lysekil Municipality, Sweden.
-    author: W.carter
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Slush_on_window_-_night.jpg
   - src: /images/vi-sao-nghe-tieng-mua-roi-lai-de-ngu-den-vay/3.jpg
-    alt: Raindrops on a window in Brastad, Lysekil Municipality, Sweden.
+    alt: Giọt mưa trên cửa sổ
     author: W.carter
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -50,8 +43,9 @@ Các nhà âm học phân loại tiếng ồn đều đặn theo "màu", dựa t
 - **Tiếng ồn hồng**: năng lượng **giảm dần** ở tần số cao, nên nghe **trầm và êm hơn**. Tiếng **mưa đều, thác nước, gió thổi qua lá cây, sóng biển** gần với tiếng ồn hồng.
 - **Tiếng ồn nâu**: trầm hơn nữa, như tiếng sấm xa, tiếng thác lớn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-nghe-tieng-mua-roi-lai-de-ngu-den-vay/2.jpg" alt="Slush deposited on the lower part of a window pane during snowing mixed with rain on a night in Gåseberg, Lysekil Municipality, Sweden." loading="lazy" /><figcaption>Slush deposited on the lower part of a window pane during snowing mixed with rain on a night in Gåseberg, Lysekil Municipality, Sweden. <span class="credit">Ảnh: W.carter / <a href="https://commons.wikimedia.org/wiki/File:Slush_on_window_-_night.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-nghe-tieng-mua-roi-lai-de-ngu-den-vay/3.jpg" alt="Giọt mưa trên cửa sổ" loading="lazy" /><figcaption>Giọt mưa trên cửa sổ. <span class="credit">Ảnh: W.carter / <a href="https://commons.wikimedia.org/wiki/File:Raindrops_on_a_window_in_Brastad_3.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao giúp dễ ngủ?
@@ -64,9 +58,6 @@ Các nhà âm học phân loại tiếng ồn đều đặn theo "màu", dựa t
 
 Một số nghiên cứu nhỏ còn gợi ý rằng tiếng ồn hồng có thể giúp tăng giấc **ngủ sâu** và cải thiện trí nhớ ở người lớn tuổi, nhưng kết quả chưa thống nhất và cần thêm nghiên cứu.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-nghe-tieng-mua-roi-lai-de-ngu-den-vay/3.jpg" alt="Raindrops on a window in Brastad, Lysekil Municipality, Sweden." loading="lazy" /><figcaption>Raindrops on a window in Brastad, Lysekil Municipality, Sweden. <span class="credit">Ảnh: W.carter / <a href="https://commons.wikimedia.org/wiki/File:Raindrops_on_a_window_in_Brastad_3.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Không phải tiếng mưa nào cũng dễ chịu
 

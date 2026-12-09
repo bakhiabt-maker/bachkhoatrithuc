@@ -3,7 +3,7 @@ title: Nếu không có ma sát, thế giới sẽ ra sao?
 description: Ma sát khiến xe hao xăng và máy móc mòn hỏng. Nhưng nếu ma sát biến mất, ta không thể đi bộ, cầm nắm hay thậm chí buộc dây giày.
 date: 2026-12-08
 category: khoa-hoc
-imageQuery: tire tread friction road
+imageQuery: tire tread
 tags:
   - ma sát
   - vật lý

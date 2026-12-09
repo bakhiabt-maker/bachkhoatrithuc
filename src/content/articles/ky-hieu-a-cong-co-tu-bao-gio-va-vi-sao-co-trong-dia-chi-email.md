@@ -18,26 +18,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Email
 images:
   - src: /images/ky-hieu-a-cong-co-tu-bao-gio-va-vi-sao-co-trong-dia-chi-email/1.jpg
-    alt: Keyboard of a Monarch Pioneer typewriter (a stripped-down version of the Remington Portable)
+    alt: Bàn phím máy đánh chữ Monarch Pioneer
     author: Cbaile19
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Monarch_Pioneer_keyboard,_2021-02-09,_01.jpg
-  - src: /images/ky-hieu-a-cong-co-tu-bao-gio-va-vi-sao-co-trong-dia-chi-email/2.png
-    alt: This file shows little scared keyboards running away from dirty food, that intents to spill liquids and put crumbs into the poor keyboards.
-    author: Eschenzweig
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Keyboard-Coffee-Burger-HotDog.png
-  - src: /images/ky-hieu-a-cong-co-tu-bao-gio-va-vi-sao-co-trong-dia-chi-email/3.jpg
-    alt: Closeup of an Acer SF114-32 keyboard showing the euro sign
-    author: Florine W. Dekker
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Acer_SF114-32_keyboard_closeup.jpg
 ---
 
 Mỗi ngày, hàng tỷ người gõ ký hiệu **@** khi viết địa chỉ email hay nhắc tên ai đó trên mạng xã hội. Người Việt gọi nó là "**a còng**", người Ý gọi là "chiocciola" (con ốc sên), người Hà Lan gọi là "apestaart" (đuôi khỉ). Ký hiệu nhỏ bé này có một lịch sử dài bất ngờ.
@@ -52,9 +38,6 @@ Nguồn gốc chính xác của @ vẫn còn tranh luận, nhưng có một số
 
 Về sau, trong tiếng Anh thương mại, @ mang nghĩa **"at"** (với giá): ví dụ "**5 apples @ 10 cents**" nghĩa là 5 quả táo, mỗi quả giá 10 xu. Vì vậy, @ có mặt trên **bàn phím máy đánh chữ** cuối thế kỷ 19, rồi được đưa vào bảng mã máy tính.
 
-<!-- auto-img -->
-<figure><img src="/images/ky-hieu-a-cong-co-tu-bao-gio-va-vi-sao-co-trong-dia-chi-email/2.png" alt="This file shows little scared keyboards running away from dirty food, that intents to spill liquids and put crumbs into the poor keyboards." loading="lazy" /><figcaption>This file shows little scared keyboards running away from dirty food, that intents to spill liquids and put crumbs into the poor keyboards. <span class="credit">Ảnh: Eschenzweig / <a href="https://commons.wikimedia.org/wiki/File:Keyboard-Coffee-Burger-HotDog.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Năm 1971: @ bước vào thế giới email
 
@@ -67,9 +50,6 @@ Năm **1971**, kỹ sư người Mỹ **Ray Tomlinson** làm việc cho công ty
 
 Đến nay, cấu trúc **tên@tênmiền** vẫn là chuẩn mực của mọi địa chỉ email trên thế giới. Tomlinson kể lại rằng nội dung bức thư thử nghiệm đầu tiên chỉ là một chuỗi ký tự vô nghĩa, có thể là "QWERTYUIOP", và ông cũng không nhớ chính xác.
 
-<!-- auto-img -->
-<figure><img src="/images/ky-hieu-a-cong-co-tu-bao-gio-va-vi-sao-co-trong-dia-chi-email/3.jpg" alt="Closeup of an Acer SF114-32 keyboard showing the euro sign" loading="lazy" /><figcaption>Closeup of an Acer SF114-32 keyboard showing the euro sign. <span class="credit">Ảnh: Florine W. Dekker / <a href="https://commons.wikimedia.org/wiki/File:Acer_SF114-32_keyboard_closeup.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Từ email đến mạng xã hội
 

@@ -1,20 +1,20 @@
 ---
-title: "Gió mùa đông bắc hình thành thế nào và vì sao miền Bắc có mùa đông lạnh?"
-description: "Dù nằm trong vùng nhiệt đới, miền Bắc Việt Nam có mùa đông lạnh nhất so với các nước cùng vĩ độ. Thủ phạm là những đợt không khí lạnh từ cao nguyên Siberia tràn xuống."
+title: Gió mùa đông bắc hình thành thế nào và vì sao miền Bắc có mùa đông lạnh?
+description: Dù nằm trong vùng nhiệt đới, miền Bắc Việt Nam có mùa đông lạnh nhất so với các nước cùng vĩ độ. Thủ phạm là những đợt không khí lạnh từ cao nguyên Siberia tràn xuống.
 date: 2026-12-09
 category: trai-dat
-imageQuery: "Siberian High winter monsoon"
+imageQuery: winter Hanoi
 tags:
-  - "gió mùa"
-  - "khí hậu Việt Nam"
-  - "thời tiết"
+  - gió mùa
+  - khí hậu Việt Nam
+  - thời tiết
 sources:
-  - name: "Wikipedia (English) – Monsoon"
-    url: "https://en.wikipedia.org/wiki/Monsoon"
-  - name: "Wikipedia (English) – Siberian High"
-    url: "https://en.wikipedia.org/wiki/Siberian_High"
-  - name: "Wikipedia – Gió mùa Đông Bắc"
-    url: "https://vi.wikipedia.org/wiki/Gió_mùa_Đông_Bắc"
+  - name: Wikipedia (English) – Monsoon
+    url: https://en.wikipedia.org/wiki/Monsoon
+  - name: Wikipedia (English) – Siberian High
+    url: https://en.wikipedia.org/wiki/Siberian_High
+  - name: Wikipedia – Gió mùa Đông Bắc
+    url: https://vi.wikipedia.org/wiki/Gió_mùa_Đông_Bắc
 ---
 
 Hà Nội nằm ở khoảng vĩ độ 21° Bắc, ngang với Hawaii hay Hồng Kông. Thế nhưng mùa đông ở miền Bắc nước ta lạnh hơn hẳn, có lúc vùng núi còn có băng giá, tuyết rơi. Nguyên nhân là **gió mùa đông bắc**.

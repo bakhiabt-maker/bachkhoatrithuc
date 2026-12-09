@@ -18,20 +18,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Kuiper_belt
 images:
   - src: /images/dam-may-oort-bien-gioi-xa-xoi-nhat-cua-he-mat-troi/1.jpg
-    alt: Illustration of the Solar System, the Kuiper Belt, and the Oort Cloud.
+    alt: Minh họa Hệ Mặt Trời, vành đai Kuiper và đám mây Oort
     author: RubinObs/NOIRLab/SLAC/NSF/DOE/AURA
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Rubin_Oort_Cloud_and_Kuiper_Belt_Illustration_(rubin-Oort-Cloud-and-Kuiper-Belt).jpg
   - src: /images/dam-may-oort-bien-gioi-xa-xoi-nhat-cua-he-mat-troi/2.jpg
-    alt: This illustration shows that the Kuiper Belt is shaped like a disk [see inset diagram] and resides within the shell-like structure of the Oo
+    alt: Vành đai Kuiper hình đĩa nằm bên trong đám mây Oort hình cầu
     author: NASA / ESA and A. Feild ( Space Telescope Science Institute )
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Relationship_of_the_Kuiper_Belt_to_the_Oort_Cloud_(opo0204i).jpg
   - src: /images/dam-may-oort-bien-gioi-xa-xoi-nhat-cua-he-mat-troi/3.png
-    alt: Artist's logarithmic scale conception of the local region of the universe with the Solar System at the center, inner and outer planets, Kuip
+    alt: "Hình dung theo thang logarit: từ Hệ Mặt Trời ra vũ trụ lân cận"
     author: Pablo Carlos Budassi
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -45,8 +45,9 @@ Hệ Mặt Trời không kết thúc ở Sao Hải Vương. Xa hơn rất nhiề
 
 Năm **1950**, nhà thiên văn Hà Lan **Jan Oort** nhận thấy nhiều sao chổi có quỹ đạo rất dài, đến từ mọi hướng trên bầu trời, chứ không chỉ từ mặt phẳng các hành tinh. Ông đề xuất rằng chúng xuất phát từ một "kho chứa" hình cầu ở rất xa. Ý tưởng tương tự cũng từng được nhà thiên văn Estonia **Ernst Öpik** nêu ra từ năm 1932.
 
+
 <!-- auto-img -->
-<figure><img src="/images/dam-may-oort-bien-gioi-xa-xoi-nhat-cua-he-mat-troi/2.jpg" alt="This illustration shows that the Kuiper Belt is shaped like a disk [see inset diagram] and resides within the shell-like structure of the Oo" loading="lazy" /><figcaption>This illustration shows that the Kuiper Belt is shaped like a disk [see inset diagram] and resides within the shell-like structure of the Oo. <span class="credit">Ảnh: NASA / ESA and A. Feild ( Space Telescope Science Institute ) / <a href="https://commons.wikimedia.org/wiki/File:Relationship_of_the_Kuiper_Belt_to_the_Oort_Cloud_(opo0204i).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/dam-may-oort-bien-gioi-xa-xoi-nhat-cua-he-mat-troi/2.jpg" alt="Vành đai Kuiper hình đĩa nằm bên trong đám mây Oort hình cầu" loading="lazy" /><figcaption>Vành đai Kuiper hình đĩa nằm bên trong đám mây Oort hình cầu. <span class="credit">Ảnh: NASA / ESA and A. Feild ( Space Telescope Science Institute ) / <a href="https://commons.wikimedia.org/wiki/File:Relationship_of_the_Kuiper_Belt_to_the_Oort_Cloud_(opo0204i).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Xa đến mức nào?
@@ -59,8 +60,9 @@ Năm **1950**, nhà thiên văn Hà Lan **Jan Oort** nhận thấy nhiều sao c
 
 Ánh sáng Mặt Trời phải đi nhiều tháng mới tới được rìa của nó.
 
+
 <!-- auto-img -->
-<figure><img src="/images/dam-may-oort-bien-gioi-xa-xoi-nhat-cua-he-mat-troi/3.png" alt="Artist's logarithmic scale conception of the local region of the universe with the Solar System at the center, inner and outer planets, Kuip" loading="lazy" /><figcaption>Artist's logarithmic scale conception of the local region of the universe with the Solar System at the center, inner and outer planets, Kuip. <span class="credit">Ảnh: Pablo Carlos Budassi / <a href="https://commons.wikimedia.org/wiki/File:Observable_universe_logarithmic_illustration_with_legends.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/dam-may-oort-bien-gioi-xa-xoi-nhat-cua-he-mat-troi/3.png" alt="Hình dung theo thang logarit: từ Hệ Mặt Trời ra vũ trụ lân cận" loading="lazy" /><figcaption>Hình dung theo thang logarit: từ Hệ Mặt Trời ra vũ trụ lân cận. <span class="credit">Ảnh: Pablo Carlos Budassi / <a href="https://commons.wikimedia.org/wiki/File:Observable_universe_logarithmic_illustration_with_legends.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nó có hình dạng thế nào?

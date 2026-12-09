@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Tokenization_(data_security)
 images:
   - src: /images/thanh-toan-cham-bang-the-va-dien-thoai-hoat-dong-ra-sao-co-an-toan-khong/1.jpg
-    alt: キャッシュレス決済の端末。左はクレジットカードやデビットカードでの決済またはタッチ決済、Suicaやnanaco、WAONなどの電子マネーで支払う時に利用する端末、右はコード決済で支払う際に使う読み取り端末。
+    alt: Máy thanh toán không tiền mặt
     author: RuinDig/Yuki Uchida
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Cashless-Payment-Devices_CreditCard-and-Code-payment.jpg
   - src: /images/thanh-toan-cham-bang-the-va-dien-thoai-hoat-dong-ra-sao-co-an-toan-khong/2.jpg
-    alt: Tappr Card Reader
+    alt: Đầu đọc thẻ thanh toán chạm
     author: SteveMccabe45
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Tappr_Card_Reader_White.jpg
   - src: /images/thanh-toan-cham-bang-the-va-dien-thoai-hoat-dong-ra-sao-co-an-toan-khong/3.jpg
-    alt: Kontaktfeld auf der Vorderseite einer Kreditkarte von Mastercard mit elektrischen Kontakten
+    alt: Chip tiếp xúc trên mặt trước thẻ tín dụng
     author: Bautsch
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -51,8 +51,9 @@ Thẻ có biểu tượng **bốn vạch sóng cong** là thẻ hỗ trợ thanh
 
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/thanh-toan-cham-bang-the-va-dien-thoai-hoat-dong-ra-sao-co-an-toan-khong/2.jpg" alt="Tappr Card Reader" loading="lazy" /><figcaption>Tappr Card Reader. <span class="credit">Ảnh: SteveMccabe45 / <a href="https://commons.wikimedia.org/wiki/File:Tappr_Card_Reader_White.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/thanh-toan-cham-bang-the-va-dien-thoai-hoat-dong-ra-sao-co-an-toan-khong/2.jpg" alt="Đầu đọc thẻ thanh toán chạm" loading="lazy" /><figcaption>Đầu đọc thẻ thanh toán chạm. <span class="credit">Ảnh: SteveMccabe45 / <a href="https://commons.wikimedia.org/wiki/File:Tappr_Card_Reader_White.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Mỗi lần chạm là một mã khác nhau
@@ -61,8 +62,9 @@ Khi bạn chạm thẻ, chip **không gửi đi** toàn bộ thông tin thẻ nh
 
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/thanh-toan-cham-bang-the-va-dien-thoai-hoat-dong-ra-sao-co-an-toan-khong/3.jpg" alt="Kontaktfeld auf der Vorderseite einer Kreditkarte von Mastercard mit elektrischen Kontakten" loading="lazy" /><figcaption>Kontaktfeld auf der Vorderseite einer Kreditkarte von Mastercard mit elektrischen Kontakten. <span class="credit">Ảnh: Bautsch / <a href="https://commons.wikimedia.org/wiki/File:Kontaktfeld.Kreditkarte.EMV-Standard.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/thanh-toan-cham-bang-the-va-dien-thoai-hoat-dong-ra-sao-co-an-toan-khong/3.jpg" alt="Chip tiếp xúc trên mặt trước thẻ tín dụng" loading="lazy" /><figcaption>Chip tiếp xúc trên mặt trước thẻ tín dụng. <span class="credit">Ảnh: Bautsch / <a href="https://commons.wikimedia.org/wiki/File:Kontaktfeld.Kreditkarte.EMV-Standard.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Điện thoại còn an toàn hơn

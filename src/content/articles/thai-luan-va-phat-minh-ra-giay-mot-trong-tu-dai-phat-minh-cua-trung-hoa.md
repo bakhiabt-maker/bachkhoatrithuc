@@ -1,20 +1,20 @@
 ---
-title: "Thái Luân và phát minh ra giấy – một trong \"Tứ đại phát minh\" của Trung Hoa"
-description: "Năm 105, quan thái giám Thái Luân cải tiến kỹ thuật làm giấy từ vỏ cây, giẻ rách, lưới đánh cá. Giấy lan sang khắp thế giới, thay đổi cách nhân loại lưu giữ tri thức."
+title: Thái Luân và phát minh ra giấy – một trong "Tứ đại phát minh" của Trung Hoa
+description: Năm 105, quan thái giám Thái Luân cải tiến kỹ thuật làm giấy từ vỏ cây, giẻ rách, lưới đánh cá. Giấy lan sang khắp thế giới, thay đổi cách nhân loại lưu giữ tri thức.
 date: 2026-12-07
 category: lich-su
-imageQuery: "ancient papermaking"
+imageQuery: Cai Lun
 tags:
-  - "giấy"
-  - "Thái Luân"
-  - "phát minh"
+  - giấy
+  - Thái Luân
+  - phát minh
 sources:
-  - name: "Wikipedia (English) – Paper"
-    url: "https://en.wikipedia.org/wiki/Paper"
-  - name: "Wikipedia (English) – Cai Lun"
-    url: "https://en.wikipedia.org/wiki/Cai_Lun"
-  - name: "Wikipedia (English) – Four Great Inventions"
-    url: "https://en.wikipedia.org/wiki/Four_Great_Inventions"
+  - name: Wikipedia (English) – Paper
+    url: https://en.wikipedia.org/wiki/Paper
+  - name: Wikipedia (English) – Cai Lun
+    url: https://en.wikipedia.org/wiki/Cai_Lun
+  - name: Wikipedia (English) – Four Great Inventions
+    url: https://en.wikipedia.org/wiki/Four_Great_Inventions
 ---
 
 Trước khi có giấy, con người viết lên **thẻ tre, lụa, đất sét, đá, da thú, giấy cói**... Những vật liệu này hoặc **nặng nề**, hoặc **đắt đỏ**. Phát minh ra giấy đã làm thay đổi hoàn toàn cách nhân loại lưu giữ và truyền bá tri thức.

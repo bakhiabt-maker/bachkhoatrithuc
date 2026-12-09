@@ -17,20 +17,8 @@ sources:
   - name: Wikipedia – Trạm Vũ trụ Quốc tế
     url: https://vi.wikipedia.org/wiki/Trạm_Vũ_trụ_Quốc_tế
 images:
-  - src: /images/vi-sao-phi-hanh-gia-lo-lung-tren-tram-iss-du-trong-luc-o-do-van-rat-manh/1.jpg
-    alt: ISS030-E-063915 (6 Feb.
-    author: NASA
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:ISS-30_Don_Pettit_is_pictured_near_a_snack_floating_freely_in_the_Unity_node.jpg
-  - src: /images/vi-sao-phi-hanh-gia-lo-lung-tren-tram-iss-du-trong-luc-o-do-van-rat-manh/2.jpg
-    alt: The crew of Expedition 47 aboard the International Space Station captured this image of a massive iceberg causing shipping to pay close atte
-    author: NASA
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:ISS-47_Icebergs_floating_in_the_southern_Atlantic_Ocean.jpg
   - src: /images/vi-sao-phi-hanh-gia-lo-lung-tren-tram-iss-du-trong-luc-o-do-van-rat-manh/3.jpg
-    alt: NASA astronaut Jack Fischer watches as liquid from his drink turns into a floating sphere in the weightless environment of microgravity.
+    alt: Phi hành gia Jack Fischer nhìn nước uống thành giọt cầu lơ lửng
     author: NASA
     license: Public domain
     source: Wikimedia Commons
@@ -45,9 +33,6 @@ ISS bay ở độ cao khoảng **400 km**. Bán kính Trái Đất khoảng 6.37
 
 Nếu dựng một tòa tháp cao 400 km và đứng trên đỉnh, bạn vẫn cảm thấy mình nặng gần như bình thường.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-phi-hanh-gia-lo-lung-tren-tram-iss-du-trong-luc-o-do-van-rat-manh/2.jpg" alt="The crew of Expedition 47 aboard the International Space Station captured this image of a massive iceberg causing shipping to pay close atte" loading="lazy" /><figcaption>The crew of Expedition 47 aboard the International Space Station captured this image of a massive iceberg causing shipping to pay close atte. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:ISS-47_Icebergs_floating_in_the_southern_Atlantic_Ocean.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Họ đang rơi tự do… mãi mãi
 
@@ -57,9 +42,6 @@ Vậy sao ISS không rơi xuống đất? Vì nó đồng thời bay ngang với
 
 Isaac Newton đã minh họa ý tưởng này bằng thí nghiệm tưởng tượng "khẩu pháo trên đỉnh núi": bắn viên đạn đủ nhanh, nó sẽ bay vòng quanh Trái Đất.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-phi-hanh-gia-lo-lung-tren-tram-iss-du-trong-luc-o-do-van-rat-manh/3.jpg" alt="NASA astronaut Jack Fischer watches as liquid from his drink turns into a floating sphere in the weightless environment of microgravity." loading="lazy" /><figcaption>NASA astronaut Jack Fischer watches as liquid from his drink turns into a floating sphere in the weightless environment of microgravity. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:ISS-51_Jack_Fischer_watches_his_floating_drink_inside_the_Unity_module.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao gọi là "vi trọng lực"?
 

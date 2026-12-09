@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Orion_(constellation)
 images:
   - src: /images/betelgeuse-ngoi-sao-khong-lo-do-co-the-bung-no-thanh-sieu-tan-tinh/1.jpg
-    alt: This orange blob shows the nearby star Betelgeuse, as seen by the Atacama Large Millimeter/submillimeter Array (ALMA).
+    alt: Betelgeuse – khối màu cam – qua kính thiên văn vô tuyến ALMA
     author: ALMA (ESO/NAOJ/NRAO)/E. O’Gorman/P. Kervella
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Betelgeuse_captured_by_ALMA.jpg
   - src: /images/betelgeuse-ngoi-sao-khong-lo-do-co-the-bung-no-thanh-sieu-tan-tinh/2.jpg
-    alt: Betelgeuse (Alpha Orionis), the reddish star at the shoulder of Orion, is a semiregular variable star, which usually shines at about magnitu
+    alt: Betelgeuse, ngôi sao đỏ ở vai chòm Lạp Hộ (Orion)
     author: H. Raab ( User:Vesta )
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Betelgeuse.jpg
   - src: /images/betelgeuse-ngoi-sao-khong-lo-do-co-the-bung-no-thanh-sieu-tan-tinh/3.jpg
-    alt: This collage shows the Orion constellation in the sky (Betelgeuse is identified by the marker), a zoom towards Betelgeuse, and the sharpest
+    alt: Vị trí của Betelgeuse trong chòm Lạp Hộ và ảnh phóng to bề mặt sao
     author: ESO, P.Kervella, Digitized Sky Survey 2 and A. Fujii
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -52,16 +52,18 @@ Betelgeuse là một **sao siêu khổng lồ đỏ**, cách Trái Đất khoả
 
 Betelgeuse cũng là một trong số ít ngôi sao mà kính thiên văn có thể chụp được **bề mặt** dưới dạng một chiếc đĩa, chứ không chỉ là một chấm sáng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/betelgeuse-ngoi-sao-khong-lo-do-co-the-bung-no-thanh-sieu-tan-tinh/2.jpg" alt="Betelgeuse (Alpha Orionis), the reddish star at the shoulder of Orion, is a semiregular variable star, which usually shines at about magnitu" loading="lazy" /><figcaption>Betelgeuse (Alpha Orionis), the reddish star at the shoulder of Orion, is a semiregular variable star, which usually shines at about magnitu. <span class="credit">Ảnh: H. Raab ( User:Vesta ) / <a href="https://commons.wikimedia.org/wiki/File:Betelgeuse.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/betelgeuse-ngoi-sao-khong-lo-do-co-the-bung-no-thanh-sieu-tan-tinh/2.jpg" alt="Betelgeuse, ngôi sao đỏ ở vai chòm Lạp Hộ (Orion)" loading="lazy" /><figcaption>Betelgeuse, ngôi sao đỏ ở vai chòm Lạp Hộ (Orion). <span class="credit">Ảnh: H. Raab ( User:Vesta ) / <a href="https://commons.wikimedia.org/wiki/File:Betelgeuse.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao nó có màu đỏ?
 
 Màu sắc của sao cho biết nhiệt độ bề mặt. Betelgeuse "chỉ" nóng khoảng **3.300–3.600°C**, thấp hơn Mặt Trời (khoảng 5.500°C), nên phát ánh sáng đỏ cam. Dù bề mặt nguội hơn, nó vẫn sáng gấp **hàng chục nghìn lần** Mặt Trời vì kích thước quá lớn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/betelgeuse-ngoi-sao-khong-lo-do-co-the-bung-no-thanh-sieu-tan-tinh/3.jpg" alt="This collage shows the Orion constellation in the sky (Betelgeuse is identified by the marker), a zoom towards Betelgeuse, and the sharpest" loading="lazy" /><figcaption>This collage shows the Orion constellation in the sky (Betelgeuse is identified by the marker), a zoom towards Betelgeuse, and the sharpest. <span class="credit">Ảnh: ESO, P.Kervella, Digitized Sky Survey 2 and A. Fujii / <a href="https://commons.wikimedia.org/wiki/File:Betelgeuse_in_Orion_(with_annotations).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/betelgeuse-ngoi-sao-khong-lo-do-co-the-bung-no-thanh-sieu-tan-tinh/3.jpg" alt="Vị trí của Betelgeuse trong chòm Lạp Hộ và ảnh phóng to bề mặt sao" loading="lazy" /><figcaption>Vị trí của Betelgeuse trong chòm Lạp Hộ và ảnh phóng to bề mặt sao. <span class="credit">Ảnh: ESO, P.Kervella, Digitized Sky Survey 2 and A. Fujii / <a href="https://commons.wikimedia.org/wiki/File:Betelgeuse_in_Orion_(with_annotations).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## "Sự kiện mờ đi" năm 2019–2020

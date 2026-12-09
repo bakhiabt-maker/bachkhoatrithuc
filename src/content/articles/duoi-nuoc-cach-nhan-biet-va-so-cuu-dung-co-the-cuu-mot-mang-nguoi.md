@@ -17,26 +17,19 @@ sources:
     url: https://www.who.int/news-room/fact-sheets/detail/drowning
 images:
   - src: /images/duoi-nuoc-cach-nhan-biet-va-so-cuu-dung-co-the-cuu-mot-mang-nguoi/1.jpg
-    alt: View from south to a lifeguard stand in South Beach, Florida .
+    alt: Chòi cứu hộ trên bãi biển South Beach, Florida
     author: Radomianin
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Lifeguard_stand,_Miami_Beach.jpg
   - src: /images/duoi-nuoc-cach-nhan-biet-va-so-cuu-dung-co-the-cuu-mot-mang-nguoi/2.jpg
-    alt: Lifeguard at Praia Grande ('Large Beach').
+    alt: Nhân viên cứu hộ trên bãi biển Praia Grande, Brazil
     author: Alvesgaspar
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Lifeguard_August_2010-2.jpg
-  - src: /images/duoi-nuoc-cach-nhan-biet-va-so-cuu-dung-co-the-cuu-mot-mang-nguoi/3.jpg
-    alt: Lifeguard at the Praia Grande ('Large Beach').
-    author: Alvesgaspar
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Lifeguard_August_2010-3.jpg
 ---
 
 Theo Tổ chức Y tế Thế giới, đuối nước là một trong những nguyên nhân hàng đầu gây tử vong ở **trẻ em** trên toàn cầu. Tại Việt Nam, mỗi năm có khoảng **2.000 trẻ em** tử vong do đuối nước, nhất là vào **mùa hè** và **mùa mưa lũ**.
@@ -54,8 +47,9 @@ Dấu hiệu nhận biết:
 
 Quá trình này có thể chỉ kéo dài **20–60 giây** trước khi chìm hẳn. Với trẻ nhỏ, đuối nước có thể xảy ra **chỉ trong vài phút** ở một chậu nước, xô nước hay bể chứa nông.
 
+
 <!-- auto-img -->
-<figure><img src="/images/duoi-nuoc-cach-nhan-biet-va-so-cuu-dung-co-the-cuu-mot-mang-nguoi/2.jpg" alt="Lifeguard at Praia Grande ('Large Beach')." loading="lazy" /><figcaption>Lifeguard at Praia Grande ('Large Beach'). <span class="credit">Ảnh: Alvesgaspar / <a href="https://commons.wikimedia.org/wiki/File:Lifeguard_August_2010-2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/duoi-nuoc-cach-nhan-biet-va-so-cuu-dung-co-the-cuu-mot-mang-nguoi/2.jpg" alt="Nhân viên cứu hộ trên bãi biển Praia Grande, Brazil" loading="lazy" /><figcaption>Nhân viên cứu hộ trên bãi biển Praia Grande, Brazil. <span class="credit">Ảnh: Alvesgaspar / <a href="https://commons.wikimedia.org/wiki/File:Lifeguard_August_2010-2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Cứu người an toàn: "Ném – Đưa – Không nhảy"
@@ -67,9 +61,6 @@ Nhiều người đã tử vong khi lao xuống cứu người mà không biết
 3. **Đưa** sào, cành cây dài, dây thừng, áo cho nạn nhân bám, trong khi bạn **nằm thấp** hoặc bám chắc trên bờ để không bị kéo xuống.
 4. **Chỉ xuống nước** nếu bạn được huấn luyện cứu đuối và có dụng cụ hỗ trợ.
 
-<!-- auto-img -->
-<figure><img src="/images/duoi-nuoc-cach-nhan-biet-va-so-cuu-dung-co-the-cuu-mot-mang-nguoi/3.jpg" alt="Lifeguard at the Praia Grande ('Large Beach')." loading="lazy" /><figcaption>Lifeguard at the Praia Grande ('Large Beach'). <span class="credit">Ảnh: Alvesgaspar / <a href="https://commons.wikimedia.org/wiki/File:Lifeguard_August_2010-3.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Sơ cứu sau khi đưa lên bờ
 

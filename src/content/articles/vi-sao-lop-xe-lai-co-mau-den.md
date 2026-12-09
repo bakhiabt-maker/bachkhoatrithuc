@@ -18,21 +18,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Vulcanization
 images:
   - src: /images/vi-sao-lop-xe-lai-co-mau-den/1.jpg
-    alt: car tire
+    alt: Lốp ô tô
     author: Jbobby
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Tire_tread_.jpg
-  - src: /images/vi-sao-lop-xe-lai-co-mau-den/2.jpg
-    alt: Finally got around to taking my car in to get the tires rotated, much overdue and a little out of alignment too.
-    author: Paul Heaberlin from Bellevue, NE, USA
-    license: CC BY-SA 2.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Tire_Tread_(4045722669).jpg
   - src: /images/vi-sao-lop-xe-lai-co-mau-den/3.jpg
-    alt: New car tyres in a tyre shop
+    alt: Lốp xe mới trong cửa hàng
     author: ProjectManhattan
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -46,8 +39,9 @@ images:
 
 Những chiếc lốp xe đầu thế kỷ 20 thường có màu **trắng, xám hoặc kem** – màu của cao su tự nhiên trộn với **oxit kẽm** (chất giúp tăng độ bền). Chúng khá nhanh mòn, chỉ đi được vài nghìn km.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-lop-xe-lai-co-mau-den/2.jpg" alt="Finally got around to taking my car in to get the tires rotated, much overdue and a little out of alignment too." loading="lazy" /><figcaption>Finally got around to taking my car in to get the tires rotated, much overdue and a little out of alignment too. <span class="credit">Ảnh: Paul Heaberlin from Bellevue, NE, USA / <a href="https://commons.wikimedia.org/wiki/File:Tire_Tread_(4045722669).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-lop-xe-lai-co-mau-den/3.jpg" alt="Lốp xe mới trong cửa hàng" loading="lazy" /><figcaption>Lốp xe mới trong cửa hàng. <span class="credit">Ảnh: ProjectManhattan / <a href="https://commons.wikimedia.org/wiki/File:Tyres_2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Muội than – "thần dược" cho lốp xe
@@ -63,9 +57,6 @@ Muội than có nhiều tác dụng:
 
 Một chiếc lốp có thể chứa khoảng **25–30% muội than** theo khối lượng.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-lop-xe-lai-co-mau-den/3.jpg" alt="New car tyres in a tyre shop" loading="lazy" /><figcaption>New car tyres in a tyre shop. <span class="credit">Ảnh: ProjectManhattan / <a href="https://commons.wikimedia.org/wiki/File:Tyres_2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Còn lưu hóa thì sao?
 

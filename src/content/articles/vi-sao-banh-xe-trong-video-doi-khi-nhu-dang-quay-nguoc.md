@@ -1,20 +1,20 @@
 ---
-title: "Vì sao bánh xe trong video đôi khi như đang quay ngược?"
-description: "Xe chạy về phía trước nhưng bánh xe trên video lại quay chậm, đứng yên hoặc quay ngược. Đây là \"hiệu ứng bánh xe ngựa\", sinh ra từ cách máy quay ghi hình."
+title: Vì sao bánh xe trong video đôi khi như đang quay ngược?
+description: Xe chạy về phía trước nhưng bánh xe trên video lại quay chậm, đứng yên hoặc quay ngược. Đây là "hiệu ứng bánh xe ngựa", sinh ra từ cách máy quay ghi hình.
 date: 2026-12-08
 category: kham-pha
-imageQuery: "spoked wheel motion blur"
+imageQuery: wagon-wheel effect
 tags:
-  - "ảo ảnh"
-  - "video"
-  - "vật lý"
+  - ảo ảnh
+  - video
+  - vật lý
 sources:
-  - name: "Wikipedia (English) – Wagon-wheel effect"
-    url: "https://en.wikipedia.org/wiki/Wagon-wheel_effect"
-  - name: "Wikipedia (English) – Stroboscopic effect"
-    url: "https://en.wikipedia.org/wiki/Stroboscopic_effect"
-  - name: "Wikipedia (English) – Aliasing"
-    url: "https://en.wikipedia.org/wiki/Aliasing"
+  - name: Wikipedia (English) – Wagon-wheel effect
+    url: https://en.wikipedia.org/wiki/Wagon-wheel_effect
+  - name: Wikipedia (English) – Stroboscopic effect
+    url: https://en.wikipedia.org/wiki/Stroboscopic_effect
+  - name: Wikipedia (English) – Aliasing
+    url: https://en.wikipedia.org/wiki/Aliasing
 ---
 
 Trong những bộ phim cao bồi cũ, bánh xe ngựa đang lao nhanh lại có vẻ như **quay ngược chiều**. Bạn cũng có thể thấy hiện tượng này khi quay video bánh xe ô tô, cánh quạt hay cánh máy bay trực thăng. Nó được gọi là **hiệu ứng bánh xe ngựa**.
