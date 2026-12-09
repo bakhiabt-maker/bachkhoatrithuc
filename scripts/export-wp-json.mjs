@@ -12,7 +12,8 @@ const abs = (src) => (src.startsWith('http') ? src : BASE + src);
 const credit = (img) => `Ảnh: ${esc(img.author)} / <a href="${esc(img.sourceUrl)}" rel="nofollow noopener" target="_blank">${esc(img.source)}</a>, `
   + (img.licenseUrl ? `<a href="${esc(img.licenseUrl)}" rel="nofollow noopener" target="_blank">${esc(img.license)}</a>` : esc(img.license));
 
-const posts = readdirSync('src/content/articles').filter((f) => f.endsWith('.md')).map((f) => {
+const SLOT = {};
+const posts = readdirSync('src/content/articles').filter((f) => f.endsWith('.md')).sort().map((f) => {
   const raw = readFileSync(join('src/content/articles', f), 'utf8');
   const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   const fm = YAML.parse(m[1]);
@@ -22,7 +23,11 @@ const posts = readdirSync('src/content/articles').filter((f) => f.endsWith('.md'
   if (fm.images?.[0]) html += `\n<p class="anh-bia-nguon"><em>Ảnh đầu bài: ${esc(fm.images[0].alt)}. ${credit(fm.images[0])}</em></p>`;
   if (fm.sources?.length) html += `\n<h2>Nguồn tham khảo</h2>\n<ul class="nguon-tham-khao">\n${fm.sources.map((s) => `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.name)}</a></li>`).join('\n')}\n</ul>`;
   const d = new Date(fm.date);
-  const date = `${d.toISOString().slice(0, 10)}T08:${String((f.length * 7) % 60).padStart(2, '0')}:00`;
+  const day = d.toISOString().slice(0, 10);
+  // Bài từ 10/12/2026 trở đi: giờ đăng cố định 7h, 12h, 19h (giờ VN) theo thứ tự tên tệp trong ngày; bài cũ giữ 8h như trước.
+  const date = day >= '2026-12-10'
+    ? `${day}T${['07:05', '12:05', '19:05', '21:05'][Math.min(3, (SLOT[day] = (SLOT[day] ?? -1) + 1))]}:00`
+    : `${day}T08:${String((f.length * 7) % 60).padStart(2, '0')}:00`;
   return { slug: f.replace(/\.md$/, ''), title: fm.title, date, excerpt: fm.description, category: fm.category, tags: fm.tags ?? [], sticky: !!fm.featured, html, images };
 }).filter(Boolean).sort((a, b) => a.date.localeCompare(b.date));
 
