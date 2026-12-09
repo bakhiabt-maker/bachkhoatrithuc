@@ -13,6 +13,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Condensation
   - name: Wikipedia (English) – Dew point
     url: https://en.wikipedia.org/wiki/Dew_point
+images:
+  - src: /images/vi-sao-troi-lanh-thi-hoi-tho-hoa-thanh-khoi/1.jpg
+    alt: "Manuscript letter Archives Number: 1011/002.001-002#002 Jan 21st 1832."
+    author: Fanny (Appleton) Longfellow (1817-1861)
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Fanny_Appleton_to_Nathan_Appleton,_21_January_1832_(5dffff1b-c7f8-495b-9162-9b418b4ef244).jpg
+  - src: /images/vi-sao-troi-lanh-thi-hoi-tho-hoa-thanh-khoi/2.jpg
+    alt: Frigid cold and feet of fresh snow have blasted parts of Central Europe in early December 2023.
+    author: MODIS Land Rapid Response Team, NASA GSFC
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Heavy_Snow_in_Europe_(MODIS).jpg
 ---
 
 Vào những buổi sáng mùa đông ở miền Bắc hay trên Đà Lạt, chỉ cần thở ra là thấy một làn khói trắng. Nhưng giữa trưa hè, cùng hơi thở đó lại vô hình. Vì sao?
@@ -22,6 +35,10 @@ Vào những buổi sáng mùa đông ở miền Bắc hay trên Đà Lạt, ch�
 Phổi của chúng ta ẩm ướt. Không khí ta thở ra được làm ấm tới khoảng **35°C** và gần như **bão hòa hơi nước**. Hơi nước này là chất khí trong suốt, mắt ta không nhìn thấy được.
 
 
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-troi-lanh-thi-hoi-tho-hoa-thanh-khoi/2.jpg" alt="Frigid cold and feet of fresh snow have blasted parts of Central Europe in early December 2023." loading="lazy" /><figcaption>Frigid cold and feet of fresh snow have blasted parts of Central Europe in early December 2023. <span class="credit">Ảnh: MODIS Land Rapid Response Team, NASA GSFC / <a href="https://commons.wikimedia.org/wiki/File:Heavy_Snow_in_Europe_(MODIS).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Không khí lạnh "chứa" được ít hơi nước
 
