@@ -1,19 +1,41 @@
 ---
-title: "Người băng Ötzi – xác ướp 5.300 năm kể chuyện thời đồ đồng"
-description: "Năm 1991, hai du khách phát hiện một thi thể trong băng trên dãy Alps. Hóa ra đó là người đàn ông sống cách đây khoảng 5.300 năm, mang theo cả quần áo, rìu đồng và… một mũi tên trong vai."
+title: Người băng Ötzi – xác ướp 5.300 năm kể chuyện thời đồ đồng
+description: Năm 1991, hai du khách phát hiện một thi thể trong băng trên dãy Alps. Hóa ra đó là người đàn ông sống cách đây khoảng 5.300 năm, mang theo cả quần áo, rìu đồng và… một mũi tên trong vai.
 date: 2026-12-07
 category: lich-su
-imageQuery: "Otzi iceman"
+imageQuery: Otzi iceman
 tags:
-  - "khảo cổ"
-  - "xác ướp"
-  - "thời tiền sử"
-  - "châu Âu"
+  - khảo cổ
+  - xác ướp
+  - thời tiền sử
+  - châu Âu
 sources:
-  - name: "Wikipedia (English) – Ötzi"
-    url: "https://en.wikipedia.org/wiki/Ötzi"
-  - name: "Wikipedia (English) – South Tyrol Museum of Archaeology"
-    url: "https://en.wikipedia.org/wiki/South_Tyrol_Museum_of_Archaeology"
+  - name: Wikipedia (English) – Ötzi
+    url: https://en.wikipedia.org/wiki/Ötzi
+  - name: Wikipedia (English) – South Tyrol Museum of Archaeology
+    url: https://en.wikipedia.org/wiki/South_Tyrol_Museum_of_Archaeology
+images:
+  - src: /images/nguoi-bang-otzi-xac-uop-5-300-nam-ke-chuyen-thoi-do-dong/1.jpg
+    alt: Die Fundstelle des Manns vom Tisenjoch (Ötzi) in der Gebirgswelt der Ötztaler Alpen.
+    author: Mai-Sachme
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Fundstelle_%C3%96tzi.jpg
+  - src: /images/nguoi-bang-otzi-xac-uop-5-300-nam-ke-chuyen-thoi-do-dong/2.jpg
+    alt: 전곡선사박물관에 전시된 외찌 관련 유물 모형.
+    author: Aspere
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:250207_%EC%A0%84%EA%B3%A1%EC%84%A0%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80_24.jpg
+  - src: /images/nguoi-bang-otzi-xac-uop-5-300-nam-ke-chuyen-thoi-do-dong/3.jpg
+    alt: 전곡선사박물관에 전시된 외찌의 모형.
+    author: Aspere
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:250207_%EC%A0%84%EA%B3%A1%EC%84%A0%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80_19.jpg
 ---
 
 Ngày **19/9/1991**, hai du khách người Đức leo núi ở vùng **Ötztal Alps**, biên giới Áo – Ý, thấy một thi thể nhô lên khỏi lớp băng đang tan. Ban đầu, ai cũng nghĩ đó là một người leo núi gặp nạn gần đây. Nhưng các nhà khoa học nhanh chóng nhận ra: người này đã nằm đó khoảng **5.300 năm**.
@@ -29,6 +51,10 @@ Khác với xác ướp Ai Cập được ướp bằng hóa chất, Ötzi đư�
 - **Dao đá lửa**, cung dài chưa hoàn thiện, ống đựng tên, bộ đồ nhóm lửa.
 - Túi đựng **nấm** có tác dụng như "thuốc" và bùi nhùi.
 
+<!-- auto-img -->
+<figure><img src="/images/nguoi-bang-otzi-xac-uop-5-300-nam-ke-chuyen-thoi-do-dong/2.jpg" alt="전곡선사박물관에 전시된 외찌 관련 유물 모형." loading="lazy" /><figcaption>전곡선사박물관에 전시된 외찌 관련 유물 모형. <span class="credit">Ảnh: Aspere / <a href="https://commons.wikimedia.org/wiki/File:250207_%EC%A0%84%EA%B3%A1%EC%84%A0%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80_24.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Ötzi là ai?
 
 Phân tích hiện đại cho thấy:
@@ -37,6 +63,10 @@ Phân tích hiện đại cho thấy:
 - Trên da có **61 hình xăm** – những vạch và chữ thập nhỏ, phần lớn ở các khớp xương bị đau. Nhiều nhà khoa học cho rằng đây có thể là một hình thức **chữa bệnh** giống châm cứu.
 - Ông bị **đau khớp**, sâu răng, có trứng giun trong ruột.
 - Bữa ăn cuối cùng có **thịt dê núi**, thịt hươu và lúa mì cổ, ăn chỉ vài giờ trước khi chết.
+
+<!-- auto-img -->
+<figure><img src="/images/nguoi-bang-otzi-xac-uop-5-300-nam-ke-chuyen-thoi-do-dong/3.jpg" alt="전곡선사박물관에 전시된 외찌의 모형." loading="lazy" /><figcaption>전곡선사박물관에 전시된 외찌의 모형. <span class="credit">Ảnh: Aspere / <a href="https://commons.wikimedia.org/wiki/File:250207_%EC%A0%84%EA%B3%A1%EC%84%A0%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80_19.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Một vụ án 5.000 năm
 

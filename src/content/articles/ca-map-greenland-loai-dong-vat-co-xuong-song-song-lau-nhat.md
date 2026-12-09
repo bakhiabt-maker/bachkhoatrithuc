@@ -1,19 +1,39 @@
 ---
-title: "Cá mập Greenland – loài động vật có xương sống sống lâu nhất"
-description: "Một con cá mập Greenland có thể đã sinh ra từ trước khi nước Mỹ ra đời. Các nhà khoa học ước tính loài này sống ít nhất 270 năm, có thể gần 400 năm."
+title: Cá mập Greenland – loài động vật có xương sống sống lâu nhất
+description: Một con cá mập Greenland có thể đã sinh ra từ trước khi nước Mỹ ra đời. Các nhà khoa học ước tính loài này sống ít nhất 270 năm, có thể gần 400 năm.
 date: 2026-12-02
 category: sinh-hoc
-imageQuery: "Greenland shark"
+imageQuery: Greenland shark
 tags:
-  - "kỷ lục"
-  - "cá mập"
-  - "đại dương"
-  - "tuổi thọ"
+  - kỷ lục
+  - cá mập
+  - đại dương
+  - tuổi thọ
 sources:
-  - name: "Wikipedia (English) – Greenland shark"
-    url: "https://en.wikipedia.org/wiki/Greenland_shark"
-  - name: "Wikipedia (English) – Maximum life span"
-    url: "https://en.wikipedia.org/wiki/Maximum_life_span"
+  - name: Wikipedia (English) – Greenland shark
+    url: https://en.wikipedia.org/wiki/Greenland_shark
+  - name: Wikipedia (English) – Maximum life span
+    url: https://en.wikipedia.org/wiki/Maximum_life_span
+images:
+  - src: /images/ca-map-greenland-loai-dong-vat-co-xuong-song-song-lau-nhat/1.jpg
+    alt: Greenland shark ( Somniosus microcephalus )
+    author: NOAA Okeanos Explorer Program
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Somniosus_microcephalus_okeanos.jpg
+  - src: /images/ca-map-greenland-loai-dong-vat-co-xuong-song-song-lau-nhat/2.jpg
+    alt: Plate 16. 1600 lb Greenland shark in workshop.
+    author: Uncredited
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Taxidermied_Greenland_shark.jpg
+  - src: /images/ca-map-greenland-loai-dong-vat-co-xuong-song-song-lau-nhat/3.png
+    alt: Distribution map for Somniosus microcephalus
+    author: Chris_huh
+    license: CC BY-SA 3.0
+    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Somniosus_microcephalus_distmap.png
 ---
 
 Ở vùng biển lạnh giá Bắc Đại Tây Dương và Bắc Băng Dương, có một loài cá mập chậm chạp, sống ở độ sâu hàng trăm mét. Đó là **cá mập Greenland** (Somniosus microcephalus) – nhà vô địch về **tuổi thọ** trong thế giới động vật có xương sống.
@@ -28,6 +48,10 @@ sources:
 
 Kết quả: con lớn nhất, dài hơn **5 m**, được ước tính khoảng **392 tuổi** (với sai số lớn, trong khoảng 272–512 năm). Như vậy, cá mập Greenland sống **ít nhất khoảng 270 năm**, đánh bại kỷ lục cũ của **cá voi đầu cong** (khoảng 211 năm).
 
+<!-- auto-img -->
+<figure><img src="/images/ca-map-greenland-loai-dong-vat-co-xuong-song-song-lau-nhat/2.jpg" alt="Plate 16. 1600 lb Greenland shark in workshop." loading="lazy" /><figcaption>Plate 16. 1600 lb Greenland shark in workshop. <span class="credit">Ảnh: Uncredited / <a href="https://commons.wikimedia.org/wiki/File:Taxidermied_Greenland_shark.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Sống chậm, sống lâu
 
 Bí quyết trường thọ của chúng có lẽ nằm ở **lối sống cực chậm**:
@@ -36,6 +60,10 @@ Bí quyết trường thọ của chúng có lẽ nằm ở **lối sống cực
 - Lớn chậm, chỉ khoảng **1 cm mỗi năm**.
 - Bơi rất chậm – khoảng **1 km/h** – được mệnh danh là một trong những loài cá **chậm nhất** so với kích thước.
 - Theo ước tính, cá cái phải tới khoảng **150 tuổi** mới trưởng thành và sinh sản.
+
+<!-- auto-img -->
+<figure><img src="/images/ca-map-greenland-loai-dong-vat-co-xuong-song-song-lau-nhat/3.png" alt="Distribution map for Somniosus microcephalus" loading="lazy" /><figcaption>Distribution map for Somniosus microcephalus. <span class="credit">Ảnh: Chris_huh / <a href="https://commons.wikimedia.org/wiki/File:Somniosus_microcephalus_distmap.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Những bí ẩn khác
 

@@ -1,21 +1,43 @@
 ---
-title: "Thác Angel – thác nước cao nhất thế giới"
-description: "Ở Venezuela có một dòng thác đổ thẳng từ độ cao gần 1.000 m – cao gấp khoảng 15 lần thác Niagara. Nước rơi lâu đến mức tan thành sương trước khi chạm đất."
+title: Thác Angel – thác nước cao nhất thế giới
+description: Ở Venezuela có một dòng thác đổ thẳng từ độ cao gần 1.000 m – cao gấp khoảng 15 lần thác Niagara. Nước rơi lâu đến mức tan thành sương trước khi chạm đất.
 date: 2026-12-02
 category: kham-pha
-imageQuery: "Angel Falls Venezuela"
+imageQuery: Angel Falls Venezuela
 tags:
-  - "kỷ lục"
-  - "thác nước"
-  - "Venezuela"
-  - "Nam Mỹ"
+  - kỷ lục
+  - thác nước
+  - Venezuela
+  - Nam Mỹ
 sources:
-  - name: "Wikipedia (English) – Angel Falls"
-    url: "https://en.wikipedia.org/wiki/Angel_Falls"
-  - name: "Wikipedia (English) – Auyán-tepui"
-    url: "https://en.wikipedia.org/wiki/Auyán-tepui"
-  - name: "Wikipedia (English) – Tepui"
-    url: "https://en.wikipedia.org/wiki/Tepui"
+  - name: Wikipedia (English) – Angel Falls
+    url: https://en.wikipedia.org/wiki/Angel_Falls
+  - name: Wikipedia (English) – Auyán-tepui
+    url: https://en.wikipedia.org/wiki/Auyán-tepui
+  - name: Wikipedia (English) – Tepui
+    url: https://en.wikipedia.org/wiki/Tepui
+images:
+  - src: /images/thac-angel-thac-nuoc-cao-nhat-the-gioi/1.jpg
+    alt: Salto Angel, Canaima, Venezuela
+    author: Diego Delso
+    license: CC BY 3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Salto_del_Angel-Canaima-Venezuela18.JPG
+  - src: /images/thac-angel-thac-nuoc-cao-nhat-the-gioi/2.jpg
+    alt: Angel Falls Venezuela
+    author: Mr.Angelfish
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Angel_Falls_Venezuela.jpg
+  - src: /images/thac-angel-thac-nuoc-cao-nhat-the-gioi/3.jpg
+    alt: SkySat satellite image of Salto Angel , Venezuela
+    author: Planet Labs, Inc
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Salto_Angel_Venezuela_23Mar2018_SkySat.jpg
 ---
 
 Giữa rừng rậm **Vườn quốc gia Canaima** ở **Venezuela** (Nam Mỹ), có một dòng nước trắng xóa lao xuống từ đỉnh một ngọn núi bằng phẳng như cái bàn. Đó là **thác Angel** – thác nước **cao nhất thế giới**.
@@ -28,11 +50,19 @@ Giữa rừng rậm **Vườn quốc gia Canaima** ở **Venezuela** (Nam Mỹ),
 
 Nước rơi từ độ cao lớn đến mức, vào mùa khô, phần lớn dòng nước bị gió thổi tan thành **sương mù** trước khi chạm tới chân thác.
 
+<!-- auto-img -->
+<figure><img src="/images/thac-angel-thac-nuoc-cao-nhat-the-gioi/2.jpg" alt="Angel Falls Venezuela" loading="lazy" /><figcaption>Angel Falls Venezuela. <span class="credit">Ảnh: Mr.Angelfish / <a href="https://commons.wikimedia.org/wiki/File:Angel_Falls_Venezuela.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Đổ xuống từ một "ngọn núi bàn"
 
 Thác chảy từ đỉnh **Auyán-tepui**, một **tepui** – loại núi có **đỉnh bằng phẳng, vách dựng đứng** rất đặc trưng ở vùng cao nguyên Guiana. Tepui được tạo thành từ **đá sa thạch** cực kỳ cổ, khoảng **2 tỷ năm tuổi**, là phần còn lại sau khi đất đá xung quanh bị bào mòn.
 
 Trên đỉnh các tepui, do bị cô lập hàng triệu năm, có nhiều loài thực vật và động vật **không tìm thấy ở nơi nào khác**. Những ngọn núi này từng truyền cảm hứng cho tiểu thuyết "**Thế giới đã mất**" của Arthur Conan Doyle.
+
+<!-- auto-img -->
+<figure><img src="/images/thac-angel-thac-nuoc-cao-nhat-the-gioi/3.jpg" alt="SkySat satellite image of Salto Angel , Venezuela" loading="lazy" /><figcaption>SkySat satellite image of Salto Angel , Venezuela. <span class="credit">Ảnh: Planet Labs, Inc / <a href="https://commons.wikimedia.org/wiki/File:Salto_Angel_Venezuela_23Mar2018_SkySat.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Vì sao tên là "Angel"?
 

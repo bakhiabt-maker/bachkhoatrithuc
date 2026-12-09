@@ -1,19 +1,38 @@
 ---
-title: "Hang Lascaux – \"nhà nguyện Sistine\" của người tiền sử"
-description: "Năm 1940, bốn thiếu niên Pháp tình cờ phát hiện một hang động có gần 2.000 hình vẽ bò rừng, ngựa, hươu… từ khoảng 17.000 năm trước. Đây là một trong những kiệt tác nghệ thuật cổ nhất của loài người."
+title: Hang Lascaux – "nhà nguyện Sistine" của người tiền sử
+description: Năm 1940, bốn thiếu niên Pháp tình cờ phát hiện một hang động có gần 2.000 hình vẽ bò rừng, ngựa, hươu… từ khoảng 17.000 năm trước. Đây là một trong những kiệt tác nghệ thuật cổ nhất của loài người.
 date: 2026-12-07
 category: lich-su
-imageQuery: "Lascaux cave painting"
+imageQuery: Lascaux cave painting
 tags:
-  - "khảo cổ"
-  - "thời tiền sử"
-  - "nghệ thuật"
-  - "Pháp"
+  - khảo cổ
+  - thời tiền sử
+  - nghệ thuật
+  - Pháp
 sources:
-  - name: "Wikipedia (English) – Lascaux"
-    url: "https://en.wikipedia.org/wiki/Lascaux"
-  - name: "Wikipedia (English) – Cave painting"
-    url: "https://en.wikipedia.org/wiki/Cave_painting"
+  - name: Wikipedia (English) – Lascaux
+    url: https://en.wikipedia.org/wiki/Lascaux
+  - name: Wikipedia (English) – Cave painting
+    url: https://en.wikipedia.org/wiki/Cave_painting
+images:
+  - src: /images/hang-lascaux-nha-nguyen-sistine-cua-nguoi-tien-su/1.jpg
+    alt: A REPLICA of depiction at the cave of Lascaux.
+    author: HTO
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Lascaux,_Megaloceros.jpg
+  - src: /images/hang-lascaux-nha-nguyen-sistine-cua-nguoi-tien-su/2.jpg
+    alt: Lascaux, replica in the Brno museum Anthropos
+    author: HTO
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Lascaux,_replica_03.JPG
+  - src: /images/hang-lascaux-nha-nguyen-sistine-cua-nguoi-tien-su/3.jpg
+    alt: A horse from Lascaux.
+    author: HTO
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Lascaux,_horse.JPG
 ---
 
 Tháng **9 năm 1940**, ở vùng **Dordogne**, miền Tây Nam nước Pháp, chàng thiếu niên **Marcel Ravidat** cùng ba người bạn đi tìm con chó bị lọt xuống một cái hố. Chui xuống theo, họ bước vào một hang động mà trên vách là những **con vật khổng lồ** được vẽ bằng màu đỏ, đen, vàng. Đó là **hang Lascaux**.
@@ -26,6 +45,10 @@ Các nhà khoa học đã thống kê khoảng **600 hình vẽ** và gần **1.
 - Ngựa, hươu đực với gạc lớn, bò bison, dê núi, mèo lớn.
 - Rất ít hình người. Nổi tiếng nhất là cảnh bí ẩn một **người đầu chim** nằm cạnh một con bò bison bị thương.
 
+<!-- auto-img -->
+<figure><img src="/images/hang-lascaux-nha-nguyen-sistine-cua-nguoi-tien-su/2.jpg" alt="Lascaux, replica in the Brno museum Anthropos" loading="lazy" /><figcaption>Lascaux, replica in the Brno museum Anthropos. <span class="credit">Ảnh: HTO / <a href="https://commons.wikimedia.org/wiki/File:Lascaux,_replica_03.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Người xưa vẽ bằng gì?
 
 Họa sĩ tiền sử dùng:
@@ -36,6 +59,10 @@ Họa sĩ tiền sử dùng:
 - **Giàn giáo** gỗ để vẽ lên trần cao – người ta còn tìm thấy lỗ cắm cột trên vách.
 
 Họ còn tận dụng **các chỗ lồi lõm** của vách đá để con vật trông như có khối, và vẽ chân chồng lên nhau để gợi cảm giác **chuyển động**.
+
+<!-- auto-img -->
+<figure><img src="/images/hang-lascaux-nha-nguyen-sistine-cua-nguoi-tien-su/3.jpg" alt="A horse from Lascaux." loading="lazy" /><figcaption>A horse from Lascaux. <span class="credit">Ảnh: HTO / <a href="https://commons.wikimedia.org/wiki/File:Lascaux,_horse.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Vẽ để làm gì?
 

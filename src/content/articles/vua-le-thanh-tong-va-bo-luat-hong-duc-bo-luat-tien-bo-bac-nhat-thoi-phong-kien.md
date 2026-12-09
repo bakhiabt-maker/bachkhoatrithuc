@@ -1,21 +1,36 @@
 ---
-title: "Vua Lê Thánh Tông và bộ luật Hồng Đức – bộ luật tiến bộ bậc nhất thời phong kiến"
-description: "Ra đời vào thế kỷ 15, bộ Quốc triều hình luật (luật Hồng Đức) nổi bật với nhiều điều khoản bảo vệ phụ nữ và người yếu thế – điều hiếm thấy trong luật pháp phong kiến châu Á."
+title: Vua Lê Thánh Tông và bộ luật Hồng Đức – bộ luật tiến bộ bậc nhất thời phong kiến
+description: Ra đời vào thế kỷ 15, bộ Quốc triều hình luật (luật Hồng Đức) nổi bật với nhiều điều khoản bảo vệ phụ nữ và người yếu thế – điều hiếm thấy trong luật pháp phong kiến châu Á.
 date: 2026-12-08
 category: lich-su
-imageQuery: "Le Thanh Tong statue"
+imageQuery: Le Thanh Tong statue
 tags:
-  - "lịch sử Việt Nam"
-  - "nhà Hậu Lê"
-  - "luật pháp"
-  - "Lê Thánh Tông"
+  - lịch sử Việt Nam
+  - nhà Hậu Lê
+  - luật pháp
+  - Lê Thánh Tông
 sources:
-  - name: "Wikipedia – Lê Thánh Tông"
-    url: "https://vi.wikipedia.org/wiki/Lê_Thánh_Tông"
-  - name: "Wikipedia – Quốc triều hình luật"
-    url: "https://vi.wikipedia.org/wiki/Quốc_triều_hình_luật"
-  - name: "Wikipedia (English) – Lê Code"
-    url: "https://en.wikipedia.org/wiki/Lê_Code"
+  - name: Wikipedia – Lê Thánh Tông
+    url: https://vi.wikipedia.org/wiki/Lê_Thánh_Tông
+  - name: Wikipedia – Quốc triều hình luật
+    url: https://vi.wikipedia.org/wiki/Quốc_triều_hình_luật
+  - name: Wikipedia (English) – Lê Code
+    url: https://en.wikipedia.org/wiki/Lê_Code
+images:
+  - src: /images/vua-le-thanh-tong-va-bo-luat-hong-duc-bo-luat-tien-bo-bac-nhat-thoi-phong-kien/1.jpg
+    alt: Saint Philip Church, Saigon
+    author: 源義信
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:2023-12-10_Saint_Philip_Church,_Saigon_05.jpg
+  - src: /images/vua-le-thanh-tong-va-bo-luat-hong-duc-bo-luat-tien-bo-bac-nhat-thoi-phong-kien/2.jpg
+    alt: A small structure besides the Thien Quang pool contains several stone tablets, each of them set on the back of a stone turtle.
+    author: shankar s. from Dubai, united arab emirates
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Tablets_on_turtle_backs-_a_sign_of_permanence_(31338345051).jpg
 ---
 
 **Lê Thánh Tông** (1442–1497), tên thật **Lê Tư Thành**, là vị vua thứ năm của nhà **Hậu Lê**, trị vì **38 năm** (1460–1497). Thời của ông được xem là đỉnh cao của nhà nước phong kiến Đại Việt, và một trong những di sản lớn nhất là bộ **Quốc triều hình luật**, thường gọi là **luật Hồng Đức** (theo niên hiệu Hồng Đức 1470–1497).
@@ -28,6 +43,10 @@ Bộ luật được hoàn thiện qua nhiều năm dưới thời Lê Thánh T�
 - Dân sự: đất đai, mua bán, vay nợ, thừa kế.
 - Hôn nhân gia đình.
 - Tố tụng: cách xét xử, thời hạn xét án.
+
+<!-- auto-img -->
+<figure><img src="/images/vua-le-thanh-tong-va-bo-luat-hong-duc-bo-luat-tien-bo-bac-nhat-thoi-phong-kien/2.jpg" alt="A small structure besides the Thien Quang pool contains several stone tablets, each of them set on the back of a stone turtle." loading="lazy" /><figcaption>A small structure besides the Thien Quang pool contains several stone tablets, each of them set on the back of a stone turtle. <span class="credit">Ảnh: shankar s. from Dubai, united arab emirates / <a href="https://commons.wikimedia.org/wiki/File:Tablets_on_turtle_backs-_a_sign_of_permanence_(31338345051).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Điểm tiến bộ: bảo vệ phụ nữ
 

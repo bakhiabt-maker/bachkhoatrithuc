@@ -1,21 +1,29 @@
 ---
-title: "Băng dính gai (Velcro) ra đời từ những hạt ké bám vào lông chó"
-description: "Sau một chuyến đi săn, kỹ sư Thụy Sĩ George de Mestral thấy quần áo và con chó của mình dính đầy hạt cây ngưu bàng. Nhìn qua kính hiển vi, ông nảy ra ý tưởng cho một phát minh dùng khắp thế giới."
+title: Băng dính gai (Velcro) ra đời từ những hạt ké bám vào lông chó
+description: Sau một chuyến đi săn, kỹ sư Thụy Sĩ George de Mestral thấy quần áo và con chó của mình dính đầy hạt cây ngưu bàng. Nhìn qua kính hiển vi, ông nảy ra ý tưởng cho một phát minh dùng khắp thế giới.
 date: 2026-11-30
 category: cong-nghe
-imageQuery: "Velcro hook and loop macro"
+imageQuery: Velcro hook and loop macro
 tags:
-  - "phát minh"
-  - "mô phỏng sinh học"
-  - "thực vật"
-  - "vật liệu"
+  - phát minh
+  - mô phỏng sinh học
+  - thực vật
+  - vật liệu
 sources:
-  - name: "Wikipedia (English) – Hook-and-loop fastener"
-    url: "https://en.wikipedia.org/wiki/Hook-and-loop_fastener"
-  - name: "Wikipedia (English) – George de Mestral"
-    url: "https://en.wikipedia.org/wiki/George_de_Mestral"
-  - name: "Wikipedia (English) – Biomimetics"
-    url: "https://en.wikipedia.org/wiki/Biomimetics"
+  - name: Wikipedia (English) – Hook-and-loop fastener
+    url: https://en.wikipedia.org/wiki/Hook-and-loop_fastener
+  - name: Wikipedia (English) – George de Mestral
+    url: https://en.wikipedia.org/wiki/George_de_Mestral
+  - name: Wikipedia (English) – Biomimetics
+    url: https://en.wikipedia.org/wiki/Biomimetics
+images:
+  - src: /images/bang-dinh-gai-velcro-ra-doi-tu-nhung-hat-ke-bam-vao-long-cho/1.jpg
+    alt: A burr. This fruit attaches to animal fur via the hooks on its surface to improve distribution.
+    author: Zephyris
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Bur_Macro_BlackBg.jpg
 ---
 
 Giày thể thao trẻ em, ba lô, áo khoác, vòng đo huyết áp, thậm chí bộ đồ phi hành gia… đều dùng một loại khóa dán quen thuộc: **băng dính gai**, hay thường gọi theo tên thương hiệu **Velcro**. Phát minh này có nguồn gốc từ một chuyến đi dạo trong rừng.

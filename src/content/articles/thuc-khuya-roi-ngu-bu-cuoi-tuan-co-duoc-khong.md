@@ -1,21 +1,35 @@
 ---
-title: "Thức khuya rồi \"ngủ bù\" cuối tuần có được không?"
-description: "Ngủ bù vào cuối tuần giúp đỡ mệt, nhưng không xóa được hết tác hại của việc thiếu ngủ kéo dài và còn làm lệch đồng hồ sinh học. Khoa học nói gì về \"nợ ngủ\"?"
+title: Thức khuya rồi "ngủ bù" cuối tuần có được không?
+description: Ngủ bù vào cuối tuần giúp đỡ mệt, nhưng không xóa được hết tác hại của việc thiếu ngủ kéo dài và còn làm lệch đồng hồ sinh học. Khoa học nói gì về "nợ ngủ"?
 date: 2026-12-08
 category: suc-khoe
-imageQuery: "alarm clock bed night"
+imageQuery: alarm clock bed night
 tags:
-  - "giấc ngủ"
-  - "đồng hồ sinh học"
-  - "melatonin"
-  - "sức khỏe"
+  - giấc ngủ
+  - đồng hồ sinh học
+  - melatonin
+  - sức khỏe
 sources:
-  - name: "Wikipedia (English) – Sleep debt"
-    url: "https://en.wikipedia.org/wiki/Sleep_debt"
-  - name: "Wikipedia (English) – Circadian rhythm"
-    url: "https://en.wikipedia.org/wiki/Circadian_rhythm"
-  - name: "Wikipedia (English) – Social jetlag"
-    url: "https://en.wikipedia.org/wiki/Social_jetlag"
+  - name: Wikipedia (English) – Sleep debt
+    url: https://en.wikipedia.org/wiki/Sleep_debt
+  - name: Wikipedia (English) – Circadian rhythm
+    url: https://en.wikipedia.org/wiki/Circadian_rhythm
+  - name: Wikipedia (English) – Social jetlag
+    url: https://en.wikipedia.org/wiki/Social_jetlag
+images:
+  - src: /images/thuc-khuya-roi-ngu-bu-cuoi-tuan-co-duoc-khong/1.jpg
+    alt: A nightstand , alternatively night table, bedside table or bedside cabinet , is a small table or cabinet designed to stand beside a bed or e
+    author: Brad Coy
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:The_use_of_Nightstand.jpg
+  - src: /images/thuc-khuya-roi-ngu-bu-cuoi-tuan-co-duoc-khong/2.jpg
+    alt: "Manuscript letter Archives Number: 1011/002.001-011#006 At sea."
+    author: Fanny (Appleton) Longfellow (1817-1861)
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Emmeline_(Austin)_Wadsworth,_10_May_1841_(add38c71-ae92-489e-9c91-cbf2271cb6bc).jpg
 ---
 
 Cả tuần ngủ 5–6 tiếng mỗi đêm, đến thứ Bảy, Chủ nhật thì ngủ một mạch tới trưa. Rất nhiều người làm vậy với suy nghĩ "**ngủ bù là được**". Thực tế không đơn giản thế.
@@ -27,6 +41,10 @@ Người trưởng thành cần khoảng **7–9 giờ ngủ** mỗi đêm. Nế
 - Giảm **tập trung, trí nhớ** và khả năng phản xạ – thiếu ngủ nặng có thể nguy hiểm như say rượu khi lái xe.
 - Tăng cảm giác **thèm ăn** đồ ngọt, dễ tăng cân.
 - Tăng nguy cơ **tiểu đường type 2, tăng huyết áp**, suy giảm miễn dịch.
+
+<!-- auto-img -->
+<figure><img src="/images/thuc-khuya-roi-ngu-bu-cuoi-tuan-co-duoc-khong/2.jpg" alt="Manuscript letter Archives Number: 1011/002.001-011#006 At sea." loading="lazy" /><figcaption>Manuscript letter Archives Number: 1011/002.001-011#006 At sea. <span class="credit">Ảnh: Fanny (Appleton) Longfellow (1817-1861) / <a href="https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Emmeline_(Austin)_Wadsworth,_10_May_1841_(add38c71-ae92-489e-9c91-cbf2271cb6bc).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Ngủ bù có tác dụng không?
 
