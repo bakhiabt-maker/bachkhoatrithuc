@@ -1,20 +1,42 @@
 ---
-title: "USB-C là gì và vì sao cả thế giới chuyển sang dùng nó?"
-description: "USB-C là đầu cắm đối xứng cắm chiều nào cũng được, sạc nhanh, truyền dữ liệu và xuất hình ảnh. Từ cuối năm 2024, Liên minh châu Âu bắt buộc nhiều thiết bị phải dùng cổng này."
+title: USB-C là gì và vì sao cả thế giới chuyển sang dùng nó?
+description: USB-C là đầu cắm đối xứng cắm chiều nào cũng được, sạc nhanh, truyền dữ liệu và xuất hình ảnh. Từ cuối năm 2024, Liên minh châu Âu bắt buộc nhiều thiết bị phải dùng cổng này.
 date: 2026-12-08
 category: cong-nghe
-imageQuery: "USB-C cable connector"
+imageQuery: USB-C cable connector
 tags:
-  - "USB-C"
-  - "cáp sạc"
-  - "chuẩn kết nối"
+  - USB-C
+  - cáp sạc
+  - chuẩn kết nối
 sources:
-  - name: "Wikipedia (English) – USB-C"
-    url: "https://en.wikipedia.org/wiki/USB-C"
-  - name: "Wikipedia (English) – USB"
-    url: "https://en.wikipedia.org/wiki/USB"
-  - name: "Wikipedia (English) – Common charger"
-    url: "https://en.wikipedia.org/wiki/Common_charger"
+  - name: Wikipedia (English) – USB-C
+    url: https://en.wikipedia.org/wiki/USB-C
+  - name: Wikipedia (English) – USB
+    url: https://en.wikipedia.org/wiki/USB
+  - name: Wikipedia (English) – Common charger
+    url: https://en.wikipedia.org/wiki/Common_charger
+images:
+  - src: /images/usb-c-la-gi-va-vi-sao-ca-the-gioi-chuyen-sang-dung-no/1.png
+    alt: A black USB Type C connector a short section of its cable.
+    author: Deergirl
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:USB-C-connector-and-cable.png
+  - src: /images/usb-c-la-gi-va-vi-sao-ca-the-gioi-chuyen-sang-dung-no/2.jpg
+    alt: A USB Type-C cable plug for the Apple MacBook Pro, a white cord.
+    author: Tony Webster from Minneapolis, Minnesota, United States
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:USB_Type-C_Cable_-_iPad_USB-C_Charger_(45640822114).jpg
+  - src: /images/usb-c-la-gi-va-vi-sao-ca-the-gioi-chuyen-sang-dung-no/3.jpg
+    alt: USBC, USB type C, usb-c, usb c cable
+    author: Kene88
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:AGOZ_STUDIO21408.jpg
 ---
 
 Từng có thời mỗi chiếc điện thoại cần một loại sạc riêng, ngăn kéo nhà ai cũng lủng củng một mớ dây. Ngày nay, **USB-C** đang dần trở thành chiếc cáp "dùng chung cho tất cả".
@@ -25,6 +47,10 @@ Từng có thời mỗi chiếc điện thoại cần một loại sạc riêng,
 
 Qua nhiều năm, USB có nhiều kiểu đầu cắm: **USB-A** hình chữ nhật quen thuộc, **Mini-USB**, **Micro-USB** từng phổ biến trên điện thoại Android. Điểm chung khó chịu là bạn thường phải **xoay lại** vì cắm ngược.
 
+<!-- auto-img -->
+<figure><img src="/images/usb-c-la-gi-va-vi-sao-ca-the-gioi-chuyen-sang-dung-no/2.jpg" alt="A USB Type-C cable plug for the Apple MacBook Pro, a white cord." loading="lazy" /><figcaption>A USB Type-C cable plug for the Apple MacBook Pro, a white cord. <span class="credit">Ảnh: Tony Webster from Minneapolis, Minnesota, United States / <a href="https://commons.wikimedia.org/wiki/File:USB_Type-C_Cable_-_iPad_USB-C_Charger_(45640822114).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## USB-C có gì đặc biệt?
 
 USB-C được công bố năm **2014**:
@@ -34,6 +60,10 @@ USB-C được công bố năm **2014**:
 - **Đa năng:** một cổng có thể vừa **sạc**, vừa **truyền dữ liệu**, vừa **xuất hình ảnh** ra màn hình, kết nối âm thanh.
 - **Sạc nhanh** nhờ chuẩn **USB Power Delivery**, công suất có thể lên tới **240W**, đủ để sạc cả laptop chơi game.
 - **Truyền dữ liệu tốc độ cao**, với chuẩn USB4 có thể lên tới **40–80 Gb/giây**.
+
+<!-- auto-img -->
+<figure><img src="/images/usb-c-la-gi-va-vi-sao-ca-the-gioi-chuyen-sang-dung-no/3.jpg" alt="USBC, USB type C, usb-c, usb c cable" loading="lazy" /><figcaption>USBC, USB type C, usb-c, usb c cable. <span class="credit">Ảnh: Kene88 / <a href="https://commons.wikimedia.org/wiki/File:AGOZ_STUDIO21408.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Lưu ý: không phải cáp USB-C nào cũng giống nhau
 

@@ -1,20 +1,35 @@
 ---
-title: "Thủy tinh là chất rắn hay chất lỏng chảy rất chậm?"
+title: Thủy tinh là chất rắn hay chất lỏng chảy rất chậm?
 description: "Có lời đồn kính cửa sổ nhà thờ cổ dày ở đáy vì thủy tinh chảy xuống qua hàng trăm năm. Sự thật là thủy tinh là một chất rắn đặc biệt: chất rắn vô định hình."
 date: 2026-12-07
 category: khoa-hoc
-imageQuery: "glass window old church"
+imageQuery: glass window old church
 tags:
-  - "thủy tinh"
-  - "vật liệu"
-  - "vật lý"
+  - thủy tinh
+  - vật liệu
+  - vật lý
 sources:
-  - name: "Wikipedia (English) – Glass"
-    url: "https://en.wikipedia.org/wiki/Glass"
-  - name: "Wikipedia (English) – Amorphous solid"
-    url: "https://en.wikipedia.org/wiki/Amorphous_solid"
-  - name: "Wikipedia (English) – Glass transition"
-    url: "https://en.wikipedia.org/wiki/Glass_transition"
+  - name: Wikipedia (English) – Glass
+    url: https://en.wikipedia.org/wiki/Glass
+  - name: Wikipedia (English) – Amorphous solid
+    url: https://en.wikipedia.org/wiki/Amorphous_solid
+  - name: Wikipedia (English) – Glass transition
+    url: https://en.wikipedia.org/wiki/Glass_transition
+images:
+  - src: /images/thuy-tinh-la-chat-ran-hay-chat-long-chay-rat-cham/1.jpg
+    alt: Old Stained glass window, St Cornelius' church, Linwood
+    author: Julian P Guffogg
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Old_Stained_glass_window,_St_Cornelius_church,_Linwood_(geograph_4822853).jpg
+  - src: /images/thuy-tinh-la-chat-ran-hay-chat-long-chay-rat-cham/2.jpg
+    alt: "Old Shoreham, St. Nicolas Church: Stained glass window"
+    author: Michael Garlick
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Old_Shoreham,_St._Nicolas_Church,_Stained_glass_window_-_geograph.org.uk_-_6301770.jpg
 ---
 
 Có một "sự thật thú vị" được lan truyền rộng rãi: thủy tinh thực ra là **chất lỏng chảy cực chậm**, bằng chứng là những ô kính cửa sổ ở nhà thờ châu Âu cổ thường **dày ở phía dưới hơn phía trên**. Nhưng đó là một **hiểu lầm**.
@@ -24,6 +39,10 @@ Có một "sự thật thú vị" được lan truyền rộng rãi: thủy tinh
 Phần lớn chất rắn như muối, kim loại, đá quý có cấu trúc **tinh thể**: các nguyên tử xếp thành mạng lưới đều đặn, lặp đi lặp lại như những viên gạch xếp thẳng hàng.
 
 Thủy tinh thì khác. Các nguyên tử của nó sắp xếp **lộn xộn**, giống như chất lỏng bị "đóng băng" tức thời. Các nhà khoa học gọi thủy tinh là **chất rắn vô định hình**.
+
+<!-- auto-img -->
+<figure><img src="/images/thuy-tinh-la-chat-ran-hay-chat-long-chay-rat-cham/2.jpg" alt="Old Shoreham, St. Nicolas Church: Stained glass window" loading="lazy" /><figcaption>Old Shoreham, St. Nicolas Church: Stained glass window. <span class="credit">Ảnh: Michael Garlick / <a href="https://commons.wikimedia.org/wiki/File:Old_Shoreham,_St._Nicolas_Church,_Stained_glass_window_-_geograph.org.uk_-_6301770.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Thủy tinh hình thành thế nào?
 

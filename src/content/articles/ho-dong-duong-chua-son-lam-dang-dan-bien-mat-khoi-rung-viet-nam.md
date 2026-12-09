@@ -1,20 +1,42 @@
 ---
-title: "Hổ Đông Dương – chúa sơn lâm đang dần biến mất khỏi rừng Việt Nam"
-description: "Hổ Đông Dương từng sống khắp các cánh rừng nước ta. Nay số lượng hổ hoang dã ở Việt Nam còn rất ít hoặc có thể đã không còn, do săn bắt và mất rừng."
+title: Hổ Đông Dương – chúa sơn lâm đang dần biến mất khỏi rừng Việt Nam
+description: Hổ Đông Dương từng sống khắp các cánh rừng nước ta. Nay số lượng hổ hoang dã ở Việt Nam còn rất ít hoặc có thể đã không còn, do săn bắt và mất rừng.
 date: 2026-12-08
 category: sinh-hoc
-imageQuery: "Indochinese tiger"
+imageQuery: Indochinese tiger
 tags:
-  - "hổ Đông Dương"
-  - "bảo tồn"
-  - "Việt Nam"
+  - hổ Đông Dương
+  - bảo tồn
+  - Việt Nam
 sources:
-  - name: "Wikipedia (English) – Indochinese tiger"
-    url: "https://en.wikipedia.org/wiki/Indochinese_tiger"
-  - name: "Wikipedia (English) – Tiger"
-    url: "https://en.wikipedia.org/wiki/Tiger"
-  - name: "Wikipedia – Hổ Đông Dương"
-    url: "https://vi.wikipedia.org/wiki/Hổ_Đông_Dương"
+  - name: Wikipedia (English) – Indochinese tiger
+    url: https://en.wikipedia.org/wiki/Indochinese_tiger
+  - name: Wikipedia (English) – Tiger
+    url: https://en.wikipedia.org/wiki/Tiger
+  - name: Wikipedia – Hổ Đông Dương
+    url: https://vi.wikipedia.org/wiki/Hổ_Đông_Dương
+images:
+  - src: /images/ho-dong-duong-chua-son-lam-dang-dan-bien-mat-khoi-rung-viet-nam/1.jpg
+    alt: Malayan tiger (mislabeled as Indochinese?) in Berlin Zoological Garden, Germany.
+    author: H. Zell
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Panthera_tigris_corbetti_01.jpg
+  - src: /images/ho-dong-duong-chua-son-lam-dang-dan-bien-mat-khoi-rung-viet-nam/2.jpg
+    alt: Indochinese tiger Panthera tigris corbetti at the Houston Zoo , Texas, United States.
+    author: en:User:Cburnett
+    license: CC BY-SA 3.0
+    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Indochinese_Tiger.jpg
+  - src: /images/ho-dong-duong-chua-son-lam-dang-dan-bien-mat-khoi-rung-viet-nam/3.png
+    alt: Distribution of the Indochinese Tiger(Panthera Tigris Corbetti).
+    author: Ars2520
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Indochinese_Tiger_Habitat.png
 ---
 
 Trong văn hóa Việt, hổ được gọi trân trọng là **"ông Ba Mươi"**, **"chúa sơn lâm"**, xuất hiện trong tranh Đông Hồ, truyện cổ tích và tín ngưỡng thờ Sơn Quân. Thế nhưng ngày nay, rất có thể con cháu chúng ta sẽ chỉ thấy hổ hoang dã qua tranh ảnh.
@@ -29,6 +51,10 @@ Trong văn hóa Việt, hổ được gọi trân trọng là **"ông Ba Mươi"
 
 Hổ là loài săn mồi **đơn độc**, mỗi con cần một vùng lãnh thổ rộng hàng chục đến hàng trăm km² với đủ con mồi như **nai, hoẵng, lợn rừng, bò tót**.
 
+<!-- auto-img -->
+<figure><img src="/images/ho-dong-duong-chua-son-lam-dang-dan-bien-mat-khoi-rung-viet-nam/2.jpg" alt="Indochinese tiger Panthera tigris corbetti at the Houston Zoo , Texas, United States." loading="lazy" /><figcaption>Indochinese tiger Panthera tigris corbetti at the Houston Zoo , Texas, United States. <span class="credit">Ảnh: en:User:Cburnett / <a href="https://commons.wikimedia.org/wiki/File:Indochinese_Tiger.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Từ khắp rừng núi đến bờ vực
 
 Đầu thế kỷ 20, hổ còn xuất hiện ở hầu hết các khu rừng lớn của Việt Nam, kể cả vùng gần thành phố. Nhưng số lượng giảm sút nghiêm trọng vì:
@@ -36,6 +62,10 @@ Hổ là loài săn mồi **đơn độc**, mỗi con cần một vùng lãnh th
 - **Săn bắt trái phép** để lấy da, xương nấu **"cao hổ cốt"**, răng, móng làm đồ trang sức. Những niềm tin về công dụng chữa bệnh của các sản phẩm này **không có cơ sở khoa học**.
 - **Mất rừng** do khai thác gỗ, mở rộng đất nông nghiệp, xây dựng đường sá.
 - **Suy giảm con mồi** do nạn săn bẫy tràn lan, đặc biệt là **bẫy dây phanh** giăng khắp các khu rừng.
+
+<!-- auto-img -->
+<figure><img src="/images/ho-dong-duong-chua-son-lam-dang-dan-bien-mat-khoi-rung-viet-nam/3.png" alt="Distribution of the Indochinese Tiger(Panthera Tigris Corbetti)." loading="lazy" /><figcaption>Distribution of the Indochinese Tiger(Panthera Tigris Corbetti). <span class="credit">Ảnh: Ars2520 / <a href="https://commons.wikimedia.org/wiki/File:Indochinese_Tiger_Habitat.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Tình trạng hiện nay
 

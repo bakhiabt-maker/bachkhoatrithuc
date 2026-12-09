@@ -1,16 +1,37 @@
 ---
-title: "Lông mày để làm gì?"
-description: "Lông mày không chỉ để làm đẹp. Nó giúp chặn mồ hôi chảy vào mắt và là \"công cụ\" biểu lộ cảm xúc quan trọng bậc nhất trên khuôn mặt."
+title: Lông mày để làm gì?
+description: Lông mày không chỉ để làm đẹp. Nó giúp chặn mồ hôi chảy vào mắt và là "công cụ" biểu lộ cảm xúc quan trọng bậc nhất trên khuôn mặt.
 date: 2026-12-09
 category: kham-pha
-imageQuery: "human eyebrows close up"
+imageQuery: human eyebrows close up
 tags:
-  - "lông mày"
-  - "cơ thể người"
-  - "tiến hóa"
+  - lông mày
+  - cơ thể người
+  - tiến hóa
 sources:
-  - name: "Wikipedia (English) – Eyebrow"
-    url: "https://en.wikipedia.org/wiki/Eyebrow"
+  - name: Wikipedia (English) – Eyebrow
+    url: https://en.wikipedia.org/wiki/Eyebrow
+images:
+  - src: /images/long-may-de-lam-gi/1.jpg
+    alt: Man's eye dilates after injecting cocaine into his arm prior to shooting up with heroin, Oct.
+    author: U.S. Air Force photo by Staff Sgt. Kenny Holston
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:MPOTY_2015_The_Heroin_Highway_dilated_eye_close_up.jpg
+  - src: /images/long-may-de-lam-gi/2.jpg
+    alt: Eyebrow piercing
+    author: Jonny
+    license: CC BY 3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:EyebrowPiercingJonnyUK.jpg
+  - src: /images/long-may-de-lam-gi/3.jpg
+    alt: Liam Welch 2015
+    author: Liam Welch lwxlch
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Close_up_eye_(Unsplash).jpg
 ---
 
 Con người đã mất gần hết lớp lông dày của tổ tiên, nhưng vẫn giữ lại đôi **lông mày** trên mắt. Hẳn là chúng phải có công dụng quan trọng.
@@ -23,6 +44,10 @@ Khi đổ mồ hôi hoặc đi mưa, nước chảy từ trán xuống sẽ bị
 
 Lông mày cũng giúp **giảm bớt ánh nắng** chiếu từ trên xuống và chặn bụi, mảnh vụn nhỏ.
 
+<!-- auto-img -->
+<figure><img src="/images/long-may-de-lam-gi/2.jpg" alt="Eyebrow piercing" loading="lazy" /><figcaption>Eyebrow piercing. <span class="credit">Ảnh: Jonny / <a href="https://commons.wikimedia.org/wiki/File:EyebrowPiercingJonnyUK.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Công cụ biểu lộ cảm xúc
 
 Nhiều nhà khoa học cho rằng chức năng **giao tiếp** của lông mày còn quan trọng hơn.
@@ -33,6 +58,10 @@ Nhiều nhà khoa học cho rằng chức năng **giao tiếp** của lông mày
 - **Nhướng nhanh một cái:** chào hỏi thân thiện. "Cái nháy mày" này được ghi nhận ở rất nhiều nền văn hóa khác nhau.
 
 Năm **2018**, các nhà nghiên cứu ở Đại học York (Anh) đề xuất rằng khi gờ xương lông mày dày của tổ tiên con người biến mất, **trán phẳng** cho phép lông mày cử động linh hoạt hơn. Điều này có thể đã giúp con người **giao tiếp tinh tế** và xây dựng các mối quan hệ xã hội phức tạp.
+
+<!-- auto-img -->
+<figure><img src="/images/long-may-de-lam-gi/3.jpg" alt="Liam Welch 2015" loading="lazy" /><figcaption>Liam Welch 2015. <span class="credit">Ảnh: Liam Welch lwxlch / <a href="https://commons.wikimedia.org/wiki/File:Close_up_eye_(Unsplash).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Nhận diện khuôn mặt
 

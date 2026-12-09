@@ -1,18 +1,39 @@
 ---
-title: "Máy ATM được phát minh thế nào và hoạt động ra sao?"
-description: "Chiếc máy rút tiền tự động đầu tiên ra đời ở London năm 1967 và dùng séc tẩm chất phóng xạ nhẹ. Ngày nay, ATM kết nối với hệ thống ngân hàng trong vài giây."
+title: Máy ATM được phát minh thế nào và hoạt động ra sao?
+description: Chiếc máy rút tiền tự động đầu tiên ra đời ở London năm 1967 và dùng séc tẩm chất phóng xạ nhẹ. Ngày nay, ATM kết nối với hệ thống ngân hàng trong vài giây.
 date: 2026-12-07
 category: cong-nghe
-imageQuery: "ATM cash machine"
+imageQuery: ATM cash machine
 tags:
-  - "ATM"
-  - "ngân hàng"
-  - "phát minh"
+  - ATM
+  - ngân hàng
+  - phát minh
 sources:
-  - name: "Wikipedia (English) – Automated teller machine"
-    url: "https://en.wikipedia.org/wiki/Automated_teller_machine"
-  - name: "Wikipedia (English) – John Shepherd-Barron"
-    url: "https://en.wikipedia.org/wiki/John_Shepherd-Barron"
+  - name: Wikipedia (English) – Automated teller machine
+    url: https://en.wikipedia.org/wiki/Automated_teller_machine
+  - name: Wikipedia (English) – John Shepherd-Barron
+    url: https://en.wikipedia.org/wiki/John_Shepherd-Barron
+images:
+  - src: /images/may-atm-duoc-phat-minh-the-nao-va-hoat-dong-ra-sao/1.jpg
+    alt: First cash machine blue plaque in Enfield
+    author: LondonHistoryatHome
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:First_cash_machine_blue_plaque_in_Enfield.jpg
+  - src: /images/may-atm-duoc-phat-minh-the-nao-va-hoat-dong-ra-sao/2.jpg
+    alt: Bankomat Euronetu RCNQ0Q56 w Galerii Tomaszów w Tomaszowie Mazowieckim, woj.
+    author: WrS.tm.pl
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Euronet_ATM_and_cash_deposit_machine_RCNQ0Q56_in_Galeria_Tomasz%C3%B3w_in_Tomasz%C3%B3w_Mazowiecki,_Poland.jpg
+  - src: /images/may-atm-duoc-phat-minh-the-nao-va-hoat-dong-ra-sao/3.jpg
+    alt: Cash machine / ATM
+    author: Bjarne Henning Kvaal…
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Cash_machine_-_ATM_-_panoramio.jpg
 ---
 
 Rút tiền lúc nửa đêm từ một chiếc máy bên đường là điều quá quen thuộc. Nhưng chỉ cách đây hơn nửa thế kỷ, muốn rút tiền, bạn phải đến ngân hàng trong giờ hành chính và xếp hàng chờ giao dịch viên.
@@ -23,11 +44,19 @@ Kỹ sư người Anh **John Shepherd-Barron** kể rằng một ngày thứ B�
 
 Ngày **27/6/1967**, chiếc ATM đầu tiên của ông được ngân hàng **Barclays** lắp đặt tại một chi nhánh ở Enfield, phía bắc London.
 
+<!-- auto-img -->
+<figure><img src="/images/may-atm-duoc-phat-minh-the-nao-va-hoat-dong-ra-sao/2.jpg" alt="Bankomat Euronetu RCNQ0Q56 w Galerii Tomaszów w Tomaszowie Mazowieckim, woj." loading="lazy" /><figcaption>Bankomat Euronetu RCNQ0Q56 w Galerii Tomaszów w Tomaszowie Mazowieckim, woj. <span class="credit">Ảnh: WrS.tm.pl / <a href="https://commons.wikimedia.org/wiki/File:Euronet_ATM_and_cash_deposit_machine_RCNQ0Q56_in_Galeria_Tomasz%C3%B3w_in_Tomasz%C3%B3w_Mazowiecki,_Poland.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Chiếc ATM đầu tiên khác xa ngày nay
 
 - Chưa có thẻ nhựa. Khách hàng dùng một loại **phiếu séc đặc biệt** tẩm chất **carbon-14** phóng xạ rất nhẹ để máy nhận dạng.
 - Mỗi lần chỉ rút được tối đa **10 bảng Anh**.
 - Mã PIN có **6 chữ số**. Nhưng vợ ông nói chỉ nhớ được 4 số, nên ông rút gọn lại. Từ đó, **mã PIN 4 số** trở thành tiêu chuẩn phổ biến.
+
+<!-- auto-img -->
+<figure><img src="/images/may-atm-duoc-phat-minh-the-nao-va-hoat-dong-ra-sao/3.jpg" alt="Cash machine / ATM" loading="lazy" /><figcaption>Cash machine / ATM. <span class="credit">Ảnh: Bjarne Henning Kvaal… / <a href="https://commons.wikimedia.org/wiki/File:Cash_machine_-_ATM_-_panoramio.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## ATM hiện đại hoạt động thế nào?
 

@@ -1,20 +1,42 @@
 ---
-title: "Trợ lý ảo hiểu giọng nói của bạn bằng cách nào?"
-description: "Từ \"Hey Siri\" đến \"OK Google\", trợ lý ảo phải biến âm thanh thành chữ, hiểu ý định rồi đáp lại bằng giọng nói. Tất cả diễn ra trong vài giây."
+title: Trợ lý ảo hiểu giọng nói của bạn bằng cách nào?
+description: Từ "Hey Siri" đến "OK Google", trợ lý ảo phải biến âm thanh thành chữ, hiểu ý định rồi đáp lại bằng giọng nói. Tất cả diễn ra trong vài giây.
 date: 2026-12-07
 category: cong-nghe
-imageQuery: "smart speaker voice assistant"
+imageQuery: smart speaker voice assistant
 tags:
-  - "trợ lý ảo"
-  - "nhận dạng giọng nói"
-  - "trí tuệ nhân tạo"
+  - trợ lý ảo
+  - nhận dạng giọng nói
+  - trí tuệ nhân tạo
 sources:
-  - name: "Wikipedia (English) – Speech recognition"
-    url: "https://en.wikipedia.org/wiki/Speech_recognition"
-  - name: "Wikipedia (English) – Virtual assistant"
-    url: "https://en.wikipedia.org/wiki/Virtual_assistant"
-  - name: "Wikipedia (English) – Speech synthesis"
-    url: "https://en.wikipedia.org/wiki/Speech_synthesis"
+  - name: Wikipedia (English) – Speech recognition
+    url: https://en.wikipedia.org/wiki/Speech_recognition
+  - name: Wikipedia (English) – Virtual assistant
+    url: https://en.wikipedia.org/wiki/Virtual_assistant
+  - name: Wikipedia (English) – Speech synthesis
+    url: https://en.wikipedia.org/wiki/Speech_synthesis
+images:
+  - src: /images/tro-ly-ao-hieu-giong-noi-cua-ban-bang-cach-nao/1.jpg
+    alt: Photo was created by Smart Home Perfected for use in a post on the topic of smart speakers.
+    author: Smart Home Perfected
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Alexa_Amazon_Echo_Smart_Speaker_-_Flashing_Red_Ring_(Creative_Commons)_(51048329348).jpg
+  - src: /images/tro-ly-ao-hieu-giong-noi-cua-ban-bang-cach-nao/2.jpg
+    alt: Amazon Echo Dot (virtual digital assistant) with normal coffee mug as size comparison.
+    author: Pittigrilli
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(virtual_digital_assistant)_with_normal_coffee_mug_as_size_comparison.jpg
+  - src: /images/tro-ly-ao-hieu-giong-noi-cua-ban-bang-cach-nao/3.jpg
+    alt: Amazon Echo Dot (RS03QR)
+    author: Raimond Spekking
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(RS03QR)-0483.jpg
 ---
 
 "Hey Siri, mai trời có mưa không?" Chỉ vài giây sau, điện thoại đã trả lời. Để làm được điều tưởng chừng đơn giản này, trợ lý ảo phải vượt qua nhiều bước xử lý phức tạp.
@@ -25,11 +47,19 @@ sources:
 
 Chỉ khi nhận ra từ đánh thức, thiết bị mới bắt đầu ghi âm và xử lý câu lệnh tiếp theo.
 
+<!-- auto-img -->
+<figure><img src="/images/tro-ly-ao-hieu-giong-noi-cua-ban-bang-cach-nao/2.jpg" alt="Amazon Echo Dot (virtual digital assistant) with normal coffee mug as size comparison." loading="lazy" /><figcaption>Amazon Echo Dot (virtual digital assistant) with normal coffee mug as size comparison. <span class="credit">Ảnh: Pittigrilli / <a href="https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(virtual_digital_assistant)_with_normal_coffee_mug_as_size_comparison.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Bước 2: Biến âm thanh thành chữ
 
 Giọng nói được chuyển thành **tín hiệu số** và phân tích thành các đơn vị âm thanh nhỏ. Các mô hình **học sâu** được huấn luyện trên hàng triệu giờ ghi âm sẽ đoán xem bạn vừa nói từ gì.
 
 Đây là bước khó vì mỗi người có **giọng, tốc độ, ngữ điệu** khác nhau, lại thêm tiếng ồn xung quanh. Với tiếng Việt, khó khăn còn nhân lên vì có **sáu thanh điệu** và nhiều phương ngữ Bắc, Trung, Nam. "Ma", "má", "mà", "mả", "mã", "mạ" khác nhau hoàn toàn về nghĩa.
+
+<!-- auto-img -->
+<figure><img src="/images/tro-ly-ao-hieu-giong-noi-cua-ban-bang-cach-nao/3.jpg" alt="Amazon Echo Dot (RS03QR)" loading="lazy" /><figcaption>Amazon Echo Dot (RS03QR). <span class="credit">Ảnh: Raimond Spekking / <a href="https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(RS03QR)-0483.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Bước 3: Hiểu ý định
 

@@ -1,20 +1,42 @@
 ---
-title: "Thanh toán chạm bằng thẻ và điện thoại hoạt động ra sao? Có an toàn không?"
-description: "Chỉ cần chạm thẻ hay điện thoại vào máy POS là thanh toán xong. Công nghệ NFC và mã thanh toán dùng một lần giúp giao dịch nhanh mà vẫn an toàn."
+title: Thanh toán chạm bằng thẻ và điện thoại hoạt động ra sao? Có an toàn không?
+description: Chỉ cần chạm thẻ hay điện thoại vào máy POS là thanh toán xong. Công nghệ NFC và mã thanh toán dùng một lần giúp giao dịch nhanh mà vẫn an toàn.
 date: 2026-12-09
 category: cong-nghe
-imageQuery: "contactless payment NFC"
+imageQuery: contactless payment NFC
 tags:
-  - "NFC"
-  - "thanh toán không tiếp xúc"
-  - "ngân hàng"
+  - NFC
+  - thanh toán không tiếp xúc
+  - ngân hàng
 sources:
-  - name: "Wikipedia (English) – Near-field communication"
-    url: "https://en.wikipedia.org/wiki/Near-field_communication"
-  - name: "Wikipedia (English) – Contactless payment"
-    url: "https://en.wikipedia.org/wiki/Contactless_payment"
-  - name: "Wikipedia (English) – Tokenization (data security)"
-    url: "https://en.wikipedia.org/wiki/Tokenization_(data_security)"
+  - name: Wikipedia (English) – Near-field communication
+    url: https://en.wikipedia.org/wiki/Near-field_communication
+  - name: Wikipedia (English) – Contactless payment
+    url: https://en.wikipedia.org/wiki/Contactless_payment
+  - name: Wikipedia (English) – Tokenization (data security)
+    url: https://en.wikipedia.org/wiki/Tokenization_(data_security)
+images:
+  - src: /images/thanh-toan-cham-bang-the-va-dien-thoai-hoat-dong-ra-sao-co-an-toan-khong/1.jpg
+    alt: matlåda, mikro, mikrovågsugn
+    author: "File:Bluetooth game controller.jpg : SarahCartwright File:The IRAM 30-meter tele"
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Em-wave-applications-collage.jpg
+  - src: /images/thanh-toan-cham-bang-the-va-dien-thoai-hoat-dong-ra-sao-co-an-toan-khong/2.jpg
+    alt: Contactless payment rings made by NFC Ring under Project VEGAONE
+    author: Shidosuru
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:VEGAONE_Rings.jpg
+  - src: /images/thanh-toan-cham-bang-the-va-dien-thoai-hoat-dong-ra-sao-co-an-toan-khong/3.jpg
+    alt: Roma. View from the air
+    author: "[[User:Ilocos.com ` LocalGuidesConnect.com°]]"
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Roma_dall%27aereo.JPG
 ---
 
 Ngày nay, ở siêu thị hay cửa hàng tiện lợi, nhiều người chỉ cần **chạm** thẻ ngân hàng hoặc điện thoại vào máy thanh toán. Một tiếng "bíp" là xong. Đằng sau đó là công nghệ **NFC** cùng nhiều lớp bảo mật.
@@ -27,9 +49,17 @@ Máy POS phát ra một từ trường nhỏ. Khi thẻ ngân hàng lại gần,
 
 Thẻ có biểu tượng **bốn vạch sóng cong** là thẻ hỗ trợ thanh toán không tiếp xúc.
 
+<!-- auto-img -->
+<figure><img src="/images/thanh-toan-cham-bang-the-va-dien-thoai-hoat-dong-ra-sao-co-an-toan-khong/2.jpg" alt="Contactless payment rings made by NFC Ring under Project VEGAONE" loading="lazy" /><figcaption>Contactless payment rings made by NFC Ring under Project VEGAONE. <span class="credit">Ảnh: Shidosuru / <a href="https://commons.wikimedia.org/wiki/File:VEGAONE_Rings.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Mỗi lần chạm là một mã khác nhau
 
 Khi bạn chạm thẻ, chip **không gửi đi** toàn bộ thông tin thẻ như dải từ ngày xưa. Thay vào đó, nó tạo ra một **mã xác thực dùng một lần** cho riêng giao dịch đó. Kẻ gian có lấy được mã này cũng **không dùng lại được**.
+
+<!-- auto-img -->
+<figure><img src="/images/thanh-toan-cham-bang-the-va-dien-thoai-hoat-dong-ra-sao-co-an-toan-khong/3.jpg" alt="Roma. View from the air" loading="lazy" /><figcaption>Roma. View from the air. <span class="credit">Ảnh: [[User:Ilocos.com ` LocalGuidesConnect.com°]] / <a href="https://commons.wikimedia.org/wiki/File:Roma_dall%27aereo.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Điện thoại còn an toàn hơn
 

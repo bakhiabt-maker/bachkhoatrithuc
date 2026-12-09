@@ -1,20 +1,28 @@
 ---
-title: "Vi khuẩn có lợi trong sữa chua làm gì cho cơ thể?"
-description: "Sữa chua được tạo ra nhờ hàng tỷ vi khuẩn lactic biến đường sữa thành axit. Một số chủng vi khuẩn này có thể hỗ trợ tiêu hóa khi đến được ruột."
+title: Vi khuẩn có lợi trong sữa chua làm gì cho cơ thể?
+description: Sữa chua được tạo ra nhờ hàng tỷ vi khuẩn lactic biến đường sữa thành axit. Một số chủng vi khuẩn này có thể hỗ trợ tiêu hóa khi đến được ruột.
 date: 2026-12-08
 category: sinh-hoc
-imageQuery: "yogurt bacteria Lactobacillus"
+imageQuery: yogurt bacteria Lactobacillus
 tags:
-  - "sữa chua"
-  - "men vi sinh"
-  - "vi khuẩn"
+  - sữa chua
+  - men vi sinh
+  - vi khuẩn
 sources:
-  - name: "Wikipedia (English) – Yogurt"
-    url: "https://en.wikipedia.org/wiki/Yogurt"
-  - name: "Wikipedia (English) – Probiotic"
-    url: "https://en.wikipedia.org/wiki/Probiotic"
-  - name: "Wikipedia (English) – Lactobacillus delbrueckii subsp. bulgaricus"
-    url: "https://en.wikipedia.org/wiki/Lactobacillus_delbrueckii_subsp._bulgaricus"
+  - name: Wikipedia (English) – Yogurt
+    url: https://en.wikipedia.org/wiki/Yogurt
+  - name: Wikipedia (English) – Probiotic
+    url: https://en.wikipedia.org/wiki/Probiotic
+  - name: Wikipedia (English) – Lactobacillus delbrueckii subsp. bulgaricus
+    url: https://en.wikipedia.org/wiki/Lactobacillus_delbrueckii_subsp._bulgaricus
+images:
+  - src: /images/vi-khuan-co-loi-trong-sua-chua-lam-gi-cho-co-the/1.jpeg
+    alt: These are popular lacto bacterias to make yogurt I use at home.
+    author: No machine-readable author provided. Gengiskanhg assumed (based on copyright cla
+    license: CC BY-SA 3.0
+    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Lactobacillus_bulgaricus.jpeg
 ---
 
 Một hũ sữa chua nhỏ có thể chứa **hàng tỷ vi khuẩn sống**. Nghe có vẻ đáng sợ, nhưng đây là những vi khuẩn **có lợi**, đã được con người "thuần hóa" từ hàng nghìn năm trước.

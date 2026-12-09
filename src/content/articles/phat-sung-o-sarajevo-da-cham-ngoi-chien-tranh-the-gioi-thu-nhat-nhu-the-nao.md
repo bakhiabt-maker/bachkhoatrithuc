@@ -1,20 +1,41 @@
 ---
-title: "Phát súng ở Sarajevo đã châm ngòi Chiến tranh Thế giới thứ nhất như thế nào?"
-description: "Ngày 28/6/1914, Thái tử Áo – Hung bị ám sát ở Sarajevo. Hệ thống liên minh chằng chịt đã biến một vụ ám sát thành cuộc chiến cướp đi hàng triệu sinh mạng."
+title: Phát súng ở Sarajevo đã châm ngòi Chiến tranh Thế giới thứ nhất như thế nào?
+description: Ngày 28/6/1914, Thái tử Áo – Hung bị ám sát ở Sarajevo. Hệ thống liên minh chằng chịt đã biến một vụ ám sát thành cuộc chiến cướp đi hàng triệu sinh mạng.
 date: 2026-12-07
 category: lich-su
-imageQuery: "Sarajevo assassination 1914"
+imageQuery: Sarajevo assassination 1914
 tags:
-  - "Chiến tranh Thế giới thứ nhất"
-  - "Sarajevo"
-  - "lịch sử thế giới"
+  - Chiến tranh Thế giới thứ nhất
+  - Sarajevo
+  - lịch sử thế giới
 sources:
-  - name: "Wikipedia (English) – Assassination of Archduke Franz Ferdinand"
-    url: "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand"
-  - name: "Wikipedia (English) – World War I"
-    url: "https://en.wikipedia.org/wiki/World_War_I"
-  - name: "Wikipedia (English) – Causes of World War I"
-    url: "https://en.wikipedia.org/wiki/Causes_of_World_War_I"
+  - name: Wikipedia (English) – Assassination of Archduke Franz Ferdinand
+    url: https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand
+  - name: Wikipedia (English) – World War I
+    url: https://en.wikipedia.org/wiki/World_War_I
+  - name: Wikipedia (English) – Causes of World War I
+    url: https://en.wikipedia.org/wiki/Causes_of_World_War_I
+images:
+  - src: /images/phat-sung-o-sarajevo-da-cham-ngoi-chien-tranh-the-gioi-thu-nhat-nhu-the-nao/1.jpg
+    alt: Official report of the incidents in June 28, 1914.
+    author: Sarajevo Archive
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:1914_Sarajevo_assassination_map.jpg
+  - src: /images/phat-sung-o-sarajevo-da-cham-ngoi-chien-tranh-the-gioi-thu-nhat-nhu-the-nao/2.jpg
+    alt: Franz Ferdinand and his wife Sophie leave the Sarajevo Guildhall after reading a speech on June 28 1914.
+    author: Walter Tausch
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Postcard_for_the_assassination_of_Archduke_Franz_Ferdinand_in_Sarajevo.jpg
+  - src: /images/phat-sung-o-sarajevo-da-cham-ngoi-chien-tranh-the-gioi-thu-nhat-nhu-the-nao/3.jpg
+    alt: Aftermath of attack on Archduke Franz Ferdinand in Sarajewo
+    author: Csh012
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Assassination_of_Archduke_Franz_Ferdinand_1914.jpg
 ---
 
 Ngày **28/6/1914**, tại thành phố **Sarajevo** (nay là thủ đô của Bosnia và Herzegovina), **Thái tử Franz Ferdinand** của Đế quốc Áo – Hung và vợ là Sophie bị bắn chết. Chỉ hơn một tháng sau, châu Âu chìm trong **Chiến tranh Thế giới thứ nhất**.
@@ -27,6 +48,10 @@ Sau buổi tiếp đón ở tòa thị chính, Thái tử quyết định đến
 
 Tình cờ, đúng chỗ đó, **Gavrilo Princip**, một thanh niên 19 tuổi người Serbia ở Bosnia trong nhóm ám sát, đang đứng gần một cửa hàng. Anh ta bước tới và bắn hai phát. Cả Thái tử và vợ đều tử vong.
 
+<!-- auto-img -->
+<figure><img src="/images/phat-sung-o-sarajevo-da-cham-ngoi-chien-tranh-the-gioi-thu-nhat-nhu-the-nao/2.jpg" alt="Franz Ferdinand and his wife Sophie leave the Sarajevo Guildhall after reading a speech on June 28 1914." loading="lazy" /><figcaption>Franz Ferdinand and his wife Sophie leave the Sarajevo Guildhall after reading a speech on June 28 1914. <span class="credit">Ảnh: Walter Tausch / <a href="https://commons.wikimedia.org/wiki/File:Postcard_for_the_assassination_of_Archduke_Franz_Ferdinand_in_Sarajevo.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vì sao một vụ ám sát lại dẫn tới thế chiến?
 
 Vụ ám sát chỉ là **"tia lửa"**. Châu Âu khi đó đã như một **"thùng thuốc súng"** với nhiều nguyên nhân sâu xa:
@@ -35,6 +60,10 @@ Vụ ám sát chỉ là **"tia lửa"**. Châu Âu khi đó đã như một **"t
 - **Chạy đua vũ trang:** các cường quốc ráo riết tăng cường quân đội, hải quân.
 - **Tranh giành thuộc địa** và ảnh hưởng.
 - **Hệ thống liên minh** chằng chịt.
+
+<!-- auto-img -->
+<figure><img src="/images/phat-sung-o-sarajevo-da-cham-ngoi-chien-tranh-the-gioi-thu-nhat-nhu-the-nao/3.jpg" alt="Aftermath of attack on Archduke Franz Ferdinand in Sarajewo" loading="lazy" /><figcaption>Aftermath of attack on Archduke Franz Ferdinand in Sarajewo. <span class="credit">Ảnh: Csh012 / <a href="https://commons.wikimedia.org/wiki/File:Assassination_of_Archduke_Franz_Ferdinand_1914.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Hiệu ứng domino
 

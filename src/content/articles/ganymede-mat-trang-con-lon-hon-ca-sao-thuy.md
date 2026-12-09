@@ -1,18 +1,39 @@
 ---
-title: "Ganymede – mặt trăng còn lớn hơn cả Sao Thủy"
-description: "Ganymede của Sao Mộc là mặt trăng lớn nhất Hệ Mặt Trời và là mặt trăng duy nhất có từ trường riêng. Dưới lớp băng có thể là một đại dương nước mặn."
+title: Ganymede – mặt trăng còn lớn hơn cả Sao Thủy
+description: Ganymede của Sao Mộc là mặt trăng lớn nhất Hệ Mặt Trời và là mặt trăng duy nhất có từ trường riêng. Dưới lớp băng có thể là một đại dương nước mặn.
 date: 2026-12-09
 category: vu-tru
-imageQuery: "Ganymede Juno"
+imageQuery: Ganymede Juno
 tags:
-  - "Ganymede"
-  - "Sao Mộc"
-  - "mặt trăng"
+  - Ganymede
+  - Sao Mộc
+  - mặt trăng
 sources:
-  - name: "Wikipedia (English) – Ganymede (moon)"
-    url: "https://en.wikipedia.org/wiki/Ganymede_(moon)"
-  - name: "Wikipedia (English) – Jupiter Icy Moons Explorer"
-    url: "https://en.wikipedia.org/wiki/Jupiter_Icy_Moons_Explorer"
+  - name: Wikipedia (English) – Ganymede (moon)
+    url: https://en.wikipedia.org/wiki/Ganymede_(moon)
+  - name: Wikipedia (English) – Jupiter Icy Moons Explorer
+    url: https://en.wikipedia.org/wiki/Jupiter_Icy_Moons_Explorer
+images:
+  - src: /images/ganymede-mat-trang-con-lon-hon-ca-sao-thuy/1.jpg
+    alt: Ganymede photographed by Juno in 2021 , Projected from the perspective of '3.
+    author: NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ganymede_-_Perijove_34_Composite.jpg
+  - src: /images/ganymede-mat-trang-con-lon-hon-ca-sao-thuy/2.png
+    alt: Ganymede photographed by Juno in 2021, Projected from the perspective of '3.
+    author: NASA/JPL-Caltech/SwRI/MSSS/ Kevin M. Gill
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ganymede_-_Perijove_34_Composite.png
+  - src: /images/ganymede-mat-trang-con-lon-hon-ca-sao-thuy/3.jpg
+    alt: An image of Ganymede taken by the Juno spacecraft during its Perijove 34 on June 8, 2021
+    author: NASA /JPL
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Juno_Ganymede_PIA25028.jpg
 ---
 
 Nếu **Ganymede** quay quanh Mặt Trời thay vì Sao Mộc, có lẽ nó đã được gọi là một **hành tinh**. Với đường kính khoảng **5.270 km**, Ganymede lớn hơn cả **Sao Thủy** và là mặt trăng lớn nhất Hệ Mặt Trời.
@@ -23,6 +44,10 @@ Tháng **1/1610**, **Galileo Galilei** hướng chiếc kính thiên văn tự c
 
 Phát hiện này cho thấy không phải mọi thiên thể đều quay quanh Trái Đất, một bằng chứng quan trọng ủng hộ thuyết **nhật tâm**.
 
+<!-- auto-img -->
+<figure><img src="/images/ganymede-mat-trang-con-lon-hon-ca-sao-thuy/2.png" alt="Ganymede photographed by Juno in 2021, Projected from the perspective of '3." loading="lazy" /><figcaption>Ganymede photographed by Juno in 2021, Projected from the perspective of '3. <span class="credit">Ảnh: NASA/JPL-Caltech/SwRI/MSSS/ Kevin M. Gill / <a href="https://commons.wikimedia.org/wiki/File:Ganymede_-_Perijove_34_Composite.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Lớn nhưng nhẹ
 
 Dù to hơn Sao Thủy, Ganymede chỉ nặng khoảng **một nửa** hành tinh này. Lý do là Ganymede được tạo từ hỗn hợp **đá và băng nước** với tỷ lệ gần ngang nhau, trong khi Sao Thủy chủ yếu là đá và kim loại.
@@ -31,6 +56,10 @@ Bề mặt Ganymede có hai kiểu địa hình:
 
 - **Vùng tối**, cổ xưa, chi chít hố va chạm.
 - **Vùng sáng**, trẻ hơn, có những rãnh và gờ dài, có thể do vỏ băng bị kéo giãn và nứt vỡ.
+
+<!-- auto-img -->
+<figure><img src="/images/ganymede-mat-trang-con-lon-hon-ca-sao-thuy/3.jpg" alt="An image of Ganymede taken by the Juno spacecraft during its Perijove 34 on June 8, 2021" loading="lazy" /><figcaption>An image of Ganymede taken by the Juno spacecraft during its Perijove 34 on June 8, 2021. <span class="credit">Ảnh: NASA /JPL / <a href="https://commons.wikimedia.org/wiki/File:Juno_Ganymede_PIA25028.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Mặt trăng duy nhất có từ trường
 

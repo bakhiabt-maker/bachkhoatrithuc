@@ -1,20 +1,41 @@
 ---
-title: "Kính lúp phóng to hình ảnh bằng cách nào?"
-description: "Kính lúp là một thấu kính lồi bẻ cong ánh sáng, khiến mắt ta nhìn thấy ảnh ảo lớn hơn vật thật. Nguyên lý đơn giản này là nền tảng của kính hiển vi và kính thiên văn."
+title: Kính lúp phóng to hình ảnh bằng cách nào?
+description: Kính lúp là một thấu kính lồi bẻ cong ánh sáng, khiến mắt ta nhìn thấy ảnh ảo lớn hơn vật thật. Nguyên lý đơn giản này là nền tảng của kính hiển vi và kính thiên văn.
 date: 2026-12-08
 category: khoa-hoc
-imageQuery: "magnifying glass lens"
+imageQuery: magnifying glass lens
 tags:
-  - "kính lúp"
-  - "thấu kính"
-  - "quang học"
+  - kính lúp
+  - thấu kính
+  - quang học
 sources:
-  - name: "Wikipedia (English) – Magnifying glass"
-    url: "https://en.wikipedia.org/wiki/Magnifying_glass"
-  - name: "Wikipedia (English) – Lens"
-    url: "https://en.wikipedia.org/wiki/Lens"
-  - name: "Wikipedia (English) – Refraction"
-    url: "https://en.wikipedia.org/wiki/Refraction"
+  - name: Wikipedia (English) – Magnifying glass
+    url: https://en.wikipedia.org/wiki/Magnifying_glass
+  - name: Wikipedia (English) – Lens
+    url: https://en.wikipedia.org/wiki/Lens
+  - name: Wikipedia (English) – Refraction
+    url: https://en.wikipedia.org/wiki/Refraction
+images:
+  - src: /images/kinh-lup-phong-to-hinh-anh-bang-cach-nao/1.jpg
+    alt: Philately, Magnifying glass shows the magnified image of the Deutsche Post 1 Reichsmark postage stamp issued on May 12 1946.
+    author: Heptagon
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Magnifying_glass2.jpg
+  - src: /images/kinh-lup-phong-to-hinh-anh-bang-cach-nao/2.jpg
+    alt: Magnifying glass / biconvex lens creates a distant scene upside-down and smaller.
+    author: AntanO
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Convex_lens_(magnifying_glass)_and_upside-down_image.jpg
+  - src: /images/kinh-lup-phong-to-hinh-anh-bang-cach-nao/3.jpg
+    alt: Large magnifier after customization
+    author: Renato.pierri
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Large_magnifier_after_customization_03.jpg
 ---
 
 Thám tử Sherlock Holmes luôn mang theo một chiếc **kính lúp**. Từ thời xa xưa, con người đã biết rằng một mảnh thủy tinh cong có thể làm vật nhỏ trông to hơn. Vậy điều gì đã xảy ra với ánh sáng?
@@ -24,6 +45,10 @@ Thám tử Sherlock Holmes luôn mang theo một chiếc **kính lúp**. Từ th
 Khi ánh sáng đi từ không khí vào thủy tinh, rồi từ thủy tinh ra không khí, nó **đổi hướng**. Hiện tượng này gọi là **khúc xạ**, giống như chiếc đũa cắm trong cốc nước trông như bị gãy.
 
 Kính lúp là một **thấu kính lồi**: dày ở giữa, mỏng ở mép. Hình dạng này khiến các tia sáng song song đi qua sẽ bị bẻ cong và **hội tụ** lại tại một điểm gọi là **tiêu điểm**.
+
+<!-- auto-img -->
+<figure><img src="/images/kinh-lup-phong-to-hinh-anh-bang-cach-nao/2.jpg" alt="Magnifying glass / biconvex lens creates a distant scene upside-down and smaller." loading="lazy" /><figcaption>Magnifying glass / biconvex lens creates a distant scene upside-down and smaller. <span class="credit">Ảnh: AntanO / <a href="https://commons.wikimedia.org/wiki/File:Convex_lens_(magnifying_glass)_and_upside-down_image.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Ảnh ảo phóng to
 
@@ -36,6 +61,10 @@ Khi bạn đặt vật **gần kính lúp hơn tiêu điểm**:
 Thứ bạn nhìn thấy là một **ảnh ảo**: cùng chiều với vật, to hơn vật, và không thể hứng được trên màn.
 
 Thấu kính càng **cong** (tiêu cự càng ngắn), độ phóng đại càng lớn. Kính lúp thông thường phóng đại khoảng **2–10 lần**.
+
+<!-- auto-img -->
+<figure><img src="/images/kinh-lup-phong-to-hinh-anh-bang-cach-nao/3.jpg" alt="Large magnifier after customization" loading="lazy" /><figcaption>Large magnifier after customization. <span class="credit">Ảnh: Renato.pierri / <a href="https://commons.wikimedia.org/wiki/File:Large_magnifier_after_customization_03.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Kính lúp làm bùng cháy giấy
 

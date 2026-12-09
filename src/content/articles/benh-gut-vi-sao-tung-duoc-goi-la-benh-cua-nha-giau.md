@@ -1,18 +1,26 @@
 ---
-title: "Bệnh gút: vì sao từng được gọi là \"bệnh của nhà giàu\"?"
-description: "Gút gây những cơn đau khớp dữ dội, thường ở ngón chân cái, do tinh thể axit uric lắng đọng. Bệnh ngày càng trẻ hóa vì bia rượu, đồ ngọt và thừa cân."
+title: 'Bệnh gút: vì sao từng được gọi là "bệnh của nhà giàu"?'
+description: Gút gây những cơn đau khớp dữ dội, thường ở ngón chân cái, do tinh thể axit uric lắng đọng. Bệnh ngày càng trẻ hóa vì bia rượu, đồ ngọt và thừa cân.
 date: 2026-12-07
 category: suc-khoe
-imageQuery: "gout foot joint"
+imageQuery: gout foot joint
 tags:
-  - "bệnh gút"
-  - "axit uric"
-  - "xương khớp"
+  - bệnh gút
+  - axit uric
+  - xương khớp
 sources:
-  - name: "Wikipedia (English) – Gout"
-    url: "https://en.wikipedia.org/wiki/Gout"
-  - name: "Wikipedia (English) – Uric acid"
-    url: "https://en.wikipedia.org/wiki/Uric_acid"
+  - name: Wikipedia (English) – Gout
+    url: https://en.wikipedia.org/wiki/Gout
+  - name: Wikipedia (English) – Uric acid
+    url: https://en.wikipedia.org/wiki/Uric_acid
+images:
+  - src: /images/benh-gut-vi-sao-tung-duoc-goi-la-benh-cua-nha-giau/1.jpg
+    alt: Medical animation still showing swelling, joint stiffness and aching around the joint in foot.
+    author: www.scientificanimations.com/
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Gout_Signs_and_Symptoms.jpg
 ---
 
 Nửa đêm, ngón chân cái bỗng **sưng đỏ, nóng, đau dữ dội** đến mức chiếc chăn chạm nhẹ cũng không chịu nổi. Đó là cơn **gút cấp**, căn bệnh có lịch sử hàng nghìn năm.

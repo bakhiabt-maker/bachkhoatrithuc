@@ -1,18 +1,40 @@
 ---
-title: "Màn hình OLED khác LCD ở điểm nào?"
-description: "LCD cần đèn nền chiếu sáng từ phía sau, còn mỗi điểm ảnh OLED tự phát sáng. Nhờ vậy OLED có màu đen tuyệt đối, mỏng hơn và có thể uốn cong."
+title: Màn hình OLED khác LCD ở điểm nào?
+description: LCD cần đèn nền chiếu sáng từ phía sau, còn mỗi điểm ảnh OLED tự phát sáng. Nhờ vậy OLED có màu đen tuyệt đối, mỏng hơn và có thể uốn cong.
 date: 2026-12-09
 category: cong-nghe
-imageQuery: "OLED display pixels"
+imageQuery: OLED display pixels
 tags:
-  - "OLED"
-  - "LCD"
-  - "màn hình"
+  - OLED
+  - LCD
+  - màn hình
 sources:
-  - name: "Wikipedia (English) – OLED"
-    url: "https://en.wikipedia.org/wiki/OLED"
-  - name: "Wikipedia (English) – Liquid-crystal display"
-    url: "https://en.wikipedia.org/wiki/Liquid-crystal_display"
+  - name: Wikipedia (English) – OLED
+    url: https://en.wikipedia.org/wiki/OLED
+  - name: Wikipedia (English) – Liquid-crystal display
+    url: https://en.wikipedia.org/wiki/Liquid-crystal_display
+images:
+  - src: /images/man-hinh-oled-khac-lcd-o-diem-nao/1.jpg
+    alt: The currently (September 2010) largest OLED display in the world, shown during the opening ceremony of Merck's Material Research Center in D
+    author: Kuebi = Armin Kübelbeck
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:OLED_02.jpg
+  - src: /images/man-hinh-oled-khac-lcd-o-diem-nao/2.jpg
+    alt: Nintendo Switch – OLED Model
+    author: KK IN HK
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Nintendo_Switch_-_OLED.jpg
+  - src: /images/man-hinh-oled-khac-lcd-o-diem-nao/3.jpg
+    alt: Damaged by a physical impact.
+    author: Eavesdropper6735
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Google_Pixel_7a_with_a_cracked_display.jpg
 ---
 
 Khi mua điện thoại hay TV, bạn thường gặp hai cái tên: **LCD** và **OLED** (hay AMOLED). Chúng tạo ra hình ảnh theo những cách rất khác nhau.
@@ -27,11 +49,19 @@ Khi mua điện thoại hay TV, bạn thường gặp hai cái tên: **LCD** và
 
 Vì đèn nền luôn bật, khi hiển thị màu **đen**, tinh thể lỏng chỉ chặn được phần lớn chứ không hoàn toàn. Ánh sáng vẫn lọt qua một chút, nên màu đen trên LCD thường hơi **xám**, nhất là khi xem trong phòng tối.
 
+<!-- auto-img -->
+<figure><img src="/images/man-hinh-oled-khac-lcd-o-diem-nao/2.jpg" alt="Nintendo Switch – OLED Model" loading="lazy" /><figcaption>Nintendo Switch – OLED Model. <span class="credit">Ảnh: KK IN HK / <a href="https://commons.wikimedia.org/wiki/File:Nintendo_Switch_-_OLED.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## OLED: mỗi điểm ảnh là một bóng đèn
 
 **OLED** (điốt phát quang hữu cơ) dùng những lớp **hợp chất hữu cơ** tự phát sáng khi có dòng điện chạy qua.
 
 Mỗi điểm ảnh trên màn hình OLED là một **nguồn sáng riêng biệt**, có thể bật, tắt và điều chỉnh độ sáng độc lập. Không cần đèn nền.
+
+<!-- auto-img -->
+<figure><img src="/images/man-hinh-oled-khac-lcd-o-diem-nao/3.jpg" alt="Damaged by a physical impact." loading="lazy" /><figcaption>Damaged by a physical impact. <span class="credit">Ảnh: Eavesdropper6735 / <a href="https://commons.wikimedia.org/wiki/File:Google_Pixel_7a_with_a_cracked_display.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Ưu điểm của OLED
 

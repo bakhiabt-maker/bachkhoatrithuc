@@ -1,20 +1,42 @@
 ---
-title: "Thực tế ảo (VR) và thực tế tăng cường (AR) khác nhau thế nào?"
-description: "VR đưa bạn vào một thế giới hoàn toàn ảo, còn AR đặt các vật thể ảo lên thế giới thật. Cả hai đều phải đánh lừa bộ não bằng cách theo dõi chuyển động cực nhanh."
+title: Thực tế ảo (VR) và thực tế tăng cường (AR) khác nhau thế nào?
+description: VR đưa bạn vào một thế giới hoàn toàn ảo, còn AR đặt các vật thể ảo lên thế giới thật. Cả hai đều phải đánh lừa bộ não bằng cách theo dõi chuyển động cực nhanh.
 date: 2026-12-07
 category: cong-nghe
-imageQuery: "virtual reality headset"
+imageQuery: virtual reality headset
 tags:
-  - "thực tế ảo"
-  - "VR"
-  - "AR"
+  - thực tế ảo
+  - VR
+  - AR
 sources:
-  - name: "Wikipedia (English) – Virtual reality"
-    url: "https://en.wikipedia.org/wiki/Virtual_reality"
-  - name: "Wikipedia (English) – Augmented reality"
-    url: "https://en.wikipedia.org/wiki/Augmented_reality"
-  - name: "Wikipedia (English) – Head-mounted display"
-    url: "https://en.wikipedia.org/wiki/Head-mounted_display"
+  - name: Wikipedia (English) – Virtual reality
+    url: https://en.wikipedia.org/wiki/Virtual_reality
+  - name: Wikipedia (English) – Augmented reality
+    url: https://en.wikipedia.org/wiki/Augmented_reality
+  - name: Wikipedia (English) – Head-mounted display
+    url: https://en.wikipedia.org/wiki/Head-mounted_display
+images:
+  - src: /images/thuc-te-ao-vr-va-thuc-te-tang-cuong-ar-khac-nhau-the-nao/1.jpg
+    alt: image of an oculus rift headset
+    author: FloppaIngénieur
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Virtual_reality_headset.jpg
+  - src: /images/thuc-te-ao-vr-va-thuc-te-tang-cuong-ar-khac-nhau-the-nao/2.jpg
+    alt: VR headset with smartphone outside for stereoscopy image
+    author: Bert Niehaus
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:VR_headset_with_smartphone_and_stereoscopy_image.jpg
+  - src: /images/thuc-te-ao-vr-va-thuc-te-tang-cuong-ar-khac-nhau-the-nao/3.jpg
+    alt: A young man is standing in front of a dark screen.
+    author: InclusiveGameLab
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Person-Playing-Virtual-Reality_10_CC-BY-SA.jpg
 ---
 
 Đeo một chiếc kính lên mắt, bạn bỗng đứng trên đỉnh núi, lặn giữa đại dương hay ngồi trong buồng lái máy bay. Đó là **thực tế ảo (VR)**. Còn khi giơ điện thoại lên và thấy một chú khủng long đứng ngay giữa phòng khách, đó là **thực tế tăng cường (AR)**.
@@ -29,11 +51,19 @@ Một chiếc kính VR gồm:
 - **Thấu kính** đặt giữa mắt và màn hình giúp mở rộng góc nhìn.
 - **Cảm biến chuyển động:** con quay hồi chuyển, gia tốc kế và camera theo dõi từng cử động đầu, tay của bạn.
 
+<!-- auto-img -->
+<figure><img src="/images/thuc-te-ao-vr-va-thuc-te-tang-cuong-ar-khac-nhau-the-nao/2.jpg" alt="VR headset with smartphone outside for stereoscopy image" loading="lazy" /><figcaption>VR headset with smartphone outside for stereoscopy image. <span class="credit">Ảnh: Bert Niehaus / <a href="https://commons.wikimedia.org/wiki/File:VR_headset_with_smartphone_and_stereoscopy_image.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Đánh lừa bộ não
 
 Khi bạn quay đầu, hình ảnh phải thay đổi **gần như ngay lập tức**. Nếu độ trễ lớn hơn khoảng **20 mili giây**, não sẽ nhận ra sự "lệch pha" giữa những gì mắt thấy và cảm giác thăng bằng từ tai trong, dẫn tới **chóng mặt, buồn nôn**, gọi là **say VR**, cơ chế tương tự như say xe.
 
 Vì vậy, kính VR cần màn hình có **tần số quét cao** (90–120 Hz trở lên) và bộ xử lý mạnh.
+
+<!-- auto-img -->
+<figure><img src="/images/thuc-te-ao-vr-va-thuc-te-tang-cuong-ar-khac-nhau-the-nao/3.jpg" alt="A young man is standing in front of a dark screen." loading="lazy" /><figcaption>A young man is standing in front of a dark screen. <span class="credit">Ảnh: InclusiveGameLab / <a href="https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Person-Playing-Virtual-Reality_10_CC-BY-SA.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Thực tế tăng cường (AR): thêm ảo vào thật
 

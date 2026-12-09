@@ -1,18 +1,40 @@
 ---
-title: "Sỏi thận hình thành như thế nào và làm sao phòng ngừa?"
-description: "Cơn đau quặn thận do sỏi được mô tả là một trong những cơn đau dữ dội nhất. Uống đủ nước là cách phòng ngừa đơn giản và hiệu quả nhất."
+title: Sỏi thận hình thành như thế nào và làm sao phòng ngừa?
+description: Cơn đau quặn thận do sỏi được mô tả là một trong những cơn đau dữ dội nhất. Uống đủ nước là cách phòng ngừa đơn giản và hiệu quả nhất.
 date: 2026-12-08
 category: suc-khoe
-imageQuery: "kidney stones"
+imageQuery: kidney stones
 tags:
-  - "sỏi thận"
-  - "thận"
-  - "tiết niệu"
+  - sỏi thận
+  - thận
+  - tiết niệu
 sources:
-  - name: "Wikipedia (English) – Kidney stone disease"
-    url: "https://en.wikipedia.org/wiki/Kidney_stone_disease"
-  - name: "Wikipedia (English) – Renal colic"
-    url: "https://en.wikipedia.org/wiki/Renal_colic"
+  - name: Wikipedia (English) – Kidney stone disease
+    url: https://en.wikipedia.org/wiki/Kidney_stone_disease
+  - name: Wikipedia (English) – Renal colic
+    url: https://en.wikipedia.org/wiki/Renal_colic
+images:
+  - src: /images/soi-than-hinh-thanh-nhu-the-nao-va-lam-sao-phong-ngua/1.jpg
+    alt: Kidney stone 4mm
+    author: Jacek Proszyk
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Kidney_stone_4mm_05.jpg
+  - src: /images/soi-than-hinh-thanh-nhu-the-nao-va-lam-sao-phong-ngua/2.jpg
+    alt: A lenticular kidney stone, excreted by the urine.
+    author: Wenjvn
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Kidney_Stones.jpg
+  - src: /images/soi-than-hinh-thanh-nhu-the-nao-va-lam-sao-phong-ngua/3.jpg
+    alt: Kidney stones
+    author: Jakupica
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Kidney_stones_(_renal_calculi_),_%D0%91%D1%83%D0%B1%D1%80%D0%B5%D0%B6%D0%BD%D0%B8_%D0%BA%D0%B0%D0%BC%D0%B5%D1%9A%D0%B0_6.JPG
 ---
 
 Việt Nam nằm trong khu vực có tỷ lệ mắc **sỏi tiết niệu** khá cao, một phần do khí hậu nóng khiến cơ thể mất nhiều nước. Nhiều người chỉ phát hiện ra mình có sỏi khi bất ngờ lên cơn đau quặn dữ dội.
@@ -23,6 +45,10 @@ Nước tiểu chứa nhiều chất hòa tan như **canxi, oxalat, axit uric, p
 
 Khoảng **80%** sỏi thận là **sỏi canxi**, phần lớn là canxi oxalat. Ngoài ra còn có sỏi axit uric, sỏi nhiễm khuẩn và sỏi cystine.
 
+<!-- auto-img -->
+<figure><img src="/images/soi-than-hinh-thanh-nhu-the-nao-va-lam-sao-phong-ngua/2.jpg" alt="A lenticular kidney stone, excreted by the urine." loading="lazy" /><figcaption>A lenticular kidney stone, excreted by the urine. <span class="credit">Ảnh: Wenjvn / <a href="https://commons.wikimedia.org/wiki/File:Kidney_Stones.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Ai dễ bị sỏi thận?
 
 - **Uống ít nước**, làm việc trong môi trường nóng, ra nhiều mồ hôi.
@@ -30,6 +56,10 @@ Khoảng **80%** sỏi thận là **sỏi canxi**, phần lớn là canxi oxalat
 - **Béo phì**, đái tháo đường, bệnh gút.
 - Tiền sử gia đình có người bị sỏi.
 - Từng bị sỏi: nguy cơ tái phát cao, khoảng một nửa trong vòng 5–10 năm nếu không phòng ngừa.
+
+<!-- auto-img -->
+<figure><img src="/images/soi-than-hinh-thanh-nhu-the-nao-va-lam-sao-phong-ngua/3.jpg" alt="Kidney stones" loading="lazy" /><figcaption>Kidney stones. <span class="credit">Ảnh: Jakupica / <a href="https://commons.wikimedia.org/wiki/File:Kidney_stones_(_renal_calculi_),_%D0%91%D1%83%D0%B1%D1%80%D0%B5%D0%B6%D0%BD%D0%B8_%D0%BA%D0%B0%D0%BC%D0%B5%D1%9A%D0%B0_6.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Triệu chứng
 

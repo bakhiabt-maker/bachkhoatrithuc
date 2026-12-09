@@ -1,21 +1,43 @@
 ---
 title: "Chiếu dời đô năm 1010: vì sao Lý Thái Tổ chọn Thăng Long?"
-description: "Năm 1010, vua Lý Công Uẩn rời Hoa Lư về thành Đại La, đổi tên là Thăng Long. Chiếu dời đô giải thích vì sao đây là vùng đất \"đáng làm kinh đô của muôn đời\"."
+description: Năm 1010, vua Lý Công Uẩn rời Hoa Lư về thành Đại La, đổi tên là Thăng Long. Chiếu dời đô giải thích vì sao đây là vùng đất "đáng làm kinh đô của muôn đời".
 date: 2026-12-09
 category: lich-su
-imageQuery: "Ly Thai To statue Hanoi"
+imageQuery: Ly Thai To statue Hanoi
 tags:
-  - "Lý Thái Tổ"
-  - "Thăng Long"
-  - "Chiếu dời đô"
-  - "nhà Lý"
+  - Lý Thái Tổ
+  - Thăng Long
+  - Chiếu dời đô
+  - nhà Lý
 sources:
-  - name: "Wikipedia – Chiếu dời đô"
-    url: "https://vi.wikipedia.org/wiki/Chiếu_dời_đô"
-  - name: "Wikipedia (English) – Lý Thái Tổ"
-    url: "https://en.wikipedia.org/wiki/Lý_Thái_Tổ"
-  - name: "Wikipedia (English) – Thăng Long"
-    url: "https://en.wikipedia.org/wiki/Thăng_Long"
+  - name: Wikipedia – Chiếu dời đô
+    url: https://vi.wikipedia.org/wiki/Chiếu_dời_đô
+  - name: Wikipedia (English) – Lý Thái Tổ
+    url: https://en.wikipedia.org/wiki/Lý_Thái_Tổ
+  - name: Wikipedia (English) – Thăng Long
+    url: https://en.wikipedia.org/wiki/Thăng_Long
+images:
+  - src: /images/chieu-doi-do-nam-1010-vi-sao-ly-thai-to-chon-thang-long/1.jpg
+    alt: Statue of Lý Thái Tổ in Hanoi, Vietnam.
+    author: William Whyte from Dublin, Ireland
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_L%C3%BD_Th%C3%A1i_T%E1%BB%95_2.jpg
+  - src: /images/chieu-doi-do-nam-1010-vi-sao-ly-thai-to-chon-thang-long/2.jpg
+    alt: La pagode au pilier unique a été érigée en 1049 par le souverain Ly Thai Tong sur un pilier de bois dans le style des anciens temples consac
+    author: Jean-Pierre Dalbéra
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:La_pagode_au_pilier_unique_(Hanoi).jpg
+  - src: /images/chieu-doi-do-nam-1010-vi-sao-ly-thai-to-chon-thang-long/3.jpg
+    alt: A l'origine, la pagode au pilier unique a été érigée en 1049 par le souverain Ly Thai Tong sur un pilier de bois dans le style des anciens t
+    author: dalbera from Paris, France
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Quan_Am_dans_la_pagode_au_pilier_unique_(Hanoi)_(4357357104).jpg
 ---
 
 Mùa thu năm **1010**, vua **Lý Thái Tổ** (Lý Công Uẩn) cùng triều đình rời kinh đô **Hoa Lư** (Ninh Bình) về thành **Đại La**. Tương truyền khi thuyền vua cập bến, có **rồng vàng bay lên**, nên vua đổi tên thành là **Thăng Long**, nghĩa là "rồng bay lên".
@@ -25,6 +47,10 @@ Mùa thu năm **1010**, vua **Lý Thái Tổ** (Lý Công Uẩn) cùng triều �
 Hoa Lư là kinh đô của nhà Đinh và Tiền Lê, được bao bọc bởi **núi đá vôi hiểm trở**. Vị trí này rất thích hợp để **phòng thủ** trong thời kỳ đất nước còn non trẻ, nhiều bất ổn.
 
 Nhưng khi đất nước đã ổn định, Hoa Lư bộc lộ hạn chế: chật hẹp, khó mở rộng, giao thông không thuận lợi, khó phát triển kinh tế và văn hóa.
+
+<!-- auto-img -->
+<figure><img src="/images/chieu-doi-do-nam-1010-vi-sao-ly-thai-to-chon-thang-long/2.jpg" alt="La pagode au pilier unique a été érigée en 1049 par le souverain Ly Thai Tong sur un pilier de bois dans le style des anciens temples consac" loading="lazy" /><figcaption>La pagode au pilier unique a été érigée en 1049 par le souverain Ly Thai Tong sur un pilier de bois dans le style des anciens temples consac. <span class="credit">Ảnh: Jean-Pierre Dalbéra / <a href="https://commons.wikimedia.org/wiki/File:La_pagode_au_pilier_unique_(Hanoi).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Chiếu dời đô
 
@@ -37,6 +63,10 @@ Lý Thái Tổ viết **"Thiên đô chiếu"** (Chiếu dời đô) để giả
 - Muôn vật **"rất mực phong phú tốt tươi"**.
 
 Vua kết luận đây là **"thắng địa"**, nơi hội tụ trọng yếu của bốn phương, **"đáng làm kinh đô bậc nhất của đế vương muôn đời"**.
+
+<!-- auto-img -->
+<figure><img src="/images/chieu-doi-do-nam-1010-vi-sao-ly-thai-to-chon-thang-long/3.jpg" alt="A l'origine, la pagode au pilier unique a été érigée en 1049 par le souverain Ly Thai Tong sur un pilier de bois dans le style des anciens t" loading="lazy" /><figcaption>A l'origine, la pagode au pilier unique a été érigée en 1049 par le souverain Ly Thai Tong sur un pilier de bois dans le style des anciens t. <span class="credit">Ảnh: dalbera from Paris, France / <a href="https://commons.wikimedia.org/wiki/File:Quan_Am_dans_la_pagode_au_pilier_unique_(Hanoi)_(4357357104).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Một tầm nhìn chiến lược
 

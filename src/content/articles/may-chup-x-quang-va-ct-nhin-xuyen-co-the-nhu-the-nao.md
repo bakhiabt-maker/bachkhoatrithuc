@@ -1,20 +1,40 @@
 ---
-title: "Máy chụp X-quang và CT nhìn xuyên cơ thể như thế nào?"
-description: "Tia X đi xuyên qua mô mềm nhưng bị xương chặn lại, tạo nên tấm phim quen thuộc. Máy CT chụp hàng trăm góc rồi dùng máy tính dựng lại từng lát cắt cơ thể."
+title: Máy chụp X-quang và CT nhìn xuyên cơ thể như thế nào?
+description: Tia X đi xuyên qua mô mềm nhưng bị xương chặn lại, tạo nên tấm phim quen thuộc. Máy CT chụp hàng trăm góc rồi dùng máy tính dựng lại từng lát cắt cơ thể.
 date: 2026-12-07
 category: cong-nghe
-imageQuery: "CT scanner hospital"
+imageQuery: CT scanner hospital
 tags:
-  - "X-quang"
-  - "CT"
-  - "y tế"
+  - X-quang
+  - CT
+  - y tế
 sources:
-  - name: "Wikipedia (English) – X-ray"
-    url: "https://en.wikipedia.org/wiki/X-ray"
-  - name: "Wikipedia (English) – CT scan"
-    url: "https://en.wikipedia.org/wiki/CT_scan"
-  - name: "Wikipedia (English) – Wilhelm Röntgen"
-    url: "https://en.wikipedia.org/wiki/Wilhelm_Röntgen"
+  - name: Wikipedia (English) – X-ray
+    url: https://en.wikipedia.org/wiki/X-ray
+  - name: Wikipedia (English) – CT scan
+    url: https://en.wikipedia.org/wiki/CT_scan
+  - name: Wikipedia (English) – Wilhelm Röntgen
+    url: https://en.wikipedia.org/wiki/Wilhelm_Röntgen
+images:
+  - src: /images/may-chup-x-quang-va-ct-nhin-xuyen-co-the-nhu-the-nao/1.jpg
+    alt: Mobile CT scanner, Mount Stuart Hospital
+    author: Derek Harper
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Mobile_CT_scanner,_Mount_Stuart_Hospital_-_geograph.org.uk_-_4860006.jpg
+  - src: /images/may-chup-x-quang-va-ct-nhin-xuyen-co-the-nhu-the-nao/2.jpg
+    alt: Members of the Craig Joint Theatre Hospital staff pull the plastic off of a brand new computerized tomography scanner in preparation for use
+    author: Senior Airman Cierra Presentado
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Craig_Joint_Theater_Hospital_receives_exclusive_new_CT_scanner_150724-F-QU482-016.jpg
+  - src: /images/may-chup-x-quang-va-ct-nhin-xuyen-co-the-nhu-the-nao/3.jpg
+    alt: The Craig Joint Theater Hospital recently received a new high tech computerized tomography scanner to further support the mission here at Ba
+    author: Senior Airman Cierra Presentado
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Craig_Joint_Theater_Hospital_receives_exclusive_new_CT_scanner_150724-F-QU482-002.jpg
 ---
 
 Chỉ trong vài giây, bác sĩ có thể nhìn thấy xương gãy, phổi viêm hay khối u bên trong cơ thể mà không cần phẫu thuật. Đó là nhờ **tia X**, một trong những khám phá quan trọng nhất của y học hiện đại.
@@ -25,6 +45,10 @@ Tháng 11/**1895**, nhà vật lý Đức **Wilhelm Röntgen** thí nghiệm v�
 
 Bức ảnh X-quang đầu tiên nổi tiếng là **bàn tay vợ ông**, Anna Bertha, thấy rõ xương và chiếc nhẫn cưới. Röntgen nhận **giải Nobel Vật lý đầu tiên** năm 1901.
 
+<!-- auto-img -->
+<figure><img src="/images/may-chup-x-quang-va-ct-nhin-xuyen-co-the-nhu-the-nao/2.jpg" alt="Members of the Craig Joint Theatre Hospital staff pull the plastic off of a brand new computerized tomography scanner in preparation for use" loading="lazy" /><figcaption>Members of the Craig Joint Theatre Hospital staff pull the plastic off of a brand new computerized tomography scanner in preparation for use. <span class="credit">Ảnh: Senior Airman Cierra Presentado / <a href="https://commons.wikimedia.org/wiki/File:Craig_Joint_Theater_Hospital_receives_exclusive_new_CT_scanner_150724-F-QU482-016.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Chụp X-quang hoạt động thế nào?
 
 Tia X là sóng điện từ giống ánh sáng nhưng có **năng lượng cao hơn nhiều**, nên đi xuyên được qua cơ thể.
@@ -34,6 +58,10 @@ Tia X là sóng điện từ giống ánh sáng nhưng có **năng lượng cao 
 - **Không khí** trong phổi gần như không cản tia X.
 
 Phía sau cơ thể là tấm phim hoặc cảm biến kỹ thuật số. Chỗ tia X đi qua nhiều sẽ **tối**, chỗ bị cản sẽ **sáng**. Vì vậy xương hiện màu trắng, phổi màu đen.
+
+<!-- auto-img -->
+<figure><img src="/images/may-chup-x-quang-va-ct-nhin-xuyen-co-the-nhu-the-nao/3.jpg" alt="The Craig Joint Theater Hospital recently received a new high tech computerized tomography scanner to further support the mission here at Ba" loading="lazy" /><figcaption>The Craig Joint Theater Hospital recently received a new high tech computerized tomography scanner to further support the mission here at Ba. <span class="credit">Ảnh: Senior Airman Cierra Presentado / <a href="https://commons.wikimedia.org/wiki/File:Craig_Joint_Theater_Hospital_receives_exclusive_new_CT_scanner_150724-F-QU482-002.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Máy CT: chụp lát cắt
 

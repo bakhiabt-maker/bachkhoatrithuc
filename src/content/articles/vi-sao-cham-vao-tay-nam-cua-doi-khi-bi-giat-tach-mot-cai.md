@@ -1,18 +1,26 @@
 ---
-title: "Vì sao chạm vào tay nắm cửa đôi khi bị giật \"tách\" một cái?"
-description: "Những cú giật nhẹ vào mùa hanh khô là do tĩnh điện. Cơ thể ta tích điện khi cọ xát với thảm, quần áo rồi phóng điện khi chạm vào kim loại."
+title: Vì sao chạm vào tay nắm cửa đôi khi bị giật "tách" một cái?
+description: Những cú giật nhẹ vào mùa hanh khô là do tĩnh điện. Cơ thể ta tích điện khi cọ xát với thảm, quần áo rồi phóng điện khi chạm vào kim loại.
 date: 2026-12-09
 category: khoa-hoc
-imageQuery: "static electricity balloon hair"
+imageQuery: static electricity balloon hair
 tags:
-  - "tĩnh điện"
-  - "điện"
-  - "vật lý"
+  - tĩnh điện
+  - điện
+  - vật lý
 sources:
-  - name: "Wikipedia (English) – Static electricity"
-    url: "https://en.wikipedia.org/wiki/Static_electricity"
-  - name: "Wikipedia (English) – Triboelectric effect"
-    url: "https://en.wikipedia.org/wiki/Triboelectric_effect"
+  - name: Wikipedia (English) – Static electricity
+    url: https://en.wikipedia.org/wiki/Static_electricity
+  - name: Wikipedia (English) – Triboelectric effect
+    url: https://en.wikipedia.org/wiki/Triboelectric_effect
+images:
+  - src: /images/vi-sao-cham-vao-tay-nam-cua-doi-khi-bi-giat-tach-mot-cai/1.jpg
+    alt: demonstration of attractive electric force between hair and balloon
+    author: MikeRun
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Attractive-electric-force-between-hair-and-balloon.jpg
 ---
 
 Bạn bước ra khỏi xe ô tô, chạm tay vào cửa và bị giật "tách" một cái. Hoặc khi cởi áo len, bạn nghe lách tách và thấy tóc dựng đứng. Đó là **tĩnh điện**, hiện tượng đã được người Hy Lạp cổ đại ghi nhận từ hơn 2.500 năm trước.

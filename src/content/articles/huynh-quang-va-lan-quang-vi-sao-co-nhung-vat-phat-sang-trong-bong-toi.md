@@ -1,20 +1,41 @@
 ---
 title: "Huỳnh quang và lân quang: vì sao có những vật phát sáng trong bóng tối?"
-description: "Kim đồng hồ dạ quang, áo phản quang, nước bổ có ga dưới đèn tím... Các chất này hấp thụ năng lượng rồi nhả ra dưới dạng ánh sáng, nhanh hoặc chậm."
+description: Kim đồng hồ dạ quang, áo phản quang, nước bổ có ga dưới đèn tím... Các chất này hấp thụ năng lượng rồi nhả ra dưới dạng ánh sáng, nhanh hoặc chậm.
 date: 2026-12-07
 category: khoa-hoc
-imageQuery: "glow in the dark phosphorescence"
+imageQuery: glow in the dark phosphorescence
 tags:
-  - "huỳnh quang"
-  - "lân quang"
-  - "ánh sáng"
+  - huỳnh quang
+  - lân quang
+  - ánh sáng
 sources:
-  - name: "Wikipedia (English) – Fluorescence"
-    url: "https://en.wikipedia.org/wiki/Fluorescence"
-  - name: "Wikipedia (English) – Phosphorescence"
-    url: "https://en.wikipedia.org/wiki/Phosphorescence"
-  - name: "Wikipedia (English) – Strontium aluminate"
-    url: "https://en.wikipedia.org/wiki/Strontium_aluminate"
+  - name: Wikipedia (English) – Fluorescence
+    url: https://en.wikipedia.org/wiki/Fluorescence
+  - name: Wikipedia (English) – Phosphorescence
+    url: https://en.wikipedia.org/wiki/Phosphorescence
+  - name: Wikipedia (English) – Strontium aluminate
+    url: https://en.wikipedia.org/wiki/Strontium_aluminate
+images:
+  - src: /images/huynh-quang-va-lan-quang-vi-sao-co-nhung-vat-phat-sang-trong-bong-toi/1.jpg
+    alt: Glow-in-the-dark record
+    author: Ptkfgs
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Moam_moon_glow.jpg
+  - src: /images/huynh-quang-va-lan-quang-vi-sao-co-nhung-vat-phat-sang-trong-bong-toi/2.jpg
+    alt: Engineer Hydrocarbon NEDU day/night.
+    author: BALL Watch Company
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:DC3026A-SC-BK_night.jpg
+  - src: /images/huynh-quang-va-lan-quang-vi-sao-co-nhung-vat-phat-sang-trong-bong-toi/3.jpg
+    alt: Yes, this one is *glowing in the dark* after UV exposure.
+    author: Leland Green...
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Hackmanite_-_Phosphorescence.jpg
 ---
 
 Những ngôi sao dán trần nhà phát sáng xanh lục sau khi tắt đèn, chiếc áo trắng sáng rực dưới đèn tím ở vũ trường, hay vạch kẻ trên áo của công nhân vệ sinh lấp lánh trong đêm. Tất cả là nhờ hiện tượng **phát quang**.
@@ -29,6 +50,10 @@ Cả **huỳnh quang** và **lân quang** đều hoạt động theo nguyên lý
 
 Điểm khác nhau là **tốc độ** nhả ánh sáng.
 
+<!-- auto-img -->
+<figure><img src="/images/huynh-quang-va-lan-quang-vi-sao-co-nhung-vat-phat-sang-trong-bong-toi/2.jpg" alt="Engineer Hydrocarbon NEDU day/night." loading="lazy" /><figcaption>Engineer Hydrocarbon NEDU day/night. <span class="credit">Ảnh: BALL Watch Company / <a href="https://commons.wikimedia.org/wiki/File:DC3026A-SC-BK_night.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Huỳnh quang: sáng ngay, tắt ngay
 
 Với chất **huỳnh quang**, electron quay về trạng thái ban đầu **gần như ngay lập tức**, chỉ trong khoảng một phần tỷ giây. Vật chỉ phát sáng khi đang được chiếu sáng, tắt nguồn sáng là tắt.
@@ -40,6 +65,10 @@ Ví dụ:
 - **Nước bổ** (tonic) có chứa **quinine** phát sáng xanh lam dưới đèn tím.
 - **Tiền giấy** có những chi tiết bảo an chỉ hiện ra dưới đèn cực tím.
 - **Bóng đèn huỳnh quang** (đèn tuýp): hơi thủy ngân phát tia cực tím, lớp bột phủ trong ống biến nó thành ánh sáng trắng.
+
+<!-- auto-img -->
+<figure><img src="/images/huynh-quang-va-lan-quang-vi-sao-co-nhung-vat-phat-sang-trong-bong-toi/3.jpg" alt="Yes, this one is *glowing in the dark* after UV exposure." loading="lazy" /><figcaption>Yes, this one is *glowing in the dark* after UV exposure. <span class="credit">Ảnh: Leland Green... / <a href="https://commons.wikimedia.org/wiki/File:Hackmanite_-_Phosphorescence.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Lân quang: sáng lâu sau khi tắt đèn
 

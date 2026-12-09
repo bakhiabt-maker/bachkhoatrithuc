@@ -1,20 +1,40 @@
 ---
-title: "Một ngày trên các hành tinh dài bao lâu?"
-description: "Một ngày trên Sao Mộc chỉ khoảng 10 giờ, còn một ngày trên Sao Kim còn dài hơn cả một năm của nó. Mỗi hành tinh có \"đồng hồ\" riêng rất khác nhau."
+title: Một ngày trên các hành tinh dài bao lâu?
+description: Một ngày trên Sao Mộc chỉ khoảng 10 giờ, còn một ngày trên Sao Kim còn dài hơn cả một năm của nó. Mỗi hành tinh có "đồng hồ" riêng rất khác nhau.
 date: 2026-12-08
 category: vu-tru
-imageQuery: "solar system planets scale"
+imageQuery: solar system planets scale
 tags:
-  - "hành tinh"
-  - "Hệ Mặt Trời"
-  - "thời gian"
+  - hành tinh
+  - Hệ Mặt Trời
+  - thời gian
 sources:
-  - name: "Wikipedia (English) – Day"
-    url: "https://en.wikipedia.org/wiki/Day"
-  - name: "Wikipedia (English) – Rotation period"
-    url: "https://en.wikipedia.org/wiki/Rotation_period"
-  - name: "Wikipedia (English) – Solar System"
-    url: "https://en.wikipedia.org/wiki/Solar_System"
+  - name: Wikipedia (English) – Day
+    url: https://en.wikipedia.org/wiki/Day
+  - name: Wikipedia (English) – Rotation period
+    url: https://en.wikipedia.org/wiki/Rotation_period
+  - name: Wikipedia (English) – Solar System
+    url: https://en.wikipedia.org/wiki/Solar_System
+images:
+  - src: /images/mot-ngay-tren-cac-hanh-tinh-dai-bao-lau/1.jpg
+    alt: Moons of solar system scaled to Earth's Moon
+    author: Originally uploaded from NASA by Bricktop ; edited by Deuar , KFP , TotoBaggins
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Moons_of_solar_system_v7.jpg
+  - src: /images/mot-ngay-tren-cac-hanh-tinh-dai-bao-lau/2.jpg
+    alt: This full-disc image of Jupiter was taken on 21 April 2014 with Hubble's Wide Field Camera 3 (WFC3).
+    author: "File:Solar system scale 2 wide.jpg : * File:Solar system scale.jpg : Lunar and P"
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Solar_system_scale_edit.jpg
+  - src: /images/mot-ngay-tren-cac-hanh-tinh-dai-bao-lau/3.jpg
+    alt: This image is unique in that it shows both the sizes and distances of the Solar System to scale.
+    author: Tdadamemd
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Solar_System_to_Scale_to_a_Football_Field.jpg
 ---
 
 Trên Trái Đất, một ngày dài **24 giờ** và một năm có **365 ngày**. Nhưng nếu sống trên các hành tinh khác, bạn sẽ có lịch hoàn toàn khác.
@@ -23,6 +43,10 @@ Trên Trái Đất, một ngày dài **24 giờ** và một năm có **365 ngày
 
 - **Một ngày (ngày Mặt Trời)**: khoảng thời gian từ lúc Mặt Trời ở điểm cao nhất trên bầu trời đến lần tiếp theo. Nó phụ thuộc chủ yếu vào tốc độ **tự quay** của hành tinh.
 - **Một năm**: thời gian hành tinh **quay một vòng quanh Mặt Trời**.
+
+<!-- auto-img -->
+<figure><img src="/images/mot-ngay-tren-cac-hanh-tinh-dai-bao-lau/2.jpg" alt="This full-disc image of Jupiter was taken on 21 April 2014 with Hubble's Wide Field Camera 3 (WFC3)." loading="lazy" /><figcaption>This full-disc image of Jupiter was taken on 21 April 2014 with Hubble's Wide Field Camera 3 (WFC3). <span class="credit">Ảnh: File:Solar system scale 2 wide.jpg : * File:Solar system scale.jpg : Lunar and P / <a href="https://commons.wikimedia.org/wiki/File:Solar_system_scale_edit.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Bảng so sánh
 
@@ -61,6 +85,10 @@ Trên Trái Đất, một ngày dài **24 giờ** và một năm có **365 ngày
 **Sao Hải Vương**
 - Một ngày: khoảng **16 giờ**.
 - Một năm: khoảng **165 năm** Trái Đất.
+
+<!-- auto-img -->
+<figure><img src="/images/mot-ngay-tren-cac-hanh-tinh-dai-bao-lau/3.jpg" alt="This image is unique in that it shows both the sizes and distances of the Solar System to scale." loading="lazy" /><figcaption>This image is unique in that it shows both the sizes and distances of the Solar System to scale. <span class="credit">Ảnh: Tdadamemd / <a href="https://commons.wikimedia.org/wiki/File:Solar_System_to_Scale_to_a_Football_Field.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Đo ngày trên hành tinh khí thế nào?
 

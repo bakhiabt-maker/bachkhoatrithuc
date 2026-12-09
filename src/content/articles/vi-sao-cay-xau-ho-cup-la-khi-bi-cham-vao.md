@@ -1,18 +1,40 @@
 ---
-title: "Vì sao cây xấu hổ cụp lá khi bị chạm vào?"
-description: "Chỉ một cái chạm nhẹ, lá cây xấu hổ khép lại trong vài giây. Bí mật nằm ở những \"chiếc gối nước\" ở gốc lá có thể xả nước rất nhanh."
+title: Vì sao cây xấu hổ cụp lá khi bị chạm vào?
+description: Chỉ một cái chạm nhẹ, lá cây xấu hổ khép lại trong vài giây. Bí mật nằm ở những "chiếc gối nước" ở gốc lá có thể xả nước rất nhanh.
 date: 2026-12-08
 category: sinh-hoc
-imageQuery: "Mimosa pudica leaves"
+imageQuery: Mimosa pudica leaves
 tags:
-  - "cây xấu hổ"
-  - "thực vật"
-  - "trinh nữ"
+  - cây xấu hổ
+  - thực vật
+  - trinh nữ
 sources:
-  - name: "Wikipedia (English) – Mimosa pudica"
-    url: "https://en.wikipedia.org/wiki/Mimosa_pudica"
-  - name: "Wikipedia (English) – Pulvinus"
-    url: "https://en.wikipedia.org/wiki/Pulvinus"
+  - name: Wikipedia (English) – Mimosa pudica
+    url: https://en.wikipedia.org/wiki/Mimosa_pudica
+  - name: Wikipedia (English) – Pulvinus
+    url: https://en.wikipedia.org/wiki/Pulvinus
+images:
+  - src: /images/vi-sao-cay-xau-ho-cup-la-khi-bi-cham-vao/1.jpg
+    alt: Close up shot of four Mimosa pudica leaves, three of them open and one partially closed
+    author: NonNerd
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Mimosa_pudica_leaves_close_up.jpg
+  - src: /images/vi-sao-cay-xau-ho-cup-la-khi-bi-cham-vao/2.jpg
+    alt: Mimosa pudica_flowers and leaves
+    author: Vijayanrajapuram
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Mimosa_pudica_flowers_and_leaves_vijayanrajapuram_03.jpg
+  - src: /images/vi-sao-cay-xau-ho-cup-la-khi-bi-cham-vao/3.jpg
+    alt: Mimosa pudica is commonly known as sensitive plant.
+    author: John Tann from Sydney, Australia
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Mimosa_pudica_leaves_(5731553284).jpg
 ---
 
 Hồi nhỏ, nhiều người từng thích thú chạm vào những chiếc lá cây **xấu hổ** (còn gọi là cây trinh nữ, cây mắc cỡ) mọc ven đường để xem chúng cụp lại. Thực vật vốn được coi là "bất động", vậy sao loài cây này lại phản ứng nhanh như vậy?
@@ -20,6 +42,10 @@ Hồi nhỏ, nhiều người từng thích thú chạm vào những chiếc lá
 ## Những chiếc gối nước
 
 Ở gốc mỗi lá và mỗi lá chét của cây xấu hổ có một chỗ phình nhỏ gọi là **thể gối**. Bên trong là những tế bào chứa đầy nước, căng phồng như những quả bóng, giữ cho lá xòe ra.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-cay-xau-ho-cup-la-khi-bi-cham-vao/2.jpg" alt="Mimosa pudica_flowers and leaves" loading="lazy" /><figcaption>Mimosa pudica_flowers and leaves. <span class="credit">Ảnh: Vijayanrajapuram / <a href="https://commons.wikimedia.org/wiki/File:Mimosa_pudica_flowers_and_leaves_vijayanrajapuram_03.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Chuỗi phản ứng trong vài giây
 
@@ -30,6 +56,10 @@ Hồi nhỏ, nhiều người từng thích thú chạm vào những chiếc lá
 5. Một phía thể gối xẹp xuống, lá chét **khép lại** và cuống lá **rủ xuống**.
 
 Nếu chạm mạnh hơn, tín hiệu lan rộng và cả cành lá có thể cụp xuống. Khoảng **10–20 phút** sau, các tế bào hút nước trở lại và lá từ từ xòe ra.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-cay-xau-ho-cup-la-khi-bi-cham-vao/3.jpg" alt="Mimosa pudica is commonly known as sensitive plant." loading="lazy" /><figcaption>Mimosa pudica is commonly known as sensitive plant. <span class="credit">Ảnh: John Tann from Sydney, Australia / <a href="https://commons.wikimedia.org/wiki/File:Mimosa_pudica_leaves_(5731553284).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Vì sao cây lại làm vậy?
 

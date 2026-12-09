@@ -1,20 +1,27 @@
 ---
-title: "Sao lùn trắng – \"xác\" của những ngôi sao như Mặt Trời"
-description: "Một thìa vật chất sao lùn trắng nặng hàng tấn. Đây là số phận cuối cùng của hơn 97% ngôi sao trong Dải Ngân Hà, kể cả Mặt Trời của chúng ta."
+title: Sao lùn trắng – "xác" của những ngôi sao như Mặt Trời
+description: Một thìa vật chất sao lùn trắng nặng hàng tấn. Đây là số phận cuối cùng của hơn 97% ngôi sao trong Dải Ngân Hà, kể cả Mặt Trời của chúng ta.
 date: 2026-12-09
 category: vu-tru
-imageQuery: "Sirius B white dwarf Hubble"
+imageQuery: Sirius B white dwarf Hubble
 tags:
-  - "sao lùn trắng"
-  - "ngôi sao"
-  - "Mặt Trời"
+  - sao lùn trắng
+  - ngôi sao
+  - Mặt Trời
 sources:
-  - name: "Wikipedia (English) – White dwarf"
-    url: "https://en.wikipedia.org/wiki/White_dwarf"
-  - name: "Wikipedia (English) – Sirius"
-    url: "https://en.wikipedia.org/wiki/Sirius"
-  - name: "Wikipedia (English) – Chandrasekhar limit"
-    url: "https://en.wikipedia.org/wiki/Chandrasekhar_limit"
+  - name: Wikipedia (English) – White dwarf
+    url: https://en.wikipedia.org/wiki/White_dwarf
+  - name: Wikipedia (English) – Sirius
+    url: https://en.wikipedia.org/wiki/Sirius
+  - name: Wikipedia (English) – Chandrasekhar limit
+    url: https://en.wikipedia.org/wiki/Chandrasekhar_limit
+images:
+  - src: /images/sao-lun-trang-xac-cua-nhung-ngoi-sao-nhu-mat-troi/1.jpg
+    alt: This picture is an artist's impression showing how the binary star system of Sirius A and its diminutive blue companion, Sirius B, might app
+    author: NASA, ESA and G. Bacon (STScI)
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Sirius_A_and_B_artwork.jpg
 ---
 
 Sao Thiên Lang (**Sirius**), ngôi sao sáng nhất bầu trời đêm, có một người bạn đồng hành nhỏ bé tên **Sirius B**. Nó chỉ to cỡ Trái Đất nhưng nặng ngang **Mặt Trời**. Sirius B là một **sao lùn trắng**.

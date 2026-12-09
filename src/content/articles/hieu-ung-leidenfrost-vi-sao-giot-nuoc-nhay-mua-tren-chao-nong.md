@@ -1,16 +1,31 @@
 ---
-title: "Hiệu ứng Leidenfrost: vì sao giọt nước \"nhảy múa\" trên chảo nóng?"
-description: "Nhỏ nước lên chảo vừa ấm, nó sôi xèo xèo và bay hơi ngay. Nhưng trên chảo thật nóng, giọt nước lại lăn tròn và tồn tại lâu hơn nhiều. Lý do là một lớp hơi mỏng làm \"đệm\"."
+title: 'Hiệu ứng Leidenfrost: vì sao giọt nước "nhảy múa" trên chảo nóng?'
+description: Nhỏ nước lên chảo vừa ấm, nó sôi xèo xèo và bay hơi ngay. Nhưng trên chảo thật nóng, giọt nước lại lăn tròn và tồn tại lâu hơn nhiều. Lý do là một lớp hơi mỏng làm "đệm".
 date: 2026-12-09
 category: khoa-hoc
-imageQuery: "Leidenfrost effect water droplet"
+imageQuery: Leidenfrost effect water droplet
 tags:
-  - "hiệu ứng Leidenfrost"
-  - "nhiệt"
-  - "vật lý"
+  - hiệu ứng Leidenfrost
+  - nhiệt
+  - vật lý
 sources:
-  - name: "Wikipedia (English) – Leidenfrost effect"
-    url: "https://en.wikipedia.org/wiki/Leidenfrost_effect"
+  - name: Wikipedia (English) – Leidenfrost effect
+    url: https://en.wikipedia.org/wiki/Leidenfrost_effect
+images:
+  - src: /images/hieu-ung-leidenfrost-vi-sao-giot-nuoc-nhay-mua-tren-chao-nong/1.jpg
+    alt: A water droplet experiencing Leidenfrost effect on a hot stove hot plate.
+    author: Cryonic07
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Water_droplet_Leidenfrost_effect_cropped.JPG
+  - src: /images/hieu-ung-leidenfrost-vi-sao-giot-nuoc-nhay-mua-tren-chao-nong/2.jpg
+    alt: Deformation of a PDMS sheet by water drop
+    author: Ylin98
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Deformed_PDMS_by_droplet.jpg
 ---
 
 Một mẹo của đầu bếp để kiểm tra chảo đã đủ nóng chưa: nhỏ vài giọt nước lên chảo. Nếu giọt nước **lăn tròn, nhảy nhót** như hạt thủy ngân thay vì sôi xèo xèo, chảo đã đủ nóng. Hiện tượng này gọi là **hiệu ứng Leidenfrost**.
@@ -23,6 +38,10 @@ Hãy tưởng tượng thí nghiệm sau:
 - Chảo ở khoảng **200°C trở lên**: giọt nước tách thành những giọt tròn, **lướt đi** trên mặt chảo và có thể tồn tại **hàng chục giây** đến hơn một phút.
 
 Chảo nóng hơn mà nước lại bay hơi chậm hơn. Nghe có vẻ vô lý!
+
+<!-- auto-img -->
+<figure><img src="/images/hieu-ung-leidenfrost-vi-sao-giot-nuoc-nhay-mua-tren-chao-nong/2.jpg" alt="Deformation of a PDMS sheet by water drop" loading="lazy" /><figcaption>Deformation of a PDMS sheet by water drop. <span class="credit">Ảnh: Ylin98 / <a href="https://commons.wikimedia.org/wiki/File:Deformed_PDMS_by_droplet.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Lớp đệm hơi nước
 

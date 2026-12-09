@@ -1,16 +1,37 @@
 ---
 title: "Hiệu ứng Mpemba: nước nóng có đóng băng nhanh hơn nước lạnh?"
-description: "Một học sinh Tanzania năm 1963 phát hiện kem làm từ sữa nóng đông nhanh hơn sữa nguội. Đến nay, các nhà khoa học vẫn tranh cãi về hiện tượng kỳ lạ này."
+description: Một học sinh Tanzania năm 1963 phát hiện kem làm từ sữa nóng đông nhanh hơn sữa nguội. Đến nay, các nhà khoa học vẫn tranh cãi về hiện tượng kỳ lạ này.
 date: 2026-12-07
 category: khoa-hoc
-imageQuery: "ice cubes freezing"
+imageQuery: ice cubes freezing
 tags:
-  - "hiệu ứng Mpemba"
-  - "nước"
-  - "vật lý"
+  - hiệu ứng Mpemba
+  - nước
+  - vật lý
 sources:
-  - name: "Wikipedia (English) – Mpemba effect"
-    url: "https://en.wikipedia.org/wiki/Mpemba_effect"
+  - name: Wikipedia (English) – Mpemba effect
+    url: https://en.wikipedia.org/wiki/Mpemba_effect
+images:
+  - src: /images/hieu-ung-mpemba-nuoc-nong-co-dong-bang-nhanh-hon-nuoc-lanh/1.jpg
+    alt: Eiswürfelformen aus Silikon
+    author: Gmhofmann
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Eiswuerfelform-silikon.jpg
+  - src: /images/hieu-ung-mpemba-nuoc-nong-co-dong-bang-nhanh-hon-nuoc-lanh/2.jpg
+    alt: In April, 2013, the University of Georgia, Land Trust for the Little Tennessee, and a host of other partners organized Macon County’s, N.C.’
+    author: U.S. Fish and Wildlife Service Southeast Region
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Studying_bugs_in_the_ice_cube_tray_(8695416809).jpg
+  - src: /images/hieu-ung-mpemba-nuoc-nong-co-dong-bang-nhanh-hon-nuoc-lanh/3.jpg
+    alt: I have no idea why did I took this photo.
+    author: Philsacor
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Bottles_of_water_and_a_tray_of_ice_cubes_inside_a_fridge_freezer.jpg
 ---
 
 Nghe có vẻ vô lý: nước nóng phải nguội xuống bằng nước lạnh trước rồi mới đóng băng, vậy sao lại có thể đông nhanh hơn? Thế nhưng, hiện tượng này đã được ghi nhận từ thời **Aristotle** và đến nay vẫn còn là một câu đố.
@@ -21,10 +42,18 @@ Năm **1963**, **Erasto Mpemba**, một học sinh trung học ở **Tanzania**,
 
 Khi Mpemba hỏi thầy giáo vật lý, cậu bị chế giễu. Nhưng năm 1969, cậu cùng giáo sư **Denis Osborne** công bố kết quả thí nghiệm trên một tạp chí khoa học. Từ đó, hiện tượng được gọi là **hiệu ứng Mpemba**.
 
+<!-- auto-img -->
+<figure><img src="/images/hieu-ung-mpemba-nuoc-nong-co-dong-bang-nhanh-hon-nuoc-lanh/2.jpg" alt="In April, 2013, the University of Georgia, Land Trust for the Little Tennessee, and a host of other partners organized Macon County’s, N.C.’" loading="lazy" /><figcaption>In April, 2013, the University of Georgia, Land Trust for the Little Tennessee, and a host of other partners organized Macon County’s, N.C.’. <span class="credit">Ảnh: U.S. Fish and Wildlife Service Southeast Region / <a href="https://commons.wikimedia.org/wiki/File:Studying_bugs_in_the_ice_cube_tray_(8695416809).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Những người đi trước
 
 - **Aristotle** (thế kỷ 4 TCN) viết rằng người ta làm nóng nước trước để nó đông nhanh hơn.
 - **Francis Bacon** và **René Descartes** ở thế kỷ 17 cũng ghi nhận hiện tượng tương tự.
+
+<!-- auto-img -->
+<figure><img src="/images/hieu-ung-mpemba-nuoc-nong-co-dong-bang-nhanh-hon-nuoc-lanh/3.jpg" alt="I have no idea why did I took this photo." loading="lazy" /><figcaption>I have no idea why did I took this photo. <span class="credit">Ảnh: Philsacor / <a href="https://commons.wikimedia.org/wiki/File:Bottles_of_water_and_a_tray_of_ice_cubes_inside_a_fridge_freezer.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Các giả thuyết giải thích
 

@@ -1,20 +1,41 @@
 ---
-title: "Cát trên bãi biển từ đâu mà có?"
-description: "Mỗi hạt cát là một mảnh vụn của núi đá, vỏ sò hay san hô đã trải qua hành trình dài hàng nghìn năm. Màu cát kể lại câu chuyện về nguồn gốc của nó."
+title: Cát trên bãi biển từ đâu mà có?
+description: Mỗi hạt cát là một mảnh vụn của núi đá, vỏ sò hay san hô đã trải qua hành trình dài hàng nghìn năm. Màu cát kể lại câu chuyện về nguồn gốc của nó.
 date: 2026-12-08
 category: trai-dat
-imageQuery: "sand grains macro"
+imageQuery: sand grains macro
 tags:
-  - "cát"
-  - "bãi biển"
-  - "địa chất"
+  - cát
+  - bãi biển
+  - địa chất
 sources:
-  - name: "Wikipedia (English) – Sand"
-    url: "https://en.wikipedia.org/wiki/Sand"
-  - name: "Wikipedia (English) – Beach"
-    url: "https://en.wikipedia.org/wiki/Beach"
-  - name: "Wikipedia (English) – Parrotfish"
-    url: "https://en.wikipedia.org/wiki/Parrotfish"
+  - name: Wikipedia (English) – Sand
+    url: https://en.wikipedia.org/wiki/Sand
+  - name: Wikipedia (English) – Beach
+    url: https://en.wikipedia.org/wiki/Beach
+  - name: Wikipedia (English) – Parrotfish
+    url: https://en.wikipedia.org/wiki/Parrotfish
+images:
+  - src: /images/cat-tren-bai-bien-tu-dau-ma-co/1.jpg
+    alt: Macrophotography of grains of sand in polarised ligth
+    author: Jojowikiscience
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Macrophotography_of_grains_of_sand_in_polarised_ligth.jpg
+  - src: /images/cat-tren-bai-bien-tu-dau-ma-co/2.jpg
+    alt: Macro image of sand grains
+    author: Ypiyush22
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Closeup_of_sand.jpg
+  - src: /images/cat-tren-bai-bien-tu-dau-ma-co/3.jpg
+    alt: Macro shot of a mite in very fine grained sand.
+    author: No machine-readable author provided. Cornergraf assumed (based on copyright clai
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Mite_(Parasitengona)_in_sand.jpg
 ---
 
 Nằm dài trên bãi biển Nha Trang hay Phú Quốc, ít ai nghĩ rằng mỗi hạt cát dưới chân mình đã trải qua một hành trình rất dài. Cát được tạo ra từ những thứ đa dạng hơn ta tưởng.
@@ -22,6 +43,10 @@ Nằm dài trên bãi biển Nha Trang hay Phú Quốc, ít ai nghĩ rằng mỗ
 ## Cát là gì?
 
 Theo các nhà địa chất, **cát** là những hạt rắn có đường kính từ khoảng **0,0625 mm đến 2 mm**. Hạt nhỏ hơn là **bùn, phù sa**, hạt lớn hơn là **sỏi**.
+
+<!-- auto-img -->
+<figure><img src="/images/cat-tren-bai-bien-tu-dau-ma-co/2.jpg" alt="Macro image of sand grains" loading="lazy" /><figcaption>Macro image of sand grains. <span class="credit">Ảnh: Ypiyush22 / <a href="https://commons.wikimedia.org/wiki/File:Closeup_of_sand.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Nguồn gốc 1: núi đá bị bào mòn
 
@@ -33,6 +58,10 @@ Phần lớn cát trên thế giới đến từ **đá trên đất liền**, �
 4. **Sóng và dòng hải lưu** tiếp tục mài, sắp xếp và đưa cát lên bờ.
 
 Vì vậy, thành phần phổ biến nhất của cát là **thạch anh** (silica), thường có màu trắng, vàng nhạt hoặc trong suốt.
+
+<!-- auto-img -->
+<figure><img src="/images/cat-tren-bai-bien-tu-dau-ma-co/3.jpg" alt="Macro shot of a mite in very fine grained sand." loading="lazy" /><figcaption>Macro shot of a mite in very fine grained sand. <span class="credit">Ảnh: No machine-readable author provided. Cornergraf assumed (based on copyright clai / <a href="https://commons.wikimedia.org/wiki/File:Mite_(Parasitengona)_in_sand.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Nguồn gốc 2: sinh vật biển
 

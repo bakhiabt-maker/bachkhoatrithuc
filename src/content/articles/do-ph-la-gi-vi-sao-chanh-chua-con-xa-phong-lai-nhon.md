@@ -1,19 +1,41 @@
 ---
-title: "Độ pH là gì? Vì sao chanh chua còn xà phòng lại nhờn?"
-description: "Thang pH từ 0 đến 14 cho biết một chất có tính axit hay bazơ. Nó quan trọng từ cốc nước chanh, dạ dày ta cho tới đất trồng và đại dương."
+title: Độ pH là gì? Vì sao chanh chua còn xà phòng lại nhờn?
+description: Thang pH từ 0 đến 14 cho biết một chất có tính axit hay bazơ. Nó quan trọng từ cốc nước chanh, dạ dày ta cho tới đất trồng và đại dương.
 date: 2026-12-08
 category: khoa-hoc
-imageQuery: "pH scale indicator"
+imageQuery: pH scale indicator
 tags:
-  - "pH"
-  - "axit"
-  - "bazơ"
-  - "hóa học"
+  - pH
+  - axit
+  - bazơ
+  - hóa học
 sources:
-  - name: "Wikipedia (English) – PH"
-    url: "https://en.wikipedia.org/wiki/PH"
-  - name: "Wikipedia (English) – Søren Peder Lauritz Sørensen"
-    url: "https://en.wikipedia.org/wiki/Søren_Peder_Lauritz_Sørensen"
+  - name: Wikipedia (English) – PH
+    url: https://en.wikipedia.org/wiki/PH
+  - name: Wikipedia (English) – Søren Peder Lauritz Sørensen
+    url: https://en.wikipedia.org/wiki/Søren_Peder_Lauritz_Sørensen
+images:
+  - src: /images/do-ph-la-gi-vi-sao-chanh-chua-con-xa-phong-lai-nhon/1.png
+    alt: Universalindikator pH Skala 0–14
+    author: A.Spielhoff
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Universalindikator_A_pH_Skala_0%E2%80%9314.png
+  - src: /images/do-ph-la-gi-vi-sao-chanh-chua-con-xa-phong-lai-nhon/2.jpg
+    alt: PH scale 3
+    author: Alvy16
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:PH_scale_3.jpg
+  - src: /images/do-ph-la-gi-vi-sao-chanh-chua-con-xa-phong-lai-nhon/3.jpg
+    alt: Testubes showing gradations of the pH scale
+    author: Alvy16
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:PH_scale_1.jpg
 ---
 
 Trên nhãn dầu gội có ghi "pH cân bằng", người trồng cây hay nói "đất chua", còn bác sĩ cảnh báo về "trào ngược axit". Tất cả đều liên quan đến một khái niệm hóa học: **độ pH**.
@@ -33,9 +55,17 @@ Thang pH chạy từ **0 đến 14**:
 
 Thang pH là **thang logarit**: mỗi bậc chênh nhau **10 lần**. Dung dịch pH 3 có tính axit mạnh gấp 10 lần pH 4 và gấp 100 lần pH 5.
 
+<!-- auto-img -->
+<figure><img src="/images/do-ph-la-gi-vi-sao-chanh-chua-con-xa-phong-lai-nhon/2.jpg" alt="PH scale 3" loading="lazy" /><figcaption>PH scale 3. <span class="credit">Ảnh: Alvy16 / <a href="https://commons.wikimedia.org/wiki/File:PH_scale_3.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Ai nghĩ ra thang pH?
 
 Năm **1909**, nhà hóa học Đan Mạch **Søren Sørensen**, làm việc tại phòng thí nghiệm của hãng bia **Carlsberg**, đề xuất thang pH để kiểm soát chất lượng quá trình lên men bia.
+
+<!-- auto-img -->
+<figure><img src="/images/do-ph-la-gi-vi-sao-chanh-chua-con-xa-phong-lai-nhon/3.jpg" alt="Testubes showing gradations of the pH scale" loading="lazy" /><figcaption>Testubes showing gradations of the pH scale. <span class="credit">Ảnh: Alvy16 / <a href="https://commons.wikimedia.org/wiki/File:PH_scale_1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## pH quanh ta
 

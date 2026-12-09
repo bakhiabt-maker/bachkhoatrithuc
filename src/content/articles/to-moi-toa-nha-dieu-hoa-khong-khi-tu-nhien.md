@@ -1,20 +1,42 @@
 ---
-title: "Tổ mối – tòa nhà \"điều hòa không khí\" tự nhiên"
-description: "Những gò mối cao hơn người ở châu Phi có hệ thống thông gió tinh vi giữ nhiệt độ và độ ẩm ổn định. Kiến trúc sư đã học theo để thiết kế tòa nhà tiết kiệm năng lượng."
+title: Tổ mối – tòa nhà "điều hòa không khí" tự nhiên
+description: Những gò mối cao hơn người ở châu Phi có hệ thống thông gió tinh vi giữ nhiệt độ và độ ẩm ổn định. Kiến trúc sư đã học theo để thiết kế tòa nhà tiết kiệm năng lượng.
 date: 2026-12-09
 category: sinh-hoc
-imageQuery: "termite mound Africa"
+imageQuery: termite mound Africa
 tags:
-  - "mối"
-  - "kiến trúc sinh học"
-  - "côn trùng"
+  - mối
+  - kiến trúc sinh học
+  - côn trùng
 sources:
-  - name: "Wikipedia (English) – Termite"
-    url: "https://en.wikipedia.org/wiki/Termite"
-  - name: "Wikipedia (English) – Mound-building termites"
-    url: "https://en.wikipedia.org/wiki/Mound-building_termites"
-  - name: "Wikipedia (English) – Eastgate Centre, Harare"
-    url: "https://en.wikipedia.org/wiki/Eastgate_Centre,_Harare"
+  - name: Wikipedia (English) – Termite
+    url: https://en.wikipedia.org/wiki/Termite
+  - name: Wikipedia (English) – Mound-building termites
+    url: https://en.wikipedia.org/wiki/Mound-building_termites
+  - name: Wikipedia (English) – Eastgate Centre, Harare
+    url: https://en.wikipedia.org/wiki/Eastgate_Centre,_Harare
+images:
+  - src: /images/to-moi-toa-nha-dieu-hoa-khong-khi-tu-nhien/1.jpg
+    alt: Macrotermes bellicosus foraging site with a minor soldier and major workers present.
+    author: ETF89
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Macrotermes_bellicosus_minor_soldier.jpg
+  - src: /images/to-moi-toa-nha-dieu-hoa-khong-khi-tu-nhien/2.jpg
+    alt: A Megaponera analis major kills a Macrotermes bellicosus soldier during a raid.
+    author: ETF89
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Megaponera_analis_major_killing_macrotermes_soldier.jpg
+  - src: /images/to-moi-toa-nha-dieu-hoa-khong-khi-tu-nhien/3.jpg
+    alt: 'This is an image with the theme " Home + Habitat in Africa " from:'
+    author: Oratile Leipego
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Termite_mound_landscape_in_Boatle.jpg
 ---
 
 Ở các thảo nguyên châu Phi và Úc, có những **gò mối** cao tới **5–9 m**, như những tòa tháp bằng đất giữa đồng cỏ. Nếu so với kích thước cơ thể, đây là những công trình **cao hơn cả tòa nhà chọc trời** của con người.
@@ -30,11 +52,19 @@ Mỗi tổ mối có thể có tới **hàng triệu cá thể**, phân công r�
 
 Hầu hết mối thợ và lính đều **mù**, giao tiếp bằng **mùi hóa chất** và rung động.
 
+<!-- auto-img -->
+<figure><img src="/images/to-moi-toa-nha-dieu-hoa-khong-khi-tu-nhien/2.jpg" alt="A Megaponera analis major kills a Macrotermes bellicosus soldier during a raid." loading="lazy" /><figcaption>A Megaponera analis major kills a Macrotermes bellicosus soldier during a raid. <span class="credit">Ảnh: ETF89 / <a href="https://commons.wikimedia.org/wiki/File:Megaponera_analis_major_killing_macrotermes_soldier.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vườn nấm bên trong tổ
 
 Một số loài mối không ăn trực tiếp gỗ và cỏ, mà mang chúng về tổ để **trồng nấm**. Nấm phân hủy cellulose, rồi mối ăn nấm. Đây là một trong những ví dụ đầu tiên về **"nông nghiệp"** trong thế giới tự nhiên, xuất hiện từ hàng chục triệu năm trước loài người.
 
 Ở Việt Nam, **nấm mối** mọc lên từ tổ mối sau những cơn mưa đầu mùa là đặc sản được nhiều người săn tìm.
+
+<!-- auto-img -->
+<figure><img src="/images/to-moi-toa-nha-dieu-hoa-khong-khi-tu-nhien/3.jpg" alt="This is an image with the theme &quot; Home + Habitat in Africa &quot; from:" loading="lazy" /><figcaption>This is an image with the theme &quot; Home + Habitat in Africa &quot; from:. <span class="credit">Ảnh: Oratile Leipego / <a href="https://commons.wikimedia.org/wiki/File:Termite_mound_landscape_in_Boatle.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Hệ thống "điều hòa" tự nhiên
 

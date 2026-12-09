@@ -1,18 +1,40 @@
 ---
-title: "Camera phạt nguội nhận diện biển số xe như thế nào?"
-description: "Hệ thống camera giao thông dùng trí tuệ nhân tạo để phát hiện vi phạm, đọc biển số và đối chiếu dữ liệu chỉ trong tích tắc, kể cả ban đêm."
+title: Camera phạt nguội nhận diện biển số xe như thế nào?
+description: Hệ thống camera giao thông dùng trí tuệ nhân tạo để phát hiện vi phạm, đọc biển số và đối chiếu dữ liệu chỉ trong tích tắc, kể cả ban đêm.
 date: 2026-12-08
 category: cong-nghe
-imageQuery: "traffic camera license plate recognition"
+imageQuery: traffic camera license plate recognition
 tags:
-  - "camera giao thông"
-  - "nhận diện biển số"
-  - "trí tuệ nhân tạo"
+  - camera giao thông
+  - nhận diện biển số
+  - trí tuệ nhân tạo
 sources:
-  - name: "Wikipedia (English) – Automatic number-plate recognition"
-    url: "https://en.wikipedia.org/wiki/Automatic_number-plate_recognition"
-  - name: "Wikipedia (English) – Traffic enforcement camera"
-    url: "https://en.wikipedia.org/wiki/Traffic_enforcement_camera"
+  - name: Wikipedia (English) – Automatic number-plate recognition
+    url: https://en.wikipedia.org/wiki/Automatic_number-plate_recognition
+  - name: Wikipedia (English) – Traffic enforcement camera
+    url: https://en.wikipedia.org/wiki/Traffic_enforcement_camera
+images:
+  - src: /images/camera-phat-nguoi-nhan-dien-bien-so-xe-nhu-the-nao/1.jpg
+    alt: NovoaGlobal is a leading developer and manufacturer of advanced traffic management, photo enforcement and intelligence solutions designed to
+    author: NovoaGlobal
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:D-Armor_-_NovoaGlobal_Photo_Enforcement_Camera.jpg
+  - src: /images/camera-phat-nguoi-nhan-dien-bien-so-xe-nhu-the-nao/2.jpg
+    alt: Single gantry traffic management assembly with communication and data processing components used in the Hungarian highway network.
+    author: Cameramann
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:ARH_TrafficSpot_Gantry.jpg
+  - src: /images/camera-phat-nguoi-nhan-dien-bien-so-xe-nhu-the-nao/3.jpg
+    alt: TrafficSpot variable sensing and monitoring system installed on a single, fixed detection point for vehicle traffic surveillance and data ga
+    author: Cameramann
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:ARH_TrafficSpot_Gantry_Data_Point_Back.jpg
 ---
 
 Ngày càng nhiều tài xế nhận được thông báo **"phạt nguội"** vì vượt đèn đỏ, đi sai làn hay chạy quá tốc độ. Những vi phạm đó được phát hiện bởi hệ thống camera giao thông thông minh. Vậy chúng hoạt động ra sao?
@@ -28,6 +50,10 @@ Camera giám sát liên tục một khu vực như **ngã tư, làn đường, �
   - **Dừng đỗ** ở nơi cấm.
   - **Chạy quá tốc độ:** đo bằng **radar** hoặc tính toán thời gian xe đi giữa hai điểm.
 
+<!-- auto-img -->
+<figure><img src="/images/camera-phat-nguoi-nhan-dien-bien-so-xe-nhu-the-nao/2.jpg" alt="Single gantry traffic management assembly with communication and data processing components used in the Hungarian highway network." loading="lazy" /><figcaption>Single gantry traffic management assembly with communication and data processing components used in the Hungarian highway network. <span class="credit">Ảnh: Cameramann / <a href="https://commons.wikimedia.org/wiki/File:ARH_TrafficSpot_Gantry.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Bước 2: Chụp và đọc biển số
 
 Khi phát hiện vi phạm, hệ thống chụp **hình ảnh, video** rõ nét làm bằng chứng. Sau đó, công nghệ **nhận dạng biển số tự động** hoạt động:
@@ -36,6 +62,10 @@ Khi phát hiện vi phạm, hệ thống chụp **hình ảnh, video** rõ nét 
 2. **Chỉnh lại góc nghiêng**, độ sáng, độ tương phản.
 3. **Tách từng ký tự** chữ và số.
 4. Dùng **nhận dạng ký tự quang học (OCR)** hoặc mạng nơ-ron để đọc từng ký tự.
+
+<!-- auto-img -->
+<figure><img src="/images/camera-phat-nguoi-nhan-dien-bien-so-xe-nhu-the-nao/3.jpg" alt="TrafficSpot variable sensing and monitoring system installed on a single, fixed detection point for vehicle traffic surveillance and data ga" loading="lazy" /><figcaption>TrafficSpot variable sensing and monitoring system installed on a single, fixed detection point for vehicle traffic surveillance and data ga. <span class="credit">Ảnh: Cameramann / <a href="https://commons.wikimedia.org/wiki/File:ARH_TrafficSpot_Gantry_Data_Point_Back.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Nhìn rõ cả ban đêm
 

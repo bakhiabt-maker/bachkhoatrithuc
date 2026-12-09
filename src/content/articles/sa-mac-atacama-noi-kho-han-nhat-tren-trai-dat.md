@@ -1,18 +1,40 @@
 ---
-title: "Sa mạc Atacama – nơi khô hạn nhất trên Trái Đất"
-description: "Có những trạm đo ở Atacama chưa từng ghi nhận một trận mưa đáng kể suốt nhiều năm. Vùng đất giống Sao Hỏa này lại là thiên đường của các nhà thiên văn."
+title: Sa mạc Atacama – nơi khô hạn nhất trên Trái Đất
+description: Có những trạm đo ở Atacama chưa từng ghi nhận một trận mưa đáng kể suốt nhiều năm. Vùng đất giống Sao Hỏa này lại là thiên đường của các nhà thiên văn.
 date: 2026-12-09
 category: trai-dat
-imageQuery: "Atacama Desert"
+imageQuery: Atacama Desert
 tags:
-  - "Atacama"
-  - "sa mạc"
-  - "Chile"
+  - Atacama
+  - sa mạc
+  - Chile
 sources:
-  - name: "Wikipedia (English) – Atacama Desert"
-    url: "https://en.wikipedia.org/wiki/Atacama_Desert"
-  - name: "Wikipedia (English) – Atacama Large Millimeter Array"
-    url: "https://en.wikipedia.org/wiki/Atacama_Large_Millimeter_Array"
+  - name: Wikipedia (English) – Atacama Desert
+    url: https://en.wikipedia.org/wiki/Atacama_Desert
+  - name: Wikipedia (English) – Atacama Large Millimeter Array
+    url: https://en.wikipedia.org/wiki/Atacama_Large_Millimeter_Array
+images:
+  - src: /images/sa-mac-atacama-noi-kho-han-nhat-tren-trai-dat/1.jpg
+    alt: FCAB engines Clyde GL26C no.
+    author: Kabelleger / David Gubler ( http://www.bahnbilder.ch )
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:FCAB_Clyde_GL22C_Prat_-_Cumbre_pass.jpg
+  - src: /images/sa-mac-atacama-noi-kho-han-nhat-tren-trai-dat/2.jpg
+    alt: FCAB 's EMD GT22CU-3 2403 and 2406 (rebuilt GR12s) and EMD/Clyde GL26C-2 2008 haul an empty "bucket train" (used to haul ore concentrate) fr
+    author: Kabelleger / David Gubler
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:FCAB_EMD_GT22CU-3_San_Pedro_-_Ascotan.jpg
+  - src: /images/sa-mac-atacama-noi-kho-han-nhat-tren-trai-dat/3.jpg
+    alt: Panoramic view of the Tara Cathedrals (left) and the Tara salt flat in the Atacama Desert , northern Chile .
+    author: Diego Delso
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Catedrales_de_Tara,_Chile,_2016-02-07,_DD_62.JPG
 ---
 
 Nằm dọc bờ biển Thái Bình Dương ở **miền bắc Chile**, **sa mạc Atacama** được xem là nơi **khô hạn nhất** thế giới, nếu không tính các vùng cực. Một số trạm đo ở đây ghi nhận lượng mưa trung bình chỉ khoảng **1 mm mỗi năm**.
@@ -30,11 +52,19 @@ Phía tây, dòng hải lưu lạnh chảy dọc bờ biển làm lạnh lớp k
 **3. Áp cao cận nhiệt đới**
 Vùng áp cao thường trực ở Đông Nam Thái Bình Dương khiến không khí đi xuống, khô ráo.
 
+<!-- auto-img -->
+<figure><img src="/images/sa-mac-atacama-noi-kho-han-nhat-tren-trai-dat/2.jpg" alt="FCAB 's EMD GT22CU-3 2403 and 2406 (rebuilt GR12s) and EMD/Clyde GL26C-2 2008 haul an empty &quot;bucket train&quot; (used to haul ore concentrate) fr" loading="lazy" /><figcaption>FCAB 's EMD GT22CU-3 2403 and 2406 (rebuilt GR12s) and EMD/Clyde GL26C-2 2008 haul an empty &quot;bucket train&quot; (used to haul ore concentrate) fr. <span class="credit">Ảnh: Kabelleger / David Gubler / <a href="https://commons.wikimedia.org/wiki/File:FCAB_EMD_GT22CU-3_San_Pedro_-_Ascotan.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vùng đất giống Sao Hỏa
 
 Đất đá ở Atacama khô cằn và nghèo chất hữu cơ đến mức **NASA** đã dùng nơi đây để **thử nghiệm robot thám hiểm** và thiết bị tìm kiếm sự sống trước khi đưa lên Sao Hỏa.
 
 Tuy vậy, sự sống vẫn tồn tại: một số loài vi khuẩn sống bên trong đá, hấp thụ hơi ẩm từ sương mù.
+
+<!-- auto-img -->
+<figure><img src="/images/sa-mac-atacama-noi-kho-han-nhat-tren-trai-dat/3.jpg" alt="Panoramic view of the Tara Cathedrals (left) and the Tara salt flat in the Atacama Desert , northern Chile ." loading="lazy" /><figcaption>Panoramic view of the Tara Cathedrals (left) and the Tara salt flat in the Atacama Desert , northern Chile. <span class="credit">Ảnh: Diego Delso / <a href="https://commons.wikimedia.org/wiki/File:Catedrales_de_Tara,_Chile,_2016-02-07,_DD_62.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Sa mạc nở hoa
 

@@ -1,20 +1,40 @@
 ---
-title: "Sao chổi Halley – vị khách quay lại sau mỗi 76 năm"
-description: "Sao chổi Halley là sao chổi chu kỳ ngắn duy nhất thường thấy rõ bằng mắt thường, có thể nhìn thấy hai lần trong đời người. Lần tới nó trở lại là năm 2061."
+title: Sao chổi Halley – vị khách quay lại sau mỗi 76 năm
+description: Sao chổi Halley là sao chổi chu kỳ ngắn duy nhất thường thấy rõ bằng mắt thường, có thể nhìn thấy hai lần trong đời người. Lần tới nó trở lại là năm 2061.
 date: 2026-12-07
 category: vu-tru
-imageQuery: "Halley Comet 1986"
+imageQuery: Halley Comet 1986
 tags:
-  - "sao chổi Halley"
-  - "sao chổi"
-  - "thiên văn"
+  - sao chổi Halley
+  - sao chổi
+  - thiên văn
 sources:
-  - name: "Wikipedia (English) – Halley's Comet"
-    url: "https://en.wikipedia.org/wiki/Halley%27s_Comet"
-  - name: "Wikipedia (English) – Edmond Halley"
-    url: "https://en.wikipedia.org/wiki/Edmond_Halley"
-  - name: "Wikipedia (English) – Giotto (spacecraft)"
-    url: "https://en.wikipedia.org/wiki/Giotto_(spacecraft)"
+  - name: Wikipedia (English) – Halley's Comet
+    url: https://en.wikipedia.org/wiki/Halley%27s_Comet
+  - name: Wikipedia (English) – Edmond Halley
+    url: https://en.wikipedia.org/wiki/Edmond_Halley
+  - name: Wikipedia (English) – Giotto (spacecraft)
+    url: https://en.wikipedia.org/wiki/Giotto_(spacecraft)
+images:
+  - src: /images/sao-choi-halley-vi-khach-quay-lai-sau-moi-76-nam/1.jpg
+    alt: C-141 Kuiper Airborne Imagery of Comet Halley (New Zealand Expedition) PHOTO CREDIT Photo taken with equipment designed, mounted on the head
+    author: NASA/Kuiper Airborne Observatory
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Comet_Halley_ARC-1986-AC86-0720-4~orig.jpg
+  - src: /images/sao-choi-halley-vi-khach-quay-lai-sau-moi-76-nam/2.jpg
+    alt: Comet 1P/Halley as taken March 8, 1986 by W.
+    author: NASA/W. Liller
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg
+  - src: /images/sao-choi-halley-vi-khach-quay-lai-sau-moi-76-nam/3.jpg
+    alt: Halley's Comet January 10, 1986
+    author: Doug West
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Halleys_Comet_01_10_1986.jpg
 ---
 
 Trong lịch sử, sao chổi thường bị coi là **điềm báo** chiến tranh, dịch bệnh hay cái chết của vua chúa. Nhưng một nhà thiên văn người Anh đã chứng minh sao chổi tuân theo **quy luật vật lý**, và có thể dự đoán được ngày trở lại.
@@ -27,6 +47,10 @@ Halley kết luận đây là **cùng một sao chổi** quay quanh Mặt Trời
 
 Halley mất năm 1742, không kịp chứng kiến. Đêm Giáng sinh năm **1758**, một nông dân và nhà thiên văn nghiệp dư người Đức phát hiện sao chổi đúng như dự đoán. Sao chổi được đặt theo tên ông, và lời tiên đoán trở thành một trong những bằng chứng mạnh mẽ cho **cơ học Newton**.
 
+<!-- auto-img -->
+<figure><img src="/images/sao-choi-halley-vi-khach-quay-lai-sau-moi-76-nam/2.jpg" alt="Comet 1P/Halley as taken March 8, 1986 by W." loading="lazy" /><figcaption>Comet 1P/Halley as taken March 8, 1986 by W. <span class="credit">Ảnh: NASA/W. Liller / <a href="https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Xuất hiện trong lịch sử
 
 Sao chổi Halley đã được ghi chép từ rất lâu:
@@ -35,6 +59,10 @@ Sao chổi Halley đã được ghi chép từ rất lâu:
 - Năm **1066**, nó xuất hiện trước **trận Hastings**, khi người Norman chinh phục nước Anh, và được thêu trên **tấm thảm Bayeux** nổi tiếng.
 - Năm **1301**, họa sĩ Ý **Giotto** có lẽ đã lấy cảm hứng từ sao chổi này để vẽ **ngôi sao Bethlehem** trong bức tranh "Sự tôn thờ của các nhà thông thái".
 - Nhà văn **Mark Twain** sinh năm **1835** khi sao chổi xuất hiện. Ông từng nói mình sẽ "ra đi cùng nó". Ông mất năm **1910**, đúng một ngày sau khi sao chổi đi qua điểm gần Mặt Trời nhất.
+
+<!-- auto-img -->
+<figure><img src="/images/sao-choi-halley-vi-khach-quay-lai-sau-moi-76-nam/3.jpg" alt="Halley's Comet January 10, 1986" loading="lazy" /><figcaption>Halley's Comet January 10, 1986. <span class="credit">Ảnh: Doug West / <a href="https://commons.wikimedia.org/wiki/File:Halleys_Comet_01_10_1986.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Nỗi sợ năm 1910
 

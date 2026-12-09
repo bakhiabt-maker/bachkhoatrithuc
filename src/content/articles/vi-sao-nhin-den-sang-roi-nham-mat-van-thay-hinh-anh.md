@@ -1,18 +1,26 @@
 ---
-title: "Vì sao nhìn đèn sáng rồi nhắm mắt vẫn thấy hình ảnh?"
-description: "Hình ảnh \"ma\" còn lưu lại sau khi nhìn vật sáng gọi là dư ảnh. Nó xuất hiện vì các tế bào cảm nhận ánh sáng trong mắt bị \"mỏi\" tạm thời."
+title: Vì sao nhìn đèn sáng rồi nhắm mắt vẫn thấy hình ảnh?
+description: Hình ảnh "ma" còn lưu lại sau khi nhìn vật sáng gọi là dư ảnh. Nó xuất hiện vì các tế bào cảm nhận ánh sáng trong mắt bị "mỏi" tạm thời.
 date: 2026-12-09
 category: kham-pha
-imageQuery: "afterimage optical illusion"
+imageQuery: afterimage optical illusion
 tags:
-  - "dư ảnh"
-  - "thị giác"
-  - "ảo ảnh quang học"
+  - dư ảnh
+  - thị giác
+  - ảo ảnh quang học
 sources:
-  - name: "Wikipedia (English) – Afterimage"
-    url: "https://en.wikipedia.org/wiki/Afterimage"
-  - name: "Wikipedia (English) – Photoreceptor cell"
-    url: "https://en.wikipedia.org/wiki/Photoreceptor_cell"
+  - name: Wikipedia (English) – Afterimage
+    url: https://en.wikipedia.org/wiki/Afterimage
+  - name: Wikipedia (English) – Photoreceptor cell
+    url: https://en.wikipedia.org/wiki/Photoreceptor_cell
+images:
+  - src: /images/vi-sao-nhin-den-sang-roi-nham-mat-van-thay-hinh-anh/1.png
+    alt: MacKay Ray Figure. Notice the chrysanthemum effect while viewing the image.
+    author: see Source
+    license: CC BY 2.5
+    licenseUrl: https://creativecommons.org/licenses/by/2.5
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:MacKay_ray_figure.png
 ---
 
 Nhìn chằm chằm vào bóng đèn vài giây rồi nhìn sang bức tường trắng, bạn vẫn thấy một đốm sáng hoặc đốm tối lơ lửng. Sau khi bị chụp ảnh có đèn flash, mắt bạn "nhìn thấy" chấm xanh tím một lúc lâu. Hiện tượng đó gọi là **dư ảnh**.

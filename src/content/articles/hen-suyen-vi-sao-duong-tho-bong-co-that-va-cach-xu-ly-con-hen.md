@@ -1,18 +1,40 @@
 ---
-title: "Hen suyễn: vì sao đường thở bỗng \"co thắt\" và cách xử lý cơn hen"
-description: "Hen suyễn là bệnh viêm mạn tính khiến đường thở nhạy cảm, dễ co thắt khi gặp khói bụi, lạnh, dị ứng. Dùng thuốc đúng cách giúp người bệnh sống gần như bình thường."
+title: 'Hen suyễn: vì sao đường thở bỗng "co thắt" và cách xử lý cơn hen'
+description: Hen suyễn là bệnh viêm mạn tính khiến đường thở nhạy cảm, dễ co thắt khi gặp khói bụi, lạnh, dị ứng. Dùng thuốc đúng cách giúp người bệnh sống gần như bình thường.
 date: 2026-12-07
 category: suc-khoe
-imageQuery: "asthma inhaler"
+imageQuery: asthma inhaler
 tags:
-  - "hen suyễn"
-  - "hô hấp"
-  - "dị ứng"
+  - hen suyễn
+  - hô hấp
+  - dị ứng
 sources:
-  - name: "Wikipedia (English) – Asthma"
-    url: "https://en.wikipedia.org/wiki/Asthma"
-  - name: "WHO – Asthma"
-    url: "https://www.who.int/news-room/fact-sheets/detail/asthma"
+  - name: Wikipedia (English) – Asthma
+    url: https://en.wikipedia.org/wiki/Asthma
+  - name: WHO – Asthma
+    url: https://www.who.int/news-room/fact-sheets/detail/asthma
+images:
+  - src: /images/hen-suyen-vi-sao-duong-tho-bong-co-that-va-cach-xu-ly-con-hen/1.jpg
+    alt: Person holding an asthma inhaler.
+    author: NIAID
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Asthma_Inhaler_(29172634251).jpg
+  - src: /images/hen-suyen-vi-sao-duong-tho-bong-co-that-va-cach-xu-ly-con-hen/2.png
+    alt: A medical illustration depicting a metered-dose inhaler for a child.
+    author: BruceBlaus
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Metered-Dose_Inhaler_(Child).png
+  - src: /images/hen-suyen-vi-sao-duong-tho-bong-co-that-va-cach-xu-ly-con-hen/3.png
+    alt: A medical illustration depicting a mask metered-dose inhaler for children.
+    author: BruceBlaus
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Metered-Dose_Inhaler_Mask_(Child).png
 ---
 
 Theo Tổ chức Y tế Thế giới, khoảng **260 triệu người** trên thế giới mắc **hen suyễn** (hen phế quản). Ở Việt Nam, bệnh khá phổ biến ở cả trẻ em và người lớn. Tin tốt là hầu hết người bệnh có thể kiểm soát bệnh tốt nếu điều trị đúng.
@@ -27,12 +49,20 @@ Theo Tổ chức Y tế Thế giới, khoảng **260 triệu người** trên th
 
 Kết quả là lòng phế quản bị **hẹp lại**, không khí khó đi qua, đặc biệt là khi thở ra.
 
+<!-- auto-img -->
+<figure><img src="/images/hen-suyen-vi-sao-duong-tho-bong-co-that-va-cach-xu-ly-con-hen/2.png" alt="A medical illustration depicting a metered-dose inhaler for a child." loading="lazy" /><figcaption>A medical illustration depicting a metered-dose inhaler for a child. <span class="credit">Ảnh: BruceBlaus / <a href="https://commons.wikimedia.org/wiki/File:Metered-Dose_Inhaler_(Child).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Dấu hiệu của cơn hen
 
 - **Khó thở**, cảm giác thiếu không khí.
 - **Khò khè**, thở rít, nhất là khi thở ra.
 - **Nặng ngực**, tức ngực.
 - **Ho**, thường nặng hơn về đêm và sáng sớm.
+
+<!-- auto-img -->
+<figure><img src="/images/hen-suyen-vi-sao-duong-tho-bong-co-that-va-cach-xu-ly-con-hen/3.png" alt="A medical illustration depicting a mask metered-dose inhaler for children." loading="lazy" /><figcaption>A medical illustration depicting a mask metered-dose inhaler for children. <span class="credit">Ảnh: BruceBlaus / <a href="https://commons.wikimedia.org/wiki/File:Metered-Dose_Inhaler_Mask_(Child).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Yếu tố kích phát thường gặp
 

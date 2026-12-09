@@ -1,18 +1,40 @@
 ---
-title: "Vì sao gà trống gáy vào buổi sáng?"
-description: "Gà trống gáy không phải vì thấy Mặt Trời mọc mà do đồng hồ sinh học bên trong. Thứ bậc trong đàn cũng quyết định con nào được gáy trước."
+title: Vì sao gà trống gáy vào buổi sáng?
+description: Gà trống gáy không phải vì thấy Mặt Trời mọc mà do đồng hồ sinh học bên trong. Thứ bậc trong đàn cũng quyết định con nào được gáy trước.
 date: 2026-12-07
 category: sinh-hoc
-imageQuery: "rooster crowing"
+imageQuery: rooster crowing
 tags:
-  - "gà trống"
-  - "đồng hồ sinh học"
-  - "động vật"
+  - gà trống
+  - đồng hồ sinh học
+  - động vật
 sources:
-  - name: "Wikipedia (English) – Rooster"
-    url: "https://en.wikipedia.org/wiki/Rooster"
-  - name: "Wikipedia (English) – Circadian rhythm"
-    url: "https://en.wikipedia.org/wiki/Circadian_rhythm"
+  - name: Wikipedia (English) – Rooster
+    url: https://en.wikipedia.org/wiki/Rooster
+  - name: Wikipedia (English) – Circadian rhythm
+    url: https://en.wikipedia.org/wiki/Circadian_rhythm
+images:
+  - src: /images/vi-sao-ga-trong-gay-vao-buoi-sang/1.jpg
+    alt: hanekraaizetting
+    author: Wareber
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Hanenzetting_Harelbeke_16sept2018_groepsfoto.jpg
+  - src: /images/vi-sao-ga-trong-gay-vao-buoi-sang/2.jpg
+    alt: Cockerel or rooster
+    author: grassrootsgroundswell
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Cockerel_or_rooster_(10087278606).jpg
+  - src: /images/vi-sao-ga-trong-gay-vao-buoi-sang/3.jpg
+    alt: 雞犬相聞 Crowing Rooster and Barking Dog
+    author: lienyuan lee
+    license: CC BY 3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:%E9%9B%9E%E7%8A%AC%E7%9B%B8%E8%81%9E_Crowing_Rooster_and_Barking_Dog_-_panoramio.jpg
 ---
 
 Ở làng quê Việt Nam, tiếng **gà gáy** từ lâu đã là chiếc "đồng hồ báo thức" tự nhiên. Người xưa còn chia thời gian ban đêm theo "gà gáy canh một, canh hai". Nhưng vì sao gà trống lại gáy đúng lúc trời sắp sáng?
@@ -25,6 +47,10 @@ Họ nuôi gà trống trong phòng **ánh sáng mờ liên tục 24/24 giờ**,
 
 Điều này cho thấy gà trống có một **đồng hồ sinh học** bên trong, giúp chúng "biết" khi nào trời sắp sáng, ngay cả khi không nhìn thấy Mặt Trời.
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-ga-trong-gay-vao-buoi-sang/2.jpg" alt="Cockerel or rooster" loading="lazy" /><figcaption>Cockerel or rooster. <span class="credit">Ảnh: grassrootsgroundswell / <a href="https://commons.wikimedia.org/wiki/File:Cockerel_or_rooster_(10087278606).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Đồng hồ sinh học là gì?
 
 Hầu hết sinh vật trên Trái Đất, từ vi khuẩn, thực vật đến con người, đều có **nhịp sinh học ngày đêm**, một chu kỳ khoảng 24 giờ điều khiển giấc ngủ, thân nhiệt, hormone...
@@ -32,6 +58,10 @@ Hầu hết sinh vật trên Trái Đất, từ vi khuẩn, thực vật đến 
 Năm **2017**, giải **Nobel Y học** được trao cho ba nhà khoa học Mỹ đã giải mã cơ chế **phân tử** của đồng hồ sinh học này.
 
 Ánh sáng bên ngoài giúp **hiệu chỉnh** đồng hồ hằng ngày. Đó là lý do gà trống cũng có thể gáy khi bất chợt thấy ánh đèn pha ô tô hay nghe tiếng động lớn giữa đêm.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-ga-trong-gay-vao-buoi-sang/3.jpg" alt="雞犬相聞 Crowing Rooster and Barking Dog" loading="lazy" /><figcaption>雞犬相聞 Crowing Rooster and Barking Dog. <span class="credit">Ảnh: lienyuan lee / <a href="https://commons.wikimedia.org/wiki/File:%E9%9B%9E%E7%8A%AC%E7%9B%B8%E8%81%9E_Crowing_Rooster_and_Barking_Dog_-_panoramio.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Gáy để làm gì?
 
