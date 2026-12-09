@@ -1,0 +1,61 @@
+---
+title: "Thiếu máu thiếu sắt: dấu hiệu dễ bỏ qua và cách bổ sung đúng"
+description: "Mệt mỏi, da xanh, móng tay giòn, hay chóng mặt có thể là dấu hiệu thiếu máu do thiếu sắt, tình trạng rất phổ biến ở phụ nữ và trẻ em."
+date: 2026-12-09
+category: suc-khoe
+imageQuery: "iron rich foods spinach liver"
+tags:
+  - "thiếu máu"
+  - "sắt"
+  - "dinh dưỡng"
+sources:
+  - name: "Wikipedia (English) – Iron-deficiency anemia"
+    url: "https://en.wikipedia.org/wiki/Iron-deficiency_anemia"
+  - name: "WHO – Anaemia"
+    url: "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+---
+
+Theo Tổ chức Y tế Thế giới, **thiếu máu** ảnh hưởng tới khoảng **một phần tư dân số** toàn cầu, trong đó nguyên nhân phổ biến nhất là **thiếu sắt**. Phụ nữ tuổi sinh đẻ, phụ nữ mang thai và trẻ nhỏ là những nhóm dễ mắc nhất.
+
+## Vì sao cơ thể cần sắt?
+
+Sắt là thành phần chính của **hemoglobin**, protein trong hồng cầu có nhiệm vụ **chở oxy** từ phổi đến mọi tế bào. Thiếu sắt, cơ thể không tạo đủ hemoglobin, các mô thiếu oxy và hoạt động kém đi.
+
+## Dấu hiệu nhận biết
+
+Thiếu máu nhẹ thường diễn ra từ từ nên dễ bị bỏ qua:
+
+- **Mệt mỏi**, uể oải kéo dài, giảm tập trung.
+- **Da, niêm mạc nhợt nhạt**: kéo mi mắt dưới thấy màu hồng nhạt thay vì đỏ.
+- **Chóng mặt**, hoa mắt khi đứng dậy.
+- **Khó thở**, tim đập nhanh khi gắng sức nhẹ như leo cầu thang.
+- **Móng tay giòn**, dễ gãy, có khi lõm như chiếc thìa.
+- **Rụng tóc**, lưỡi nhẵn, nứt khóe miệng.
+- Thèm ăn những thứ lạ như **đá lạnh**, đất, phấn.
+- Trẻ em có thể **chậm lớn**, học kém tập trung.
+
+## Nguyên nhân thường gặp
+
+- **Mất máu:** kinh nguyệt nhiều, xuất huyết tiêu hóa thầm lặng (do loét dạ dày, trĩ, polyp đại tràng).
+- **Ăn thiếu sắt:** ăn kiêng, ăn chay không cân đối.
+- **Nhu cầu tăng:** mang thai, trẻ đang lớn nhanh.
+- **Hấp thu kém:** bệnh dạ dày, ruột.
+- **Nhiễm giun móc**, khá phổ biến ở vùng nông thôn.
+
+## Bổ sung sắt từ thực phẩm
+
+Có hai loại sắt:
+
+- **Sắt heme** từ động vật, hấp thu tốt: **thịt bò, gan, tim, huyết, thịt gia cầm, cá, sò, hến**.
+- **Sắt non-heme** từ thực vật, hấp thu kém hơn: **rau dền, rau ngót, cải bó xôi, đậu đỗ, mè, đậu phụ**.
+
+**Mẹo tăng hấp thu:**
+- Ăn kèm thực phẩm giàu **vitamin C** như cam, ổi, ớt chuông, cà chua.
+- **Không uống trà, cà phê** ngay trong hoặc sau bữa ăn, vì chất tanin cản trở hấp thu sắt.
+- Tránh uống sữa, canxi cùng lúc với viên sắt.
+
+## Có nên tự uống viên sắt?
+
+**Không nên tự ý** uống viên sắt khi chưa xét nghiệm. Thiếu máu có nhiều nguyên nhân khác như thiếu vitamin B12, bệnh thalassemia (tan máu bẩm sinh), vốn phổ biến ở Việt Nam. Thừa sắt cũng có thể gây hại cho gan, tim.
+
+Hãy đi khám và **xét nghiệm công thức máu, ferritin** để biết chính xác. Phụ nữ mang thai cần bổ sung sắt và axit folic theo hướng dẫn của bác sĩ.
