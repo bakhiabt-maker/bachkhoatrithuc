@@ -3,7 +3,7 @@ title: Vì sao trời lạnh thì hơi thở hóa thành "khói"?
 description: Hơi thở ra luôn chứa hơi nước, nhưng chỉ khi trời lạnh ta mới thấy nó thành làn khói trắng. Đây chính là một đám mây tí hon do bạn tạo ra.
 date: 2026-12-07
 category: khoa-hoc
-imageQuery: breath condensation cold
+imageQuery: visible breath
 tags:
   - ngưng tụ
   - hơi nước

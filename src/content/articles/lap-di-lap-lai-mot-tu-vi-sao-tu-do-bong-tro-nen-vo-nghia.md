@@ -13,21 +13,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Semantic_satiation
 images:
   - src: /images/lap-di-lap-lai-mot-tu-vi-sao-tu-do-bong-tro-nen-vo-nghia/1.jpg
-    alt: A multi-volume Latin dictionary, the Totius Latinitatis Lexicon by Egidio Forcellini (first published in 1771, this is a revised 1858–87 edi
+    alt: Bộ từ điển tiếng Latinh nhiều tập
     author: Dr. Marcus Gossler
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Latin_dictionary.jpg
   - src: /images/lap-di-lap-lai-mot-tu-vi-sao-tu-do-bong-tro-nen-vo-nghia/2.jpg
-    alt: Dictionary indents.
+    alt: Mép từ điển có khấc tra chữ cái
     author: Till Niermann
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Dictionary_indents_headon.jpg
   - src: /images/lap-di-lap-lai-mot-tu-vi-sao-tu-do-bong-tro-nen-vo-nghia/3.jpg
-    alt: Swedish-German (upright) and German-Swedish (laying open) dictionaries by Carl Auerbach
+    alt: Từ điển Thụy Điển – Đức
     author: LA2
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -43,8 +43,9 @@ Thuật ngữ "bão hòa ngữ nghĩa" được nhà tâm lý học **Leon Jakob
 
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/lap-di-lap-lai-mot-tu-vi-sao-tu-do-bong-tro-nen-vo-nghia/2.jpg" alt="Dictionary indents." loading="lazy" /><figcaption>Dictionary indents. <span class="credit">Ảnh: Till Niermann / <a href="https://commons.wikimedia.org/wiki/File:Dictionary_indents_headon.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/lap-di-lap-lai-mot-tu-vi-sao-tu-do-bong-tro-nen-vo-nghia/2.jpg" alt="Mép từ điển có khấc tra chữ cái" loading="lazy" /><figcaption>Mép từ điển có khấc tra chữ cái. <span class="credit">Ảnh: Till Niermann / <a href="https://commons.wikimedia.org/wiki/File:Dictionary_indents_headon.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao lại như vậy?
@@ -57,8 +58,9 @@ Lặp lại liên tục khiến các nơ-ron này **"mệt"** tạm thời, ph�
 
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/lap-di-lap-lai-mot-tu-vi-sao-tu-do-bong-tro-nen-vo-nghia/3.jpg" alt="Swedish-German (upright) and German-Swedish (laying open) dictionaries by Carl Auerbach" loading="lazy" /><figcaption>Swedish-German (upright) and German-Swedish (laying open) dictionaries by Carl Auerbach. <span class="credit">Ảnh: LA2 / <a href="https://commons.wikimedia.org/wiki/File:Auerbach_open.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/lap-di-lap-lai-mot-tu-vi-sao-tu-do-bong-tro-nen-vo-nghia/3.jpg" alt="Từ điển Thụy Điển – Đức" loading="lazy" /><figcaption>Từ điển Thụy Điển – Đức. <span class="credit">Ảnh: LA2 / <a href="https://commons.wikimedia.org/wiki/File:Auerbach_open.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Không chỉ với từ ngữ

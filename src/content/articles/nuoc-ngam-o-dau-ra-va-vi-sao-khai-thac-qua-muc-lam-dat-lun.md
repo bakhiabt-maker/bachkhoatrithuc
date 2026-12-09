@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Subsidence
 images:
   - src: /images/nuoc-ngam-o-dau-ra-va-vi-sao-khai-thac-qua-muc-lam-dat-lun/1.jpg
-    alt: A fountain or spring in the village of Dzyhivka (Дзи́гівка), Ukraine .
+    alt: Mạch nước ngầm chảy ra ở một làng tại Ukraine
     author: User:USchick
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Shipot.jpg
   - src: /images/nuoc-ngam-o-dau-ra-va-vi-sao-khai-thac-qua-muc-lam-dat-lun/2.jpg
-    alt: General trends in groundwater (gw) chemistry along flow.
+    alt: Thay đổi hóa học của nước ngầm dọc dòng chảy
     author: Microbialmatt
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Evolution_of_groundwater_chemistry.jpg
   - src: /images/nuoc-ngam-o-dau-ra-va-vi-sao-khai-thac-qua-muc-lam-dat-lun/3.png
-    alt: 1. Aquifer 2. Aquitard 3.
+    alt: Sơ đồ tầng chứa nước và tầng cách nước
     author: Shigeru23
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -48,8 +48,9 @@ Nhiều người tưởng tượng dưới lòng đất có những dòng sông,
 
 Lớp đất đá chứa nhiều nước và cho nước chảy qua dễ dàng gọi là **tầng chứa nước**. Lớp sét chặt, ít thấm nước gọi là **tầng cách nước**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/nuoc-ngam-o-dau-ra-va-vi-sao-khai-thac-qua-muc-lam-dat-lun/2.jpg" alt="General trends in groundwater (gw) chemistry along flow." loading="lazy" /><figcaption>General trends in groundwater (gw) chemistry along flow. <span class="credit">Ảnh: Microbialmatt / <a href="https://commons.wikimedia.org/wiki/File:Evolution_of_groundwater_chemistry.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/nuoc-ngam-o-dau-ra-va-vi-sao-khai-thac-qua-muc-lam-dat-lun/2.jpg" alt="Thay đổi hóa học của nước ngầm dọc dòng chảy" loading="lazy" /><figcaption>Thay đổi hóa học của nước ngầm dọc dòng chảy. <span class="credit">Ảnh: Microbialmatt / <a href="https://commons.wikimedia.org/wiki/File:Evolution_of_groundwater_chemistry.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nước ngầm đến từ đâu?
@@ -59,8 +60,9 @@ Nguồn chính là **nước mưa** và nước sông hồ **thấm xuống** đ
 - Nước ngầm ở tầng nông có thể được bổ sung trong vài năm.
 - Nước ở tầng sâu có thể đã nằm đó **hàng nghìn năm**, thậm chí lâu hơn, được bổ sung cực kỳ chậm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/nuoc-ngam-o-dau-ra-va-vi-sao-khai-thac-qua-muc-lam-dat-lun/3.png" alt="1. Aquifer 2. Aquitard 3." loading="lazy" /><figcaption>1. Aquifer 2. Aquitard 3. <span class="credit">Ảnh: Shigeru23 / <a href="https://commons.wikimedia.org/wiki/File:Groundwater_(aquifer,_aquitard,_3_type_wells).PNG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/nuoc-ngam-o-dau-ra-va-vi-sao-khai-thac-qua-muc-lam-dat-lun/3.png" alt="Sơ đồ tầng chứa nước và tầng cách nước" loading="lazy" /><figcaption>Sơ đồ tầng chứa nước và tầng cách nước. <span class="credit">Ảnh: Shigeru23 / <a href="https://commons.wikimedia.org/wiki/File:Groundwater_(aquifer,_aquitard,_3_type_wells).PNG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao khai thác quá mức gây sụt lún?

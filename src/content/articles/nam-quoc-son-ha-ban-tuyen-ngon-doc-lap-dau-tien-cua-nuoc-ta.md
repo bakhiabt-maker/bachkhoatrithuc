@@ -3,7 +3,7 @@ title: '"Nam quốc sơn hà" – bản tuyên ngôn độc lập đầu tiên c
 description: Trong cuộc kháng chiến chống Tống năm 1077, bài thơ thần vang lên bên bờ sông Như Nguyệt đã khích lệ quân sĩ nhà Lý đánh tan quân xâm lược.
 date: 2026-12-07
 category: lich-su
-imageQuery: Ly Thuong Kiet statue
+imageQuery: Ly dynasty
 tags:
   - Lý Thường Kiệt
   - Nam quốc sơn hà

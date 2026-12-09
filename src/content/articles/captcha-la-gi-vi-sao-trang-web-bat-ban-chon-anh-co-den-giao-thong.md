@@ -17,27 +17,13 @@ sources:
   - name: Wikipedia (English) – Turing test
     url: https://en.wikipedia.org/wiki/Turing_test
 images:
-  - src: /images/captcha-la-gi-vi-sao-trang-web-bat-ban-chon-anh-co-den-giao-thong/1.jpg
-    alt: Captcha zine by Anonymous Press (Karolis Kosas) (2013), included in Library of the Printed Web.
-    author: Daysof1971
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Captcha_zine.JPG
   - src: /images/captcha-la-gi-vi-sao-trang-web-bat-ban-chon-anh-co-den-giao-thong/2.jpg
-    alt: We can see a few numbers of CAPTCHA fas
+    alt: Một số dạng CAPTCHA chữ méo
     author: Mahdi Kalayeh
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:CAPTCHA_fa.jpg
-  - src: /images/captcha-la-gi-vi-sao-trang-web-bat-ban-chon-anh-co-den-giao-thong/3.jpg
-    alt: A Wikipedia CAPTCHA that says the word "headshits"
-    author: Tom Morris
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:CAPTCHA_headshits.jpg
 ---
 
 Khi đăng ký tài khoản hay đăng nhập nhiều lần, bạn có thể bị yêu cầu gõ lại những chữ cái méo mó, hoặc **chọn tất cả ô có đèn giao thông, xe buýt, vạch qua đường**. Đó là **CAPTCHA**.
@@ -48,9 +34,6 @@ CAPTCHA là viết tắt của "**C**ompletely **A**utomated **P**ublic **T**uri
 
 Tên gọi dựa trên **phép thử Turing** do nhà toán học Alan Turing đề xuất năm 1950: một cách đánh giá máy có thể "suy nghĩ" giống người hay không.
 
-<!-- auto-img -->
-<figure><img src="/images/captcha-la-gi-vi-sao-trang-web-bat-ban-chon-anh-co-den-giao-thong/2.jpg" alt="We can see a few numbers of CAPTCHA fas" loading="lazy" /><figcaption>We can see a few numbers of CAPTCHA fas. <span class="credit">Ảnh: Mahdi Kalayeh / <a href="https://commons.wikimedia.org/wiki/File:CAPTCHA_fa.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao cần CAPTCHA?
 
@@ -63,9 +46,6 @@ Các **bot** (phần mềm tự động) có thể:
 
 CAPTCHA đặt ra một nhiệm vụ **dễ với người nhưng khó với máy** để chặn bot.
 
-<!-- auto-img -->
-<figure><img src="/images/captcha-la-gi-vi-sao-trang-web-bat-ban-chon-anh-co-den-giao-thong/3.jpg" alt="A Wikipedia CAPTCHA that says the word &quot;headshits&quot;" loading="lazy" /><figcaption>A Wikipedia CAPTCHA that says the word &quot;headshits&quot;. <span class="credit">Ảnh: Tom Morris / <a href="https://commons.wikimedia.org/wiki/File:CAPTCHA_headshits.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Từ chữ méo đến "ô vuông thần kỳ"
 

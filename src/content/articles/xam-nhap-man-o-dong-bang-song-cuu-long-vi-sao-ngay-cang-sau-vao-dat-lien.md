@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Mekong_Delta
 images:
   - src: /images/xam-nhap-man-o-dong-bang-song-cuu-long-vi-sao-ngay-cang-sau-vao-dat-lien/1.jpg
-    alt: Phong Điền, Cần Thơ, Mekong delta of Vietnam.
+    alt: Phong Điền, Cần Thơ, đồng bằng sông Cửu Long
     author: Vyacheslav Argenberg
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Vietnam,_Phong_Dien,_Mekong_Delta,_River.jpg
   - src: /images/xam-nhap-man-o-dong-bang-song-cuu-long-vi-sao-ngay-cang-sau-vao-dat-lien/2.jpg
-    alt: Mekong Delta
+    alt: Đồng bằng sông Cửu Long
     author: CaCo789
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Mekong_Delta_Ham_Luong_River.jpg
   - src: /images/xam-nhap-man-o-dong-bang-song-cuu-long-vi-sao-ngay-cang-sau-vao-dat-lien/3.jpg
-    alt: Vietnam, Bassac River, the beginning of Mekong Delta near Châu Đốc.
+    alt: Sông Hậu gần Châu Đốc, đầu nguồn đồng bằng sông Cửu Long
     author: Vyacheslav Argenberg
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -48,8 +48,9 @@ Mỗi mùa khô, người dân nhiều tỉnh miền Tây như **Bến Tre, Trà
 
 Lúa thường bắt đầu bị ảnh hưởng khi độ mặn vượt khoảng **2–4‰** (phần nghìn), trong khi nước biển có độ mặn khoảng 30–35‰.
 
+
 <!-- auto-img -->
-<figure><img src="/images/xam-nhap-man-o-dong-bang-song-cuu-long-vi-sao-ngay-cang-sau-vao-dat-lien/2.jpg" alt="Mekong Delta" loading="lazy" /><figcaption>Mekong Delta. <span class="credit">Ảnh: CaCo789 / <a href="https://commons.wikimedia.org/wiki/File:Mekong_Delta_Ham_Luong_River.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/xam-nhap-man-o-dong-bang-song-cuu-long-vi-sao-ngay-cang-sau-vao-dat-lien/2.jpg" alt="Đồng bằng sông Cửu Long" loading="lazy" /><figcaption>Đồng bằng sông Cửu Long. <span class="credit">Ảnh: CaCo789 / <a href="https://commons.wikimedia.org/wiki/File:Mekong_Delta_Ham_Luong_River.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao ngày càng nghiêm trọng?
@@ -61,8 +62,9 @@ Trong các đợt hạn mặn lịch sử mùa khô **2015–2016** và **2019�
 - **Đất lún**: khai thác nước ngầm quá mức khiến mặt đất nhiều nơi lún vài centimet mỗi năm, nhanh hơn cả nước biển dâng.
 - **Nước biển dâng** do biến đổi khí hậu.
 
+
 <!-- auto-img -->
-<figure><img src="/images/xam-nhap-man-o-dong-bang-song-cuu-long-vi-sao-ngay-cang-sau-vao-dat-lien/3.jpg" alt="Vietnam, Bassac River, the beginning of Mekong Delta near Châu Đốc." loading="lazy" /><figcaption>Vietnam, Bassac River, the beginning of Mekong Delta near Châu Đốc. <span class="credit">Ảnh: Vyacheslav Argenberg / <a href="https://commons.wikimedia.org/wiki/File:Vietnam,_Barge_on_Bassac_River,_Mekong_Delta.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/xam-nhap-man-o-dong-bang-song-cuu-long-vi-sao-ngay-cang-sau-vao-dat-lien/3.jpg" alt="Sông Hậu gần Châu Đốc, đầu nguồn đồng bằng sông Cửu Long" loading="lazy" /><figcaption>Sông Hậu gần Châu Đốc, đầu nguồn đồng bằng sông Cửu Long. <span class="credit">Ảnh: Vyacheslav Argenberg / <a href="https://commons.wikimedia.org/wiki/File:Vietnam,_Barge_on_Bassac_River,_Mekong_Delta.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tác động

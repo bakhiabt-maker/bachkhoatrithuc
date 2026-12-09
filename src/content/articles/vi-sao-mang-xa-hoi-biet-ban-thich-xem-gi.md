@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Filter_bubble
 images:
   - src: /images/vi-sao-mang-xa-hoi-biet-ban-thich-xem-gi/1.jpg
-    alt: A young man captivated by social media
+    alt: Một chàng trai mải mê lướt mạng xã hội
     author: Doctorxgc
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Social_media_addiction.jpg
   - src: /images/vi-sao-mang-xa-hoi-biet-ban-thich-xem-gi/2.png
-    alt: Social media collection icons in 2020s
+    alt: Biểu tượng các mạng xã hội
     author: Ibrahim.ID
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Social_media_collection_2020s.png
   - src: /images/vi-sao-mang-xa-hoi-biet-ban-thich-xem-gi/3.jpg
-    alt: "A framework that conceptualizes social media echo chambers as socio-technical engagement machines: provocative content ignites reactions, pl"
+    alt: "Mô hình buồng vang: nội dung gây kích động được thuật toán đẩy lên"
     author: Carlos Diaz Ruiz
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -49,8 +49,9 @@ Thuật toán ghi nhận rất nhiều **tín hiệu** từ bạn:
 - Bạn **theo dõi** ai, tìm kiếm gì.
 - Thời điểm, thiết bị, vị trí.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-mang-xa-hoi-biet-ban-thich-xem-gi/2.png" alt="Social media collection icons in 2020s" loading="lazy" /><figcaption>Social media collection icons in 2020s. <span class="credit">Ảnh: Ibrahim.ID / <a href="https://commons.wikimedia.org/wiki/File:Social_media_collection_2020s.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-mang-xa-hoi-biet-ban-thich-xem-gi/2.png" alt="Biểu tượng các mạng xã hội" loading="lazy" /><figcaption>Biểu tượng các mạng xã hội. <span class="credit">Ảnh: Ibrahim.ID / <a href="https://commons.wikimedia.org/wiki/File:Social_media_collection_2020s.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thuật toán chọn nội dung thế nào?
@@ -66,8 +67,9 @@ Các mô hình **học máy** dự đoán xác suất bạn sẽ xem hết, bấ
 
 Mục tiêu chính của nhiều nền tảng là **giữ bạn ở lại càng lâu càng tốt**, vì thời gian xem càng dài thì càng hiển thị được nhiều quảng cáo.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-mang-xa-hoi-biet-ban-thich-xem-gi/3.jpg" alt="A framework that conceptualizes social media echo chambers as socio-technical engagement machines: provocative content ignites reactions, pl" loading="lazy" /><figcaption>A framework that conceptualizes social media echo chambers as socio-technical engagement machines: provocative content ignites reactions, pl. <span class="credit">Ảnh: Carlos Diaz Ruiz / <a href="https://commons.wikimedia.org/wiki/File:Echo_chamber_dynamics_on_social_media.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-mang-xa-hoi-biet-ban-thich-xem-gi/3.jpg" alt="Mô hình buồng vang: nội dung gây kích động được thuật toán đẩy lên" loading="lazy" /><figcaption>Mô hình buồng vang: nội dung gây kích động được thuật toán đẩy lên. <span class="credit">Ảnh: Carlos Diaz Ruiz / <a href="https://commons.wikimedia.org/wiki/File:Echo_chamber_dynamics_on_social_media.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Mặt trái

@@ -17,25 +17,18 @@ sources:
     url: https://en.wikipedia.org/wiki/Hùng_king
 images:
   - src: /images/thoi-dai-hung-vuong-va-nha-nuoc-van-lang/1.jpg
-    alt: "HOÀNG HẠ BRONZE DRUM Hòa Bình Province h: 61.5cm, d: 79cm"
+    alt: Trống đồng Hoàng Hạ (Hòa Bình), văn hóa Đông Sơn
     author: VuThiAnh
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:HoangHaBronzeDrum.jpg
   - src: /images/thoi-dai-hung-vuong-va-nha-nuoc-van-lang/2.jpg
-    alt: Dong Son Culture to Tran Dynasty Gallery, National History Museum of Vietnam, Hanoi.
+    alt: Phòng trưng bày văn hóa Đông Sơn, Bảo tàng Lịch sử Quốc gia, Hà Nội
     author: Gary Todd
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Dong_Son_Bronze_Drum_13.jpg
-  - src: /images/thoi-dai-hung-vuong-va-nha-nuoc-van-lang/3.jpg
-    alt: Vietnam History Museum, Ho Chi Minh City (Saigon), 2013.
-    author: Gary Todd from Xinzheng, China
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Dong_Son_Bronze_Drum_(9980594733).jpg
 ---
 
 "Dù ai đi ngược về xuôi / Nhớ ngày giỗ Tổ mùng Mười tháng Ba." Mỗi năm, hàng triệu người Việt hướng về **Đền Hùng** (Phú Thọ) để tưởng nhớ các **vua Hùng**, những người được coi là có công dựng nước.
@@ -49,8 +42,9 @@ Truyền thuyết **"Con Rồng cháu Tiên"** kể rằng **Lạc Long Quân** 
 Sử cũ chép có **18 đời vua Hùng**, nhưng các nhà sử học hiện đại cho rằng con số này mang tính ước lệ, có thể chỉ 18 chi hoặc nhiều thế hệ.
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/thoi-dai-hung-vuong-va-nha-nuoc-van-lang/2.jpg" alt="Dong Son Culture to Tran Dynasty Gallery, National History Museum of Vietnam, Hanoi." loading="lazy" /><figcaption>Dong Son Culture to Tran Dynasty Gallery, National History Museum of Vietnam, Hanoi. <span class="credit">Ảnh: Gary Todd / <a href="https://commons.wikimedia.org/wiki/File:Dong_Son_Bronze_Drum_13.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/thoi-dai-hung-vuong-va-nha-nuoc-van-lang/2.jpg" alt="Phòng trưng bày văn hóa Đông Sơn, Bảo tàng Lịch sử Quốc gia, Hà Nội" loading="lazy" /><figcaption>Phòng trưng bày văn hóa Đông Sơn, Bảo tàng Lịch sử Quốc gia, Hà Nội. <span class="credit">Ảnh: Gary Todd / <a href="https://commons.wikimedia.org/wiki/File:Dong_Son_Bronze_Drum_13.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thời gian tồn tại
@@ -58,9 +52,6 @@ Sử cũ chép có **18 đời vua Hùng**, nhưng các nhà sử học hiện �
 Theo các nhà nghiên cứu hiện đại, nhà nước Văn Lang hình thành vào khoảng **thế kỷ 7 TCN** và kết thúc khoảng năm **258 TCN** (theo một số tài liệu là 208 TCN), khi **Thục Phán An Dương Vương** hợp nhất Văn Lang với **Âu Việt**, lập ra nhà nước **Âu Lạc**.
 
 
-<!-- auto-img -->
-<figure><img src="/images/thoi-dai-hung-vuong-va-nha-nuoc-van-lang/3.jpg" alt="Vietnam History Museum, Ho Chi Minh City (Saigon), 2013." loading="lazy" /><figcaption>Vietnam History Museum, Ho Chi Minh City (Saigon), 2013. <span class="credit">Ảnh: Gary Todd from Xinzheng, China / <a href="https://commons.wikimedia.org/wiki/File:Dong_Son_Bronze_Drum_(9980594733).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Tổ chức nhà nước
 

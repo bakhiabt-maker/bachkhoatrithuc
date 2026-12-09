@@ -17,19 +17,13 @@ sources:
     url: https://vi.wikipedia.org/wiki/Gió_mùa_Đông_Bắc
 images:
   - src: /images/gio-mua-dong-bac-hinh-thanh-the-nao-va-vi-sao-mien-bac-co-mua-dong-lanh/1.jpg
-    alt: Phù-điêu Hà-nội mùa đông 1946 của nghệ nhân Ngũ-xã tại chợ Đồng-xuân.
+    alt: Phù điêu Hà Nội mùa đông 1946 ở chợ Đồng Xuân
     author: Musée Annam
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Relief_Hanoi-in-Winter-1946_at_%C4%90%E1%BB%93ng-xu%C3%A2n_Market_(3).jpg
-  - src: /images/gio-mua-dong-bac-hinh-thanh-the-nao-va-vi-sao-mien-bac-co-mua-dong-lanh/2.jpg
-    alt: Hanoi welcome new year-2013
-    author: Newone
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Hanoi-2013.jpg
   - src: /images/gio-mua-dong-bac-hinh-thanh-the-nao-va-vi-sao-mien-bac-co-mua-dong-lanh/3.jpg
-    alt: Hanoi, Vietnam
+    alt: Hà Nội
     author: Hector Garcia from Barcelona, Catalonia, Spain
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
@@ -46,8 +40,9 @@ Gió mùa là loại gió **đổi hướng theo mùa**. Nguyên nhân sâu xa l
 - **Mùa hè:** lục địa châu Á nóng nhanh, không khí bốc lên tạo vùng áp thấp. Gió ẩm từ biển thổi vào đất liền, mang mưa. Đó là **gió mùa tây nam** và **đông nam**.
 - **Mùa đông:** lục địa lạnh đi rất nhanh, nhất là vùng Siberia và Mông Cổ, tạo thành một khối **áp cao** khổng lồ. Không khí lạnh, khô và nặng từ đó tràn ra xung quanh.
 
+
 <!-- auto-img -->
-<figure><img src="/images/gio-mua-dong-bac-hinh-thanh-the-nao-va-vi-sao-mien-bac-co-mua-dong-lanh/2.jpg" alt="Hanoi welcome new year-2013" loading="lazy" /><figcaption>Hanoi welcome new year-2013. <span class="credit">Ảnh: Newone / <a href="https://commons.wikimedia.org/wiki/File:Hanoi-2013.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/gio-mua-dong-bac-hinh-thanh-the-nao-va-vi-sao-mien-bac-co-mua-dong-lanh/3.jpg" alt="Hà Nội" loading="lazy" /><figcaption>Hà Nội. <span class="credit">Ảnh: Hector Garcia from Barcelona, Catalonia, Spain / <a href="https://commons.wikimedia.org/wiki/File:Hanoi_streets_(369029964).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hành trình của khối khí lạnh
@@ -56,9 +51,6 @@ Khối **áp cao Siberia** là một trong những trung tâm khí áp mạnh nh
 
 Việt Nam không có dãy núi cao nào chắn ở phía bắc. Các **cánh cung núi** ở vùng Đông Bắc lại mở ra như hình nan quạt, tạo "hành lang" dẫn không khí lạnh xâm nhập sâu. Vì vậy miền Bắc đón trọn những đợt rét.
 
-<!-- auto-img -->
-<figure><img src="/images/gio-mua-dong-bac-hinh-thanh-the-nao-va-vi-sao-mien-bac-co-mua-dong-lanh/3.jpg" alt="Hanoi, Vietnam" loading="lazy" /><figcaption>Hanoi, Vietnam. <span class="credit">Ảnh: Hector Garcia from Barcelona, Catalonia, Spain / <a href="https://commons.wikimedia.org/wiki/File:Hanoi_streets_(369029964).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Hai kiểu thời tiết mùa đông
 

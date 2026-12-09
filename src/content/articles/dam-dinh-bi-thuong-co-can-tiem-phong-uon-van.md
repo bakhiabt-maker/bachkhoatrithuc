@@ -17,19 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Tetanus_vaccine
 images:
   - src: /images/dam-dinh-bi-thuong-co-can-tiem-phong-uon-van/1.jpg
-    alt: Opisthotonus. (Tetanus)
+    alt: Tranh minh họa tư thế co cứng uốn cong người do uốn ván
     author: Sir Charles Bell
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Opisthotonus_in_a_patient_suffering_from_tetanus_-_Painting_by_Sir_Charles_Bell_-_1809.jpg
   - src: /images/dam-dinh-bi-thuong-co-can-tiem-phong-uon-van/2.jpg
-    alt: This patient is displaying a bodily posture known as "opisthotonos" due to Clostridium tetani exotoxin.
+    alt: Bệnh nhân uốn ván với tư thế ưỡn cong do độc tố vi khuẩn Clostridium tetani
     author: "Photo Credit: Content Providers(s): CDC"
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:PHIL_tetanus.jpg
   - src: /images/dam-dinh-bi-thuong-co-can-tiem-phong-uon-van/3.jpg
-    alt: "tetanus in a young donkey: locked jaw"
+    alt: Lừa non bị uốn ván, cứng hàm
     author: Lucyin
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -49,8 +49,9 @@ Bệnh do vi khuẩn ***Clostridium tetani*** gây ra. Đặc điểm của chú
 
 Những vết thương có nguy cơ: dẫm đinh, bị gai đâm, vết thương dính đất cát, phân, vết thương do động vật cắn, bỏng, vết thương dập nát, **cắt rốn không vô trùng** ở trẻ sơ sinh.
 
+
 <!-- auto-img -->
-<figure><img src="/images/dam-dinh-bi-thuong-co-can-tiem-phong-uon-van/2.jpg" alt="This patient is displaying a bodily posture known as &quot;opisthotonos&quot; due to Clostridium tetani exotoxin." loading="lazy" /><figcaption>This patient is displaying a bodily posture known as &quot;opisthotonos&quot; due to Clostridium tetani exotoxin. <span class="credit">Ảnh: Photo Credit: Content Providers(s): CDC / <a href="https://commons.wikimedia.org/wiki/File:PHIL_tetanus.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/dam-dinh-bi-thuong-co-can-tiem-phong-uon-van/2.jpg" alt="Bệnh nhân uốn ván với tư thế ưỡn cong do độc tố vi khuẩn Clostridium tetani" loading="lazy" /><figcaption>Bệnh nhân uốn ván với tư thế ưỡn cong do độc tố vi khuẩn Clostridium tetani. <span class="credit">Ảnh: Photo Credit: Content Providers(s): CDC / <a href="https://commons.wikimedia.org/wiki/File:PHIL_tetanus.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Triệu chứng
@@ -65,8 +66,9 @@ Thời gian ủ bệnh thường **3–21 ngày**. Các biểu hiện:
 
 Uốn ván có **tỷ lệ tử vong cao**, kể cả khi được điều trị tích cực. Người bệnh thường phải nằm hồi sức nhiều tuần.
 
+
 <!-- auto-img -->
-<figure><img src="/images/dam-dinh-bi-thuong-co-can-tiem-phong-uon-van/3.jpg" alt="tetanus in a young donkey: locked jaw" loading="lazy" /><figcaption>tetanus in a young donkey: locked jaw. <span class="credit">Ảnh: Lucyin / <a href="https://commons.wikimedia.org/wiki/File:%C3%85gntea_tetanosse_cozowe_boke.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/dam-dinh-bi-thuong-co-can-tiem-phong-uon-van/3.jpg" alt="Lừa non bị uốn ván, cứng hàm" loading="lazy" /><figcaption>Lừa non bị uốn ván, cứng hàm. <span class="credit">Ảnh: Lucyin / <a href="https://commons.wikimedia.org/wiki/File:%C3%85gntea_tetanosse_cozowe_boke.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Xử lý vết thương đúng cách

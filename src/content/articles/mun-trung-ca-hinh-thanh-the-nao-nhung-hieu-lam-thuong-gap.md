@@ -16,21 +16,21 @@ sources:
     url: https://vi.wikipedia.org/wiki/Mụn_trứng_cá
 images:
   - src: /images/mun-trung-ca-hinh-thanh-the-nao-nhung-hieu-lam-thuong-gap/1.jpg
-    alt: The term "nodular and cystic acne on the face" (acne vulgaris) is used to describe a specific form of acne.
+    alt: Mụn trứng cá dạng nốt và nang trên mặt
     author: Sedef94
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:%C3%9Czd%C9%99_d%C3%BCy%C3%BCnl%C3%BC_v%C9%99_kistik_s%C4%B1zanaqlar_(Acne_Vulgaris)_13.jpg
   - src: /images/mun-trung-ca-hinh-thanh-the-nao-nhung-hieu-lam-thuong-gap/2.jpg
-    alt: Image of an 18 year old male with moderate acne vulgaris (white heads).
+    alt: Mụn trứng cá mức vừa (mụn đầu trắng) ở nam 18 tuổi
     author: Roshu Bangal
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Acne_vulgaris_on_a_very_oily_skin.jpg
   - src: /images/mun-trung-ca-hinh-thanh-the-nao-nhung-hieu-lam-thuong-gap/3.jpg
-    alt: Nodular and cystic rashes, one of the most severe forms of acne (Acne Vulgaris).
+    alt: Mụn nốt và nang – một dạng mụn nặng nhất
     author: Sedef94
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -47,8 +47,9 @@ Mụn trứng cá là bệnh da phổ biến nhất ở tuổi dậy thì: kho�
 3. **Vi khuẩn phát triển**: vi khuẩn *Cutibacterium acnes* (trước gọi là *Propionibacterium acnes*) sống bình thường trên da, phát triển mạnh trong lỗ chân lông bị bít.
 4. **Viêm**: cơ thể phản ứng, tạo ra mụn sưng đỏ, mụn mủ, nặng hơn là **mụn bọc, nang** sâu dưới da.
 
+
 <!-- auto-img -->
-<figure><img src="/images/mun-trung-ca-hinh-thanh-the-nao-nhung-hieu-lam-thuong-gap/2.jpg" alt="Image of an 18 year old male with moderate acne vulgaris (white heads)." loading="lazy" /><figcaption>Image of an 18 year old male with moderate acne vulgaris (white heads). <span class="credit">Ảnh: Roshu Bangal / <a href="https://commons.wikimedia.org/wiki/File:Acne_vulgaris_on_a_very_oily_skin.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/mun-trung-ca-hinh-thanh-the-nao-nhung-hieu-lam-thuong-gap/2.jpg" alt="Mụn trứng cá mức vừa (mụn đầu trắng) ở nam 18 tuổi" loading="lazy" /><figcaption>Mụn trứng cá mức vừa (mụn đầu trắng) ở nam 18 tuổi. <span class="credit">Ảnh: Roshu Bangal / <a href="https://commons.wikimedia.org/wiki/File:Acne_vulgaris_on_a_very_oily_skin.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những hiểu lầm phổ biến
@@ -58,8 +59,9 @@ Mụn trứng cá là bệnh da phổ biến nhất ở tuổi dậy thì: kho�
 - **"Đồ ăn không liên quan"**: một số nghiên cứu cho thấy chế độ ăn nhiều **đường, tinh bột tinh chế** (chỉ số đường huyết cao) và **sữa** có thể làm mụn nặng hơn ở một số người. Tuy nhiên, ảnh hưởng của sô-cô-la hay đồ chiên rán vẫn còn tranh cãi.
 - **"Nặn hết mụn sẽ khỏi"**: nặn mụn sai cách có thể đẩy viêm sâu hơn, gây **nhiễm trùng và sẹo rỗ** vĩnh viễn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/mun-trung-ca-hinh-thanh-the-nao-nhung-hieu-lam-thuong-gap/3.jpg" alt="Nodular and cystic rashes, one of the most severe forms of acne (Acne Vulgaris)." loading="lazy" /><figcaption>Nodular and cystic rashes, one of the most severe forms of acne (Acne Vulgaris). <span class="credit">Ảnh: Sedef94 / <a href="https://commons.wikimedia.org/wiki/File:Acne_Vulgaris_x%C9%99st%C9%99liyi.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/mun-trung-ca-hinh-thanh-the-nao-nhung-hieu-lam-thuong-gap/3.jpg" alt="Mụn nốt và nang – một dạng mụn nặng nhất" loading="lazy" /><figcaption>Mụn nốt và nang – một dạng mụn nặng nhất. <span class="credit">Ảnh: Sedef94 / <a href="https://commons.wikimedia.org/wiki/File:Acne_Vulgaris_x%C9%99st%C9%99liyi.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chăm sóc da bị mụn

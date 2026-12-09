@@ -3,7 +3,7 @@ title: Lông mày để làm gì?
 description: Lông mày không chỉ để làm đẹp. Nó giúp chặn mồ hôi chảy vào mắt và là "công cụ" biểu lộ cảm xúc quan trọng bậc nhất trên khuôn mặt.
 date: 2026-12-09
 category: kham-pha
-imageQuery: eyebrow
+imageQuery: eyebrows face
 tags:
   - lông mày
   - cơ thể người
@@ -11,28 +11,6 @@ tags:
 sources:
   - name: Wikipedia (English) – Eyebrow
     url: https://en.wikipedia.org/wiki/Eyebrow
-images:
-  - src: /images/long-may-de-lam-gi/1.jpg
-    alt: Fragmentary helmet eyebrow from Hellvi, Gotland
-    author: Ulrik Skans/Statens historiska museum
-    license: CC BY 2.5
-    licenseUrl: https://creativecommons.org/licenses/by/2.5
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Hellvi_helmet_eyebrow_-_330267.jpg
-  - src: /images/long-may-de-lam-gi/2.jpg
-    alt: Eyebrow, Saskatchewan grain elevator 2022
-    author: Graham Purse
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Eyebrow_grain_elevator_2022.jpg
-  - src: /images/long-may-de-lam-gi/3.jpg
-    alt: Ламинирование ресниц и бровей - это долговременная укладка с приданием нужной формы.
-    author: Эстория
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Estybeauty_%D0%AD%D1%84%D1%84%D0%B5%D0%BA%D1%82_%D0%BB%D0%B0%D0%BC%D0%B8%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D1%80%D0%B5%D1%81%D0%BD%D0%B8%D1%86_%D0%B8_%D0%B1%D1%80%D0%BE%D0%B2%D0%B5%D0%B9.jpg
 ---
 
 Con người đã mất gần hết lớp lông dày của tổ tiên, nhưng vẫn giữ lại đôi **lông mày** trên mắt. Hẳn là chúng phải có công dụng quan trọng.
@@ -48,9 +26,6 @@ Lông mày cũng giúp **giảm bớt ánh nắng** chiếu từ trên xuống v
 
 
 
-<!-- auto-img -->
-<figure><img src="/images/long-may-de-lam-gi/2.jpg" alt="Eyebrow, Saskatchewan grain elevator 2022" loading="lazy" /><figcaption>Eyebrow, Saskatchewan grain elevator 2022. <span class="credit">Ảnh: Graham Purse / <a href="https://commons.wikimedia.org/wiki/File:Eyebrow_grain_elevator_2022.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Công cụ biểu lộ cảm xúc
 
@@ -66,9 +41,6 @@ Năm **2018**, các nhà nghiên cứu ở Đại học York (Anh) đề xuất 
 
 
 
-<!-- auto-img -->
-<figure><img src="/images/long-may-de-lam-gi/3.jpg" alt="Ламинирование ресниц и бровей - это долговременная укладка с приданием нужной формы." loading="lazy" /><figcaption>Ламинирование ресниц и бровей - это долговременная укладка с приданием нужной формы. <span class="credit">Ảnh: Эстория / <a href="https://commons.wikimedia.org/wiki/File:Estybeauty_%D0%AD%D1%84%D1%84%D0%B5%D0%BA%D1%82_%D0%BB%D0%B0%D0%BC%D0%B8%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D1%80%D0%B5%D1%81%D0%BD%D0%B8%D1%86_%D0%B8_%D0%B1%D1%80%D0%BE%D0%B2%D0%B5%D0%B9.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Nhận diện khuôn mặt
 
