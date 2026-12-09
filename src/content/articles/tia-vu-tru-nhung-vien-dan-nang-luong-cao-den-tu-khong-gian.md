@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Oh-My-God_particle
 images:
   - src: /images/tia-vu-tru-nhung-vien-dan-nang-luong-cao-den-tu-khong-gian/1.png
-    alt: A photograph of one of the surface detectors of the Telescope Array in Delta, Utah with illustrations demonstrating how the equipment is act
+    alt: Máy dò bề mặt của dự án Telescope Array ở Utah và minh họa mưa hạt tia vũ trụ
     author: Theturnipmaster
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:SurfaceDetector.png
   - src: /images/tia-vu-tru-nhung-vien-dan-nang-luong-cao-den-tu-khong-gian/2.jpg
-    alt: Dipole antenna of the LOPES experiment for the radio detection of cosmic ray air showers.
+    alt: Ăng-ten dò sóng vô tuyến từ mưa hạt tia vũ trụ
     author: FrankSchroeder
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:LOPES_Antenna.JPG
   - src: /images/tia-vu-tru-nhung-vien-dan-nang-luong-cao-den-tu-khong-gian/3.jpg
-    alt: Measurement station of EMMA experiment in Pyhäsalmi mine.
+    alt: Trạm đo tia vũ trụ trong mỏ Pyhäsalmi, Phần Lan
     author: Sarffman
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -47,8 +47,9 @@ Ngay lúc bạn đọc những dòng này, có những hạt đến từ vũ tr�
 
 Năm **1912**, nhà vật lý người Áo **Victor Hess** mang máy đo bức xạ lên **khinh khí cầu**, bay lên tới độ cao khoảng **5.300 m**. Nếu bức xạ đến từ mặt đất, nó phải giảm khi lên cao. Nhưng kết quả ngược lại: bức xạ **tăng mạnh** theo độ cao. Hess kết luận bức xạ đến từ **ngoài vũ trụ**. Ông nhận giải **Nobel Vật lý năm 1936**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tia-vu-tru-nhung-vien-dan-nang-luong-cao-den-tu-khong-gian/2.jpg" alt="Dipole antenna of the LOPES experiment for the radio detection of cosmic ray air showers." loading="lazy" /><figcaption>Dipole antenna of the LOPES experiment for the radio detection of cosmic ray air showers. <span class="credit">Ảnh: FrankSchroeder / <a href="https://commons.wikimedia.org/wiki/File:LOPES_Antenna.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<figure><img src="/images/tia-vu-tru-nhung-vien-dan-nang-luong-cao-den-tu-khong-gian/2.jpg" alt="Ăng-ten dò sóng vô tuyến từ mưa hạt tia vũ trụ" loading="lazy" /><figcaption>Ăng-ten dò sóng vô tuyến từ mưa hạt tia vũ trụ. <span class="credit">Ảnh: FrankSchroeder / <a href="https://commons.wikimedia.org/wiki/File:LOPES_Antenna.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tia vũ trụ thực chất là gì?
@@ -59,8 +60,9 @@ Dù tên là "tia", tia vũ trụ thực chất là **hạt tích điện** bay 
 - Khoảng **9%** là hạt nhân heli.
 - Phần còn lại là hạt nhân của các nguyên tố nặng hơn và electron.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tia-vu-tru-nhung-vien-dan-nang-luong-cao-den-tu-khong-gian/3.jpg" alt="Measurement station of EMMA experiment in Pyhäsalmi mine." loading="lazy" /><figcaption>Measurement station of EMMA experiment in Pyhäsalmi mine. <span class="credit">Ảnh: Sarffman / <a href="https://commons.wikimedia.org/wiki/File:Emma_koe.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/tia-vu-tru-nhung-vien-dan-nang-luong-cao-den-tu-khong-gian/3.jpg" alt="Trạm đo tia vũ trụ trong mỏ Pyhäsalmi, Phần Lan" loading="lazy" /><figcaption>Trạm đo tia vũ trụ trong mỏ Pyhäsalmi, Phần Lan. <span class="credit">Ảnh: Sarffman / <a href="https://commons.wikimedia.org/wiki/File:Emma_koe.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chúng đến từ đâu?

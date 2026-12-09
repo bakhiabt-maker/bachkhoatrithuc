@@ -13,19 +13,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Leidenfrost_effect
 images:
   - src: /images/hieu-ung-leidenfrost-vi-sao-giot-nuoc-nhay-mua-tren-chao-nong/1.jpg
-    alt: A water droplet experiencing Leidenfrost effect on a hot stove hot plate.
+    alt: Giọt nước lướt trên bề mặt bếp nóng nhờ hiệu ứng Leidenfrost
     author: Cryonic07
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Water_droplet_Leidenfrost_effect_cropped.JPG
-  - src: /images/hieu-ung-leidenfrost-vi-sao-giot-nuoc-nhay-mua-tren-chao-nong/2.jpg
-    alt: Deformation of a PDMS sheet by water drop
-    author: Ylin98
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Deformed_PDMS_by_droplet.jpg
 ---
 
 Một mẹo của đầu bếp để kiểm tra chảo đã đủ nóng chưa: nhỏ vài giọt nước lên chảo. Nếu giọt nước **lăn tròn, nhảy nhót** như hạt thủy ngân thay vì sôi xèo xèo, chảo đã đủ nóng. Hiện tượng này gọi là **hiệu ứng Leidenfrost**.
@@ -39,9 +32,6 @@ Hãy tưởng tượng thí nghiệm sau:
 
 Chảo nóng hơn mà nước lại bay hơi chậm hơn. Nghe có vẻ vô lý!
 
-<!-- auto-img -->
-<figure><img src="/images/hieu-ung-leidenfrost-vi-sao-giot-nuoc-nhay-mua-tren-chao-nong/2.jpg" alt="Deformation of a PDMS sheet by water drop" loading="lazy" /><figcaption>Deformation of a PDMS sheet by water drop. <span class="credit">Ảnh: Ylin98 / <a href="https://commons.wikimedia.org/wiki/File:Deformed_PDMS_by_droplet.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Lớp đệm hơi nước
 

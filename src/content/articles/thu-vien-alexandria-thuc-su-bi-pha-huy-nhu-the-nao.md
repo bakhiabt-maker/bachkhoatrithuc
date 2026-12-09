@@ -3,7 +3,7 @@ title: Thư viện Alexandria thực sự bị phá hủy như thế nào?
 description: Thư viện vĩ đại nhất thế giới cổ đại không biến mất trong một đám cháy duy nhất. Nó lụi tàn dần qua nhiều thế kỷ vì chiến tranh, cắt ngân sách và biến động chính trị.
 date: 2026-12-09
 category: lich-su
-imageQuery: Library of Alexandria engraving
+imageQuery: Bibliotheca Alexandrina
 tags:
   - Alexandria
   - Ai Cập cổ đại
@@ -13,27 +13,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Library_of_Alexandria
   - name: Wikipedia (English) – Destruction of the Library of Alexandria
     url: https://en.wikipedia.org/wiki/Destruction_of_the_Library_of_Alexandria
-images:
-  - src: /images/thu-vien-alexandria-thuc-su-bi-pha-huy-nhu-the-nao/1.jpg
-    alt: Saint Catherine of Alexandria.
-    author: Không rõ
-    license: CC BY 4.0
-    licenseUrl: https://creativecommons.org/licenses/by/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Saint_Catherine_of_Alexandria._Engraving_by_A.F._Girard_afte_Wellcome_V0033429.jpg
-  - src: /images/thu-vien-alexandria-thuc-su-bi-pha-huy-nhu-the-nao/2.jpg
-    alt: "The Pharos of Alexandria Iconographic Collections Keywords: Robert von."
-    author: Không rõ
-    license: CC BY 4.0
-    licenseUrl: https://creativecommons.org/licenses/by/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:The_pharos_of_Alexandria._Coloured_engraving,_ca._1804-1811._Wellcome_L0047776.jpg
-  - src: /images/thu-vien-alexandria-thuc-su-bi-pha-huy-nhu-the-nao/3.jpg
-    alt: People crossing a flooded street at Alexandria, Sydney, 6 September 1934, by Sam Hood.
-    author: Sam Hood
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:People_crossing_a_flooded_street_at_Alexandria,_Sydney,_6_September_1934,_by_Sam_Hood_(5362106939).jpg
 ---
 
 Thư viện Alexandria là biểu tượng cho tri thức cổ đại. Câu chuyện nó bị thiêu rụi trong một ngày, cuốn theo hàng trăm nghìn cuộn sách, đã khiến bao thế hệ tiếc nuối. Nhưng sự thật phức tạp hơn nhiều.
@@ -46,9 +25,7 @@ Tham vọng của họ là thu thập **mọi cuốn sách** trên đời. Tươ
 
 Con số "400.000 – 700.000 cuộn" thường được nhắc tới, nhưng các nhà sử học cho rằng có thể đã bị phóng đại.
 
-<!-- auto-img -->
-<figure><img src="/images/thu-vien-alexandria-thuc-su-bi-pha-huy-nhu-the-nao/2.jpg" alt="The Pharos of Alexandria Iconographic Collections Keywords: Robert von." loading="lazy" /><figcaption>The Pharos of Alexandria Iconographic Collections Keywords: Robert von. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:The_pharos_of_Alexandria._Coloured_engraving,_ca._1804-1811._Wellcome_L0047776.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
+
 
 ## Nơi hội tụ trí tuệ
 
@@ -58,9 +35,7 @@ Nhiều học giả lừng danh đã làm việc tại đây:
 - **Euclid** được cho là đã viết bộ "Cơ sở" về hình học tại Alexandria.
 - Các học giả dịch kinh Cựu Ước sang tiếng Hy Lạp.
 
-<!-- auto-img -->
-<figure><img src="/images/thu-vien-alexandria-thuc-su-bi-pha-huy-nhu-the-nao/3.jpg" alt="People crossing a flooded street at Alexandria, Sydney, 6 September 1934, by Sam Hood." loading="lazy" /><figcaption>People crossing a flooded street at Alexandria, Sydney, 6 September 1934, by Sam Hood. <span class="credit">Ảnh: Sam Hood / <a href="https://commons.wikimedia.org/wiki/File:People_crossing_a_flooded_street_at_Alexandria,_Sydney,_6_September_1934,_by_Sam_Hood_(5362106939).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
+
 
 ## Lụi tàn qua nhiều thế kỷ
 

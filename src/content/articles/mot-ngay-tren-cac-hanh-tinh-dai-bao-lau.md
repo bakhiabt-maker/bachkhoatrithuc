@@ -17,19 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Solar_System
 images:
   - src: /images/mot-ngay-tren-cac-hanh-tinh-dai-bao-lau/1.jpg
-    alt: Moons of solar system scaled to Earth's Moon
+    alt: Các mặt trăng trong Hệ Mặt Trời so với Mặt Trăng của Trái Đất
     author: Originally uploaded from NASA by Bricktop ; edited by Deuar , KFP , TotoBaggins
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Moons_of_solar_system_v7.jpg
   - src: /images/mot-ngay-tren-cac-hanh-tinh-dai-bao-lau/2.jpg
-    alt: This full-disc image of Jupiter was taken on 21 April 2014 with Hubble's Wide Field Camera 3 (WFC3).
+    alt: Sao Mộc chụp bởi kính Hubble năm 2014
     author: "File:Solar system scale 2 wide.jpg : * File:Solar system scale.jpg : Lunar and P"
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Solar_system_scale_edit.jpg
   - src: /images/mot-ngay-tren-cac-hanh-tinh-dai-bao-lau/3.jpg
-    alt: This image is unique in that it shows both the sizes and distances of the Solar System to scale.
+    alt: Hệ Mặt Trời vẽ đúng tỷ lệ kích thước và khoảng cách
     author: Tdadamemd
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -44,8 +44,9 @@ Trên Trái Đất, một ngày dài **24 giờ** và một năm có **365 ngày
 - **Một ngày (ngày Mặt Trời)**: khoảng thời gian từ lúc Mặt Trời ở điểm cao nhất trên bầu trời đến lần tiếp theo. Nó phụ thuộc chủ yếu vào tốc độ **tự quay** của hành tinh.
 - **Một năm**: thời gian hành tinh **quay một vòng quanh Mặt Trời**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/mot-ngay-tren-cac-hanh-tinh-dai-bao-lau/2.jpg" alt="This full-disc image of Jupiter was taken on 21 April 2014 with Hubble's Wide Field Camera 3 (WFC3)." loading="lazy" /><figcaption>This full-disc image of Jupiter was taken on 21 April 2014 with Hubble's Wide Field Camera 3 (WFC3). <span class="credit">Ảnh: File:Solar system scale 2 wide.jpg : * File:Solar system scale.jpg : Lunar and P / <a href="https://commons.wikimedia.org/wiki/File:Solar_system_scale_edit.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/mot-ngay-tren-cac-hanh-tinh-dai-bao-lau/2.jpg" alt="Sao Mộc chụp bởi kính Hubble năm 2014" loading="lazy" /><figcaption>Sao Mộc chụp bởi kính Hubble năm 2014. <span class="credit">Ảnh: File:Solar system scale 2 wide.jpg : * File:Solar system scale.jpg : Lunar and P / <a href="https://commons.wikimedia.org/wiki/File:Solar_system_scale_edit.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bảng so sánh
@@ -86,8 +87,9 @@ Trên Trái Đất, một ngày dài **24 giờ** và một năm có **365 ngày
 - Một ngày: khoảng **16 giờ**.
 - Một năm: khoảng **165 năm** Trái Đất.
 
+
 <!-- auto-img -->
-<figure><img src="/images/mot-ngay-tren-cac-hanh-tinh-dai-bao-lau/3.jpg" alt="This image is unique in that it shows both the sizes and distances of the Solar System to scale." loading="lazy" /><figcaption>This image is unique in that it shows both the sizes and distances of the Solar System to scale. <span class="credit">Ảnh: Tdadamemd / <a href="https://commons.wikimedia.org/wiki/File:Solar_System_to_Scale_to_a_Football_Field.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/mot-ngay-tren-cac-hanh-tinh-dai-bao-lau/3.jpg" alt="Hệ Mặt Trời vẽ đúng tỷ lệ kích thước và khoảng cách" loading="lazy" /><figcaption>Hệ Mặt Trời vẽ đúng tỷ lệ kích thước và khoảng cách. <span class="credit">Ảnh: Tdadamemd / <a href="https://commons.wikimedia.org/wiki/File:Solar_System_to_Scale_to_a_Football_Field.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đo ngày trên hành tinh khí thế nào?

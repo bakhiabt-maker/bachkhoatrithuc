@@ -17,19 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Asaph_Hall
 images:
   - src: /images/phobos-va-deimos-hai-mat-trang-cu-khoai-tay-cua-sao-hoa/1.jpg
-    alt: Color image of Phobos , imaged by the Mars Reconnaissance Orbiter on 23 March 2008.
+    alt: Ảnh màu Phobos do tàu Mars Reconnaissance Orbiter chụp năm 2008
     author: NASA / JPL-Caltech / University of Arizona
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Phobos_colour_2008.jpg
   - src: /images/phobos-va-deimos-hai-mat-trang-cu-khoai-tay-cua-sao-hoa/2.jpg
-    alt: Phobos , one of Mars ' moons, imaged by the Mars Reconnaissance Orbiter in 2008.
+    alt: Phobos – mặt trăng lớn hơn của Sao Hỏa
     author: NASA/JPL-Caltech/University of Arizona
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Phobos_edit_2.jpg
   - src: /images/phobos-va-deimos-hai-mat-trang-cu-khoai-tay-cua-sao-hoa/3.png
-    alt: Comparison of the size of the Moon, Phobos and Deimos
+    alt: So sánh kích thước Mặt Trăng, Phobos và Deimos
     author: Self Arranged
     license: Public domain
     source: Wikimedia Commons
@@ -46,8 +46,9 @@ Tên của chúng lấy từ thần thoại Hy Lạp: **Phobos** (Sợ hãi) và
 
 Điều thú vị: hơn 150 năm trước đó, nhà văn **Jonathan Swift** trong *Gulliver du ký* (1726) đã "tưởng tượng" Sao Hỏa có hai mặt trăng, có lẽ chỉ là trùng hợp.
 
+
 <!-- auto-img -->
-<figure><img src="/images/phobos-va-deimos-hai-mat-trang-cu-khoai-tay-cua-sao-hoa/2.jpg" alt="Phobos , one of Mars ' moons, imaged by the Mars Reconnaissance Orbiter in 2008." loading="lazy" /><figcaption>Phobos , one of Mars ' moons, imaged by the Mars Reconnaissance Orbiter in 2008. <span class="credit">Ảnh: NASA/JPL-Caltech/University of Arizona / <a href="https://commons.wikimedia.org/wiki/File:Phobos_edit_2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/phobos-va-deimos-hai-mat-trang-cu-khoai-tay-cua-sao-hoa/2.jpg" alt="Phobos – mặt trăng lớn hơn của Sao Hỏa" loading="lazy" /><figcaption>Phobos – mặt trăng lớn hơn của Sao Hỏa. <span class="credit">Ảnh: NASA/JPL-Caltech/University of Arizona / <a href="https://commons.wikimedia.org/wiki/File:Phobos_edit_2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Phobos – mặt trăng đang "rơi"
@@ -59,8 +60,9 @@ Tên của chúng lấy từ thần thoại Hy Lạp: **Phobos** (Sợ hãi) và
 
 Phobos đang **tiến gần** Sao Hỏa khoảng **1,8 m mỗi thế kỷ**. Trong khoảng **30–50 triệu năm** nữa, lực thủy triều sẽ xé nát nó thành **vành đai** quanh Sao Hỏa, hoặc nó sẽ lao xuống bề mặt hành tinh.
 
+
 <!-- auto-img -->
-<figure><img src="/images/phobos-va-deimos-hai-mat-trang-cu-khoai-tay-cua-sao-hoa/3.png" alt="Comparison of the size of the Moon, Phobos and Deimos" loading="lazy" /><figcaption>Comparison of the size of the Moon, Phobos and Deimos. <span class="credit">Ảnh: Self Arranged / <a href="https://commons.wikimedia.org/wiki/File:Moon_Phobos_Deimos.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/phobos-va-deimos-hai-mat-trang-cu-khoai-tay-cua-sao-hoa/3.png" alt="So sánh kích thước Mặt Trăng, Phobos và Deimos" loading="lazy" /><figcaption>So sánh kích thước Mặt Trăng, Phobos và Deimos. <span class="credit">Ảnh: Self Arranged / <a href="https://commons.wikimedia.org/wiki/File:Moon_Phobos_Deimos.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Deimos – nhỏ hơn và xa hơn

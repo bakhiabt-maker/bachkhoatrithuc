@@ -15,26 +15,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Heartburn
 images:
   - src: /images/trao-nguoc-da-day-thuc-quan-vi-sao-hay-o-chua-nong-rat-sau-xuong-uc/1.png
-    alt: Photo illustrating heartburn, a burning feeling felt behind the breastbone rising to the throat.
+    alt: Cảm giác nóng rát sau xương ức lan lên cổ họng do trào ngược
     author: IntentionallyDense
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Heartburn.png
   - src: /images/trao-nguoc-da-day-thuc-quan-vi-sao-hay-o-chua-nong-rat-sau-xuong-uc/2.jpg
-    alt: The terms indigestion includes heartburn along with a number of other symptoms.
+    alt: Khó tiêu và ợ nóng
     author: Christopher Dart
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:The_Definition_of_Heartburn.jpg
-  - src: /images/trao-nguoc-da-day-thuc-quan-vi-sao-hay-o-chua-nong-rat-sau-xuong-uc/3.jpg
-    alt: Samarin-powder is a herbal medicine sold in FInland used to treat heartburn.
-    author: Styroks
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Samarin-powder.jpg
 ---
 
 Cảm giác **nóng rát sau xương ức** lan lên cổ, miệng chua đắng, nhất là sau bữa ăn no hay khi nằm xuống, là dấu hiệu điển hình của **trào ngược dạ dày thực quản**. Đây là bệnh tiêu hóa rất phổ biến, đặc biệt ở người trẻ có lối sống bận rộn.
@@ -45,8 +38,9 @@ Giữa thực quản và dạ dày có một vòng cơ gọi là **cơ thắt th
 
 Khi van này **yếu** hoặc **mở không đúng lúc**, dịch dạ dày chứa **axit** trào ngược lên thực quản. Niêm mạc thực quản không được bảo vệ như dạ dày nên bị kích ứng, gây đau rát.
 
+
 <!-- auto-img -->
-<figure><img src="/images/trao-nguoc-da-day-thuc-quan-vi-sao-hay-o-chua-nong-rat-sau-xuong-uc/2.jpg" alt="The terms indigestion includes heartburn along with a number of other symptoms." loading="lazy" /><figcaption>The terms indigestion includes heartburn along with a number of other symptoms. <span class="credit">Ảnh: Christopher Dart / <a href="https://commons.wikimedia.org/wiki/File:The_Definition_of_Heartburn.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/trao-nguoc-da-day-thuc-quan-vi-sao-hay-o-chua-nong-rat-sau-xuong-uc/2.jpg" alt="Khó tiêu và ợ nóng" loading="lazy" /><figcaption>Khó tiêu và ợ nóng. <span class="credit">Ảnh: Christopher Dart / <a href="https://commons.wikimedia.org/wiki/File:The_Definition_of_Heartburn.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Triệu chứng
@@ -63,9 +57,6 @@ Khi van này **yếu** hoặc **mở không đúng lúc**, dịch dạ dày ch�
 
 Lưu ý: đau ngực cần được bác sĩ đánh giá để loại trừ bệnh tim mạch.
 
-<!-- auto-img -->
-<figure><img src="/images/trao-nguoc-da-day-thuc-quan-vi-sao-hay-o-chua-nong-rat-sau-xuong-uc/3.jpg" alt="Samarin-powder is a herbal medicine sold in FInland used to treat heartburn." loading="lazy" /><figcaption>Samarin-powder is a herbal medicine sold in FInland used to treat heartburn. <span class="credit">Ảnh: Styroks / <a href="https://commons.wikimedia.org/wiki/File:Samarin-powder.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Yếu tố làm nặng thêm
 

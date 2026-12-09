@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Genghis_Khan
 images:
   - src: /images/de-che-mong-co-de-quoc-lien-mot-dai-lon-nhat-lich-su/1.jpg
-    alt: Monument to Genghis Khan on Sükhbaatar Square, Ulaanbaator, Mongolia
+    alt: Tượng đài Thành Cát Tư Hãn ở quảng trường Sükhbaatar, Ulaanbaatar
     author: Bernard Gagnon
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Monument_to_Genghis_Khan.jpg
   - src: /images/de-che-mong-co-de-quoc-lien-mot-dai-lon-nhat-lich-su/2.jpg
-    alt: В окрестностях статуи Чингисхана.
+    alt: Khu vực quanh tượng Thành Cát Tư Hãn
     author: Аркадий Зарубин
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Mongolian_Goats_with_Genghis_Khan_Equestrian_Statue.jpg
   - src: /images/de-che-mong-co-de-quoc-lien-mot-dai-lon-nhat-lich-su/3.jpg
-    alt: A photograph of Genghis Khan equestrian statue.
+    alt: Tượng Thành Cát Tư Hãn cưỡi ngựa khổng lồ ở Mông Cổ
     author: Vaiz Ha
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -45,8 +45,9 @@ Vào thế kỷ 13, những kỵ binh từ thảo nguyên Mông Cổ đã chinh 
 
 Bằng tài năng quân sự và chính trị, ông dần thống nhất các bộ lạc du mục vốn thường xuyên giao tranh. Năm **1206**, ông được tôn làm **"Thành Cát Tư Hãn"**, nghĩa là "vị vua của cả thiên hạ".
 
+
 <!-- auto-img -->
-<figure><img src="/images/de-che-mong-co-de-quoc-lien-mot-dai-lon-nhat-lich-su/2.jpg" alt="В окрестностях статуи Чингисхана." loading="lazy" /><figcaption>В окрестностях статуи Чингисхана. <span class="credit">Ảnh: Аркадий Зарубин / <a href="https://commons.wikimedia.org/wiki/File:Mongolian_Goats_with_Genghis_Khan_Equestrian_Statue.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/de-che-mong-co-de-quoc-lien-mot-dai-lon-nhat-lich-su/2.jpg" alt="Khu vực quanh tượng Thành Cát Tư Hãn" loading="lazy" /><figcaption>Khu vực quanh tượng Thành Cát Tư Hãn. <span class="credit">Ảnh: Аркадий Зарубин / <a href="https://commons.wikimedia.org/wiki/File:Mongolian_Goats_with_Genghis_Khan_Equestrian_Statue.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao quân Mông Cổ mạnh?
@@ -58,8 +59,9 @@ Bằng tài năng quân sự và chính trị, ông dần thống nhất các b�
 - **Trọng dụng nhân tài** theo năng lực, kể cả người từ dân tộc bị chinh phục.
 - **Chiến thuật khủng bố tinh thần:** những thành phố chống cự thường bị tàn sát, khiến nhiều nơi đầu hàng mà không cần đánh.
 
+
 <!-- auto-img -->
-<figure><img src="/images/de-che-mong-co-de-quoc-lien-mot-dai-lon-nhat-lich-su/3.jpg" alt="A photograph of Genghis Khan equestrian statue." loading="lazy" /><figcaption>A photograph of Genghis Khan equestrian statue. <span class="credit">Ảnh: Vaiz Ha / <a href="https://commons.wikimedia.org/wiki/File:Genghis_Khan_Equestrian_Statue,_photo_by_Vaiz_Ha.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/de-che-mong-co-de-quoc-lien-mot-dai-lon-nhat-lich-su/3.jpg" alt="Tượng Thành Cát Tư Hãn cưỡi ngựa khổng lồ ở Mông Cổ" loading="lazy" /><figcaption>Tượng Thành Cát Tư Hãn cưỡi ngựa khổng lồ ở Mông Cổ. <span class="credit">Ảnh: Vaiz Ha / <a href="https://commons.wikimedia.org/wiki/File:Genghis_Khan_Equestrian_Statue,_photo_by_Vaiz_Ha.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đỉnh cao và chia rẽ

@@ -19,14 +19,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Metamorphic_rock
 images:
   - src: /images/chu-trinh-da-hon-da-trong-tay-ban-da-trai-qua-nhung-gi/1.jpg
-    alt: Chalk in the Cretaceous of Kansas, USA.
+    alt: Đá phấn kỷ Phấn Trắng ở Kansas, Mỹ – một loại đá trầm tích
     author: James St. John
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Chalk_badlands_(Niobrara_Formation,_Upper_Cretaceous;_chalk_bluffs_south_of_Castle_Rock,_Gove_County,_Kansas,_USA)_29_(25260669838).jpg
   - src: /images/chu-trinh-da-hon-da-trong-tay-ban-da-trai-qua-nhung-gi/2.jpg
-    alt: During the Triassic Period, about 220 million years ago, the present-day continent of North America was part of the supercontinent Pangea.
+    alt: Các lớp đá trầm tích hình thành từ kỷ Trias, khoảng 220 triệu năm trước
     author: "NASA Earth Observatory images by Wanmei Liang, using Landsat data from the U.S. "
     license: Public domain
     source: Wikimedia Commons
@@ -53,8 +53,9 @@ Hình thành khi đá có sẵn bị **nhiệt độ và áp suất cao** làm b
 - Đá vôi biến thành **đá cẩm thạch** (đá hoa). Núi Ngũ Hành Sơn ở Đà Nẵng là đá cẩm thạch.
 - Đá phiến sét biến thành **đá phiến lợp**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/chu-trinh-da-hon-da-trong-tay-ban-da-trai-qua-nhung-gi/2.jpg" alt="During the Triassic Period, about 220 million years ago, the present-day continent of North America was part of the supercontinent Pangea." loading="lazy" /><figcaption>During the Triassic Period, about 220 million years ago, the present-day continent of North America was part of the supercontinent Pangea. <span class="credit">Ảnh: NASA Earth Observatory images by Wanmei Liang, using Landsat data from the U.S.  / <a href="https://commons.wikimedia.org/wiki/File:Relics_of_a_Red_World_in_Bighorn_Basin_(154176_-_zm_oli2_20240624_lrg).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/chu-trinh-da-hon-da-trong-tay-ban-da-trai-qua-nhung-gi/2.jpg" alt="Các lớp đá trầm tích hình thành từ kỷ Trias, khoảng 220 triệu năm trước" loading="lazy" /><figcaption>Các lớp đá trầm tích hình thành từ kỷ Trias, khoảng 220 triệu năm trước. <span class="credit">Ảnh: NASA Earth Observatory images by Wanmei Liang, using Landsat data from the U.S.  / <a href="https://commons.wikimedia.org/wiki/File:Relics_of_a_Red_World_in_Bighorn_Basin_(154176_-_zm_oli2_20240624_lrg).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chu trình vận hành ra sao?

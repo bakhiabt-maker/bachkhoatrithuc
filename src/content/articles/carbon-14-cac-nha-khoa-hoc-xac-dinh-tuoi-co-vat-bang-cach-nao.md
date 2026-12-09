@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Half-life
 images:
   - src: /images/carbon-14-cac-nha-khoa-hoc-xac-dinh-tuoi-co-vat-bang-cach-nao/1.jpg
-    alt: Chronosphere, the Accelerator Mass Spectroscopy (AMS) facility of the Laboratory of Radiocarbon Dating of the University Museum, the Univers
+    alt: Máy gia tốc khối phổ (AMS) dùng để đo carbon-14 trong phòng thí nghiệm định tuổi
     author: Kestrel
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Chronosphere_Laboratory_of_Radiocarbon_Dating_P3097636.jpg
   - src: /images/carbon-14-cac-nha-khoa-hoc-xac-dinh-tuoi-co-vat-bang-cach-nao/2.jpg
-    alt: High vacuum aparatus to prepare carbon 14.
+    alt: Thiết bị chân không cao dùng để chuẩn bị mẫu carbon-14
     author: division, CSIRO
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_10468_High_vacuum_apparatus_carbon_14.jpg
   - src: /images/carbon-14-cac-nha-khoa-hoc-xac-dinh-tuoi-co-vat-bang-cach-nao/3.jpg
-    alt: Scientists from the Lab for Ecological Radiology of the Institute of Geodinamics and Geology of the Federal Center for Integrated Arctic Res
+    alt: Các nhà khoa học phân tích mẫu trong phòng thí nghiệm phóng xạ học sinh thái
     author: Yulia Kolosova
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -49,8 +49,9 @@ Nguyên tử carbon nào cũng có **6 proton**, nhưng số **neutron** có th�
 - **Carbon-13** (7 neutron): khoảng 1%, bền vững.
 - **Carbon-14** (8 neutron): cực hiếm, chỉ khoảng **một phần nghìn tỷ**, và có tính **phóng xạ**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/carbon-14-cac-nha-khoa-hoc-xac-dinh-tuoi-co-vat-bang-cach-nao/2.jpg" alt="High vacuum aparatus to prepare carbon 14." loading="lazy" /><figcaption>High vacuum aparatus to prepare carbon 14. <span class="credit">Ảnh: division, CSIRO / <a href="https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_10468_High_vacuum_apparatus_carbon_14.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<figure><img src="/images/carbon-14-cac-nha-khoa-hoc-xac-dinh-tuoi-co-vat-bang-cach-nao/2.jpg" alt="Thiết bị chân không cao dùng để chuẩn bị mẫu carbon-14" loading="lazy" /><figcaption>Thiết bị chân không cao dùng để chuẩn bị mẫu carbon-14. <span class="credit">Ảnh: division, CSIRO / <a href="https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_10468_High_vacuum_apparatus_carbon_14.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Carbon-14 sinh ra từ trên trời
@@ -59,8 +60,9 @@ Nguyên tử carbon nào cũng có **6 proton**, nhưng số **neutron** có th�
 
 Carbon-14 kết hợp với oxy thành **khí CO2**. Cây cối hấp thụ CO2 qua quang hợp, động vật ăn cây, con người ăn cả hai. Vì vậy, khi còn sống, mọi sinh vật đều có tỷ lệ carbon-14 **gần giống với khí quyển**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/carbon-14-cac-nha-khoa-hoc-xac-dinh-tuoi-co-vat-bang-cach-nao/3.jpg" alt="Scientists from the Lab for Ecological Radiology of the Institute of Geodinamics and Geology of the Federal Center for Integrated Arctic Res" loading="lazy" /><figcaption>Scientists from the Lab for Ecological Radiology of the Institute of Geodinamics and Geology of the Federal Center for Integrated Arctic Res. <span class="credit">Ảnh: Yulia Kolosova / <a href="https://commons.wikimedia.org/wiki/File:Lab_for_Ecological_Radiology_of_the_Institute_of_Geodinamics_and_Geology.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/carbon-14-cac-nha-khoa-hoc-xac-dinh-tuoi-co-vat-bang-cach-nao/3.jpg" alt="Các nhà khoa học phân tích mẫu trong phòng thí nghiệm phóng xạ học sinh thái" loading="lazy" /><figcaption>Các nhà khoa học phân tích mẫu trong phòng thí nghiệm phóng xạ học sinh thái. <span class="credit">Ảnh: Yulia Kolosova / <a href="https://commons.wikimedia.org/wiki/File:Lab_for_Ecological_Radiology_of_the_Institute_of_Geodinamics_and_Geology.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đồng hồ bắt đầu chạy khi sinh vật chết

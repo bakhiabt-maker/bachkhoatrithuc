@@ -15,7 +15,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Photoreceptor_cell
 images:
   - src: /images/vi-sao-nhin-den-sang-roi-nham-mat-van-thay-hinh-anh/1.png
-    alt: MacKay Ray Figure. Notice the chrysanthemum effect while viewing the image.
+    alt: Hình MacKay tạo ảo giác chuyển động và ảnh dư trong mắt
     author: see Source
     license: CC BY 2.5
     licenseUrl: https://creativecommons.org/licenses/by/2.5

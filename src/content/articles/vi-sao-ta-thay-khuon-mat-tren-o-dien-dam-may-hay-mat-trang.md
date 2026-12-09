@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Face_perception
 images:
   - src: /images/vi-sao-ta-thay-khuon-mat-tren-o-dien-dam-may-hay-mat-trang/1.jpg
-    alt: "Pareidolia : a disused canister as wall decoration in Câmara de Lobos"
+    alt: Chiếc hộp cũ treo tường trông như khuôn mặt
     author: TeWeBs
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Camara_de_Lobos_Pareidolia_3.JPG
   - src: /images/vi-sao-ta-thay-khuon-mat-tren-o-dien-dam-may-hay-mat-trang/2.jpg
-    alt: "Pareidolia : disused canisters as wall decoration in Câmara de Lobos"
+    alt: Những chiếc hộp cũ có "khuôn mặt" ở Câmara de Lobos, Bồ Đào Nha
     author: TeWeBs
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Camara_de_Lobos_Pareidolia_2.JPG
   - src: /images/vi-sao-ta-thay-khuon-mat-tren-o-dien-dam-may-hay-mat-trang/3.jpg
-    alt: An example of pareidolia writing on a slab at the Glencairn Aisle, Kilmaurs, Ayrshire
+    alt: Một ví dụ về hiện tượng nhìn thấy hình mặt người trên phiến đá
     author: Rosser1954
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -45,8 +45,9 @@ images:
 
 Ngoài hình ảnh, ta cũng có thể "nghe thấy" lời nói trong tiếng ồn, tiếng gió hay khi phát ngược một bài hát.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-ta-thay-khuon-mat-tren-o-dien-dam-may-hay-mat-trang/2.jpg" alt="Pareidolia : disused canisters as wall decoration in Câmara de Lobos" loading="lazy" /><figcaption>Pareidolia : disused canisters as wall decoration in Câmara de Lobos. <span class="credit">Ảnh: TeWeBs / <a href="https://commons.wikimedia.org/wiki/File:Camara_de_Lobos_Pareidolia_2.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-ta-thay-khuon-mat-tren-o-dien-dam-may-hay-mat-trang/2.jpg" alt="Những chiếc hộp cũ có &quot;khuôn mặt&quot; ở Câmara de Lobos, Bồ Đào Nha" loading="lazy" /><figcaption>Những chiếc hộp cũ có &quot;khuôn mặt&quot; ở Câmara de Lobos, Bồ Đào Nha. <span class="credit">Ảnh: TeWeBs / <a href="https://commons.wikimedia.org/wiki/File:Camara_de_Lobos_Pareidolia_2.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Não bộ "nghiện" khuôn mặt
@@ -57,8 +58,9 @@ Năm **2014**, các nhà nghiên cứu ở Đại học Toronto (Canada) và Tru
 
 Chỉ cần **hai chấm và một đường ngang** sắp xếp đúng vị trí, não đã nhận ra một "khuôn mặt". Quá trình này diễn ra rất nhanh, chỉ trong khoảng **một phần mười giây**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-ta-thay-khuon-mat-tren-o-dien-dam-may-hay-mat-trang/3.jpg" alt="An example of pareidolia writing on a slab at the Glencairn Aisle, Kilmaurs, Ayrshire" loading="lazy" /><figcaption>An example of pareidolia writing on a slab at the Glencairn Aisle, Kilmaurs, Ayrshire. <span class="credit">Ảnh: Rosser1954 / <a href="https://commons.wikimedia.org/wiki/File:An_example_of_pareidolia_writing_on_a_slab_at_the_Glencairn_Aisle,_Kilmaurs,_Ayrshire.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-ta-thay-khuon-mat-tren-o-dien-dam-may-hay-mat-trang/3.jpg" alt="Một ví dụ về hiện tượng nhìn thấy hình mặt người trên phiến đá" loading="lazy" /><figcaption>Một ví dụ về hiện tượng nhìn thấy hình mặt người trên phiến đá. <span class="credit">Ảnh: Rosser1954 / <a href="https://commons.wikimedia.org/wiki/File:An_example_of_pareidolia_writing_on_a_slab_at_the_Glencairn_Aisle,_Kilmaurs,_Ayrshire.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao tiến hóa lại như vậy?

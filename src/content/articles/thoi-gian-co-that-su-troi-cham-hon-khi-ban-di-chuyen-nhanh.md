@@ -15,20 +15,13 @@ sources:
     url: https://en.wikipedia.org/wiki/Hafele–Keating_experiment
 images:
   - src: /images/thoi-gian-co-that-su-troi-cham-hon-khi-ban-di-chuyen-nhanh/1.jpg
-    alt: 1927 Solvay Conference on Quantum Mechanics.
+    alt: Hội nghị Solvay năm 1927 với Einstein và các nhà vật lý hàng đầu
     author: Benjamin Couprie
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Solvay_conference_1927_Version2.jpg
-  - src: /images/thoi-gian-co-that-su-troi-cham-hon-khi-ban-di-chuyen-nhanh/2.jpg
-    alt: Zitat von Albert Einstein [1]
-    author: Ferdinand Schmutzer
-    license: CC BY 3.0
-    licenseUrl: https://creativecommons.org/licenses/by/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Albert_Einstein_-_Zitat.jpg
   - src: /images/thoi-gian-co-that-su-troi-cham-hon-khi-ban-di-chuyen-nhanh/3.jpg
-    alt: Albert Einstein with friends Conrad Habicht and Maurice Solovine , ca.
+    alt: Albert Einstein cùng bạn bè thời trẻ
     author: "Emil Vollenweider und Sohn (Bern) (b. 18.03.1849 Aeugst ZH; d. 12.05.1921 Berne "
     license: Public domain
     source: Wikimedia Commons
@@ -43,17 +36,15 @@ Năm 1905, trong **thuyết tương đối hẹp**, Einstein chỉ ra rằng t�
 
 Ở tốc độ đời thường, chênh lệch nhỏ đến mức không thể cảm nhận. Nhưng khi gần tốc độ ánh sáng, nó trở nên rất lớn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/thoi-gian-co-that-su-troi-cham-hon-khi-ban-di-chuyen-nhanh/2.jpg" alt="Zitat von Albert Einstein [1]" loading="lazy" /><figcaption>Zitat von Albert Einstein [1]. <span class="credit">Ảnh: Ferdinand Schmutzer / <a href="https://commons.wikimedia.org/wiki/File:Albert_Einstein_-_Zitat.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<figure><img src="/images/thoi-gian-co-that-su-troi-cham-hon-khi-ban-di-chuyen-nhanh/3.jpg" alt="Albert Einstein cùng bạn bè thời trẻ" loading="lazy" /><figcaption>Albert Einstein cùng bạn bè thời trẻ. <span class="credit">Ảnh: Emil Vollenweider und Sohn (Bern) (b. 18.03.1849 Aeugst ZH; d. 12.05.1921 Berne  / <a href="https://commons.wikimedia.org/wiki/File:Maurice_Solovine_with_Albert_Einstein.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Trọng lực cũng làm chậm thời gian
 
 Năm 1915, **thuyết tương đối rộng** cho biết thêm: ở nơi lực hấp dẫn mạnh hơn, thời gian trôi chậm hơn. Vì vậy, đồng hồ ở mặt đất chạy chậm hơn một chút so với đồng hồ trên đỉnh núi.
 
-<!-- auto-img -->
-<figure><img src="/images/thoi-gian-co-that-su-troi-cham-hon-khi-ban-di-chuyen-nhanh/3.jpg" alt="Albert Einstein with friends Conrad Habicht and Maurice Solovine , ca." loading="lazy" /><figcaption>Albert Einstein with friends Conrad Habicht and Maurice Solovine , ca. <span class="credit">Ảnh: Emil Vollenweider und Sohn (Bern) (b. 18.03.1849 Aeugst ZH; d. 12.05.1921 Berne  / <a href="https://commons.wikimedia.org/wiki/File:Maurice_Solovine_with_Albert_Einstein.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Bằng chứng thực tế
 

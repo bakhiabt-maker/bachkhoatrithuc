@@ -17,25 +17,18 @@ sources:
     url: https://en.wikipedia.org/wiki/Kelvin
 images:
   - src: /images/do-c-do-f-va-do-k-ba-thang-nhiet-do-khac-nhau-the-nao/1.png
-    alt: Two National Park Service rangers wearing surgical masks with a digital thermometer sign showing a reading of 129°F/59°C at 4 pm Pacific Day
+    alt: Biển nhiệt độ ở Thung lũng Chết hiển thị 129°F tương đương 59°C
     author: E. Deldin/National Park Service
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Furnace_Creek_Visitor_Center_park_rangers_digitial_thermometer_sign_20_July_2020.png
   - src: /images/do-c-do-f-va-do-k-ba-thang-nhiet-do-khac-nhau-the-nao/2.png
-    alt: Comparación de las escalas de temperatura
+    alt: So sánh các thang nhiệt độ
     author: Experticsea
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Temperatura1.png
-  - src: /images/do-c-do-f-va-do-k-ba-thang-nhiet-do-khac-nhau-the-nao/3.jpg
-    alt: Payana Vintage Museum, Bangalore-Mysore Expressway, Brahmapura, Srirangapatna, Mandya district - 5771477, Karnataka, India
-    author: Gpkp
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Payana_Museum,_Karnataka_(2025)_312.jpg
 ---
 
 Dự báo thời tiết ở Việt Nam nói "Hà Nội 30 độ", trong khi bản tin Mỹ lại báo "86 độ" cho cùng mức nóng ấy. Còn các nhà khoa học nói về vũ trụ với nhiệt độ "2,7 K". Đó là ba thang nhiệt độ phổ biến nhất thế giới.
@@ -50,8 +43,9 @@ Năm **1724**, nhà vật lý người Đức **Daniel Gabriel Fahrenheit**, ng�
 
 Ngày nay, **Mỹ** là quốc gia lớn duy nhất vẫn dùng độ F trong đời sống hằng ngày.
 
+
 <!-- auto-img -->
-<figure><img src="/images/do-c-do-f-va-do-k-ba-thang-nhiet-do-khac-nhau-the-nao/2.png" alt="Comparación de las escalas de temperatura" loading="lazy" /><figcaption>Comparación de las escalas de temperatura. <span class="credit">Ảnh: Experticsea / <a href="https://commons.wikimedia.org/wiki/File:Temperatura1.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/do-c-do-f-va-do-k-ba-thang-nhiet-do-khac-nhau-the-nao/2.png" alt="So sánh các thang nhiệt độ" loading="lazy" /><figcaption>So sánh các thang nhiệt độ. <span class="credit">Ảnh: Experticsea / <a href="https://commons.wikimedia.org/wiki/File:Temperatura1.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Độ Celsius (°C) – thang đo của thế giới
@@ -62,9 +56,6 @@ Năm **1742**, nhà thiên văn Thụy Điển **Anders Celsius** đề xuất t
 
 Thang Celsius dễ dùng và gắn với hệ mét, nên được hầu hết các nước áp dụng, kể cả Việt Nam.
 
-<!-- auto-img -->
-<figure><img src="/images/do-c-do-f-va-do-k-ba-thang-nhiet-do-khac-nhau-the-nao/3.jpg" alt="Payana Vintage Museum, Bangalore-Mysore Expressway, Brahmapura, Srirangapatna, Mandya district - 5771477, Karnataka, India" loading="lazy" /><figcaption>Payana Vintage Museum, Bangalore-Mysore Expressway, Brahmapura, Srirangapatna, Mandya district - 5771477, Karnataka, India. <span class="credit">Ảnh: Gpkp / <a href="https://commons.wikimedia.org/wiki/File:Payana_Museum,_Karnataka_(2025)_312.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Độ Kelvin (K) – thang đo của khoa học
 

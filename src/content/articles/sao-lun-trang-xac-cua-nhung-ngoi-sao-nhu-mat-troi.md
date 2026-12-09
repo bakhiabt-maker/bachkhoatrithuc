@@ -17,7 +17,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Chandrasekhar_limit
 images:
   - src: /images/sao-lun-trang-xac-cua-nhung-ngoi-sao-nhu-mat-troi/1.jpg
-    alt: This picture is an artist's impression showing how the binary star system of Sirius A and its diminutive blue companion, Sirius B, might app
+    alt: Hình minh họa sao Thiên Lang A và sao lùn trắng Thiên Lang B nhỏ bé bên cạnh
     author: NASA, ESA and G. Bacon (STScI)
     license: Public domain
     source: Wikimedia Commons

@@ -17,26 +17,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Hematopoietic_stem_cell_transplantation
 images:
   - src: /images/te-bao-goc-la-gi-va-vi-sao-duoc-ky-vong-chua-nhieu-benh/1.jpg
-    alt: Dental pulp stem cells on tissue culture plastic.
+    alt: Tế bào gốc tủy răng nuôi cấy trong phòng thí nghiệm
     author: Ivan A. Novikov
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Dental_pulp_stem_cells._SEM-BSE.jpg
-  - src: /images/te-bao-goc-la-gi-va-vi-sao-duoc-ky-vong-chua-nhieu-benh/2.jpg
-    alt: For more information about the Ethics in a Science Classroom Workshop, please visit http://www.nwabr.org/teachers/ethics-science-classroom "
-    author: NWABR from Seattle
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:2008_Ethics_in_the_Science_Classroom_(Stem_Cell_Workshop)_(6060500286).jpg
-  - src: /images/te-bao-goc-la-gi-va-vi-sao-duoc-ky-vong-chua-nhieu-benh/3.jpg
-    alt: Conductive bunch of rhizomes of fern Pteridium pinetorum ssp.
-    author: Anatoly Mikhaltsov
-    license: CC BY 4.0
-    licenseUrl: https://creativecommons.org/licenses/by/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Pteridium_pinetorum_ssp._sibiricum.jpg
 ---
 
 Cơ thể người trưởng thành có khoảng **37 nghìn tỷ tế bào**, chia thành khoảng 200 loại khác nhau: tế bào thần kinh, cơ tim, da, máu... Tất cả đều bắt nguồn từ **một tế bào duy nhất**: trứng đã thụ tinh. Bí mật nằm ở **tế bào gốc**.
@@ -48,9 +34,6 @@ Tế bào gốc là những tế bào có hai khả năng đặc biệt:
 1. **Tự làm mới:** phân chia để tạo ra nhiều tế bào gốc giống hệt.
 2. **Biệt hóa:** chuyển thành các loại tế bào chuyên biệt như tế bào máu, xương, cơ, thần kinh.
 
-<!-- auto-img -->
-<figure><img src="/images/te-bao-goc-la-gi-va-vi-sao-duoc-ky-vong-chua-nhieu-benh/2.jpg" alt="For more information about the Ethics in a Science Classroom Workshop, please visit http://www.nwabr.org/teachers/ethics-science-classroom &quot;" loading="lazy" /><figcaption>For more information about the Ethics in a Science Classroom Workshop, please visit http://www.nwabr.org/teachers/ethics-science-classroom &quot;. <span class="credit">Ảnh: NWABR from Seattle / <a href="https://commons.wikimedia.org/wiki/File:2008_Ethics_in_the_Science_Classroom_(Stem_Cell_Workshop)_(6060500286).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Các loại tế bào gốc
 
@@ -71,9 +54,6 @@ Tế bào gốc là những tế bào có hai khả năng đặc biệt:
 - Năm **2006**, nhà khoa học Nhật Bản **Shinya Yamanaka** phát hiện cách **"lập trình lại"** tế bào da trưởng thành trở về trạng thái giống tế bào gốc phôi, chỉ bằng cách đưa vào bốn gene.
 - Phát hiện này giúp tránh được vấn đề đạo đức của tế bào gốc phôi. Ông nhận **giải Nobel Y học năm 2012**.
 
-<!-- auto-img -->
-<figure><img src="/images/te-bao-goc-la-gi-va-vi-sao-duoc-ky-vong-chua-nhieu-benh/3.jpg" alt="Conductive bunch of rhizomes of fern Pteridium pinetorum ssp." loading="lazy" /><figcaption>Conductive bunch of rhizomes of fern Pteridium pinetorum ssp. <span class="credit">Ảnh: Anatoly Mikhaltsov / <a href="https://commons.wikimedia.org/wiki/File:Pteridium_pinetorum_ssp._sibiricum.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Ứng dụng đã được chứng minh
 

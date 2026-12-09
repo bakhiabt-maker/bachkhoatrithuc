@@ -17,19 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/International_Space_Station
 images:
   - src: /images/phi-hanh-gia-an-ngu-va-di-ve-sinh-trong-khong-gian-nhu-the-nao/1.jpg
-    alt: iss068e008036 (Oct. 4, 2022) --- NASA astronaut and Expedition 68 Flight Engineer Jessica Watkins is pictured eating a meal aboard the Inter
+    alt: Phi hành gia Jessica Watkins ăn bữa trên Trạm Vũ trụ Quốc tế năm 2022
     author: Francisco Rubio
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Astronaut_Jessica_Watkins_is_pictured_eating_a_meal.jpg
   - src: /images/phi-hanh-gia-an-ngu-va-di-ve-sinh-trong-khong-gian-nhu-the-nao/2.jpg
-    alt: S127-E-007461 (21 July 2009) --- Eight of a total aggregation of 13 astronauts and cosmonauts are pictured at meal time aboard the Internati
+    alt: 13 phi hành gia cùng dùng bữa trên trạm vũ trụ năm 2009
     author: NASA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:STS-127_and_Expedition_20_Crewmembers_eating_in_the_Node_1_during_Joint_Operations.jpg
   - src: /images/phi-hanh-gia-an-ngu-va-di-ve-sinh-trong-khong-gian-nhu-the-nao/3.jpg
-    alt: Michael Fincke (left) and Andrew Feustel, both STS-134 mission specialists, eat STEM bars for breakfast snacks onboard the International Spa
+    alt: Các phi hành gia ăn sáng bằng thanh dinh dưỡng trên trạm vũ trụ
     author: NASA
     license: Public domain
     source: Wikimedia Commons
@@ -47,8 +47,9 @@ Trên Trạm Vũ trụ Quốc tế (ISS), mọi thứ đều lơ lửng: nước
 
 Ở trên cao lâu ngày, chất lỏng trong cơ thể dồn lên đầu, gây cảm giác nghẹt mũi như bị cảm. Nhiều phi hành gia thấy thức ăn nhạt hơn và thích đồ cay, đậm vị.
 
+
 <!-- auto-img -->
-<figure><img src="/images/phi-hanh-gia-an-ngu-va-di-ve-sinh-trong-khong-gian-nhu-the-nao/2.jpg" alt="S127-E-007461 (21 July 2009) --- Eight of a total aggregation of 13 astronauts and cosmonauts are pictured at meal time aboard the Internati" loading="lazy" /><figcaption>S127-E-007461 (21 July 2009) --- Eight of a total aggregation of 13 astronauts and cosmonauts are pictured at meal time aboard the Internati. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:STS-127_and_Expedition_20_Crewmembers_eating_in_the_Node_1_during_Joint_Operations.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/phi-hanh-gia-an-ngu-va-di-ve-sinh-trong-khong-gian-nhu-the-nao/2.jpg" alt="13 phi hành gia cùng dùng bữa trên trạm vũ trụ năm 2009" loading="lazy" /><figcaption>13 phi hành gia cùng dùng bữa trên trạm vũ trụ năm 2009. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:STS-127_and_Expedition_20_Crewmembers_eating_in_the_Node_1_during_Joint_Operations.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ngủ
@@ -57,8 +58,9 @@ Trong không gian không có "trên" hay "dưới". Phi hành gia ngủ trong nh
 
 ISS bay quanh Trái Đất khoảng 16 vòng mỗi ngày, tức thấy Mặt Trời mọc và lặn 16 lần. Phi hành gia theo một lịch làm việc cố định, dùng mặt nạ che mắt và hệ thống đèn điều chỉnh để giữ nhịp ngủ.
 
+
 <!-- auto-img -->
-<figure><img src="/images/phi-hanh-gia-an-ngu-va-di-ve-sinh-trong-khong-gian-nhu-the-nao/3.jpg" alt="Michael Fincke (left) and Andrew Feustel, both STS-134 mission specialists, eat STEM bars for breakfast snacks onboard the International Spa" loading="lazy" /><figcaption>Michael Fincke (left) and Andrew Feustel, both STS-134 mission specialists, eat STEM bars for breakfast snacks onboard the International Spa. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:Michael_Fincke_and_Andrew_Feustel_on_the_International_Space_Station.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/phi-hanh-gia-an-ngu-va-di-ve-sinh-trong-khong-gian-nhu-the-nao/3.jpg" alt="Các phi hành gia ăn sáng bằng thanh dinh dưỡng trên trạm vũ trụ" loading="lazy" /><figcaption>Các phi hành gia ăn sáng bằng thanh dinh dưỡng trên trạm vũ trụ. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:Michael_Fincke_and_Andrew_Feustel_on_the_International_Space_Station.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đi vệ sinh

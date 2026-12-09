@@ -17,20 +17,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Coronal_mass_ejection
 images:
   - src: /images/bao-mat-troi-co-the-gay-hai-gi-cho-trai-dat/1.jpg
-    alt: This image, captured by NASA’s Solar Terrestrial Relations Observatory (STEREO) Ahead spacecraft on February 12, 2010, shows one such storm
+    alt: Vụ phun trào trên Mặt Trời do tàu STEREO của NASA ghi lại năm 2010
     author: NASA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Solar_Flare_and_Coronal_Mass_Ejection_2010-02-12_lrg.jpg
   - src: /images/bao-mat-troi-co-the-gay-hai-gi-cho-trai-dat/2.png
-    alt: Watching the side of the Sun that’s facing away from Earth, the ESA-led Solar Orbiter mission witnessed the hyperactive sunspot cluster AR36
+    alt: Tàu Solar Orbiter quan sát mặt khuất của Mặt Trời đang hoạt động mạnh
     author: European Space Agency
     license: CC BY-SA 3.0 igo
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Coronal_mass_ejection_on_20_May_2024_ESA498777.png
   - src: /images/bao-mat-troi-co-the-gay-hai-gi-cho-trai-dat/3.jpg
-    alt: "NASA image acquired August 1, 2010 Caption: On August 1st, almost the entire Earth-facing side of the sun erupted in a tumult of activity."
+    alt: Ngày 1/8/2010, gần như cả mặt hướng về Trái Đất của Mặt Trời bùng nổ hoạt động
     author: NASA Goddard Space Flight Center from Greenbelt, MD, USA
     license: Public domain
     source: Wikimedia Commons
@@ -45,8 +45,9 @@ Mặt Trời không phải lúc nào cũng "hiền hòa". Bề mặt của nó t
 
 **2. Phóng vật chất vành nhật hoa (CME):** hàng tỷ tấn khí plasma tích điện bị phóng ra với tốc độ hàng trăm đến hàng nghìn km/giây. Chúng thường đến Trái Đất sau **1–3 ngày**. Đây là nguyên nhân chính gây bão từ mạnh.
 
+
 <!-- auto-img -->
-<figure><img src="/images/bao-mat-troi-co-the-gay-hai-gi-cho-trai-dat/2.png" alt="Watching the side of the Sun that’s facing away from Earth, the ESA-led Solar Orbiter mission witnessed the hyperactive sunspot cluster AR36" loading="lazy" /><figcaption>Watching the side of the Sun that’s facing away from Earth, the ESA-led Solar Orbiter mission witnessed the hyperactive sunspot cluster AR36. <span class="credit">Ảnh: European Space Agency / <a href="https://commons.wikimedia.org/wiki/File:Coronal_mass_ejection_on_20_May_2024_ESA498777.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en" rel="nofollow noopener" target="_blank">CC BY-SA 3.0 igo</a></span></figcaption></figure>
+<figure><img src="/images/bao-mat-troi-co-the-gay-hai-gi-cho-trai-dat/2.png" alt="Tàu Solar Orbiter quan sát mặt khuất của Mặt Trời đang hoạt động mạnh" loading="lazy" /><figcaption>Tàu Solar Orbiter quan sát mặt khuất của Mặt Trời đang hoạt động mạnh. <span class="credit">Ảnh: European Space Agency / <a href="https://commons.wikimedia.org/wiki/File:Coronal_mass_ejection_on_20_May_2024_ESA498777.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en" rel="nofollow noopener" target="_blank">CC BY-SA 3.0 igo</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Khi bão từ chạm Trái Đất
@@ -59,8 +60,9 @@ Từ trường Trái Đất như một chiếc khiên, làm lệch phần lớn 
 - **Sự cố lưới điện:** năm **1989**, một cơn bão từ khiến lưới điện tỉnh Québec (Canada) sập trong khoảng 9 giờ, ảnh hưởng hàng triệu người.
 - **Phóng xạ** tăng cao với phi hành gia và hành khách trên các chuyến bay qua vùng cực.
 
+
 <!-- auto-img -->
-<figure><img src="/images/bao-mat-troi-co-the-gay-hai-gi-cho-trai-dat/3.jpg" alt="NASA image acquired August 1, 2010 Caption: On August 1st, almost the entire Earth-facing side of the sun erupted in a tumult of activity." loading="lazy" /><figcaption>NASA image acquired August 1, 2010 Caption: On August 1st, almost the entire Earth-facing side of the sun erupted in a tumult of activity. <span class="credit">Ảnh: NASA Goddard Space Flight Center from Greenbelt, MD, USA / <a href="https://commons.wikimedia.org/wiki/File:Coronal_Mass_Ejection_Headed_for_Earth%3F_(4860149819).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/bao-mat-troi-co-the-gay-hai-gi-cho-trai-dat/3.jpg" alt="Ngày 1/8/2010, gần như cả mặt hướng về Trái Đất của Mặt Trời bùng nổ hoạt động" loading="lazy" /><figcaption>Ngày 1/8/2010, gần như cả mặt hướng về Trái Đất của Mặt Trời bùng nổ hoạt động. <span class="credit">Ảnh: NASA Goddard Space Flight Center from Greenbelt, MD, USA / <a href="https://commons.wikimedia.org/wiki/File:Coronal_Mass_Ejection_Headed_for_Earth%3F_(4860149819).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Sự kiện Carrington năm 1859

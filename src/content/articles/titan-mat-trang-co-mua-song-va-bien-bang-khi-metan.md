@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Dragonfly_(spacecraft)
 images:
   - src: /images/titan-mat-trang-co-mua-song-va-bien-bang-khi-metan/1.jpg
-    alt: The Huygens probe ; scale 1 facsimile
+    alt: Mô hình tàu đổ bộ Huygens – con tàu đã hạ cánh xuống Titan
     author: David Monniaux
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Huygens_probe_model.jpg
   - src: /images/titan-mat-trang-co-mua-song-va-bien-bang-khi-metan/2.jpg
-    alt: Comparison between the NACO/SDI image and an image taken by Cassini/ISS while approaching Titan.
+    alt: So sánh ảnh Titan từ mặt đất và từ tàu Cassini
     author: ESO
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Titan,_the_enigmatic_Moon,_and_Huygens_landing_site_(eso0505c).jpg
   - src: /images/titan-mat-trang-co-mua-song-va-bien-bang-khi-metan/3.jpg
-    alt: A seven-year journey to the ringed planet Saturn begins with the liftoff of a Titan IVB/Centaur carrying the Cassini orbiter and its attache
+    alt: Tên lửa Titan IVB phóng tàu Cassini – Huygens năm 1997
     author: Unknown author Unknown author
     license: Public domain
     source: Wikimedia Commons
@@ -46,8 +46,9 @@ Titan là vệ tinh lớn thứ hai trong Hệ Mặt Trời, lớn hơn cả Sao
 
 Ánh sáng Mặt Trời phá vỡ phân tử metan ở tầng cao, tạo ra những hợp chất hữu cơ phức tạp. Chúng tạo thành lớp sương khói màu cam che kín bề mặt, khiến Titan trông như một quả cầu mờ khi nhìn từ xa.
 
+
 <!-- auto-img -->
-<figure><img src="/images/titan-mat-trang-co-mua-song-va-bien-bang-khi-metan/2.jpg" alt="Comparison between the NACO/SDI image and an image taken by Cassini/ISS while approaching Titan." loading="lazy" /><figcaption>Comparison between the NACO/SDI image and an image taken by Cassini/ISS while approaching Titan. <span class="credit">Ảnh: ESO / <a href="https://commons.wikimedia.org/wiki/File:Titan,_the_enigmatic_Moon,_and_Huygens_landing_site_(eso0505c).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/titan-mat-trang-co-mua-song-va-bien-bang-khi-metan/2.jpg" alt="So sánh ảnh Titan từ mặt đất và từ tàu Cassini" loading="lazy" /><figcaption>So sánh ảnh Titan từ mặt đất và từ tàu Cassini. <span class="credit">Ảnh: ESO / <a href="https://commons.wikimedia.org/wiki/File:Titan,_the_enigmatic_Moon,_and_Huygens_landing_site_(eso0505c).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vòng tuần hoàn "metan"
@@ -60,8 +61,9 @@ Trên Trái Đất có vòng tuần hoàn nước: bốc hơi, tạo mây, mưa,
 
 Tàu **Cassini** (2004–2017) dùng radar nhìn xuyên lớp sương và phát hiện hàng trăm hồ, biển ở vùng cực bắc. Biển lớn nhất, **Kraken Mare**, rộng hơn biển Caspi.
 
+
 <!-- auto-img -->
-<figure><img src="/images/titan-mat-trang-co-mua-song-va-bien-bang-khi-metan/3.jpg" alt="A seven-year journey to the ringed planet Saturn begins with the liftoff of a Titan IVB/Centaur carrying the Cassini orbiter and its attache" loading="lazy" /><figcaption>A seven-year journey to the ringed planet Saturn begins with the liftoff of a Titan IVB/Centaur carrying the Cassini orbiter and its attache. <span class="credit">Ảnh: Unknown author Unknown author / <a href="https://commons.wikimedia.org/wiki/File:Cassini-Huygens_lifted_of_with_a_Titan_4(01)B_from_Launch_Complex_40.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/titan-mat-trang-co-mua-song-va-bien-bang-khi-metan/3.jpg" alt="Tên lửa Titan IVB phóng tàu Cassini – Huygens năm 1997" loading="lazy" /><figcaption>Tên lửa Titan IVB phóng tàu Cassini – Huygens năm 1997. <span class="credit">Ảnh: Unknown author Unknown author / <a href="https://commons.wikimedia.org/wiki/File:Cassini-Huygens_lifted_of_with_a_Titan_4(01)B_from_Launch_Complex_40.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Lần hạ cánh xa nhất từng có

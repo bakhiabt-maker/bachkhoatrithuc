@@ -15,14 +15,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Urobilin
 images:
   - src: /images/vi-sao-nuoc-tieu-co-mau-vang/1.jpg
-    alt: Urine Hydration chart.
+    alt: Bảng màu nước tiểu theo mức độ đủ nước
     author: Petar Milošević
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Urine_Hydration_chart_SLO_(Stopnja_hidracije_po_barvi_urina).jpg
   - src: /images/vi-sao-nuoc-tieu-co-mau-vang/2.jpg
-    alt: "Urine Hydration chart Color source: https://www.healthdirect.gov.au/urine-colour-chart"
+    alt: Bảng màu nước tiểu tham khảo
     author: Petar Milošević
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -38,8 +38,9 @@ Mỗi **hồng cầu** sống khoảng **120 ngày**. Mỗi giây, cơ thể ph�
 
 Khi hồng cầu bị phá vỡ, **hemoglobin**, chất màu đỏ chở oxy, được phân giải. Phần sắt được giữ lại để tái sử dụng, còn phần còn lại biến thành **bilirubin** màu vàng cam.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-nuoc-tieu-co-mau-vang/2.jpg" alt="Urine Hydration chart Color source: https://www.healthdirect.gov.au/urine-colour-chart" loading="lazy" /><figcaption>Urine Hydration chart Color source: https://www.healthdirect.gov.au/urine-colour-chart. <span class="credit">Ảnh: Petar Milošević / <a href="https://commons.wikimedia.org/wiki/File:Urine_Hydration_chart.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-nuoc-tieu-co-mau-vang/2.jpg" alt="Bảng màu nước tiểu tham khảo" loading="lazy" /><figcaption>Bảng màu nước tiểu tham khảo. <span class="credit">Ảnh: Petar Milošević / <a href="https://commons.wikimedia.org/wiki/File:Urine_Hydration_chart.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hành trình của bilirubin

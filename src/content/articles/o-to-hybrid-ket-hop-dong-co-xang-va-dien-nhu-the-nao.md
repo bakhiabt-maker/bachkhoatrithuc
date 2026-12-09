@@ -17,20 +17,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Toyota_Prius
 images:
   - src: /images/o-to-hybrid-ket-hop-dong-co-xang-va-dien-nhu-the-nao/1.jpg
-    alt: A plug-in hybrid electric vehicle (PHEV) is similar to a hybrid electric vehicle (HEV) except that it has a larger battery and can be rechar
+    alt: Sơ đồ ô tô hybrid sạc điện (PHEV)
     author: Matt Howard
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Plug-in_hybrid_electric_vehicle_(PHEV)_diagram.jpg
   - src: /images/o-to-hybrid-ket-hop-dong-co-xang-va-dien-nhu-the-nao/2.jpg
-    alt: Woods Motor Vehicle Company was founded on September 28, 1899 and headquartered in Chicago, Illinois and developed electric and hybrid cars
+    alt: Xe điện – xăng của hãng Woods từ đầu thế kỷ 20
     author: Advertisement for - 1916 5 13 WOODS Electric Woods Coupe is Self-Charging Electr
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Woods_national_electric_woods_1916WOODS_Gasoline-Electric_engine.jpg
   - src: /images/o-to-hybrid-ket-hop-dong-co-xang-va-dien-nhu-the-nao/3.jpg
-    alt: Toyota Camry Hybrid at a dedicated EV parking space in Santo Domingo, Dominican Republic
+    alt: Xe Toyota Camry Hybrid tại chỗ đỗ dành cho xe điện
     author: Mariordo (Mario Roberto Durán Ortiz)
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -49,8 +49,9 @@ Mỗi loại động cơ có điểm mạnh riêng:
 
 Xe hybrid dùng máy tính để **phối hợp** hai động cơ một cách thông minh.
 
+
 <!-- auto-img -->
-<figure><img src="/images/o-to-hybrid-ket-hop-dong-co-xang-va-dien-nhu-the-nao/2.jpg" alt="Woods Motor Vehicle Company was founded on September 28, 1899 and headquartered in Chicago, Illinois and developed electric and hybrid cars" loading="lazy" /><figcaption>Woods Motor Vehicle Company was founded on September 28, 1899 and headquartered in Chicago, Illinois and developed electric and hybrid cars. <span class="credit">Ảnh: Advertisement for - 1916 5 13 WOODS Electric Woods Coupe is Self-Charging Electr / <a href="https://commons.wikimedia.org/wiki/File:Woods_national_electric_woods_1916WOODS_Gasoline-Electric_engine.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/o-to-hybrid-ket-hop-dong-co-xang-va-dien-nhu-the-nao/2.jpg" alt="Xe điện – xăng của hãng Woods từ đầu thế kỷ 20" loading="lazy" /><figcaption>Xe điện – xăng của hãng Woods từ đầu thế kỷ 20. <span class="credit">Ảnh: Advertisement for - 1916 5 13 WOODS Electric Woods Coupe is Self-Charging Electr / <a href="https://commons.wikimedia.org/wiki/File:Woods_national_electric_woods_1916WOODS_Gasoline-Electric_engine.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Xe hybrid hoạt động ra sao?
@@ -63,8 +64,9 @@ Xe hybrid dùng máy tính để **phối hợp** hai động cơ một cách th
 
 **Dừng đèn đỏ:** động cơ xăng **tự tắt** để tiết kiệm nhiên liệu.
 
+
 <!-- auto-img -->
-<figure><img src="/images/o-to-hybrid-ket-hop-dong-co-xang-va-dien-nhu-the-nao/3.jpg" alt="Toyota Camry Hybrid at a dedicated EV parking space in Santo Domingo, Dominican Republic" loading="lazy" /><figcaption>Toyota Camry Hybrid at a dedicated EV parking space in Santo Domingo, Dominican Republic. <span class="credit">Ảnh: Mariordo (Mario Roberto Durán Ortiz) / <a href="https://commons.wikimedia.org/wiki/File:Toyota_Camry_Hybrid_EV_parking_RD_02_2021_7270.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/o-to-hybrid-ket-hop-dong-co-xang-va-dien-nhu-the-nao/3.jpg" alt="Xe Toyota Camry Hybrid tại chỗ đỗ dành cho xe điện" loading="lazy" /><figcaption>Xe Toyota Camry Hybrid tại chỗ đỗ dành cho xe điện. <span class="credit">Ảnh: Mariordo (Mario Roberto Durán Ortiz) / <a href="https://commons.wikimedia.org/wiki/File:Toyota_Camry_Hybrid_EV_parking_RD_02_2021_7270.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Phanh tái sinh: biến phanh thành điện

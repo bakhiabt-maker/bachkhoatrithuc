@@ -17,19 +17,13 @@ sources:
     url: https://en.wikipedia.org/wiki/Chandrayaan-3
 images:
   - src: /images/tren-mat-trang-co-nuoc-khong-vi-sao-cac-nuoc-dua-nhau-toi-cuc-nam-mat-trang/1.jpg
-    alt: Mosaico lunare di ~1500 immagini del polo Sud della Luna
+    alt: Ảnh ghép khoảng 1.500 tấm hình vùng cực nam Mặt Trăng
     author: NASA/JPL-Caltech
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Moon_South_Pole_no_Legend.jpg
-  - src: /images/tren-mat-trang-co-nuoc-khong-vi-sao-cac-nuoc-dua-nhau-toi-cuc-nam-mat-trang/2.jpg
-    alt: Lunar mosaic of ~1500 Clementine images of the south polar region of the moon.
-    author: NASA/JPL-Caltech
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Moon_South_Pole.jpg
   - src: /images/tren-mat-trang-co-nuoc-khong-vi-sao-cac-nuoc-dua-nhau-toi-cuc-nam-mat-trang/3.jpg
-    alt: An animated view of the Earth and Sun as seen from near the Moon's South Pole.
+    alt: Trái Đất và Mặt Trời nhìn từ gần cực nam Mặt Trăng
     author: NASA's Scientific Visualization Studio - USRA/Ernie Wright, ADNET Systems, Inc./
     license: Public domain
     source: Wikimedia Commons
@@ -44,8 +38,9 @@ Trục quay của Mặt Trăng gần như thẳng đứng. Vì vậy, ở hai c�
 
 Các nhà khoa học tin rằng nước mang đến từ sao chổi, tiểu hành tinh hoặc gió Mặt Trời đã bị "bẫy" lại ở những nơi lạnh giá này dưới dạng **băng**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tren-mat-trang-co-nuoc-khong-vi-sao-cac-nuoc-dua-nhau-toi-cuc-nam-mat-trang/2.jpg" alt="Lunar mosaic of ~1500 Clementine images of the south polar region of the moon." loading="lazy" /><figcaption>Lunar mosaic of ~1500 Clementine images of the south polar region of the moon. <span class="credit">Ảnh: NASA/JPL-Caltech / <a href="https://commons.wikimedia.org/wiki/File:Moon_South_Pole.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/tren-mat-trang-co-nuoc-khong-vi-sao-cac-nuoc-dua-nhau-toi-cuc-nam-mat-trang/3.jpg" alt="Trái Đất và Mặt Trời nhìn từ gần cực nam Mặt Trăng" loading="lazy" /><figcaption>Trái Đất và Mặt Trời nhìn từ gần cực nam Mặt Trăng. <span class="credit">Ảnh: NASA's Scientific Visualization Studio - USRA/Ernie Wright, ADNET Systems, Inc./ / <a href="https://commons.wikimedia.org/wiki/File:Lunar_South_Pole_Illumination_with_Earth_and_Sun_(SVS5228).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những bằng chứng
@@ -54,9 +49,6 @@ Các nhà khoa học tin rằng nước mang đến từ sao chổi, tiểu hàn
 - **Năm 2009**, thiết bị của NASA trên tàu **Chandrayaan-1** của Ấn Độ phát hiện dấu hiệu nước và hydroxyl trên bề mặt Mặt Trăng.
 - **Năm 2020**, đài quan sát bay SOFIA phát hiện phân tử nước ngay cả ở vùng **có nắng** của Mặt Trăng, dù với lượng rất nhỏ.
 
-<!-- auto-img -->
-<figure><img src="/images/tren-mat-trang-co-nuoc-khong-vi-sao-cac-nuoc-dua-nhau-toi-cuc-nam-mat-trang/3.jpg" alt="An animated view of the Earth and Sun as seen from near the Moon's South Pole." loading="lazy" /><figcaption>An animated view of the Earth and Sun as seen from near the Moon's South Pole. <span class="credit">Ảnh: NASA's Scientific Visualization Studio - USRA/Ernie Wright, ADNET Systems, Inc./ / <a href="https://commons.wikimedia.org/wiki/File:Lunar_South_Pole_Illumination_with_Earth_and_Sun_(SVS5228).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao nước quan trọng?
 

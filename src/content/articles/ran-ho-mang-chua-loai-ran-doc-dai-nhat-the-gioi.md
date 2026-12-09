@@ -14,22 +14,15 @@ sources:
   - name: Wikipedia (English) – Snakebite
     url: https://en.wikipedia.org/wiki/Snakebite
 images:
-  - src: /images/ran-ho-mang-chua-loai-ran-doc-dai-nhat-the-gioi/1.jpg
-    alt: Monocled cobra (Naja kaouthia), Bach Ma National Park, Vietnam
-    author: Charles J. Sharp
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Monocled_cobra_(Naja_kaouthia)_Bach_Ma_2.jpg
   - src: /images/ran-ho-mang-chua-loai-ran-doc-dai-nhat-the-gioi/2.jpg
-    alt: Ophiophagus hannah, King cobra- Kaeng Krachan National Park.
+    alt: Rắn hổ mang chúa ở Vườn quốc gia Kaeng Krachan, Thái Lan
     author: Rushenb
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ophiophagus-hannah-kaeng-krachan-national-park.jpg
   - src: /images/ran-ho-mang-chua-loai-ran-doc-dai-nhat-the-gioi/3.jpg
-    alt: King Cobra ( Ophiophagus hannah ) in Indonesia
+    alt: Rắn hổ mang chúa ở Indonesia
     author: Max Tibby
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -47,8 +40,9 @@ Khi bị đe dọa, **rắn hổ mang chúa** dựng đứng **một phần ba**
 
 Năm **2024**, các nhà khoa học công bố rắn hổ mang chúa thực ra gồm **bốn loài** riêng biệt, chứ không phải một loài như trước đây.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ran-ho-mang-chua-loai-ran-doc-dai-nhat-the-gioi/2.jpg" alt="Ophiophagus hannah, King cobra- Kaeng Krachan National Park." loading="lazy" /><figcaption>Ophiophagus hannah, King cobra- Kaeng Krachan National Park. <span class="credit">Ảnh: Rushenb / <a href="https://commons.wikimedia.org/wiki/File:Ophiophagus-hannah-kaeng-krachan-national-park.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/ran-ho-mang-chua-loai-ran-doc-dai-nhat-the-gioi/3.jpg" alt="Rắn hổ mang chúa ở Indonesia" loading="lazy" /><figcaption>Rắn hổ mang chúa ở Indonesia. <span class="credit">Ảnh: Max Tibby / <a href="https://commons.wikimedia.org/wiki/File:Ophiophagus_hannah_381373252.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Kẻ săn rắn
@@ -57,9 +51,6 @@ Tên khoa học của rắn hổ mang chúa là *Ophiophagus hannah*, trong đó
 
 Thức ăn chính của nó là **các loài rắn khác**, kể cả rắn độc như cạp nong, rắn hổ mang thường, thậm chí cả những con hổ mang chúa nhỏ hơn. Đôi khi nó ăn thằn lằn lớn.
 
-<!-- auto-img -->
-<figure><img src="/images/ran-ho-mang-chua-loai-ran-doc-dai-nhat-the-gioi/3.jpg" alt="King Cobra ( Ophiophagus hannah ) in Indonesia" loading="lazy" /><figcaption>King Cobra ( Ophiophagus hannah ) in Indonesia. <span class="credit">Ảnh: Max Tibby / <a href="https://commons.wikimedia.org/wiki/File:Ophiophagus_hannah_381373252.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Nọc độc mạnh tới mức nào?
 

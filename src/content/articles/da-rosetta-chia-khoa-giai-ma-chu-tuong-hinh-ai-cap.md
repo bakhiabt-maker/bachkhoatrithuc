@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Jean-François_Champollion
 images:
   - src: /images/da-rosetta-chia-khoa-giai-ma-chu-tuong-hinh-ai-cap/1.jpg
-    alt: Rosetta Stone, British Museum - rear view
+    alt: Đá Rosetta tại Bảo tàng Anh
     author: APK
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Rosetta_Stone,_British_Museum_-_rear_view.jpg
   - src: /images/da-rosetta-chia-khoa-giai-ma-chu-tuong-hinh-ai-cap/2.jpg
-    alt: Visiting the British Museum, July 1974
+    alt: Du khách tham quan Bảo tàng Anh năm 1974
     author: Per source. Please credit "Family photos of Infrogmation".
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Visiting_the_British_Museum,_July_1974_-_Rosetta_Stone.jpg
   - src: /images/da-rosetta-chia-khoa-giai-ma-chu-tuong-hinh-ai-cap/3.jpg
-    alt: Patrons at the British Museum view the Rosetta Stone in 1985
+    alt: Du khách chiêm ngưỡng Đá Rosetta năm 1985
     author: RickDikeman
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -45,8 +45,9 @@ Tháng 7/1799, trong cuộc viễn chinh Ai Cập của **Napoléon**, lính Ph�
 
 Sau khi Pháp thua trận, phiến đá rơi vào tay người Anh theo Hiệp ước Alexandria năm 1801 và được đưa về London.
 
+
 <!-- auto-img -->
-<figure><img src="/images/da-rosetta-chia-khoa-giai-ma-chu-tuong-hinh-ai-cap/2.jpg" alt="Visiting the British Museum, July 1974" loading="lazy" /><figcaption>Visiting the British Museum, July 1974. <span class="credit">Ảnh: Per source. Please credit &quot;Family photos of Infrogmation&quot;. / <a href="https://commons.wikimedia.org/wiki/File:Visiting_the_British_Museum,_July_1974_-_Rosetta_Stone.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/da-rosetta-chia-khoa-giai-ma-chu-tuong-hinh-ai-cap/2.jpg" alt="Du khách tham quan Bảo tàng Anh năm 1974" loading="lazy" /><figcaption>Du khách tham quan Bảo tàng Anh năm 1974. <span class="credit">Ảnh: Per source. Please credit &quot;Family photos of Infrogmation&quot;. / <a href="https://commons.wikimedia.org/wiki/File:Visiting_the_British_Museum,_July_1974_-_Rosetta_Stone.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Một văn bản, ba loại chữ
@@ -59,8 +60,9 @@ Phiến đá khắc một **sắc lệnh** năm **196 TCN** của các tăng l�
 
 Các học giả đọc được tiếng Hy Lạp, nên có một **bản dịch song song** để đối chiếu.
 
+
 <!-- auto-img -->
-<figure><img src="/images/da-rosetta-chia-khoa-giai-ma-chu-tuong-hinh-ai-cap/3.jpg" alt="Patrons at the British Museum view the Rosetta Stone in 1985" loading="lazy" /><figcaption>Patrons at the British Museum view the Rosetta Stone in 1985. <span class="credit">Ảnh: RickDikeman / <a href="https://commons.wikimedia.org/wiki/File:Rosetta-stone-display-in-1985.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/da-rosetta-chia-khoa-giai-ma-chu-tuong-hinh-ai-cap/3.jpg" alt="Du khách chiêm ngưỡng Đá Rosetta năm 1985" loading="lazy" /><figcaption>Du khách chiêm ngưỡng Đá Rosetta năm 1985. <span class="credit">Ảnh: RickDikeman / <a href="https://commons.wikimedia.org/wiki/File:Rosetta-stone-display-in-1985.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Cuộc đua giải mã

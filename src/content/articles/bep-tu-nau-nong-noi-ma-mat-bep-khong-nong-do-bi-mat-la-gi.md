@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Eddy_current
 images:
   - src: /images/bep-tu-nau-nong-noi-ma-mat-bep-khong-nong-do-bi-mat-la-gi/1.jpg
-    alt: Water boiling on an induction stove with newspaper in-between the
+    alt: Bếp từ đun sôi nước dù có tờ báo kẹp giữa nồi và mặt bếp – tờ báo không cháy
     author: Wtshymanski
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Induction_Cooktop_Rolling_Boil_Cropped.jpg
   - src: /images/bep-tu-nau-nong-noi-ma-mat-bep-khong-nong-do-bi-mat-la-gi/2.jpg
-    alt: Cool Top 2 induction cooktop full installed
+    alt: Bếp từ lắp âm trong mặt bàn bếp
     author: Bill Moreland & Terry Malarkey
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Cool_Top_2_induction_cooktop_1972.jpg
   - src: /images/bep-tu-nau-nong-noi-ma-mat-bep-khong-nong-do-bi-mat-la-gi/3.jpg
-    alt: An induction cooktop boiling water through sheets of newsprint.
+    alt: Đun sôi nước bằng bếp từ qua nhiều lớp giấy báo
     author: Wtshymanski ( talk ).
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -43,8 +43,9 @@ images:
 
 Dưới lớp mặt kính gốm của bếp từ là một **cuộn dây đồng**. Khi bật bếp, dòng điện xoay chiều tần số cao, khoảng **20.000–100.000 lần mỗi giây**, chạy qua cuộn dây, tạo ra một **từ trường biến đổi liên tục**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/bep-tu-nau-nong-noi-ma-mat-bep-khong-nong-do-bi-mat-la-gi/2.jpg" alt="Cool Top 2 induction cooktop full installed" loading="lazy" /><figcaption>Cool Top 2 induction cooktop full installed. <span class="credit">Ảnh: Bill Moreland &amp; Terry Malarkey / <a href="https://commons.wikimedia.org/wiki/File:Cool_Top_2_induction_cooktop_1972.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/bep-tu-nau-nong-noi-ma-mat-bep-khong-nong-do-bi-mat-la-gi/2.jpg" alt="Bếp từ lắp âm trong mặt bàn bếp" loading="lazy" /><figcaption>Bếp từ lắp âm trong mặt bàn bếp. <span class="credit">Ảnh: Bill Moreland &amp; Terry Malarkey / <a href="https://commons.wikimedia.org/wiki/File:Cool_Top_2_induction_cooktop_1972.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đáy nồi tự nóng lên
@@ -53,8 +54,9 @@ Khi đặt nồi bằng vật liệu **nhiễm từ** (như gang, thép) lên b�
 
 Nói cách khác, **chính đáy nồi** là nguồn nhiệt. Mặt bếp chỉ ấm lên vì bị nồi nóng truyền ngược lại.
 
+
 <!-- auto-img -->
-<figure><img src="/images/bep-tu-nau-nong-noi-ma-mat-bep-khong-nong-do-bi-mat-la-gi/3.jpg" alt="An induction cooktop boiling water through sheets of newsprint." loading="lazy" /><figcaption>An induction cooktop boiling water through sheets of newsprint. <span class="credit">Ảnh: Wtshymanski ( talk ). / <a href="https://commons.wikimedia.org/wiki/File:Induction_Cooktop_Rolling_Boil.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/bep-tu-nau-nong-noi-ma-mat-bep-khong-nong-do-bi-mat-la-gi/3.jpg" alt="Đun sôi nước bằng bếp từ qua nhiều lớp giấy báo" loading="lazy" /><figcaption>Đun sôi nước bằng bếp từ qua nhiều lớp giấy báo. <span class="credit">Ảnh: Wtshymanski ( talk ). / <a href="https://commons.wikimedia.org/wiki/File:Induction_Cooktop_Rolling_Boil.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao phải dùng nồi đúng loại?

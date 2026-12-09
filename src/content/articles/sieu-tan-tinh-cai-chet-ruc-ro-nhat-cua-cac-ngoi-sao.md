@@ -17,20 +17,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Crab_Nebula
 images:
   - src: /images/sieu-tan-tinh-cai-chet-ruc-ro-nhat-cua-cac-ngoi-sao/1.jpg
-    alt: This is a mosaic image, one of the largest ever taken by NASA's Hubble Space Telescope, of the Crab Nebula , a six-light-year-wide expanding
+    alt: Tinh vân Con Cua – tàn tích siêu tân tinh, ảnh ghép từ kính Hubble
     author: NASA , ESA , J. Hester and A. Loll (Arizona State University)
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg
   - src: /images/sieu-tan-tinh-cai-chet-ruc-ro-nhat-cua-cac-ngoi-sao/2.jpg
-    alt: The NASA/ESA/CSA James Webb Space Telescope has gazed at the Crab Nebula in the search for answers about the supernova remnant’s origins.
+    alt: Tinh vân Con Cua qua kính James Webb
     author: NASA, ESA, CSA, STScI, T. Temim (Princeton University)
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:The_Crab_Nebula_(weic2326a).jpg
   - src: /images/sieu-tan-tinh-cai-chet-ruc-ro-nhat-cua-cac-ngoi-sao/3.png
-    alt: Observed by Chinese and Arab astronomers in 1057, a neutron star located in the center is de remnant of a supernova.
+    alt: Sao neutron ở trung tâm tinh vân Con Cua – tàn tích của siêu tân tinh năm 1054
     author: Juan lacruz
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -44,8 +44,9 @@ Năm **1054**, các nhà thiên văn Trung Quốc ghi lại một "ngôi sao kh�
 
 Siêu tân tinh là vụ nổ khổng lồ đánh dấu cái chết của một ngôi sao. Trong vài tuần, nó có thể phát ra năng lượng bằng cả Mặt Trời phát ra **trong suốt cuộc đời 10 tỷ năm**, và sáng hơn cả hàng tỷ ngôi sao của thiên hà chứa nó.
 
+
 <!-- auto-img -->
-<figure><img src="/images/sieu-tan-tinh-cai-chet-ruc-ro-nhat-cua-cac-ngoi-sao/2.jpg" alt="The NASA/ESA/CSA James Webb Space Telescope has gazed at the Crab Nebula in the search for answers about the supernova remnant’s origins." loading="lazy" /><figcaption>The NASA/ESA/CSA James Webb Space Telescope has gazed at the Crab Nebula in the search for answers about the supernova remnant’s origins. <span class="credit">Ảnh: NASA, ESA, CSA, STScI, T. Temim (Princeton University) / <a href="https://commons.wikimedia.org/wiki/File:The_Crab_Nebula_(weic2326a).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/sieu-tan-tinh-cai-chet-ruc-ro-nhat-cua-cac-ngoi-sao/2.jpg" alt="Tinh vân Con Cua qua kính James Webb" loading="lazy" /><figcaption>Tinh vân Con Cua qua kính James Webb. <span class="credit">Ảnh: NASA, ESA, CSA, STScI, T. Temim (Princeton University) / <a href="https://commons.wikimedia.org/wiki/File:The_Crab_Nebula_(weic2326a).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hai con đường dẫn tới vụ nổ
@@ -60,8 +61,9 @@ Một **sao lùn trắng** trong hệ sao đôi có thể hút vật chất từ
 
 Loại siêu tân tinh này có độ sáng gần như **đồng đều**, nên được dùng làm "cây nến chuẩn" để đo khoảng cách vũ trụ. Nhờ chúng, năm 1998, các nhà khoa học phát hiện vũ trụ đang **giãn nở ngày càng nhanh**, công trình đoạt giải Nobel Vật lý năm 2011.
 
+
 <!-- auto-img -->
-<figure><img src="/images/sieu-tan-tinh-cai-chet-ruc-ro-nhat-cua-cac-ngoi-sao/3.png" alt="Observed by Chinese and Arab astronomers in 1057, a neutron star located in the center is de remnant of a supernova." loading="lazy" /><figcaption>Observed by Chinese and Arab astronomers in 1057, a neutron star located in the center is de remnant of a supernova. <span class="credit">Ảnh: Juan lacruz / <a href="https://commons.wikimedia.org/wiki/File:M1_Crab_nebula.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/sieu-tan-tinh-cai-chet-ruc-ro-nhat-cua-cac-ngoi-sao/3.png" alt="Sao neutron ở trung tâm tinh vân Con Cua – tàn tích của siêu tân tinh năm 1054" loading="lazy" /><figcaption>Sao neutron ở trung tâm tinh vân Con Cua – tàn tích của siêu tân tinh năm 1054. <span class="credit">Ảnh: Juan lacruz / <a href="https://commons.wikimedia.org/wiki/File:M1_Crab_nebula.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chúng ta được làm từ bụi sao

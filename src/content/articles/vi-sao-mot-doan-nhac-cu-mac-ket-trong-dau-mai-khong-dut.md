@@ -15,26 +15,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Involuntary_memory
 images:
   - src: /images/vi-sao-mot-doan-nhac-cu-mac-ket-trong-dau-mai-khong-dut/1.jpg
-    alt: White headphones from the 1970's, model "C525".
+    alt: Tai nghe kiểu cũ từ những năm 1970
     author: No machine-readable author provided. PJ assumed (based on copyright claims).
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Headphones_1.jpg
   - src: /images/vi-sao-mot-doan-nhac-cu-mac-ket-trong-dau-mai-khong-dut/2.jpg
-    alt: A beautiful girl listening to music via headphones.
+    alt: Cô gái nghe nhạc bằng tai nghe
     author: Lars Frantzen
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Beautiful_girl_listening_to_music_with_headphones.jpg
-  - src: /images/vi-sao-mot-doan-nhac-cu-mac-ket-trong-dau-mai-khong-dut/3.jpg
-    alt: Cycling in Amsterdam
-    author: Alfredo Borba
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Cycling_Amsterdam_03.jpg
 ---
 
 Sáng nghe một bài hát quảng cáo trên TV, đến tối nó vẫn vang lên trong đầu bạn, lặp đi lặp lại không ngừng. Hiện tượng này phổ biến đến mức có tên gọi riêng: **"con sâu tai"** (earworm), từ tiếng Đức *Ohrwurm*.
@@ -45,8 +38,9 @@ Theo các khảo sát của nhà nghiên cứu **James Kellaris** (Đại học 
 
 Thường thì thứ mắc kẹt **không phải cả bài hát**, mà chỉ là một đoạn ngắn, thường là **điệp khúc**, dài khoảng **15–30 giây**, lặp đi lặp lại.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-mot-doan-nhac-cu-mac-ket-trong-dau-mai-khong-dut/2.jpg" alt="A beautiful girl listening to music via headphones." loading="lazy" /><figcaption>A beautiful girl listening to music via headphones. <span class="credit">Ảnh: Lars Frantzen / <a href="https://commons.wikimedia.org/wiki/File:Beautiful_girl_listening_to_music_with_headphones.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-mot-doan-nhac-cu-mac-ket-trong-dau-mai-khong-dut/2.jpg" alt="Cô gái nghe nhạc bằng tai nghe" loading="lazy" /><figcaption>Cô gái nghe nhạc bằng tai nghe. <span class="credit">Ảnh: Lars Frantzen / <a href="https://commons.wikimedia.org/wiki/File:Beautiful_girl_listening_to_music_with_headphones.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao lại như vậy?
@@ -58,9 +52,6 @@ Các nhà khoa học vẫn đang nghiên cứu, nhưng có một số giả thuy
 - **Liên tưởng:** một từ, một cảnh hay một cảm xúc có thể kích hoạt ký ức về bài hát.
 - **Trạng thái tâm trí:** "sâu tai" hay xuất hiện khi ta **rảnh rỗi**, làm việc lặp đi lặp lại, mệt mỏi hoặc căng thẳng.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-mot-doan-nhac-cu-mac-ket-trong-dau-mai-khong-dut/3.jpg" alt="Cycling in Amsterdam" loading="lazy" /><figcaption>Cycling in Amsterdam. <span class="credit">Ảnh: Alfredo Borba / <a href="https://commons.wikimedia.org/wiki/File:Cycling_Amsterdam_03.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Bài hát nào dễ "mắc kẹt"?
 

@@ -17,7 +17,7 @@ sources:
     url: https://en.wikipedia.org/wiki/High-density_lipoprotein
 images:
   - src: /images/cholesterol-tot-va-cholesterol-xau-khac-nhau-the-nao/1.jpg
-    alt: Tech. Sgt. Benjamin McReynolds, 28th Medical Support Squadron laboratory operations noncommissioned officer-in-charge, transfers blood from
+    alt: Kỹ thuật viên xét nghiệm máu trong phòng thí nghiệm
     author: Airman 1st Class Kate Maurer
     license: Public domain
     source: Wikimedia Commons

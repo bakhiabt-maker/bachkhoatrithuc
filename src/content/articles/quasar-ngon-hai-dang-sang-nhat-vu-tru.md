@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/3C_273
 images:
   - src: /images/quasar-ngon-hai-dang-sang-nhat-vu-tru/1.jpg
-    alt: An artist’s impression of quasar J0313-1806 showing the supermassive black hole and the extremely high velocity wind.
+    alt: Hình minh họa quasar J0313-1806 với lỗ đen siêu khối lượng và luồng gió cực mạnh
     author: NOIRLab/NSF/AURA/J. da Silva
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_quasar_J0313-1806.jpg
   - src: /images/quasar-ngon-hai-dang-sang-nhat-vu-tru/2.jpg
-    alt: This is an artist’s impression of the quasar 3C 279.
+    alt: Hình minh họa quasar 3C 279
     author: ESO/M. Kornmesser
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_quasar_3C_279.jpg
   - src: /images/quasar-ngon-hai-dang-sang-nhat-vu-tru/3.jpg
-    alt: This artist’s impression shows the record-breaking quasar J059-4351, the bright core of a distant galaxy that is powered by a supermassive b
+    alt: Hình minh họa quasar J0529-4351 – một trong những vật thể sáng nhất từng biết
     author: ESO/M. Kornmesser
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -45,8 +45,9 @@ Năm **1963**, nhà thiên văn Hà Lan – Mỹ **Maarten Schmidt** phân tích
 
 Vậy mà nó vẫn đủ sáng để nhìn thấy qua kính thiên văn nhỏ. Điều đó có nghĩa là quasar **sáng khủng khiếp**: 3C 273 sáng hơn toàn bộ Dải Ngân Hà khoảng **4.000 lần**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/quasar-ngon-hai-dang-sang-nhat-vu-tru/2.jpg" alt="This is an artist’s impression of the quasar 3C 279." loading="lazy" /><figcaption>This is an artist’s impression of the quasar 3C 279. <span class="credit">Ảnh: ESO/M. Kornmesser / <a href="https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_quasar_3C_279.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/quasar-ngon-hai-dang-sang-nhat-vu-tru/2.jpg" alt="Hình minh họa quasar 3C 279" loading="lazy" /><figcaption>Hình minh họa quasar 3C 279. <span class="credit">Ảnh: ESO/M. Kornmesser / <a href="https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_quasar_3C_279.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Động cơ của quasar
@@ -57,8 +58,9 @@ Khí, bụi và cả những ngôi sao bị lực hấp dẫn kéo về lỗ đe
 
 Bản thân lỗ đen không phát sáng. Ánh sáng của quasar đến từ vật chất **ngay trước khi bị nuốt**. Một số quasar còn phóng ra những **tia vật chất** dài hàng trăm nghìn năm ánh sáng với tốc độ gần bằng ánh sáng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/quasar-ngon-hai-dang-sang-nhat-vu-tru/3.jpg" alt="This artist’s impression shows the record-breaking quasar J059-4351, the bright core of a distant galaxy that is powered by a supermassive b" loading="lazy" /><figcaption>This artist’s impression shows the record-breaking quasar J059-4351, the bright core of a distant galaxy that is powered by a supermassive b. <span class="credit">Ảnh: ESO/M. Kornmesser / <a href="https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_record-breaking_quasar_J0529-4351_(eso2402a).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/quasar-ngon-hai-dang-sang-nhat-vu-tru/3.jpg" alt="Hình minh họa quasar J0529-4351 – một trong những vật thể sáng nhất từng biết" loading="lazy" /><figcaption>Hình minh họa quasar J0529-4351 – một trong những vật thể sáng nhất từng biết. <span class="credit">Ảnh: ESO/M. Kornmesser / <a href="https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_record-breaking_quasar_J0529-4351_(eso2402a).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Kỷ lục ăn nhiều nhất

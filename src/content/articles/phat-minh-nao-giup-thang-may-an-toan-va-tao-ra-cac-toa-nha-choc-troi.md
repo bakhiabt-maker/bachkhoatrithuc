@@ -15,7 +15,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Elisha_Otis
 images:
   - src: /images/phat-minh-nao-giup-thang-may-an-toan-va-tao-ra-cac-toa-nha-choc-troi/1.jpg
-    alt: Elisha Otis demo of his free-fall prevention mechanism, New York Crystal Palace, 1854.
+    alt: Elisha Otis trình diễn cơ cấu chống rơi thang máy tại New York năm 1854
     author: Unknown author Unknown author
     license: Public domain
     source: Wikimedia Commons

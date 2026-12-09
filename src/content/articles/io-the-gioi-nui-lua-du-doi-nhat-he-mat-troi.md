@@ -15,20 +15,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Volcanism_on_Io
 images:
   - src: /images/io-the-gioi-nui-lua-du-doi-nhat-he-mat-troi/1.jpg
-    alt: "Original Caption Released with Image: NASA's Galileo spacecraft acquired its highest resolution images of Jupiter's moon Io on 3 July 1999 d"
+    alt: Bề mặt Io do tàu Galileo của NASA chụp
     author: NASA / JPL / University of Arizona
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Io_highest_resolution_true_color.jpg
   - src: /images/io-the-gioi-nui-lua-du-doi-nhat-he-mat-troi/2.jpg
-    alt: In this close-up Hubble Space Telescope picture of Jupiter's moon Io (bottom right) the mound rising from Io's surface is actually an erupti
+    alt: Cột khí núi lửa phun lên từ bề mặt Io qua kính Hubble
     author: NASA Hubble
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Erupting_Volcano_on_Jupiter%27s_Moon_Io.jpg
   - src: /images/io-the-gioi-nui-lua-du-doi-nhat-he-mat-troi/3.png
-    alt: NASA’s Galileo spacecraft captured this image of a volcanic eruption on Io in 1997.
+    alt: Một vụ phun trào núi lửa trên Io do tàu Galileo ghi lại năm 1997
     author: "IMAGE: NASA, NASA-JPL, DLR"
     license: Public domain
     source: Wikimedia Commons
@@ -43,16 +43,18 @@ Io lớn hơn Mặt Trăng của chúng ta một chút. Bề mặt của nó loa
 
 Io có hơn **400 núi lửa** đang hoạt động. Một số cột phun bắn vật chất lên cao tới khoảng **400 km**. Dung nham có thể nóng trên **1.200°C**, nóng hơn hầu hết dung nham trên Trái Đất hiện nay.
 
+
 <!-- auto-img -->
-<figure><img src="/images/io-the-gioi-nui-lua-du-doi-nhat-he-mat-troi/2.jpg" alt="In this close-up Hubble Space Telescope picture of Jupiter's moon Io (bottom right) the mound rising from Io's surface is actually an erupti" loading="lazy" /><figcaption>In this close-up Hubble Space Telescope picture of Jupiter's moon Io (bottom right) the mound rising from Io's surface is actually an erupti. <span class="credit">Ảnh: NASA Hubble / <a href="https://commons.wikimedia.org/wiki/File:Erupting_Volcano_on_Jupiter%27s_Moon_Io.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/io-the-gioi-nui-lua-du-doi-nhat-he-mat-troi/2.jpg" alt="Cột khí núi lửa phun lên từ bề mặt Io qua kính Hubble" loading="lazy" /><figcaption>Cột khí núi lửa phun lên từ bề mặt Io qua kính Hubble. <span class="credit">Ảnh: NASA Hubble / <a href="https://commons.wikimedia.org/wiki/File:Erupting_Volcano_on_Jupiter%27s_Moon_Io.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Dự đoán trước khi thấy
 
 Tháng 3/1979, nhà khoa học **Stanton Peale** cùng cộng sự công bố bài báo dự đoán Io có thể có núi lửa vì bị lực thủy triều đốt nóng. Chỉ **vài ngày sau**, tàu **Voyager 1** bay ngang Io và kỹ sư **Linda Morabito** phát hiện một cột phun trào trên ảnh chụp. Đây là lần đầu tiên con người thấy núi lửa đang hoạt động ở một thế giới khác.
 
+
 <!-- auto-img -->
-<figure><img src="/images/io-the-gioi-nui-lua-du-doi-nhat-he-mat-troi/3.png" alt="NASA’s Galileo spacecraft captured this image of a volcanic eruption on Io in 1997." loading="lazy" /><figcaption>NASA’s Galileo spacecraft captured this image of a volcanic eruption on Io in 1997. <span class="credit">Ảnh: IMAGE: NASA, NASA-JPL, DLR / <a href="https://commons.wikimedia.org/wiki/File:Volcano_Erupts_on_Io_(Galileo)_(2020-38-4721-Image).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/io-the-gioi-nui-lua-du-doi-nhat-he-mat-troi/3.png" alt="Một vụ phun trào núi lửa trên Io do tàu Galileo ghi lại năm 1997" loading="lazy" /><figcaption>Một vụ phun trào núi lửa trên Io do tàu Galileo ghi lại năm 1997. <span class="credit">Ảnh: IMAGE: NASA, NASA-JPL, DLR / <a href="https://commons.wikimedia.org/wiki/File:Volcano_Erupts_on_Io_(Galileo)_(2020-38-4721-Image).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bị Sao Mộc "nhào nặn"

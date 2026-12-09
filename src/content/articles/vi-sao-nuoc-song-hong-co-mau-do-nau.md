@@ -3,7 +3,7 @@ title: Vì sao nước sông Hồng có màu đỏ nâu?
 description: Sông Hồng mang theo lượng phù sa khổng lồ giàu sắt từ vùng đồi núi Vân Nam và Tây Bắc. Chính phù sa đó đã bồi đắp nên đồng bằng Bắc Bộ.
 date: 2026-12-08
 category: trai-dat
-imageQuery: Red River Hanoi
+imageQuery: Red River Hanoi Long Bien bridge
 tags:
   - sông Hồng
   - phù sa
@@ -13,28 +13,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Red_River_(Asia)
   - name: Wikipedia – Sông Hồng
     url: https://vi.wikipedia.org/wiki/Sông_Hồng
-images:
-  - src: /images/vi-sao-nuoc-song-hong-co-mau-do-nau/1.jpg
-    alt: Hanoi
-    author: Amenoc
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Along_the_Red_River_in_Hanoi_26.jpg
-  - src: /images/vi-sao-nuoc-song-hong-co-mau-do-nau/2.jpg
-    alt: Phúc Xá Street, Hồng Hà Ward, Hanoi
-    author: Amenoc
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Along_the_Red_River_in_Hanoi_24.jpg
-  - src: /images/vi-sao-nuoc-song-hong-co-mau-do-nau/3.jpg
-    alt: Phúc Xá Market, Hồng Hà Ward, Hanoi.
-    author: Amenoc
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Market_along_the_Red_River_in_Hanoi_22.jpg
 ---
 
 **Sông Hồng**, hay **sông Cái** như người miền Bắc vẫn gọi, mang màu **đỏ nâu** đặc trưng. Tên gọi "Hồng Hà" trong tiếng Hán cũng có nghĩa là "sông đỏ". Vậy màu nước ấy từ đâu ra?
@@ -45,9 +23,7 @@ Sông Hồng bắt nguồn từ vùng núi tỉnh **Vân Nam** (Trung Quốc), c
 
 Các phụ lưu lớn của sông Hồng là **sông Đà** và **sông Lô**, hợp lưu ở khu vực Việt Trì (Phú Thọ).
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-nuoc-song-hong-co-mau-do-nau/2.jpg" alt="Phúc Xá Street, Hồng Hà Ward, Hanoi" loading="lazy" /><figcaption>Phúc Xá Street, Hồng Hà Ward, Hanoi. <span class="credit">Ảnh: Amenoc / <a href="https://commons.wikimedia.org/wiki/File:Along_the_Red_River_in_Hanoi_24.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
+
 
 ## Màu đỏ từ phù sa giàu sắt
 
@@ -57,9 +33,7 @@ Khi mưa lớn, đất bị **xói mòn**, cuốn theo xuống sông. Những h�
 
 Sông Hồng thuộc nhóm những con sông có **hàm lượng phù sa cao** trên thế giới. Trước khi có các hồ thủy điện lớn, mỗi năm sông Hồng mang ra biển khoảng **100 triệu tấn** phù sa.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-nuoc-song-hong-co-mau-do-nau/3.jpg" alt="Phúc Xá Market, Hồng Hà Ward, Hanoi." loading="lazy" /><figcaption>Phúc Xá Market, Hồng Hà Ward, Hanoi. <span class="credit">Ảnh: Amenoc / <a href="https://commons.wikimedia.org/wiki/File:Market_along_the_Red_River_in_Hanoi_22.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
+
 
 ## Mùa lũ và mùa cạn
 

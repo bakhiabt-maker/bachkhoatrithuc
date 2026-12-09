@@ -16,21 +16,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Qin_Shi_Huang
 images:
   - src: /images/doi-quan-dat-nung-cua-tan-thuy-hoang-co-gi-dac-biet/1.jpg
-    alt: "Xi'an, China: Exhibition hall in the Museum of the Terracotta Army"
+    alt: Hố trưng bày Đội quân đất nung ở Tây An, Trung Quốc
     author: CEphoto, Uwe Aranas
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Xian_China_Terracotta-Army-Museum-01.jpg
   - src: /images/doi-quan-dat-nung-cua-tan-thuy-hoang-co-gi-dac-biet/2.jpg
-    alt: "Xi'an, China: War chariots of the Terracotta Army in the exhibition hall of the Museum of the Terracotta Army"
+    alt: Chiến xa trong Bảo tàng Đội quân đất nung
     author: CEphoto, Uwe Aranas
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Xian_China_Terracotta-Army-Museum-04.jpg
   - src: /images/doi-quan-dat-nung-cua-tan-thuy-hoang-co-gi-dac-biet/3.jpg
-    alt: Photo showing a warrior figure from the Xi'an Terra Cotta Army still embedded in the earth among other fragments.
+    alt: Tượng chiến binh đất nung vẫn còn vùi một phần trong đất
     author: Richardelainechambers at English Wikipedia
     license: Public domain
     source: Wikimedia Commons
@@ -45,8 +45,9 @@ Tháng 3/1974, những người nông dân đào giếng ở gần thành phố 
 
 Đội quân đất nung được chôn trong các hố cách lăng chính khoảng 1,5 km, với nhiệm vụ **bảo vệ hoàng đế ở thế giới bên kia**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/doi-quan-dat-nung-cua-tan-thuy-hoang-co-gi-dac-biet/2.jpg" alt="Xi'an, China: War chariots of the Terracotta Army in the exhibition hall of the Museum of the Terracotta Army" loading="lazy" /><figcaption>Xi'an, China: War chariots of the Terracotta Army in the exhibition hall of the Museum of the Terracotta Army. <span class="credit">Ảnh: CEphoto, Uwe Aranas / <a href="https://commons.wikimedia.org/wiki/File:Xian_China_Terracotta-Army-Museum-04.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/doi-quan-dat-nung-cua-tan-thuy-hoang-co-gi-dac-biet/2.jpg" alt="Chiến xa trong Bảo tàng Đội quân đất nung" loading="lazy" /><figcaption>Chiến xa trong Bảo tàng Đội quân đất nung. <span class="credit">Ảnh: CEphoto, Uwe Aranas / <a href="https://commons.wikimedia.org/wiki/File:Xian_China_Terracotta-Army-Museum-04.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Quy mô khổng lồ
@@ -57,8 +58,9 @@ Ba hố chính được ước tính chứa hơn **8.000 tượng binh lính**, 
 - Có đủ các binh chủng: **bộ binh, cung thủ, kỵ binh, xa binh, tướng quân**, xếp theo đội hình chiến đấu.
 - Mỗi tượng có **gương mặt, kiểu tóc, nét biểu cảm khác nhau**. Các nhà nghiên cứu cho rằng người thợ dùng khuôn cho các bộ phận chính rồi nặn tay chi tiết riêng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/doi-quan-dat-nung-cua-tan-thuy-hoang-co-gi-dac-biet/3.jpg" alt="Photo showing a warrior figure from the Xi'an Terra Cotta Army still embedded in the earth among other fragments." loading="lazy" /><figcaption>Photo showing a warrior figure from the Xi'an Terra Cotta Army still embedded in the earth among other fragments. <span class="credit">Ảnh: Richardelainechambers at English Wikipedia / <a href="https://commons.wikimedia.org/wiki/File:Terracotta_army_xian_embedded_warrior.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/doi-quan-dat-nung-cua-tan-thuy-hoang-co-gi-dac-biet/3.jpg" alt="Tượng chiến binh đất nung vẫn còn vùi một phần trong đất" loading="lazy" /><figcaption>Tượng chiến binh đất nung vẫn còn vùi một phần trong đất. <span class="credit">Ảnh: Richardelainechambers at English Wikipedia / <a href="https://commons.wikimedia.org/wiki/File:Terracotta_army_xian_embedded_warrior.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ban đầu đầy màu sắc

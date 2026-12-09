@@ -15,26 +15,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Skid_(automobile)
 images:
   - src: /images/phanh-abs-giup-xe-khong-bi-truot-khi-phanh-gap-nhu-the-nao/1.jpg
-    alt: The front-wheel ABS sensor system of a Suzuki GSX-S125 motorcycle.
+    alt: Cảm biến ABS ở bánh trước một chiếc xe máy
     author: Danrok
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Suzuki_GSX-S125_ABS.jpg
   - src: /images/phanh-abs-giup-xe-khong-bi-truot-khi-phanh-gap-nhu-the-nao/2.jpg
-    alt: This was the first production car to benefit from the Ferguson all-wheel-drive system, and to receive ABS brakes.
+    alt: Jensen FF – chiếc ô tô sản xuất hàng loạt đầu tiên có phanh ABS
     author: Crwpitman
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:1965_Ford_Mustang_AWD.jpg
-  - src: /images/phanh-abs-giup-xe-khong-bi-truot-khi-phanh-gap-nhu-the-nao/3.jpg
-    alt: The Interceptor was built from 1966-1976, unique with its wrap around rear window and Mopar V8s.
-    author: Sicnag
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:1967_Jensen_Interceptor_FF_Mk_I_Coupe_(26432000631).jpg
 ---
 
 Bạn đang lái xe, bỗng một chú chó lao ra đường. Bạn **phanh gấp**. Nếu xe có **ABS**, bạn sẽ cảm thấy bàn đạp phanh rung lên lạch cạch, nhưng xe vẫn đánh lái được để né. Đó là hệ thống **chống bó cứng phanh** đang làm việc.
@@ -52,8 +45,9 @@ Khi phanh quá mạnh, nhất là trên **đường trơn**, bánh xe có thể 
 
 Lý do là **ma sát nghỉ** (khi lốp vẫn lăn, bám vào mặt đường) thường lớn hơn **ma sát trượt** (khi lốp trượt đi).
 
+
 <!-- auto-img -->
-<figure><img src="/images/phanh-abs-giup-xe-khong-bi-truot-khi-phanh-gap-nhu-the-nao/2.jpg" alt="This was the first production car to benefit from the Ferguson all-wheel-drive system, and to receive ABS brakes." loading="lazy" /><figcaption>This was the first production car to benefit from the Ferguson all-wheel-drive system, and to receive ABS brakes. <span class="credit">Ảnh: Crwpitman / <a href="https://commons.wikimedia.org/wiki/File:1965_Ford_Mustang_AWD.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/phanh-abs-giup-xe-khong-bi-truot-khi-phanh-gap-nhu-the-nao/2.jpg" alt="Jensen FF – chiếc ô tô sản xuất hàng loạt đầu tiên có phanh ABS" loading="lazy" /><figcaption>Jensen FF – chiếc ô tô sản xuất hàng loạt đầu tiên có phanh ABS. <span class="credit">Ảnh: Crwpitman / <a href="https://commons.wikimedia.org/wiki/File:1965_Ford_Mustang_AWD.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## ABS hoạt động ra sao?
@@ -73,9 +67,6 @@ Khi bạn phanh gấp:
 
 Kết quả: bánh xe luôn ở ngưỡng **sắp trượt**, nơi lực bám mặt đường tối đa, mà vẫn **quay được** và giữ khả năng đánh lái.
 
-<!-- auto-img -->
-<figure><img src="/images/phanh-abs-giup-xe-khong-bi-truot-khi-phanh-gap-nhu-the-nao/3.jpg" alt="The Interceptor was built from 1966-1976, unique with its wrap around rear window and Mopar V8s." loading="lazy" /><figcaption>The Interceptor was built from 1966-1976, unique with its wrap around rear window and Mopar V8s. <span class="credit">Ảnh: Sicnag / <a href="https://commons.wikimedia.org/wiki/File:1967_Jensen_Interceptor_FF_Mk_I_Coupe_(26432000631).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Cảm giác "rung" là bình thường
 

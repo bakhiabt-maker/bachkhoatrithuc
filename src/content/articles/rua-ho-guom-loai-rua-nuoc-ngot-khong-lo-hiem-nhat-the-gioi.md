@@ -16,21 +16,21 @@ sources:
     url: https://vi.wikipedia.org/wiki/Rùa_Hồ_Gươm
 images:
   - src: /images/rua-ho-guom-loai-rua-nuoc-ngot-khong-lo-hiem-nhat-the-gioi/1.png
-    alt: Geographic distribution of Yangtze Giant Softshell Turtle (Rafetus swinhoei).
+    alt: Bản đồ phân bố của loài giải Thượng Hải (Rafetus swinhoei)
     author: Bookworm8899
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Rafetus2.png
   - src: /images/rua-ho-guom-loai-rua-nuoc-ngot-khong-lo-hiem-nhat-the-gioi/2.jpg
-    alt: Swinhoe’s Soft-shelled Turtle ( Rafetus swinhoei , Rafetus leloii ), Hoan Kiem Lake Turtle, Weichschildkröte, Hanoi, Vietnam
+    alt: Rùa Hồ Gươm nổi lên mặt hồ Hoàn Kiếm, Hà Nội
     author: Christof Martin
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Rafetus_Leloii.JPG
   - src: /images/rua-ho-guom-loai-rua-nuoc-ngot-khong-lo-hiem-nhat-the-gioi/3.jpg
-    alt: Head of the Turtle Hồ Gươm, Hanoi, Vietnam
+    alt: Đầu của cụ Rùa Hồ Gươm
     author: "Rafetus_Leloii.JPG : Christof Martin derivative work: Phó Nháy ( talk )"
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -44,8 +44,9 @@ Ngày **19/1/2016**, người dân Hà Nội bàng hoàng khi nghe tin **Cụ R�
 
 Trong nhiều năm, giới khoa học tranh luận về danh tính cụ rùa. Một số nhà khoa học Việt Nam từng đề xuất đây là một loài riêng với tên khoa học *Rafetus leloii*. Nhưng các nghiên cứu sau đó, bao gồm phân tích di truyền, cho thấy cụ rùa thuộc loài **giải Sin-hoe** (*Rafetus swinhoei*), còn gọi là giải Thượng Hải hay rùa mai mềm khổng lồ Dương Tử.
 
+
 <!-- auto-img -->
-<figure><img src="/images/rua-ho-guom-loai-rua-nuoc-ngot-khong-lo-hiem-nhat-the-gioi/2.jpg" alt="Swinhoe’s Soft-shelled Turtle ( Rafetus swinhoei , Rafetus leloii ), Hoan Kiem Lake Turtle, Weichschildkröte, Hanoi, Vietnam" loading="lazy" /><figcaption>Swinhoe’s Soft-shelled Turtle ( Rafetus swinhoei , Rafetus leloii ), Hoan Kiem Lake Turtle, Weichschildkröte, Hanoi, Vietnam. <span class="credit">Ảnh: Christof Martin / <a href="https://commons.wikimedia.org/wiki/File:Rafetus_Leloii.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/rua-ho-guom-loai-rua-nuoc-ngot-khong-lo-hiem-nhat-the-gioi/2.jpg" alt="Rùa Hồ Gươm nổi lên mặt hồ Hoàn Kiếm, Hà Nội" loading="lazy" /><figcaption>Rùa Hồ Gươm nổi lên mặt hồ Hoàn Kiếm, Hà Nội. <span class="credit">Ảnh: Christof Martin / <a href="https://commons.wikimedia.org/wiki/File:Rafetus_Leloii.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Một loài rùa khổng lồ
@@ -59,8 +60,9 @@ Giải Sin-hoe là một trong những loài **rùa nước ngọt lớn nhất 
 
 Tuổi thọ của loài này có thể lên tới hơn 100 năm, nhưng tuổi chính xác của Cụ Rùa vẫn là ẩn số.
 
+
 <!-- auto-img -->
-<figure><img src="/images/rua-ho-guom-loai-rua-nuoc-ngot-khong-lo-hiem-nhat-the-gioi/3.jpg" alt="Head of the Turtle Hồ Gươm, Hanoi, Vietnam" loading="lazy" /><figcaption>Head of the Turtle Hồ Gươm, Hanoi, Vietnam. <span class="credit">Ảnh: Rafetus_Leloii.JPG : Christof Martin derivative work: Phó Nháy ( talk ) / <a href="https://commons.wikimedia.org/wiki/File:Rafetus_Leloii_02.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/rua-ho-guom-loai-rua-nuoc-ngot-khong-lo-hiem-nhat-the-gioi/3.jpg" alt="Đầu của cụ Rùa Hồ Gươm" loading="lazy" /><figcaption>Đầu của cụ Rùa Hồ Gươm. <span class="credit">Ảnh: Rafetus_Leloii.JPG : Christof Martin derivative work: Phó Nháy ( talk ) / <a href="https://commons.wikimedia.org/wiki/File:Rafetus_Leloii_02.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đứng bên bờ vực tuyệt chủng

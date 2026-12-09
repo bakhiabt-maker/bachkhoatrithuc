@@ -17,7 +17,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Lactobacillus_delbrueckii_subsp._bulgaricus
 images:
   - src: /images/vi-khuan-co-loi-trong-sua-chua-lam-gi-cho-co-the/1.jpeg
-    alt: These are popular lacto bacterias to make yogurt I use at home.
+    alt: Men vi khuẩn lactic dùng để làm sữa chua tại nhà
     author: No machine-readable author provided. Gengiskanhg assumed (based on copyright cla
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/

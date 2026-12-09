@@ -16,20 +16,8 @@ sources:
   - name: Wikipedia (English) – Cortisol
     url: https://en.wikipedia.org/wiki/Cortisol
 images:
-  - src: /images/cang-thang-keo-dai-anh-huong-den-co-the-ra-sao/1.jpg
-    alt: PLANT 1- TECHNOLOGY DEMONSTRATION, VAC/COOL SUIT – Cool suit being worn by a worker to reduce heat stress.
-    author: U.S. Department of Energy from United States
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:FEMP311093_(28840814141).jpg
-  - src: /images/cang-thang-keo-dai-anh-huong-den-co-the-ra-sao/2.png
-    alt: Illustration from "Punch", October 21st, 1914.
-    author: Punch
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Punch_147_-_1914.10.21_-_334.png
   - src: /images/cang-thang-keo-dai-anh-huong-den-co-the-ra-sao/3.jpg
-    alt: '" The Daily Job " , by Erik Pevernagie , oil on canvas, 100 x 130 cm .'
+    alt: Tranh sơn dầu "Công việc hằng ngày" của Erik Pevernagie
     author: Erik Pevernagie .mw-parser-output .messagebox{margin:4px 0;width:auto;border-col
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -48,9 +36,6 @@ Khi não nhận ra mối đe dọa, nó kích hoạt **tuyến thượng thận*
 
 Phản ứng này rất hữu ích khi gặp nguy hiểm thực sự, như né một chiếc xe lao tới. Khi nguy hiểm qua đi, cơ thể trở lại bình thường.
 
-<!-- auto-img -->
-<figure><img src="/images/cang-thang-keo-dai-anh-huong-den-co-the-ra-sao/2.png" alt="Illustration from &quot;Punch&quot;, October 21st, 1914." loading="lazy" /><figcaption>Illustration from &quot;Punch&quot;, October 21st, 1914. <span class="credit">Ảnh: Punch / <a href="https://commons.wikimedia.org/wiki/File:Punch_147_-_1914.10.21_-_334.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Khi "báo động" không bao giờ tắt
 
@@ -64,9 +49,6 @@ Phản ứng này rất hữu ích khi gặp nguy hiểm thực sự, như né m
 - **Cơ xương:** đau đầu do căng cơ, đau mỏi cổ vai gáy.
 - **Tinh thần:** lo âu, cáu gắt, giảm trí nhớ, tăng nguy cơ trầm cảm.
 
-<!-- auto-img -->
-<figure><img src="/images/cang-thang-keo-dai-anh-huong-den-co-the-ra-sao/3.jpg" alt="&quot; The Daily Job &quot; , by Erik Pevernagie , oil on canvas, 100 x 130 cm ." loading="lazy" /><figcaption>&quot; The Daily Job &quot; , by Erik Pevernagie , oil on canvas, 100 x 130 cm. <span class="credit">Ảnh: Erik Pevernagie .mw-parser-output .messagebox{margin:4px 0;width:auto;border-col / <a href="https://commons.wikimedia.org/wiki/File:The_daily_job.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Cách giảm căng thẳng có cơ sở khoa học
 

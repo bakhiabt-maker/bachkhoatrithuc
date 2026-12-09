@@ -18,26 +18,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Thăng_Long
 images:
   - src: /images/chieu-doi-do-nam-1010-vi-sao-ly-thai-to-chon-thang-long/1.jpg
-    alt: Statue of Lý Thái Tổ in Hanoi, Vietnam.
+    alt: Tượng vua Lý Thái Tổ bên hồ Hoàn Kiếm, Hà Nội
     author: William Whyte from Dublin, Ireland
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_L%C3%BD_Th%C3%A1i_T%E1%BB%95_2.jpg
   - src: /images/chieu-doi-do-nam-1010-vi-sao-ly-thai-to-chon-thang-long/2.jpg
-    alt: La pagode au pilier unique a été érigée en 1049 par le souverain Ly Thai Tong sur un pilier de bois dans le style des anciens temples consac
+    alt: Chùa Một Cột, được xây dựng năm 1049 dưới thời Lý Thái Tông
     author: Jean-Pierre Dalbéra
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:La_pagode_au_pilier_unique_(Hanoi).jpg
-  - src: /images/chieu-doi-do-nam-1010-vi-sao-ly-thai-to-chon-thang-long/3.jpg
-    alt: A l'origine, la pagode au pilier unique a été érigée en 1049 par le souverain Ly Thai Tong sur un pilier de bois dans le style des anciens t
-    author: dalbera from Paris, France
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Quan_Am_dans_la_pagode_au_pilier_unique_(Hanoi)_(4357357104).jpg
 ---
 
 Mùa thu năm **1010**, vua **Lý Thái Tổ** (Lý Công Uẩn) cùng triều đình rời kinh đô **Hoa Lư** (Ninh Bình) về thành **Đại La**. Tương truyền khi thuyền vua cập bến, có **rồng vàng bay lên**, nên vua đổi tên thành là **Thăng Long**, nghĩa là "rồng bay lên".
@@ -48,8 +41,9 @@ Hoa Lư là kinh đô của nhà Đinh và Tiền Lê, được bao bọc bởi 
 
 Nhưng khi đất nước đã ổn định, Hoa Lư bộc lộ hạn chế: chật hẹp, khó mở rộng, giao thông không thuận lợi, khó phát triển kinh tế và văn hóa.
 
+
 <!-- auto-img -->
-<figure><img src="/images/chieu-doi-do-nam-1010-vi-sao-ly-thai-to-chon-thang-long/2.jpg" alt="La pagode au pilier unique a été érigée en 1049 par le souverain Ly Thai Tong sur un pilier de bois dans le style des anciens temples consac" loading="lazy" /><figcaption>La pagode au pilier unique a été érigée en 1049 par le souverain Ly Thai Tong sur un pilier de bois dans le style des anciens temples consac. <span class="credit">Ảnh: Jean-Pierre Dalbéra / <a href="https://commons.wikimedia.org/wiki/File:La_pagode_au_pilier_unique_(Hanoi).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/chieu-doi-do-nam-1010-vi-sao-ly-thai-to-chon-thang-long/2.jpg" alt="Chùa Một Cột, được xây dựng năm 1049 dưới thời Lý Thái Tông" loading="lazy" /><figcaption>Chùa Một Cột, được xây dựng năm 1049 dưới thời Lý Thái Tông. <span class="credit">Ảnh: Jean-Pierre Dalbéra / <a href="https://commons.wikimedia.org/wiki/File:La_pagode_au_pilier_unique_(Hanoi).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chiếu dời đô
@@ -64,9 +58,6 @@ Lý Thái Tổ viết **"Thiên đô chiếu"** (Chiếu dời đô) để giả
 
 Vua kết luận đây là **"thắng địa"**, nơi hội tụ trọng yếu của bốn phương, **"đáng làm kinh đô bậc nhất của đế vương muôn đời"**.
 
-<!-- auto-img -->
-<figure><img src="/images/chieu-doi-do-nam-1010-vi-sao-ly-thai-to-chon-thang-long/3.jpg" alt="A l'origine, la pagode au pilier unique a été érigée en 1049 par le souverain Ly Thai Tong sur un pilier de bois dans le style des anciens t" loading="lazy" /><figcaption>A l'origine, la pagode au pilier unique a été érigée en 1049 par le souverain Ly Thai Tong sur un pilier de bois dans le style des anciens t. <span class="credit">Ảnh: dalbera from Paris, France / <a href="https://commons.wikimedia.org/wiki/File:Quan_Am_dans_la_pagode_au_pilier_unique_(Hanoi)_(4357357104).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Một tầm nhìn chiến lược
 

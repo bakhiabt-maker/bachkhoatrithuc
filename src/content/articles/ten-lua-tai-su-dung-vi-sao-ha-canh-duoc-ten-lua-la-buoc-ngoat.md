@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Space_Shuttle
 images:
   - src: /images/ten-lua-tai-su-dung-vi-sao-ha-canh-duoc-ten-lua-la-buoc-ngoat/1.jpg
-    alt: First stage of a Falcon 9 Full Thrust rocket on Landing Zone 1 (LZ-1).
+    alt: Tầng một tên lửa Falcon 9 đứng trên bãi đáp sau khi hạ cánh
     author: SpaceX Photos
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Falcon_9_first_stage_at_LZ-1(two).jpg
   - src: /images/ten-lua-tai-su-dung-vi-sao-ha-canh-duoc-ten-lua-la-buoc-ngoat/2.jpg
-    alt: The starting and landing CRS-9 Falcon 9 rocket is seen in this long exposure.
+    alt: "Ảnh phơi sáng lâu: tên lửa Falcon 9 cất cánh và hạ cánh trở lại"
     author: SpaceX
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:CRS-9_mission_(28348649546).jpg
   - src: /images/ten-lua-tai-su-dung-vi-sao-ha-canh-duoc-ten-lua-la-buoc-ngoat/3.jpg
-    alt: Landing of the first stage Falcon 9 booster which helped launch CRS-8.
+    alt: Tầng đẩy Falcon 9 hạ cánh sau sứ mệnh CRS-8
     author: SpaceX
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -47,16 +47,18 @@ Một tên lửa gồm nhiều **tầng**. Tầng thứ nhất (tầng đẩy) t
 
 Tầng đẩy chứa phần lớn động cơ, những bộ phận đắt nhất. Bỏ đi tầng đẩy sau mỗi lần phóng là lãng phí rất lớn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ten-lua-tai-su-dung-vi-sao-ha-canh-duoc-ten-lua-la-buoc-ngoat/2.jpg" alt="The starting and landing CRS-9 Falcon 9 rocket is seen in this long exposure." loading="lazy" /><figcaption>The starting and landing CRS-9 Falcon 9 rocket is seen in this long exposure. <span class="credit">Ảnh: SpaceX / <a href="https://commons.wikimedia.org/wiki/File:CRS-9_mission_(28348649546).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/ten-lua-tai-su-dung-vi-sao-ha-canh-duoc-ten-lua-la-buoc-ngoat/2.jpg" alt="Ảnh phơi sáng lâu: tên lửa Falcon 9 cất cánh và hạ cánh trở lại" loading="lazy" /><figcaption>Ảnh phơi sáng lâu: tên lửa Falcon 9 cất cánh và hạ cánh trở lại. <span class="credit">Ảnh: SpaceX / <a href="https://commons.wikimedia.org/wiki/File:CRS-9_mission_(28348649546).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những thử nghiệm đầu tiên
 
 **Tàu con thoi** của Mỹ (1981–2011) là nỗ lực tái sử dụng đầu tiên: tàu quỹ đạo hạ cánh như máy bay, hai tên lửa đẩy nhiên liệu rắn rơi xuống biển bằng dù để vớt lại. Nhưng việc kiểm tra, sửa chữa sau mỗi chuyến tốn kém và mất nhiều tháng, nên chi phí thực tế vẫn rất cao.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ten-lua-tai-su-dung-vi-sao-ha-canh-duoc-ten-lua-la-buoc-ngoat/3.jpg" alt="Landing of the first stage Falcon 9 booster which helped launch CRS-8." loading="lazy" /><figcaption>Landing of the first stage Falcon 9 booster which helped launch CRS-8. <span class="credit">Ảnh: SpaceX / <a href="https://commons.wikimedia.org/wiki/File:Falcon_9_first_stage_landing_on_Droneship.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/ten-lua-tai-su-dung-vi-sao-ha-canh-duoc-ten-lua-la-buoc-ngoat/3.jpg" alt="Tầng đẩy Falcon 9 hạ cánh sau sứ mệnh CRS-8" loading="lazy" /><figcaption>Tầng đẩy Falcon 9 hạ cánh sau sứ mệnh CRS-8. <span class="credit">Ảnh: SpaceX / <a href="https://commons.wikimedia.org/wiki/File:Falcon_9_first_stage_landing_on_Droneship.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tầng đẩy tự quay về

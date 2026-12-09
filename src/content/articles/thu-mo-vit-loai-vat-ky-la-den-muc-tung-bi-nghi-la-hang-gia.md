@@ -15,21 +15,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Monotreme
 images:
   - src: /images/thu-mo-vit-loai-vat-ky-la-den-muc-tung-bi-nghi-la-hang-gia/1.jpg
-    alt: Duck-billed platypus ( Ornithorhynchus anatinus ), Scottsdale, TAS, Australia
+    alt: Thú mỏ vịt ở Tasmania, Úc
     author: Charles J. Sharp
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg
-  - src: /images/thu-mo-vit-loai-vat-ky-la-den-muc-tung-bi-nghi-la-hang-gia/2.jpg
-    alt: Blue king crab ( Paralithodes platypus ).
-    author: Andrey Butko
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Paralithodes_platypus_(museum).jpg
   - src: /images/thu-mo-vit-loai-vat-ky-la-den-muc-tung-bi-nghi-la-hang-gia/3.jpg
-    alt: This illustration by Frederick Polydore Nodder is the first published illustration of a platypus.
+    alt: Hình vẽ thú mỏ vịt đầu tiên được công bố, của Frederick Nodder
     author: Frederick Polydore Nodder
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -48,8 +41,9 @@ Năm **1799**, khi mẫu vật thú mỏ vịt đầu tiên được gửi từ 
 
 Chúng sống ở sông suối miền đông **nước Úc** và đảo Tasmania.
 
+
 <!-- auto-img -->
-<figure><img src="/images/thu-mo-vit-loai-vat-ky-la-den-muc-tung-bi-nghi-la-hang-gia/2.jpg" alt="Blue king crab ( Paralithodes platypus )." loading="lazy" /><figcaption>Blue king crab ( Paralithodes platypus ). <span class="credit">Ảnh: Andrey Butko / <a href="https://commons.wikimedia.org/wiki/File:Paralithodes_platypus_(museum).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/thu-mo-vit-loai-vat-ky-la-den-muc-tung-bi-nghi-la-hang-gia/3.jpg" alt="Hình vẽ thú mỏ vịt đầu tiên được công bố, của Frederick Nodder" loading="lazy" /><figcaption>Hình vẽ thú mỏ vịt đầu tiên được công bố, của Frederick Nodder. <span class="credit">Ảnh: Frederick Polydore Nodder / <a href="https://commons.wikimedia.org/wiki/File:Platypus_(Ornithorhynchus_anatinus)._First_Description_1799.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đẻ trứng nhưng nuôi con bằng sữa
@@ -58,9 +52,6 @@ Thú mỏ vịt thuộc nhóm **thú đơn huyệt**, cùng với các loài th�
 
 Con cái đẻ 1–2 quả trứng nhỏ trong hang và ấp khoảng 10 ngày. Khi con non nở ra, mẹ tiết sữa nuôi con. Nhưng thú mỏ vịt **không có núm vú**: sữa rỉ ra từ các lỗ trên da bụng, và con non liếm sữa.
 
-<!-- auto-img -->
-<figure><img src="/images/thu-mo-vit-loai-vat-ky-la-den-muc-tung-bi-nghi-la-hang-gia/3.jpg" alt="This illustration by Frederick Polydore Nodder is the first published illustration of a platypus." loading="lazy" /><figcaption>This illustration by Frederick Polydore Nodder is the first published illustration of a platypus. <span class="credit">Ảnh: Frederick Polydore Nodder / <a href="https://commons.wikimedia.org/wiki/File:Platypus_(Ornithorhynchus_anatinus)._First_Description_1799.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Thợ săn với "giác quan thứ sáu"
 

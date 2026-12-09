@@ -15,21 +15,21 @@ sources:
     url: https://vi.wikipedia.org/wiki/Sông_Mê_Kông
 images:
   - src: /images/song-me-kong-dong-song-chay-qua-sau-quoc-gia/1.jpg
-    alt: Pirogue running on the Mekong in front of an island hosting a Samanea saman (rain tree) and other trees, at sunset with pink clouds, seen fr
+    alt: Thuyền độc mộc trên sông Mê Kông lúc hoàng hôn
     author: Basile Morin
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Pirogue_running_on_the_Mekong_at_sunset_with_pink_clouds_in_Don_Det_Laos.jpg
   - src: /images/song-me-kong-dong-song-chay-qua-sau-quoc-gia/2.jpg
-    alt: Mekong bank with stilt dwellings , trees and clouds at golden hour , seen from the bridge between Don Det and Don Khon , Si Phan Don , Laos .
+    alt: Nhà sàn ven sông Mê Kông ở vùng Bốn Nghìn Đảo, Lào
     author: Basile Morin
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Mekong_bank_with_stilt_dwellings_and_clouds_at_golden_hour_in_Don_Det_Laos.jpg
   - src: /images/song-me-kong-dong-song-chay-qua-sau-quoc-gia/3.jpg
-    alt: Mountains, Mekong river and dwellings, seen from Mount Phou Si at evening dusk, in Luang Prabang , Laos .
+    alt: Sông Mê Kông nhìn từ núi Phou Si, Luang Prabang, Lào
     author: Basile Morin
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -52,8 +52,9 @@ Sông Mê Kông dài khoảng **4.350–4.900 km** tùy cách đo, nằm trong n
 
 Ở nhiều đoạn, dòng sông là **biên giới tự nhiên** giữa Lào với Myanmar và Thái Lan.
 
+
 <!-- auto-img -->
-<figure><img src="/images/song-me-kong-dong-song-chay-qua-sau-quoc-gia/2.jpg" alt="Mekong bank with stilt dwellings , trees and clouds at golden hour , seen from the bridge between Don Det and Don Khon , Si Phan Don , Laos ." loading="lazy" /><figcaption>Mekong bank with stilt dwellings , trees and clouds at golden hour , seen from the bridge between Don Det and Don Khon , Si Phan Don , Laos. <span class="credit">Ảnh: Basile Morin / <a href="https://commons.wikimedia.org/wiki/File:Mekong_bank_with_stilt_dwellings_and_clouds_at_golden_hour_in_Don_Det_Laos.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/song-me-kong-dong-song-chay-qua-sau-quoc-gia/2.jpg" alt="Nhà sàn ven sông Mê Kông ở vùng Bốn Nghìn Đảo, Lào" loading="lazy" /><figcaption>Nhà sàn ven sông Mê Kông ở vùng Bốn Nghìn Đảo, Lào. <span class="credit">Ảnh: Basile Morin / <a href="https://commons.wikimedia.org/wiki/File:Mekong_bank_with_stilt_dwellings_and_clouds_at_golden_hour_in_Don_Det_Laos.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những kỳ quan dọc dòng sông
@@ -62,8 +63,9 @@ Sông Mê Kông dài khoảng **4.350–4.900 km** tùy cách đo, nằm trong n
 - **Biển Hồ Tonlé Sap** ở Campuchia: mùa lũ, nước sông Mê Kông dâng cao đến mức **chảy ngược** vào hồ, khiến diện tích hồ có thể tăng gấp 4–5 lần. Mùa khô, nước từ hồ lại chảy ra sông.
 - Tại Việt Nam, sông chia thành hai nhánh **sông Tiền** và **sông Hậu**, đổ ra biển qua nhiều cửa. Một số cửa đã bị bồi lấp nên hiện chỉ còn khoảng bảy, tám cửa.
 
+
 <!-- auto-img -->
-<figure><img src="/images/song-me-kong-dong-song-chay-qua-sau-quoc-gia/3.jpg" alt="Mountains, Mekong river and dwellings, seen from Mount Phou Si at evening dusk, in Luang Prabang , Laos ." loading="lazy" /><figcaption>Mountains, Mekong river and dwellings, seen from Mount Phou Si at evening dusk, in Luang Prabang , Laos. <span class="credit">Ảnh: Basile Morin / <a href="https://commons.wikimedia.org/wiki/File:Mountains_Mekong_river_and_dwellings_seen_from_Mount_Phou_Si_at_dusk_in_Luang_Prabang_Laos.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/song-me-kong-dong-song-chay-qua-sau-quoc-gia/3.jpg" alt="Sông Mê Kông nhìn từ núi Phou Si, Luang Prabang, Lào" loading="lazy" /><figcaption>Sông Mê Kông nhìn từ núi Phou Si, Luang Prabang, Lào. <span class="credit">Ảnh: Basile Morin / <a href="https://commons.wikimedia.org/wiki/File:Mountains_Mekong_river_and_dwellings_seen_from_Mount_Phou_Si_at_dusk_in_Luang_Prabang_Laos.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Kho báu sinh học

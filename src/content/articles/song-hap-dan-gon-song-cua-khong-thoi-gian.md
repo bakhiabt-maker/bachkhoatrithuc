@@ -17,21 +17,14 @@ sources:
   - name: Wikipedia (English) – First observation of gravitational waves
     url: https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves
 images:
-  - src: /images/song-hap-dan-gon-song-cua-khong-thoi-gian/1.jpg
-    alt: My name is Nutsinee Kijbunchoo and I'm a physics PhD student based at the National Australian University, Canberra, Australia.
-    author: Nkij
-    license: CC BY 4.0
-    licenseUrl: https://creativecommons.org/licenses/by/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Baffled_LIGO_Scientists.jpg
   - src: /images/song-hap-dan-gon-song-cua-khong-thoi-gian/2.jpg
-    alt: LISA will search for low-frequency gravitational waves that will never be detectable by any terrestrial detectors, existing or planned.
+    alt: Hình minh họa ăng-ten vũ trụ LISA dò sóng hấp dẫn tần số thấp
     author: NASA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:LIGO-LISA.jpg
   - src: /images/song-hap-dan-gon-song-cua-khong-thoi-gian/3.jpg
-    alt: A fulldome of LIGO , the Laser Interferometer Gravitational-Wave Observatory.
+    alt: Đài quan sát sóng hấp dẫn LIGO
     author: NOIRLab/LIGO/NSF/AURA/T. Matsopoulos
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -47,8 +40,9 @@ Trong thuyết tương đối rộng, Einstein mô tả lực hấp dẫn không
 
 Nhưng Einstein cũng nghi ngờ con người sẽ không bao giờ đo được chúng, vì sóng quá yếu. Khi tới Trái Đất, một sóng hấp dẫn chỉ làm khoảng cách thay đổi chưa tới **một phần nghìn kích thước hạt proton** trên quãng đường vài km.
 
+
 <!-- auto-img -->
-<figure><img src="/images/song-hap-dan-gon-song-cua-khong-thoi-gian/2.jpg" alt="LISA will search for low-frequency gravitational waves that will never be detectable by any terrestrial detectors, existing or planned." loading="lazy" /><figcaption>LISA will search for low-frequency gravitational waves that will never be detectable by any terrestrial detectors, existing or planned. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:LIGO-LISA.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/song-hap-dan-gon-song-cua-khong-thoi-gian/3.jpg" alt="Đài quan sát sóng hấp dẫn LIGO" loading="lazy" /><figcaption>Đài quan sát sóng hấp dẫn LIGO. <span class="credit">Ảnh: NOIRLab/LIGO/NSF/AURA/T. Matsopoulos / <a href="https://commons.wikimedia.org/wiki/File:LIGO_at_Hanford,_Washington_Fulldome_(LIGO-360-Laser_3-CC-FD).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## LIGO – chiếc thước đo nhạy nhất thế giới
@@ -57,9 +51,6 @@ Nhưng Einstein cũng nghi ngờ con người sẽ không bao giờ đo được
 
 Bình thường, hai tia laser triệt tiêu nhau. Khi một sóng hấp dẫn đi qua, nó kéo dãn một ống và nén ống kia đi một chút cực nhỏ. Hai tia laser lệch nhau, tạo ra tín hiệu. Có hai đài ở hai nơi xa nhau giúp loại bỏ nhiễu từ xe cộ, động đất và chỉ ra hướng của nguồn sóng.
 
-<!-- auto-img -->
-<figure><img src="/images/song-hap-dan-gon-song-cua-khong-thoi-gian/3.jpg" alt="A fulldome of LIGO , the Laser Interferometer Gravitational-Wave Observatory." loading="lazy" /><figcaption>A fulldome of LIGO , the Laser Interferometer Gravitational-Wave Observatory. <span class="credit">Ảnh: NOIRLab/LIGO/NSF/AURA/T. Matsopoulos / <a href="https://commons.wikimedia.org/wiki/File:LIGO_at_Hanford,_Washington_Fulldome_(LIGO-360-Laser_3-CC-FD).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Ngày 14/9/2015
 

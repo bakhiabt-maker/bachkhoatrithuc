@@ -15,26 +15,19 @@ sources:
     url: https://www.who.int/news-room/fact-sheets/detail/salt-reduction
 images:
   - src: /images/an-man-anh-huong-den-co-the-nhu-the-nao-mot-ngay-nen-an-bao-nhieu-muoi/1.jpg
-    alt: Table salt with salt shaker
+    alt: Lọ muối ăn và muối tinh
     author: Poyraz 72
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Table_salt_with_salt_shaker_V1.jpg
   - src: /images/an-man-anh-huong-den-co-the-nhu-the-nao-mot-ngay-nen-an-bao-nhieu-muoi/2.png
-    alt: Comparison of table salt (left) with kitchen salt (right).
+    alt: So sánh muối ăn tinh (trái) và muối bếp hạt to (phải)
     author: Lexlex
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Comparison_of_Table_Salt_with_Kitchen_Salt.png
-  - src: /images/an-man-anh-huong-den-co-the-nhu-the-nao-mot-ngay-nen-an-bao-nhieu-muoi/3.jpg
-    alt: André Robillard 2014-10-26
-    author: André Robillard arsphtgrph
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Salt_and_pepper_on_table_(Unsplash).jpg
 ---
 
 Nước mắm, mắm tôm, dưa cà, mì gói... Bữa ăn của người Việt rất "đậm đà". Theo khảo sát của Bộ Y tế, người Việt trưởng thành ăn khoảng **9,4 g muối mỗi ngày**, gần gấp đôi khuyến nghị của Tổ chức Y tế Thế giới (WHO).
@@ -45,8 +38,9 @@ Muối ăn là natri clorua. **Natri** giúp cân bằng nước trong cơ thể
 
 WHO khuyến nghị người lớn ăn **dưới 5 g muối mỗi ngày**, tương đương khoảng **một thìa cà phê**, tính cả muối có sẵn trong thực phẩm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/an-man-anh-huong-den-co-the-nhu-the-nao-mot-ngay-nen-an-bao-nhieu-muoi/2.png" alt="Comparison of table salt (left) with kitchen salt (right)." loading="lazy" /><figcaption>Comparison of table salt (left) with kitchen salt (right). <span class="credit">Ảnh: Lexlex / <a href="https://commons.wikimedia.org/wiki/File:Comparison_of_Table_Salt_with_Kitchen_Salt.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/an-man-anh-huong-den-co-the-nhu-the-nao-mot-ngay-nen-an-bao-nhieu-muoi/2.png" alt="So sánh muối ăn tinh (trái) và muối bếp hạt to (phải)" loading="lazy" /><figcaption>So sánh muối ăn tinh (trái) và muối bếp hạt to (phải). <span class="credit">Ảnh: Lexlex / <a href="https://commons.wikimedia.org/wiki/File:Comparison_of_Table_Salt_with_Kitchen_Salt.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ăn mặn gây hại thế nào?
@@ -57,9 +51,6 @@ WHO khuyến nghị người lớn ăn **dưới 5 g muối mỗi ngày**, tươ
 - **Ung thư dạ dày:** thực phẩm muối mặn như cá khô, dưa muối có liên quan đến tăng nguy cơ.
 - **Loãng xương:** natri dư thừa làm tăng thải canxi qua nước tiểu.
 
-<!-- auto-img -->
-<figure><img src="/images/an-man-anh-huong-den-co-the-nhu-the-nao-mot-ngay-nen-an-bao-nhieu-muoi/3.jpg" alt="André Robillard 2014-10-26" loading="lazy" /><figcaption>André Robillard 2014-10-26. <span class="credit">Ảnh: André Robillard arsphtgrph / <a href="https://commons.wikimedia.org/wiki/File:Salt_and_pepper_on_table_(Unsplash).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Muối "ẩn" ở đâu?
 

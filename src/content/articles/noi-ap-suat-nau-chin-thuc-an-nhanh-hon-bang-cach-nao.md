@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Boiling_point
 images:
   - src: /images/noi-ap-suat-nau-chin-thuc-an-nhanh-hon-bang-cach-nao/1.jpg
-    alt: Pressure cooker, Hawkins, Contura Model, 3 litres
+    alt: Nồi áp suất 3 lít
     author: Cantons-de-l'Est
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Pressure_cooker_-_Hawkins,_Contura_Model_-_3_litres_-_2.jpg
   - src: /images/noi-ap-suat-nau-chin-thuc-an-nhanh-hon-bang-cach-nao/2.jpg
-    alt: Pressure cooker
+    alt: Nồi áp suất
     author: Không rõ
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Pressure_cooker.jpg
   - src: /images/noi-ap-suat-nau-chin-thuc-an-nhanh-hon-bang-cach-nao/3.jpg
-    alt: An old style pressure cooker in a thrift store in Lewiston, Idaho, USA
+    alt: Nồi áp suất kiểu cũ
     author: গীতাশ্ৰী গগৈ আপ্তে
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -50,8 +50,9 @@ Nước sôi khi các phân tử có đủ năng lượng để thoát ra thành
 - **Áp suất thấp hơn** → nước sôi ở **nhiệt độ thấp hơn**. Trên đỉnh Everest, nước sôi ở khoảng **70°C**, nên rất khó nấu chín thức ăn.
 - **Áp suất cao hơn** → nước sôi ở **nhiệt độ cao hơn**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/noi-ap-suat-nau-chin-thuc-an-nhanh-hon-bang-cach-nao/2.jpg" alt="Pressure cooker" loading="lazy" /><figcaption>Pressure cooker. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:Pressure_cooker.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/noi-ap-suat-nau-chin-thuc-an-nhanh-hon-bang-cach-nao/2.jpg" alt="Nồi áp suất" loading="lazy" /><figcaption>Nồi áp suất. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:Pressure_cooker.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bên trong nồi áp suất
@@ -60,8 +61,9 @@ Nồi áp suất có **nắp đậy kín** với gioăng cao su. Khi đun, hơi 
 
 Ở áp suất này, nước chỉ sôi khi đạt khoảng **120°C**. Thức ăn được nấu trong nước và hơi nước nóng hơn hẳn bình thường.
 
+
 <!-- auto-img -->
-<figure><img src="/images/noi-ap-suat-nau-chin-thuc-an-nhanh-hon-bang-cach-nao/3.jpg" alt="An old style pressure cooker in a thrift store in Lewiston, Idaho, USA" loading="lazy" /><figcaption>An old style pressure cooker in a thrift store in Lewiston, Idaho, USA. <span class="credit">Ảnh: গীতাশ্ৰী গগৈ আপ্তে / <a href="https://commons.wikimedia.org/wiki/File:Old_style_pressure_cooker.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/noi-ap-suat-nau-chin-thuc-an-nhanh-hon-bang-cach-nao/3.jpg" alt="Nồi áp suất kiểu cũ" loading="lazy" /><figcaption>Nồi áp suất kiểu cũ. <span class="credit">Ảnh: গীতাশ্ৰী গগৈ আপ্তে / <a href="https://commons.wikimedia.org/wiki/File:Old_style_pressure_cooker.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chỉ 20 độ mà nhanh vậy sao?

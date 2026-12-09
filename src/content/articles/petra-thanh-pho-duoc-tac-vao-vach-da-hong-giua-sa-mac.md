@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Nabataeans
 images:
   - src: /images/petra-thanh-pho-duoc-tac-vao-vach-da-hong-giua-sa-mac/1.jpg
-    alt: Petra, Jordan, by David Berkowitz
+    alt: Thành cổ Petra, Jordan
     author: David Berkowitz from New York, NY, USA
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Nabatean_Treasury_in_Petra,_Jordan_(4053809982).jpg
   - src: /images/petra-thanh-pho-duoc-tac-vao-vach-da-hong-giua-sa-mac/2.jpg
-    alt: Petra, Jordan. 4th century BCE, capital of the Nabataean Empire.
+    alt: Petra – kinh đô của vương quốc Nabataea
     author: Vyacheslav Argenberg
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Al-Khazneh_(The_Treasury)_2,_Petra,_Jordan.jpg
   - src: /images/petra-thanh-pho-duoc-tac-vao-vach-da-hong-giua-sa-mac/3.jpg
-    alt: Treasury from Siq, Petra, Jordan
+    alt: Đền Kho Báu nhìn từ hẻm núi Siq, Petra
     author: Esin Üstün from Istanbul, Turkey
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -45,8 +45,9 @@ Petra là kinh đô của người **Nabataea**, một dân tộc Ả Rập du m
 
 Họ trở nên giàu có nhờ kiểm soát các tuyến **buôn bán hương liệu**: **nhũ hương, mộc dược** từ bán đảo Ả Rập, gia vị từ Ấn Độ đi qua vùng sa mạc để đến Ai Cập, Syria và vùng Địa Trung Hải.
 
+
 <!-- auto-img -->
-<figure><img src="/images/petra-thanh-pho-duoc-tac-vao-vach-da-hong-giua-sa-mac/2.jpg" alt="Petra, Jordan. 4th century BCE, capital of the Nabataean Empire." loading="lazy" /><figcaption>Petra, Jordan. 4th century BCE, capital of the Nabataean Empire. <span class="credit">Ảnh: Vyacheslav Argenberg / <a href="https://commons.wikimedia.org/wiki/File:Al-Khazneh_(The_Treasury)_2,_Petra,_Jordan.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/petra-thanh-pho-duoc-tac-vao-vach-da-hong-giua-sa-mac/2.jpg" alt="Petra – kinh đô của vương quốc Nabataea" loading="lazy" /><figcaption>Petra – kinh đô của vương quốc Nabataea. <span class="credit">Ảnh: Vyacheslav Argenberg / <a href="https://commons.wikimedia.org/wiki/File:Al-Khazneh_(The_Treasury)_2,_Petra,_Jordan.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thành phố tạc vào đá
@@ -60,8 +61,9 @@ Petra được bao quanh bởi những vách núi **đá sa thạch** với các
 
 Các nhà khảo cổ cho rằng thợ thủ công tạc **từ trên xuống dưới**, dùng giàn giáo hoặc tận dụng gờ đá tự nhiên.
 
+
 <!-- auto-img -->
-<figure><img src="/images/petra-thanh-pho-duoc-tac-vao-vach-da-hong-giua-sa-mac/3.jpg" alt="Treasury from Siq, Petra, Jordan" loading="lazy" /><figcaption>Treasury from Siq, Petra, Jordan. <span class="credit">Ảnh: Esin Üstün from Istanbul, Turkey / <a href="https://commons.wikimedia.org/wiki/File:Treasury_from_Siq,_Petra,_Jordan_(16044613195).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/petra-thanh-pho-duoc-tac-vao-vach-da-hong-giua-sa-mac/3.jpg" alt="Đền Kho Báu nhìn từ hẻm núi Siq, Petra" loading="lazy" /><figcaption>Đền Kho Báu nhìn từ hẻm núi Siq, Petra. <span class="credit">Ảnh: Esin Üstün from Istanbul, Turkey / <a href="https://commons.wikimedia.org/wiki/File:Treasury_from_Siq,_Petra,_Jordan_(16044613195).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bậc thầy quản lý nước

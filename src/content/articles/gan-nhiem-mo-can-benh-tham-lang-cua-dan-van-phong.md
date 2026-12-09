@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Liver
 images:
   - src: /images/gan-nhiem-mo-can-benh-tham-lang-cua-dan-van-phong/1.jpg
-    alt: Ultrasound of upper right liver lobe showing fatty liver.
+    alt: Hình siêu âm gan nhiễm mỡ
     author: Cerevisae
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ultrasound_of_upper_right_liver_lobe_showing_fatty_liver.jpg
   - src: /images/gan-nhiem-mo-can-benh-tham-lang-cua-dan-van-phong/2.jpg
-    alt: Ultrasound of grade 2 fatty right liver lobe.
+    alt: Siêu âm gan nhiễm mỡ độ 2
     author: Cerevisae
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ultrasound_of_grade_2_fatty_right_liver_lobe.jpg
   - src: /images/gan-nhiem-mo-can-benh-tham-lang-cua-dan-van-phong/3.jpg
-    alt: Liver FibroScan (Transient Elastography) interface displaying a Liver Stiffness Measurement (LSM) of 32 kPa and a Controlled Attenuation Par
+    alt: Máy FibroScan đo độ cứng và mức độ nhiễm mỡ của gan
     author: Goleisureintl
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -48,8 +48,9 @@ Gan bình thường có một ít mỡ. Khi lượng mỡ chiếm trên khoảng
 
 Theo các nghiên cứu, khoảng **30%** người trưởng thành trên thế giới mắc dạng không do rượu, và tỷ lệ này đang tăng nhanh ở châu Á.
 
+
 <!-- auto-img -->
-<figure><img src="/images/gan-nhiem-mo-can-benh-tham-lang-cua-dan-van-phong/2.jpg" alt="Ultrasound of grade 2 fatty right liver lobe." loading="lazy" /><figcaption>Ultrasound of grade 2 fatty right liver lobe. <span class="credit">Ảnh: Cerevisae / <a href="https://commons.wikimedia.org/wiki/File:Ultrasound_of_grade_2_fatty_right_liver_lobe.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/gan-nhiem-mo-can-benh-tham-lang-cua-dan-van-phong/2.jpg" alt="Siêu âm gan nhiễm mỡ độ 2" loading="lazy" /><figcaption>Siêu âm gan nhiễm mỡ độ 2. <span class="credit">Ảnh: Cerevisae / <a href="https://commons.wikimedia.org/wiki/File:Ultrasound_of_grade_2_fatty_right_liver_lobe.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao đáng lo?
@@ -62,8 +63,9 @@ Phần lớn trường hợp chỉ là mỡ tích tụ đơn thuần. Nhưng ở
 
 Người gan nhiễm mỡ cũng có nguy cơ **bệnh tim mạch** cao hơn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/gan-nhiem-mo-can-benh-tham-lang-cua-dan-van-phong/3.jpg" alt="Liver FibroScan (Transient Elastography) interface displaying a Liver Stiffness Measurement (LSM) of 32 kPa and a Controlled Attenuation Par" loading="lazy" /><figcaption>Liver FibroScan (Transient Elastography) interface displaying a Liver Stiffness Measurement (LSM) of 32 kPa and a Controlled Attenuation Par. <span class="credit">Ảnh: Goleisureintl / <a href="https://commons.wikimedia.org/wiki/File:Liver_Transient_Elastography_(FibroScan)_result_showing_Liver_Stiffness_Measurement_(LSM)_and_Controlled_Attenuation_Parameter_(CAP).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/gan-nhiem-mo-can-benh-tham-lang-cua-dan-van-phong/3.jpg" alt="Máy FibroScan đo độ cứng và mức độ nhiễm mỡ của gan" loading="lazy" /><figcaption>Máy FibroScan đo độ cứng và mức độ nhiễm mỡ của gan. <span class="credit">Ảnh: Goleisureintl / <a href="https://commons.wikimedia.org/wiki/File:Liver_Transient_Elastography_(FibroScan)_result_showing_Liver_Stiffness_Measurement_(LSM)_and_Controlled_Attenuation_Parameter_(CAP).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Triệu chứng

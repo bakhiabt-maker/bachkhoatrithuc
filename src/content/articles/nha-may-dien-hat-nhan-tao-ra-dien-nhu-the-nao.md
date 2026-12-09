@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Nuclear_fission
 images:
   - src: /images/nha-may-dien-hat-nhan-tao-ra-dien-nhu-the-nao/1.jpg
-    alt: De Molen (windmill) and the nuclear power plant cooling tower in Doel , Belgium
+    alt: Cối xay gió và tháp làm mát nhà máy điện hạt nhân Doel, Bỉ
     author: Trougnouf
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:De_Molen_(windmill)_and_the_nuclear_power_plant_cooling_tower_in_Doel,_Belgium_(DSCF3859).jpg
   - src: /images/nha-may-dien-hat-nhan-tao-ra-dien-nhu-the-nao/2.jpg
-    alt: Close view of the cooling tower of the Gösgen Nuclear Power Plant.
+    alt: Tháp làm mát nhà máy điện hạt nhân Gösgen, Thụy Sĩ
     author: Christian David
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Cooling_tower_of_the_G%C3%B6sgen_Nuclear_Power_Plant,_close_view,_D%C3%A4niken,_Solothurn.jpg
   - src: /images/nha-may-dien-hat-nhan-tao-ra-dien-nhu-the-nao/3.jpg
-    alt: Cooling towers of Kalinin nuclear power plant
+    alt: Các tháp làm mát nhà máy điện hạt nhân Kalinin, Nga
     author: Vsatinet
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -45,8 +45,9 @@ Nhiên liệu là **uranium-235**. Khi một hạt **neutron** bắn trúng hạ
 
 Năng lượng tỏa ra rất lớn: **1 kg uranium-235** phân hạch hoàn toàn cho năng lượng tương đương khoảng **2.700 tấn than**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/nha-may-dien-hat-nhan-tao-ra-dien-nhu-the-nao/2.jpg" alt="Close view of the cooling tower of the Gösgen Nuclear Power Plant." loading="lazy" /><figcaption>Close view of the cooling tower of the Gösgen Nuclear Power Plant. <span class="credit">Ảnh: Christian David / <a href="https://commons.wikimedia.org/wiki/File:Cooling_tower_of_the_G%C3%B6sgen_Nuclear_Power_Plant,_close_view,_D%C3%A4niken,_Solothurn.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/nha-may-dien-hat-nhan-tao-ra-dien-nhu-the-nao/2.jpg" alt="Tháp làm mát nhà máy điện hạt nhân Gösgen, Thụy Sĩ" loading="lazy" /><figcaption>Tháp làm mát nhà máy điện hạt nhân Gösgen, Thụy Sĩ. <span class="credit">Ảnh: Christian David / <a href="https://commons.wikimedia.org/wiki/File:Cooling_tower_of_the_G%C3%B6sgen_Nuclear_Power_Plant,_close_view,_D%C3%A4niken,_Solothurn.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bên trong một nhà máy
@@ -59,8 +60,9 @@ Năng lượng tỏa ra rất lớn: **1 kg uranium-235** phân hạch hoàn to�
 
 Những tháp hình nón khổng lồ thường thấy là **tháp làm mát**. Thứ bốc ra từ đó chỉ là **hơi nước**, không phải khói phóng xạ.
 
+
 <!-- auto-img -->
-<figure><img src="/images/nha-may-dien-hat-nhan-tao-ra-dien-nhu-the-nao/3.jpg" alt="Cooling towers of Kalinin nuclear power plant" loading="lazy" /><figcaption>Cooling towers of Kalinin nuclear power plant. <span class="credit">Ảnh: Vsatinet / <a href="https://commons.wikimedia.org/wiki/File:Cooling_towers_of_a_nuclear_power_plant.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/nha-may-dien-hat-nhan-tao-ra-dien-nhu-the-nao/3.jpg" alt="Các tháp làm mát nhà máy điện hạt nhân Kalinin, Nga" loading="lazy" /><figcaption>Các tháp làm mát nhà máy điện hạt nhân Kalinin, Nga. <span class="credit">Ảnh: Vsatinet / <a href="https://commons.wikimedia.org/wiki/File:Cooling_towers_of_a_nuclear_power_plant.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ưu và nhược điểm

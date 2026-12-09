@@ -15,7 +15,7 @@ sources:
     url: https://www.who.int/news-room/fact-sheets/detail/headache-disorders
 images:
   - src: /images/dau-nua-dau-migraine-khac-dau-dau-thong-thuong-the-nao/1.jpg
-    alt: I've had a migraine/headache for 6 days straight.
+    alt: Người bị đau đầu nhiều ngày liền
     author: Sasha Wolff from Grand Rapids
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0

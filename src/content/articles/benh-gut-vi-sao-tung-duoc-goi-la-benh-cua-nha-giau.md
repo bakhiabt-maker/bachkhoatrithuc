@@ -15,7 +15,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Uric_acid
 images:
   - src: /images/benh-gut-vi-sao-tung-duoc-goi-la-benh-cua-nha-giau/1.jpg
-    alt: Medical animation still showing swelling, joint stiffness and aching around the joint in foot.
+    alt: Minh họa khớp ngón chân cái sưng đau trong cơn gút cấp
     author: www.scientificanimations.com/
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0

@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/William_Herschel
 images:
   - src: /images/camera-anh-nhiet-nhin-thay-gi-trong-bong-toi/1.jpg
-    alt: Thermographic camera / Thermal imaging camera (TIC or FLIR = Forward Looking Infrared), is a device that creates an image using infrared(IR)
+    alt: "Ảnh chụp bằng camera nhiệt: vùng nóng hiện màu sáng, vùng lạnh màu tối"
     author: Asurnipal
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Flir_E8-Thermal_imaging_camera-Thermographic_camera-03ASD.jpg
   - src: /images/camera-anh-nhiet-nhin-thay-gi-trong-bong-toi/2.jpg
-    alt: Infrared Solutions digital infrared thermal camera
+    alt: Camera ảnh nhiệt kỹ thuật số
     author: Moki8
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Infrared_Solutions_IR_SnapShot.jpg
   - src: /images/camera-anh-nhiet-nhin-thay-gi-trong-bong-toi/3.jpg
-    alt: Infrared Camera
+    alt: Camera hồng ngoại
     author: Minea Petratos
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -47,8 +47,9 @@ Năm **1800**, nhà thiên văn **William Herschel** dùng lăng kính tách án
 
 Mọi vật có nhiệt độ trên độ không tuyệt đối đều phát ra tia hồng ngoại. Vật càng nóng thì phát càng mạnh. Cơ thể người ở khoảng 37°C phát ra rất nhiều tia hồng ngoại, dù mắt ta không nhìn thấy.
 
+
 <!-- auto-img -->
-<figure><img src="/images/camera-anh-nhiet-nhin-thay-gi-trong-bong-toi/2.jpg" alt="Infrared Solutions digital infrared thermal camera" loading="lazy" /><figcaption>Infrared Solutions digital infrared thermal camera. <span class="credit">Ảnh: Moki8 / <a href="https://commons.wikimedia.org/wiki/File:Infrared_Solutions_IR_SnapShot.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/camera-anh-nhiet-nhin-thay-gi-trong-bong-toi/2.jpg" alt="Camera ảnh nhiệt kỹ thuật số" loading="lazy" /><figcaption>Camera ảnh nhiệt kỹ thuật số. <span class="credit">Ảnh: Moki8 / <a href="https://commons.wikimedia.org/wiki/File:Infrared_Solutions_IR_SnapShot.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Camera ảnh nhiệt hoạt động thế nào?
@@ -59,8 +60,9 @@ Máy đo mức bức xạ ở từng điểm, đổi thành nhiệt độ rồi 
 
 Vì không cần ánh sáng, camera ảnh nhiệt nhìn được **trong bóng tối hoàn toàn**, xuyên qua khói mỏng. Tuy nhiên, nó **không nhìn xuyên tường** hay cửa kính như phim ảnh đôi khi miêu tả.
 
+
 <!-- auto-img -->
-<figure><img src="/images/camera-anh-nhiet-nhin-thay-gi-trong-bong-toi/3.jpg" alt="Infrared Camera" loading="lazy" /><figcaption>Infrared Camera. <span class="credit">Ảnh: Minea Petratos / <a href="https://commons.wikimedia.org/wiki/File:Infrared_Camera.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/camera-anh-nhiet-nhin-thay-gi-trong-bong-toi/3.jpg" alt="Camera hồng ngoại" loading="lazy" /><figcaption>Camera hồng ngoại. <span class="credit">Ảnh: Minea Petratos / <a href="https://commons.wikimedia.org/wiki/File:Infrared_Camera.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ứng dụng thực tế

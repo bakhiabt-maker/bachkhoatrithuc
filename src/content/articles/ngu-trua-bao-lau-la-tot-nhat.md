@@ -15,19 +15,13 @@ sources:
     url: https://en.wikipedia.org/wiki/Sleep_inertia
 images:
   - src: /images/ngu-trua-bao-lau-la-tot-nhat/1.jpg
-    alt: Afternoon Nap title QS:P1476,en:"Afternoon Nap " label QS:Len,"Afternoon Nap " label QS:Lavk,"Kielafa modera (trutca ke Munch)" label QS:Lnb
+    alt: Tranh "Giấc ngủ trưa"
     author: Edvard Munch
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Afternoon_Nap_-_MM.M.01055_-_Munch_Museum.jpg
-  - src: /images/ngu-trua-bao-lau-la-tot-nhat/2.jpg
-    alt: Afternoon Nap
-    author: Edvard Munch
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Afternoon_Nap.jpg
   - src: /images/ngu-trua-bao-lau-la-tot-nhat/3.jpg
-    alt: Having a nap in Ho Chi Minh City, Vietnam
+    alt: Một người ngủ trưa ở TP. Hồ Chí Minh
     author: Diego Delso
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -41,8 +35,9 @@ Ngủ trưa là thói quen quen thuộc của nhiều người Việt. Nhưng c�
 
 Không chỉ vì ăn no. Đồng hồ sinh học của con người có một **"vùng trũng" tự nhiên** vào khoảng **13–15 giờ**, khi mức độ tỉnh táo giảm xuống. Đó là lý do nhiều nền văn hóa có thói quen nghỉ trưa, như **siesta** ở Tây Ban Nha.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ngu-trua-bao-lau-la-tot-nhat/2.jpg" alt="Afternoon Nap" loading="lazy" /><figcaption>Afternoon Nap. <span class="credit">Ảnh: Edvard Munch / <a href="https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Afternoon_Nap.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/ngu-trua-bao-lau-la-tot-nhat/3.jpg" alt="Một người ngủ trưa ở TP. Hồ Chí Minh" loading="lazy" /><figcaption>Một người ngủ trưa ở TP. Hồ Chí Minh. <span class="credit">Ảnh: Diego Delso / <a href="https://commons.wikimedia.org/wiki/File:Hora_de_la_siesta_en_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_01.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chu kỳ giấc ngủ
@@ -51,9 +46,6 @@ Giấc ngủ diễn ra theo chu kỳ khoảng **90 phút**, từ ngủ nông đ�
 
 Nếu bị đánh thức khi đang ở **giai đoạn ngủ sâu**, bạn sẽ thấy lờ đờ, choáng váng, khó tập trung. Hiện tượng này gọi là **quán tính giấc ngủ**, có thể kéo dài từ vài phút đến hơn nửa giờ.
 
-<!-- auto-img -->
-<figure><img src="/images/ngu-trua-bao-lau-la-tot-nhat/3.jpg" alt="Having a nap in Ho Chi Minh City, Vietnam" loading="lazy" /><figcaption>Having a nap in Ho Chi Minh City, Vietnam. <span class="credit">Ảnh: Diego Delso / <a href="https://commons.wikimedia.org/wiki/File:Hora_de_la_siesta_en_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_01.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Thời lượng gợi ý
 

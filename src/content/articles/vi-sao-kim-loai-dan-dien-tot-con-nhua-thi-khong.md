@@ -17,25 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Insulator_(electricity)
 images:
   - src: /images/vi-sao-kim-loai-dan-dien-tot-con-nhua-thi-khong/1.jpg
-    alt: Electric guide (electric wire) 3×2.5 mm (diameter)
+    alt: "Dây điện: lõi đồng dẫn điện bọc trong lớp nhựa cách điện"
     author: Petar Milošević
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Electric_guide_3%C3%972.5_mm.jpg
   - src: /images/vi-sao-kim-loai-dan-dien-tot-con-nhua-thi-khong/2.jpg
-    alt: Nut for outdoor wiring.
+    alt: Đầu nối dây điện
     author: Dmitry G
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Cable_nut_IP65.JPG
-  - src: /images/vi-sao-kim-loai-dan-dien-tot-con-nhua-thi-khong/3.jpg
-    alt: "Scope and content: Photographer: National Conduit and Cable Co."
-    author: Unknown author Unknown author or not provided
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Industries_of_War_-_Electrical_Apparatus_-_General_-_MANUFACTURE_OF_TELEPHONE_CABLE;_NATIONAL_CONDUIT_AND_CABLE_CO.,_HASTINGS_ON_HUDSON,_New_York._Copper_department;_continuous_wire_drawing_machine_-_NARA_-_31488145.jpg
 ---
 
 Dây điện trong nhà luôn có **lõi đồng** bên trong và **vỏ nhựa** bên ngoài. Đồng dẫn điện, nhựa cách điện. Sự khác biệt này bắt nguồn từ cách các electron "sống" trong mỗi vật liệu.
@@ -46,8 +40,9 @@ Dây điện trong nhà luôn có **lõi đồng** bên trong và **vỏ nhựa*
 
 Để có dòng điện, vật liệu phải có những electron **tự do di chuyển** được.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-kim-loai-dan-dien-tot-con-nhua-thi-khong/2.jpg" alt="Nut for outdoor wiring." loading="lazy" /><figcaption>Nut for outdoor wiring. <span class="credit">Ảnh: Dmitry G / <a href="https://commons.wikimedia.org/wiki/File:Cable_nut_IP65.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-kim-loai-dan-dien-tot-con-nhua-thi-khong/2.jpg" alt="Đầu nối dây điện" loading="lazy" /><figcaption>Đầu nối dây điện. <span class="credit">Ảnh: Dmitry G / <a href="https://commons.wikimedia.org/wiki/File:Cable_nut_IP65.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Kim loại: một "biển electron"
@@ -60,9 +55,6 @@ Khi nối hai đầu dây kim loại với pin, các electron tự do đồng lo
 
 Thú vị là bản thân mỗi electron trôi đi rất chậm, chỉ **vài phần mười milimét mỗi giây**. Nhưng "tín hiệu" điện lan truyền gần với tốc độ ánh sáng, nên đèn sáng ngay khi bật công tắc, giống như nước chảy ra khỏi vòi ngay lập tức khi ống đã đầy nước.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-kim-loai-dan-dien-tot-con-nhua-thi-khong/3.jpg" alt="Scope and content: Photographer: National Conduit and Cable Co." loading="lazy" /><figcaption>Scope and content: Photographer: National Conduit and Cable Co. <span class="credit">Ảnh: Unknown author Unknown author or not provided / <a href="https://commons.wikimedia.org/wiki/File:Industries_of_War_-_Electrical_Apparatus_-_General_-_MANUFACTURE_OF_TELEPHONE_CABLE;_NATIONAL_CONDUIT_AND_CABLE_CO.,_HASTINGS_ON_HUDSON,_New_York._Copper_department;_continuous_wire_drawing_machine_-_NARA_-_31488145.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Chất cách điện: electron bị "khóa chặt"
 

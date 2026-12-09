@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Darwin%27s_bark_spider
 images:
   - src: /images/to-nhen-co-that-su-ben-hon-thep/1.jpg
-    alt: Dew on a spider's web in the morning.
+    alt: Giọt sương trên mạng nhện buổi sáng
     author: Luc Viatour
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Spider_web_Luc_Viatour.jpg
   - src: /images/to-nhen-co-that-su-ben-hon-thep/2.jpg
-    alt: Spider web at sunrise
+    alt: Mạng nhện lúc bình minh
     author: Luc Viatour
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Dew_on_spider_web_Luc_Viatour.jpg
   - src: /images/to-nhen-co-that-su-ben-hon-thep/3.jpg
-    alt: spider web with fog droplets, San Francisco.
+    alt: Mạng nhện đọng sương mù ở San Francisco
     author: Brocken Inaglory
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -48,8 +48,9 @@ Có hai đặc tính cần phân biệt:
 
 Tơ của loài **nhện vỏ cây Darwin** ở Madagascar được xem là một trong những vật liệu sinh học dai nhất từng được đo. Loài nhện này giăng tơ vắt ngang cả những con sông rộng tới 25 m.
 
+
 <!-- auto-img -->
-<figure><img src="/images/to-nhen-co-that-su-ben-hon-thep/2.jpg" alt="Spider web at sunrise" loading="lazy" /><figcaption>Spider web at sunrise. <span class="credit">Ảnh: Luc Viatour / <a href="https://commons.wikimedia.org/wiki/File:Dew_on_spider_web_Luc_Viatour.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/to-nhen-co-that-su-ben-hon-thep/2.jpg" alt="Mạng nhện lúc bình minh" loading="lazy" /><figcaption>Mạng nhện lúc bình minh. <span class="credit">Ảnh: Luc Viatour / <a href="https://commons.wikimedia.org/wiki/File:Dew_on_spider_web_Luc_Viatour.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Một con nhện, nhiều loại tơ
@@ -62,8 +63,9 @@ Nhện có thể tạo ra tới **7 loại tơ** khác nhau từ các tuyến ri
 
 Tơ được tạo từ **protein** ở dạng lỏng trong cơ thể. Khi nhện kéo ra, các phân tử protein sắp xếp lại và đông cứng thành sợi.
 
+
 <!-- auto-img -->
-<figure><img src="/images/to-nhen-co-that-su-ben-hon-thep/3.jpg" alt="spider web with fog droplets, San Francisco." loading="lazy" /><figcaption>spider web with fog droplets, San Francisco. <span class="credit">Ảnh: Brocken Inaglory / <a href="https://commons.wikimedia.org/wiki/File:Spider_web_with_fog_droplets_2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/to-nhen-co-that-su-ben-hon-thep/3.jpg" alt="Mạng nhện đọng sương mù ở San Francisco" loading="lazy" /><figcaption>Mạng nhện đọng sương mù ở San Francisco. <span class="credit">Ảnh: Brocken Inaglory / <a href="https://commons.wikimedia.org/wiki/File:Spider_web_with_fog_droplets_2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao chưa có "áo giáp tơ nhện"?

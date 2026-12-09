@@ -17,20 +17,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Foam
 images:
   - src: /images/vi-sao-sua-dun-soi-de-trao-ma-nuoc-thi-khong/1.jpeg
-    alt: A gadget attached to a pot in which milk is boiled and which gives a signal when the milk is too hot and can be overcooked.
+    alt: Dụng cụ chống trào sữa đặt trong nồi
     author: Gmhofmann at German Wikipedia
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Milchwaechter_Edelstahl.jpeg
   - src: /images/vi-sao-sua-dun-soi-de-trao-ma-nuoc-thi-khong/2.jpg
-    alt: Milk watcher Milchwächter
+    alt: Đĩa chống trào sữa
     author: Iswoar
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ceramic_Milchsieder_Milk_watcher_Milchw%C3%A4chter_01.JPG
   - src: /images/vi-sao-sua-dun-soi-de-trao-ma-nuoc-thi-khong/3.jpg
-    alt: milk watcher
+    alt: Đĩa chống trào sữa
     author: Coyau
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -48,16 +48,18 @@ Sữa bò gồm khoảng **87% là nước**, phần còn lại là:
 - **Protein**, chủ yếu là **casein** và **whey** (đạm váng sữa).
 - **Đường lactose**, khoáng chất, vitamin.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-sua-dun-soi-de-trao-ma-nuoc-thi-khong/2.jpg" alt="Milk watcher Milchwächter" loading="lazy" /><figcaption>Milk watcher Milchwächter. <span class="credit">Ảnh: Iswoar / <a href="https://commons.wikimedia.org/wiki/File:Ceramic_Milchsieder_Milk_watcher_Milchw%C3%A4chter_01.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-sua-dun-soi-de-trao-ma-nuoc-thi-khong/2.jpg" alt="Đĩa chống trào sữa" loading="lazy" /><figcaption>Đĩa chống trào sữa. <span class="credit">Ảnh: Iswoar / <a href="https://commons.wikimedia.org/wiki/File:Ceramic_Milchsieder_Milk_watcher_Milchw%C3%A4chter_01.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Lớp váng "nắp đậy"
 
 Khi đun nóng, một phần protein ở bề mặt, đặc biệt là đạm whey, bị **biến tính** và kết hợp với chất béo. Nước ở bề mặt bay hơi, khiến protein và chất béo cô đặc lại, tạo thành một **lớp váng mỏng** trên mặt sữa.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-sua-dun-soi-de-trao-ma-nuoc-thi-khong/3.jpg" alt="milk watcher" loading="lazy" /><figcaption>milk watcher. <span class="credit">Ảnh: Coyau / <a href="https://commons.wikimedia.org/wiki/File:Anti-monte-lait_en_inox_06.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-sua-dun-soi-de-trao-ma-nuoc-thi-khong/3.jpg" alt="Đĩa chống trào sữa" loading="lazy" /><figcaption>Đĩa chống trào sữa. <span class="credit">Ảnh: Coyau / <a href="https://commons.wikimedia.org/wiki/File:Anti-monte-lait_en_inox_06.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bẫy hơi nước thành bọt

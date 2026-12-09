@@ -3,7 +3,7 @@ title: Gió Lào – gió phơn khô nóng của miền Trung
 description: Mùa hè, khi gió tây nam vượt dãy Trường Sơn, nó mất hơi ẩm và nóng lên, tràn xuống miền Trung thành thứ gió khô rát người dân gọi là gió Lào.
 date: 2026-12-09
 category: trai-dat
-imageQuery: Truong Son mountains
+imageQuery: Truong Son mountains Vietnam
 tags:
   - gió Lào
   - gió phơn
@@ -13,28 +13,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Foehn_wind
   - name: Wikipedia – Gió phơn Tây Nam
     url: https://vi.wikipedia.org/wiki/Gió_phơn_Tây_Nam
-images:
-  - src: /images/gio-lao-gio-phon-kho-nong-cua-mien-trung/1.jpg
-    alt: Ảnh chụp hoàng hôn tại núi Trường Lệ - Sầm Sơn - Thanh Hóa
-    author: bkt92
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Sunset_in_Truong_Le_Mountain.jpg
-  - src: /images/gio-lao-gio-phon-kho-nong-cua-mien-trung/2.jpg
-    alt: Visitors raising beer mugs in front of the Beer Plaza golden dome during the Ba Na Bestival food and beer festival at Sun World Ba Na Hills,
-    author: Vivu Vietnam
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Beer_Plaza_Bestival_food_beer_festival_Sun_World_Ba_Na_Hills_Da_Nang_Vietnam.jpg
-  - src: /images/gio-lao-gio-phon-kho-nong-cua-mien-trung/3.jpg
-    alt: Aerial view of Sun World Ba Na Hills emerging from a sea of clouds at dawn, with the Fantasy Park castle complex and French Village visible
-    author: Vivu Vietnam
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Sun_World_Ba_Na_Hills_aerial_sea_of_clouds_dawn_Da_Nang_Vietnam.jpg
 ---
 
 "Gió Lào cát trắng" là hình ảnh gắn liền với miền Trung, đặc biệt là các tỉnh từ **Thanh Hóa đến Quảng Trị**. Mỗi khi gió Lào thổi, trời nắng như đổ lửa, nhiệt độ có thể vượt **40°C**, độ ẩm xuống rất thấp, cây cối héo rũ.
@@ -45,9 +23,7 @@ Gió Lào là tên dân gian của **gió phơn tây nam**, một loại **gió 
 
 Người dân gọi là "gió Lào" vì gió thổi từ phía **nước Lào** sang, qua dãy Trường Sơn.
 
-<!-- auto-img -->
-<figure><img src="/images/gio-lao-gio-phon-kho-nong-cua-mien-trung/2.jpg" alt="Visitors raising beer mugs in front of the Beer Plaza golden dome during the Ba Na Bestival food and beer festival at Sun World Ba Na Hills," loading="lazy" /><figcaption>Visitors raising beer mugs in front of the Beer Plaza golden dome during the Ba Na Bestival food and beer festival at Sun World Ba Na Hills,. <span class="credit">Ảnh: Vivu Vietnam / <a href="https://commons.wikimedia.org/wiki/File:Beer_Plaza_Bestival_food_beer_festival_Sun_World_Ba_Na_Hills_Da_Nang_Vietnam.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
+
 
 ## Gió nóng lên khi vượt núi như thế nào?
 
@@ -59,9 +35,7 @@ Vào đầu mùa hè (khoảng **tháng 4 đến tháng 8**), gió mùa **tây n
 
 Kết quả là khi xuống tới đồng bằng, không khí **nóng hơn và khô hơn** nhiều so với khi nó bắt đầu leo núi ở phía bên kia.
 
-<!-- auto-img -->
-<figure><img src="/images/gio-lao-gio-phon-kho-nong-cua-mien-trung/3.jpg" alt="Aerial view of Sun World Ba Na Hills emerging from a sea of clouds at dawn, with the Fantasy Park castle complex and French Village visible" loading="lazy" /><figcaption>Aerial view of Sun World Ba Na Hills emerging from a sea of clouds at dawn, with the Fantasy Park castle complex and French Village visible. <span class="credit">Ảnh: Vivu Vietnam / <a href="https://commons.wikimedia.org/wiki/File:Sun_World_Ba_Na_Hills_aerial_sea_of_clouds_dawn_Da_Nang_Vietnam.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
+
 
 ## Ảnh hưởng của gió Lào
 

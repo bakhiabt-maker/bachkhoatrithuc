@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Retreat_of_glaciers_since_1850
 images:
   - src: /images/song-bang-di-chuyen-nhu-the-nao-va-vi-sao-dang-bien-mat/1.jpg
-    alt: "The largest and longest glacier of the Alps : the Aletsch Glacier seen from Eggishorn , Valais , Switzerland ."
+    alt: Sông băng Aletsch – sông băng lớn và dài nhất dãy Alps, Thụy Sĩ
     author: Tobias Alt, Tobi 87
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Aletschgletscher-Eggishorn.jpg
   - src: /images/song-bang-di-chuyen-nhu-the-nao-va-vi-sao-dang-bien-mat/2.jpg
-    alt: Grosser Aletschgletscher (Bernese Alps ), view from Eggishorn (2.927 m), in the background Jungfrau (4.158 m), Jungfraujoch (3.454 m), Mönch
+    alt: Sông băng Aletsch nhìn từ đỉnh Eggishorn
     author: Dirk Beyer
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Grosser_Aletschgletscher_3196.JPG
   - src: /images/song-bang-di-chuyen-nhu-the-nao-va-vi-sao-dang-bien-mat/3.jpg
-    alt: The Aletsch Glacier .
+    alt: Sông băng Aletsch
     author: Jo Simon on Flickr
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -43,8 +43,9 @@ Sông băng là những khối băng khổng lồ trên đất liền, hình th�
 
 Ở những vùng tuyết rơi nhiều hơn lượng tan chảy mỗi năm, tuyết chồng chất thành nhiều lớp. Trọng lượng của lớp trên ép lớp dưới, đẩy không khí ra ngoài, biến tuyết thành **băng dày đặc**. Quá trình này có thể mất hàng chục đến hàng trăm năm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/song-bang-di-chuyen-nhu-the-nao-va-vi-sao-dang-bien-mat/2.jpg" alt="Grosser Aletschgletscher (Bernese Alps ), view from Eggishorn (2.927 m), in the background Jungfrau (4.158 m), Jungfraujoch (3.454 m), Mönch" loading="lazy" /><figcaption>Grosser Aletschgletscher (Bernese Alps ), view from Eggishorn (2.927 m), in the background Jungfrau (4.158 m), Jungfraujoch (3.454 m), Mönch. <span class="credit">Ảnh: Dirk Beyer / <a href="https://commons.wikimedia.org/wiki/File:Grosser_Aletschgletscher_3196.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/song-bang-di-chuyen-nhu-the-nao-va-vi-sao-dang-bien-mat/2.jpg" alt="Sông băng Aletsch nhìn từ đỉnh Eggishorn" loading="lazy" /><figcaption>Sông băng Aletsch nhìn từ đỉnh Eggishorn. <span class="credit">Ảnh: Dirk Beyer / <a href="https://commons.wikimedia.org/wiki/File:Grosser_Aletschgletscher_3196.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Băng cũng "chảy"
@@ -56,8 +57,9 @@ Khi khối băng đủ dày, thường trên khoảng 50 m, nó bắt đầu **d
 
 Phần lớn sông băng chỉ di chuyển vài centimet đến vài mét mỗi ngày. Nhưng sông băng **Jakobshavn** ở Greenland có lúc chảy tới hơn **40 m/ngày**, thuộc loại nhanh nhất thế giới.
 
+
 <!-- auto-img -->
-<figure><img src="/images/song-bang-di-chuyen-nhu-the-nao-va-vi-sao-dang-bien-mat/3.jpg" alt="The Aletsch Glacier ." loading="lazy" /><figcaption>The Aletsch Glacier. <span class="credit">Ảnh: Jo Simon on Flickr / <a href="https://commons.wikimedia.org/wiki/File:Aletschgletscher_mit_Pinus_cembra1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/song-bang-di-chuyen-nhu-the-nao-va-vi-sao-dang-bien-mat/3.jpg" alt="Sông băng Aletsch" loading="lazy" /><figcaption>Sông băng Aletsch. <span class="credit">Ảnh: Jo Simon on Flickr / <a href="https://commons.wikimedia.org/wiki/File:Aletschgletscher_mit_Pinus_cembra1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những nhà điêu khắc vĩ đại

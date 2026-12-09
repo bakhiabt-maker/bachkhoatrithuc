@@ -15,21 +15,21 @@ sources:
     url: https://vi.wikipedia.org/wiki/Phố_cổ_Hà_Nội
 images:
   - src: /images/ha-noi-36-pho-phuong-vi-sao-pho-nao-cung-mang-ten-hang/1.jpg
-    alt: Street seller of fingered citrons in Old Town of Hanoi
+    alt: Người bán phật thủ trên phố cổ Hà Nội
     author: Jakub Hałun
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Street_seller_of_fingered_citrons_in_Old_Town_of_Hanoi,_20240204_1335_5772.jpg
   - src: /images/ha-noi-36-pho-phuong-vi-sao-pho-nao-cung-mang-ten-hang/2.jpg
-    alt: Old Quarter street scene, Hanoi (1)
+    alt: Khung cảnh một con phố trong khu phố cổ Hà Nội
     author: Richard Mortel from Riyadh, Saudi Arabia
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Old_Quarter_street_scene,_Hanoi_(1)_(38464672752).jpg
   - src: /images/ha-noi-36-pho-phuong-vi-sao-pho-nao-cung-mang-ten-hang/3.jpg
-    alt: A typical street in the Hanoi old quarter
+    alt: Một con phố điển hình của khu phố cổ
     author: shankar s.
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -45,8 +45,9 @@ Từ thời Lý – Trần, phía đông kinh thành **Thăng Long** dần hình
 
 Thợ thủ công từ các làng nghề quanh vùng kéo về kinh đô làm ăn. Người cùng làng, cùng nghề thường **ở tập trung một chỗ**, lập đình thờ tổ nghề riêng. Dần dần, mỗi con phố gắn với một mặt hàng, và người dân gọi tên phố theo thứ được bán: "**hàng** bạc", "**hàng** đường"...
 
+
 <!-- auto-img -->
-<figure><img src="/images/ha-noi-36-pho-phuong-vi-sao-pho-nao-cung-mang-ten-hang/2.jpg" alt="Old Quarter street scene, Hanoi (1)" loading="lazy" /><figcaption>Old Quarter street scene, Hanoi (1). <span class="credit">Ảnh: Richard Mortel from Riyadh, Saudi Arabia / <a href="https://commons.wikimedia.org/wiki/File:Old_Quarter_street_scene,_Hanoi_(1)_(38464672752).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/ha-noi-36-pho-phuong-vi-sao-pho-nao-cung-mang-ten-hang/2.jpg" alt="Khung cảnh một con phố trong khu phố cổ Hà Nội" loading="lazy" /><figcaption>Khung cảnh một con phố trong khu phố cổ Hà Nội. <span class="credit">Ảnh: Richard Mortel from Riyadh, Saudi Arabia / <a href="https://commons.wikimedia.org/wiki/File:Old_Quarter_street_scene,_Hanoi_(1)_(38464672752).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tên phố kể chuyện nghề
@@ -60,8 +61,9 @@ Thợ thủ công từ các làng nghề quanh vùng kéo về kinh đô làm ă
 
 Ngày nay, nhiều phố đã đổi nghề. Hàng Đường không còn bán đường mà nổi tiếng với ô mai, mứt.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ha-noi-36-pho-phuong-vi-sao-pho-nao-cung-mang-ten-hang/3.jpg" alt="A typical street in the Hanoi old quarter" loading="lazy" /><figcaption>A typical street in the Hanoi old quarter. <span class="credit">Ảnh: shankar s. / <a href="https://commons.wikimedia.org/wiki/File:A_typical_street_in_the_Hanoi_old_quarter_(31308428282).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/ha-noi-36-pho-phuong-vi-sao-pho-nao-cung-mang-ten-hang/3.jpg" alt="Một con phố điển hình của khu phố cổ" loading="lazy" /><figcaption>Một con phố điển hình của khu phố cổ. <span class="credit">Ảnh: shankar s. / <a href="https://commons.wikimedia.org/wiki/File:A_typical_street_in_the_Hanoi_old_quarter_(31308428282).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## "36 phố phường" là con số chính xác?

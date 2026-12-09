@@ -49,6 +49,7 @@ Từ thí nghiệm này, Rutherford kết luận: gần như toàn bộ khối l
 
 
 
+
 <!-- auto-img -->
 <figure><img src="/images/nguyen-tu-gan-nhu-trong-rong-vay-sao-ta-khong-di-xuyen-qua-tuong/2.png" alt="Thí nghiệm giúp Rutherford suy ra mô hình nguyên tử" loading="lazy" /><figcaption>Thí nghiệm giúp Rutherford suy ra mô hình nguyên tử. <span class="credit">Ảnh: Amaia Torres Piñeiro / <a href="https://commons.wikimedia.org/wiki/File:Rutherforden_eredu_atomikoa.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
@@ -60,6 +61,7 @@ Có hai lý do chính:
 **1. Lực điện từ.** Lớp ngoài của mọi nguyên tử là các electron mang điện âm. Khi bàn tay tiến sát mặt bàn, electron của tay và electron của bàn đẩy nhau rất mạnh. Thực ra, khi "chạm" vào vật gì đó, các nguyên tử của bạn chưa bao giờ thực sự chạm vào nguyên tử của vật, cảm giác chạm chính là lực đẩy điện từ này.
 
 **2. Nguyên lý loại trừ Pauli.** Theo cơ học lượng tử, hai electron không thể cùng ở một trạng thái giống hệt nhau. Khi các nguyên tử bị ép vào nhau, electron buộc phải chiếm những trạng thái có năng lượng cao hơn, đòi hỏi rất nhiều năng lượng. Điều này tạo ra "sức chống nén" khiến vật chất có thể tích và độ cứng.
+
 
 
 

@@ -3,7 +3,7 @@ title: Ngáy ngủ có nguy hiểm không? Dấu hiệu của ngưng thở khi n
 description: Ngáy thường không nguy hiểm, nhưng ngáy to kèm những quãng ngừng thở có thể là hội chứng ngưng thở khi ngủ, tăng nguy cơ tăng huyết áp, đột quỵ.
 date: 2026-12-08
 category: suc-khoe
-imageQuery: snoring man sleeping
+imageQuery: CPAP sleep apnea mask
 tags:
   - ngáy ngủ
   - ngưng thở khi ngủ
@@ -13,19 +13,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Snoring
   - name: Wikipedia (English) – Obstructive sleep apnea
     url: https://en.wikipedia.org/wiki/Obstructive_sleep_apnea
-images:
-  - src: /images/ngay-ngu-co-nguy-hiem-khong-dau-hieu-cua-ngung-tho-khi-ngu/1.jpg
-    alt: "Title from item.; Alternative title from Wright/Evans.; BM Satires 11611; Wright/Evans 579; On item: 92.; Date from Wright/Evans.; Reproduct"
-    author: Gillray, James, 1756-1815
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:A_little_music_-_or_-_the_delights_of_harmony_-_DPLA_-_d896e9d500df6f780ed786ed8063e895.jpg
-  - src: /images/ngay-ngu-co-nguy-hiem-khong-dau-hieu-cua-ngung-tho-khi-ngu/2.jpg
-    alt: "Manuscript letter Archives Number: 1011/002.001-011#015 Nightingale Vale Woolwich."
-    author: Fanny (Appleton) Longfellow (1817-1861)
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Emmeline_(Austin)_Wadsworth,_2_July_1841_(f89ef11e-547f-440d-9997-832646729935).jpg
 ---
 
 Tiếng ngáy là "đặc sản" của nhiều phòng ngủ, đôi khi trở thành chuyện đùa trong gia đình. Nhưng không phải tiếng ngáy nào cũng vô hại.
@@ -44,9 +31,7 @@ Những yếu tố làm ngáy nặng hơn:
 - **Tuổi tác**: cơ họng yếu dần.
 - Nam giới ngáy nhiều hơn nữ giới.
 
-<!-- auto-img -->
-<figure><img src="/images/ngay-ngu-co-nguy-hiem-khong-dau-hieu-cua-ngung-tho-khi-ngu/2.jpg" alt="Manuscript letter Archives Number: 1011/002.001-011#015 Nightingale Vale Woolwich." loading="lazy" /><figcaption>Manuscript letter Archives Number: 1011/002.001-011#015 Nightingale Vale Woolwich. <span class="credit">Ảnh: Fanny (Appleton) Longfellow (1817-1861) / <a href="https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Emmeline_(Austin)_Wadsworth,_2_July_1841_(f89ef11e-547f-440d-9997-832646729935).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
+
 
 ## Khi tiếng ngáy là dấu hiệu cảnh báo
 

@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Speed_of_sound
 images:
   - src: /images/vi-sao-thay-chop-truoc-roi-moi-nghe-tieng-sam-cach-doan-khoang-cach-con-dong/1.jpg
-    alt: Lightning during an overnight storm at the port and lighthouse in Port-la-Nouvelle in the Aude department in southern France .
+    alt: Tia chớp trong cơn dông đêm ở Port-la-Nouvelle, Pháp
     author: Maxime Raynal from France
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg
   - src: /images/vi-sao-thay-chop-truoc-roi-moi-nghe-tieng-sam-cach-doan-khoang-cach-con-dong/2.jpg
-    alt: Sheet Lightning over Mt Wellington from Austin's Ferry , Tasmania, Australia
+    alt: Chớp sáng trên núi Wellington, Tasmania
     author: JJ Harrison ( https://www.jjharrison.com.au/ )
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Sheet_Lightning_over_Mt_Wellington.jpg
   - src: /images/vi-sao-thay-chop-truoc-roi-moi-nghe-tieng-sam-cach-doan-khoang-cach-con-dong/3.jpg
-    alt: Multiple cloud-to-ground and cloud-to-cloud lightning strokes during night-time.
+    alt: Nhiều tia sét từ mây xuống đất và giữa các đám mây trong đêm
     author: C. Clark
     license: Public domain
     source: Wikimedia Commons
@@ -49,8 +49,9 @@ Không khí bị nung nóng đột ngột **giãn nở cực nhanh**, tạo ra m
 - Nghe **"tách" hay "đoàng"** sắc gọn: tia sét ở rất gần.
 - Nghe **ầm ì kéo dài**: tia sét ở xa. Vì tia sét dài nhiều km, âm thanh từ các đoạn khác nhau đến tai ta vào những thời điểm khác nhau, và còn bị phản xạ qua địa hình, mây.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-thay-chop-truoc-roi-moi-nghe-tieng-sam-cach-doan-khoang-cach-con-dong/2.jpg" alt="Sheet Lightning over Mt Wellington from Austin's Ferry , Tasmania, Australia" loading="lazy" /><figcaption>Sheet Lightning over Mt Wellington from Austin's Ferry , Tasmania, Australia. <span class="credit">Ảnh: JJ Harrison ( https://www.jjharrison.com.au/ ) / <a href="https://commons.wikimedia.org/wiki/File:Sheet_Lightning_over_Mt_Wellington.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-thay-chop-truoc-roi-moi-nghe-tieng-sam-cach-doan-khoang-cach-con-dong/2.jpg" alt="Chớp sáng trên núi Wellington, Tasmania" loading="lazy" /><figcaption>Chớp sáng trên núi Wellington, Tasmania. <span class="credit">Ảnh: JJ Harrison ( https://www.jjharrison.com.au/ ) / <a href="https://commons.wikimedia.org/wiki/File:Sheet_Lightning_over_Mt_Wellington.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ánh sáng nhanh hơn âm thanh rất nhiều
@@ -60,8 +61,9 @@ Không khí bị nung nóng đột ngột **giãn nở cực nhanh**, tạo ra m
 
 Vì vậy, ta luôn thấy chớp trước khi nghe sấm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-thay-chop-truoc-roi-moi-nghe-tieng-sam-cach-doan-khoang-cach-con-dong/3.jpg" alt="Multiple cloud-to-ground and cloud-to-cloud lightning strokes during night-time." loading="lazy" /><figcaption>Multiple cloud-to-ground and cloud-to-cloud lightning strokes during night-time. <span class="credit">Ảnh: C. Clark / <a href="https://commons.wikimedia.org/wiki/File:Lightning_NOAA.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/vi-sao-thay-chop-truoc-roi-moi-nghe-tieng-sam-cach-doan-khoang-cach-con-dong/3.jpg" alt="Nhiều tia sét từ mây xuống đất và giữa các đám mây trong đêm" loading="lazy" /><figcaption>Nhiều tia sét từ mây xuống đất và giữa các đám mây trong đêm. <span class="credit">Ảnh: C. Clark / <a href="https://commons.wikimedia.org/wiki/File:Lightning_NOAA.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Quy tắc đếm giây

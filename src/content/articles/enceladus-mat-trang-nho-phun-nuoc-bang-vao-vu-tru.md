@@ -15,20 +15,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Cassini–Huygens
 images:
   - src: /images/enceladus-mat-trang-nho-phun-nuoc-bang-vao-vu-tru/1.png
-    alt: The Webb telescope has spotted a massive water emission from Saturn's moon Enceladus, spanning over 6000 miles (9650 km) and gushing out at
+    alt: Kính James Webb phát hiện cột hơi nước khổng lồ dài hơn 9.600 km từ Enceladus
     author: NASA's James Webb Space Telescope from Greenbelt, MD, USA
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Enceladus_Plume_(Webb_-NIRSpec-_and_Cassini_Image)_(52937796169).png
   - src: /images/enceladus-mat-trang-nho-phun-nuoc-bang-vao-vu-tru/2.jpg
-    alt: Dramatic plumes, both large and small, spray water ice out from many locations along the famed tiger stripes near the south pole of Saturn’s
+    alt: Những cột băng nước phun ra từ các "vằn hổ" ở cực nam Enceladus
     author: NASA/JPL-Caltech/Space Science Institute
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Dramatic_plumes,_both_large_and_small,_spray_water_ice_out_from_many_locations_along_the_famed_tiger_stripes_near_the_south_pole_of_Saturn%E2%80%99s_moon_Enceladus_in_this_image_released_on_Feb_23_(newly-found-organics-in-enceladus-plumes).jpg
   - src: /images/enceladus-mat-trang-nho-phun-nuoc-bang-vao-vu-tru/3.jpg
-    alt: The Cassini spacecraft has weathered the flyby of Saturn ’s moon Enceladus in good health and has been sending images and data of the encoun
+    alt: Ảnh Enceladus do tàu Cassini chụp khi bay ngang qua
     author: NASA/JPL/Space Science Institute
     license: Public domain
     source: Wikimedia Commons
@@ -41,8 +41,9 @@ images:
 
 Bề mặt Enceladus được phủ băng trắng tinh, phản xạ gần như **toàn bộ ánh sáng** Mặt Trời. Nó là một trong những thiên thể sáng nhất Hệ Mặt Trời. Nhiệt độ bề mặt khoảng **-200°C**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/enceladus-mat-trang-nho-phun-nuoc-bang-vao-vu-tru/2.jpg" alt="Dramatic plumes, both large and small, spray water ice out from many locations along the famed tiger stripes near the south pole of Saturn’s" loading="lazy" /><figcaption>Dramatic plumes, both large and small, spray water ice out from many locations along the famed tiger stripes near the south pole of Saturn’s. <span class="credit">Ảnh: NASA/JPL-Caltech/Space Science Institute / <a href="https://commons.wikimedia.org/wiki/File:Dramatic_plumes,_both_large_and_small,_spray_water_ice_out_from_many_locations_along_the_famed_tiger_stripes_near_the_south_pole_of_Saturn%E2%80%99s_moon_Enceladus_in_this_image_released_on_Feb_23_(newly-found-organics-in-enceladus-plumes).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/enceladus-mat-trang-nho-phun-nuoc-bang-vao-vu-tru/2.jpg" alt="Những cột băng nước phun ra từ các &quot;vằn hổ&quot; ở cực nam Enceladus" loading="lazy" /><figcaption>Những cột băng nước phun ra từ các &quot;vằn hổ&quot; ở cực nam Enceladus. <span class="credit">Ảnh: NASA/JPL-Caltech/Space Science Institute / <a href="https://commons.wikimedia.org/wiki/File:Dramatic_plumes,_both_large_and_small,_spray_water_ice_out_from_many_locations_along_the_famed_tiger_stripes_near_the_south_pole_of_Saturn%E2%80%99s_moon_Enceladus_in_this_image_released_on_Feb_23_(newly-found-organics-in-enceladus-plumes).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Phát hiện bất ngờ của Cassini
@@ -51,8 +52,9 @@ Năm **2005**, tàu thăm dò **Cassini** của NASA và châu Âu bay ngang Enc
 
 Một phần vật chất phun ra rơi trở lại bề mặt như tuyết. Phần còn lại tạo thành **vành đai E** của Sao Thổ.
 
+
 <!-- auto-img -->
-<figure><img src="/images/enceladus-mat-trang-nho-phun-nuoc-bang-vao-vu-tru/3.jpg" alt="The Cassini spacecraft has weathered the flyby of Saturn ’s moon Enceladus in good health and has been sending images and data of the encoun" loading="lazy" /><figcaption>The Cassini spacecraft has weathered the flyby of Saturn ’s moon Enceladus in good health and has been sending images and data of the encoun. <span class="credit">Ảnh: NASA/JPL/Space Science Institute / <a href="https://commons.wikimedia.org/wiki/File:Successful_Flight_Through_Enceladus_Plume.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/enceladus-mat-trang-nho-phun-nuoc-bang-vao-vu-tru/3.jpg" alt="Ảnh Enceladus do tàu Cassini chụp khi bay ngang qua" loading="lazy" /><figcaption>Ảnh Enceladus do tàu Cassini chụp khi bay ngang qua. <span class="credit">Ảnh: NASA/JPL/Space Science Institute / <a href="https://commons.wikimedia.org/wiki/File:Successful_Flight_Through_Enceladus_Plume.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đại dương dưới lớp băng

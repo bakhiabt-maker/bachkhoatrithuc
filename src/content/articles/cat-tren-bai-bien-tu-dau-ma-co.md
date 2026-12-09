@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Parrotfish
 images:
   - src: /images/cat-tren-bai-bien-tu-dau-ma-co/1.jpg
-    alt: Macrophotography of grains of sand in polarised ligth
+    alt: Hạt cát chụp cận cảnh dưới ánh sáng phân cực
     author: Jojowikiscience
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Macrophotography_of_grains_of_sand_in_polarised_ligth.jpg
   - src: /images/cat-tren-bai-bien-tu-dau-ma-co/2.jpg
-    alt: Macro image of sand grains
+    alt: "Hạt cát phóng to: mỗi hạt có màu sắc và nguồn gốc khác nhau"
     author: Ypiyush22
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Closeup_of_sand.jpg
   - src: /images/cat-tren-bai-bien-tu-dau-ma-co/3.jpg
-    alt: Macro shot of a mite in very fine grained sand.
+    alt: Một con ve nhỏ giữa những hạt cát mịn
     author: No machine-readable author provided. Cornergraf assumed (based on copyright clai
     license: Public domain
     source: Wikimedia Commons
@@ -44,8 +44,9 @@ Nằm dài trên bãi biển Nha Trang hay Phú Quốc, ít ai nghĩ rằng mỗ
 
 Theo các nhà địa chất, **cát** là những hạt rắn có đường kính từ khoảng **0,0625 mm đến 2 mm**. Hạt nhỏ hơn là **bùn, phù sa**, hạt lớn hơn là **sỏi**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/cat-tren-bai-bien-tu-dau-ma-co/2.jpg" alt="Macro image of sand grains" loading="lazy" /><figcaption>Macro image of sand grains. <span class="credit">Ảnh: Ypiyush22 / <a href="https://commons.wikimedia.org/wiki/File:Closeup_of_sand.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/cat-tren-bai-bien-tu-dau-ma-co/2.jpg" alt="Hạt cát phóng to: mỗi hạt có màu sắc và nguồn gốc khác nhau" loading="lazy" /><figcaption>Hạt cát phóng to: mỗi hạt có màu sắc và nguồn gốc khác nhau. <span class="credit">Ảnh: Ypiyush22 / <a href="https://commons.wikimedia.org/wiki/File:Closeup_of_sand.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nguồn gốc 1: núi đá bị bào mòn
@@ -59,8 +60,9 @@ Phần lớn cát trên thế giới đến từ **đá trên đất liền**, �
 
 Vì vậy, thành phần phổ biến nhất của cát là **thạch anh** (silica), thường có màu trắng, vàng nhạt hoặc trong suốt.
 
+
 <!-- auto-img -->
-<figure><img src="/images/cat-tren-bai-bien-tu-dau-ma-co/3.jpg" alt="Macro shot of a mite in very fine grained sand." loading="lazy" /><figcaption>Macro shot of a mite in very fine grained sand. <span class="credit">Ảnh: No machine-readable author provided. Cornergraf assumed (based on copyright clai / <a href="https://commons.wikimedia.org/wiki/File:Mite_(Parasitengona)_in_sand.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/cat-tren-bai-bien-tu-dau-ma-co/3.jpg" alt="Một con ve nhỏ giữa những hạt cát mịn" loading="lazy" /><figcaption>Một con ve nhỏ giữa những hạt cát mịn. <span class="credit">Ảnh: No machine-readable author provided. Cornergraf assumed (based on copyright clai / <a href="https://commons.wikimedia.org/wiki/File:Mite_(Parasitengona)_in_sand.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nguồn gốc 2: sinh vật biển

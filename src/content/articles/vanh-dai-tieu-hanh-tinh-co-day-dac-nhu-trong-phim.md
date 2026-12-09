@@ -17,24 +17,17 @@ sources:
     url: https://en.wikipedia.org/wiki/Dawn_(spacecraft)
 images:
   - src: /images/vanh-dai-tieu-hanh-tinh-co-day-dac-nhu-trong-phim/1.jpg
-    alt: Artist's impression of the Psyche asteroid This artist's concept depicts the 140-mile-wide (226-kilometer-wide) asteroid Psyche, which lies
+    alt: Hình minh họa tiểu hành tinh kim loại Psyche rộng 226 km
     author: NASA /JPL-Caltech/ASU/Peter Rubin
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Psyche_asteroid_(Artist%27s_Concept)_(3).jpg
   - src: /images/vanh-dai-tieu-hanh-tinh-co-day-dac-nhu-trong-phim/2.jpg
-    alt: An artist's concept of asteroid 16 Psychee This illustration, created in March 2021, depicts the 140-mile-wide (226-kilometer-wide) asteroid
+    alt: Hình minh họa tiểu hành tinh 16 Psyche
     author: Maxar/ASU/P.Rubin/NASA/JPL-Caltech
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Psyche_asteroid_(Artist%27s_Concept)_(4).jpg
-  - src: /images/vanh-dai-tieu-hanh-tinh-co-day-dac-nhu-trong-phim/3.jpg
-    alt: This artist’s concept depicts one of the possible scenarios for the 148780 Altjira system in the solar system’s Kuiper Belt.
-    author: "Credit: NASA, ESA, J. Olmsted (STScI)"
-    license: CC BY 4.0
-    licenseUrl: https://creativecommons.org/licenses/by/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:The_Altjira_system_(artist%E2%80%99s_concept)_(opo2507).jpg
 ---
 
 Trong phim *Chiến tranh giữa các vì sao*, con tàu phải lượn lách điên cuồng giữa những tảng đá khổng lồ va vào nhau. Nhưng nếu bạn đứng trên một tiểu hành tinh trong **vành đai chính**, có lẽ bạn sẽ không nhìn thấy tảng đá nào khác bằng mắt thường.
@@ -45,8 +38,9 @@ Trong phim *Chiến tranh giữa các vì sao*, con tàu phải lượn lách đ
 
 Các nhà khoa học ước tính vành đai chứa từ **1,1 đến 1,9 triệu** tiểu hành tinh có đường kính trên 1 km, cùng hàng triệu mảnh nhỏ hơn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vanh-dai-tieu-hanh-tinh-co-day-dac-nhu-trong-phim/2.jpg" alt="An artist's concept of asteroid 16 Psychee This illustration, created in March 2021, depicts the 140-mile-wide (226-kilometer-wide) asteroid" loading="lazy" /><figcaption>An artist's concept of asteroid 16 Psychee This illustration, created in March 2021, depicts the 140-mile-wide (226-kilometer-wide) asteroid. <span class="credit">Ảnh: Maxar/ASU/P.Rubin/NASA/JPL-Caltech / <a href="https://commons.wikimedia.org/wiki/File:Psyche_asteroid_(Artist%27s_Concept)_(4).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/vanh-dai-tieu-hanh-tinh-co-day-dac-nhu-trong-phim/2.jpg" alt="Hình minh họa tiểu hành tinh 16 Psyche" loading="lazy" /><figcaption>Hình minh họa tiểu hành tinh 16 Psyche. <span class="credit">Ảnh: Maxar/ASU/P.Rubin/NASA/JPL-Caltech / <a href="https://commons.wikimedia.org/wiki/File:Psyche_asteroid_(Artist%27s_Concept)_(4).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Rộng mênh mông, trống trải
@@ -55,9 +49,6 @@ Dù số lượng nhiều, vành đai lại trải trên một vùng không gian
 
 Hàng chục tàu vũ trụ như **Pioneer, Voyager, Galileo, Cassini, New Horizons, Juno** đã bay xuyên qua vành đai mà **không cần né** và không gặp va chạm nào. Thậm chí, các nhà khoa học còn phải lên kế hoạch cẩn thận nếu muốn tàu **bay ngang gần** một tiểu hành tinh để chụp ảnh.
 
-<!-- auto-img -->
-<figure><img src="/images/vanh-dai-tieu-hanh-tinh-co-day-dac-nhu-trong-phim/3.jpg" alt="This artist’s concept depicts one of the possible scenarios for the 148780 Altjira system in the solar system’s Kuiper Belt." loading="lazy" /><figcaption>This artist’s concept depicts one of the possible scenarios for the 148780 Altjira system in the solar system’s Kuiper Belt. <span class="credit">Ảnh: Credit: NASA, ESA, J. Olmsted (STScI) / <a href="https://commons.wikimedia.org/wiki/File:The_Altjira_system_(artist%E2%80%99s_concept)_(opo2507).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Tổng khối lượng rất nhỏ
 

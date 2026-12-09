@@ -13,7 +13,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Emperor_penguin
 images:
   - src: /images/chim-canh-cut-hoang-de-giu-am-the-nao-trong-mua-dong-40-c/1.png
-    alt: Four Emperor Penguin chicks huddle together in a quarantine area at SeaWorld .
+    alt: Bốn chú chim cánh cụt hoàng đế con quây sát vào nhau
     author: Struthious Bandersnatch
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/

@@ -3,7 +3,7 @@ title: Màn hình cảm ứng nhận biết ngón tay bạn bằng cách nào?
 description: Màn hình điện dung trên điện thoại cảm nhận sự thay đổi điện tích khi ngón tay chạm vào. Đó là lý do đeo găng tay thường thì không bấm được.
 date: 2026-09-26
 category: cong-nghe
-imageQuery: capacitive touchscreen
+imageQuery: touchscreen finger smartphone
 tags:
   - màn hình cảm ứng
   - điện dung
@@ -13,14 +13,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Touchscreen
   - name: Wikipedia (English) – Capacitive sensing
     url: https://en.wikipedia.org/wiki/Capacitive_sensing
-images:
-  - src: /images/man-hinh-cam-ung-nhan-biet-ngon-tay-ban-bang-cach-nao/3.jpg
-    alt: O Senado publicou este ano 19 títulos em formato digital.
-    author: Senado Federal
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Livraria_do_Senado_(22622160063).jpg
 ---
 
 Bạn chạm nhẹ, vuốt, phóng to bằng hai ngón tay, điện thoại đều hiểu. Nhưng thử dùng bút bi hay đeo găng tay len, màn hình lại "làm ngơ". Vì sao?

@@ -17,20 +17,13 @@ sources:
     url: https://en.wikipedia.org/wiki/Strontium_aluminate
 images:
   - src: /images/huynh-quang-va-lan-quang-vi-sao-co-nhung-vat-phat-sang-trong-bong-toi/1.jpg
-    alt: Glow-in-the-dark record
+    alt: Đĩa than phát sáng trong bóng tối
     author: Ptkfgs
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Moam_moon_glow.jpg
-  - src: /images/huynh-quang-va-lan-quang-vi-sao-co-nhung-vat-phat-sang-trong-bong-toi/2.jpg
-    alt: Engineer Hydrocarbon NEDU day/night.
-    author: BALL Watch Company
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:DC3026A-SC-BK_night.jpg
   - src: /images/huynh-quang-va-lan-quang-vi-sao-co-nhung-vat-phat-sang-trong-bong-toi/3.jpg
-    alt: Yes, this one is *glowing in the dark* after UV exposure.
+    alt: Vật dạ quang phát sáng sau khi được chiếu tia cực tím
     author: Leland Green...
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
@@ -50,8 +43,9 @@ Cả **huỳnh quang** và **lân quang** đều hoạt động theo nguyên lý
 
 Điểm khác nhau là **tốc độ** nhả ánh sáng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/huynh-quang-va-lan-quang-vi-sao-co-nhung-vat-phat-sang-trong-bong-toi/2.jpg" alt="Engineer Hydrocarbon NEDU day/night." loading="lazy" /><figcaption>Engineer Hydrocarbon NEDU day/night. <span class="credit">Ảnh: BALL Watch Company / <a href="https://commons.wikimedia.org/wiki/File:DC3026A-SC-BK_night.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/huynh-quang-va-lan-quang-vi-sao-co-nhung-vat-phat-sang-trong-bong-toi/3.jpg" alt="Vật dạ quang phát sáng sau khi được chiếu tia cực tím" loading="lazy" /><figcaption>Vật dạ quang phát sáng sau khi được chiếu tia cực tím. <span class="credit">Ảnh: Leland Green... / <a href="https://commons.wikimedia.org/wiki/File:Hackmanite_-_Phosphorescence.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Huỳnh quang: sáng ngay, tắt ngay
@@ -66,9 +60,6 @@ Ví dụ:
 - **Tiền giấy** có những chi tiết bảo an chỉ hiện ra dưới đèn cực tím.
 - **Bóng đèn huỳnh quang** (đèn tuýp): hơi thủy ngân phát tia cực tím, lớp bột phủ trong ống biến nó thành ánh sáng trắng.
 
-<!-- auto-img -->
-<figure><img src="/images/huynh-quang-va-lan-quang-vi-sao-co-nhung-vat-phat-sang-trong-bong-toi/3.jpg" alt="Yes, this one is *glowing in the dark* after UV exposure." loading="lazy" /><figcaption>Yes, this one is *glowing in the dark* after UV exposure. <span class="credit">Ảnh: Leland Green... / <a href="https://commons.wikimedia.org/wiki/File:Hackmanite_-_Phosphorescence.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Lân quang: sáng lâu sau khi tắt đèn
 

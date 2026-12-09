@@ -15,7 +15,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Oobleck
 images:
   - src: /images/chat-long-phi-newton-vi-sao-hon-hop-bot-nang-va-nuoc-vua-long-vua-ran/1.jpg
-    alt: Cornstarch and water on a speaker
+    alt: Hỗn hợp bột ngô và nước "nhảy múa" trên loa rung
     author: Daniel Christensen
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0

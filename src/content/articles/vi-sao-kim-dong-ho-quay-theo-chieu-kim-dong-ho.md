@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Sundial
 images:
   - src: /images/vi-sao-kim-dong-ho-quay-theo-chieu-kim-dong-ho/1.jpg
-    alt: Sundial on the porch of St.
+    alt: Đồng hồ mặt trời trước hiên một nhà thờ
     author: DeFacto
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Sundial_on_the_porch_of_St._Giles_Church,_Chesterton.jpg
   - src: /images/vi-sao-kim-dong-ho-quay-theo-chieu-kim-dong-ho/2.jpg
-    alt: A Sundial by a church wall in Lannion, Brittany, France.
+    alt: Đồng hồ mặt trời trên tường nhà thờ ở Lannion, Pháp
     author: DocteurCosmos
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Sundial_Lannion_Brittany_France.JPG
   - src: /images/vi-sao-kim-dong-ho-quay-theo-chieu-kim-dong-ho/3.jpg
-    alt: Fragmentary sundial in the inner court of Château Royal de Collioure
+    alt: Đồng hồ mặt trời cổ ở lâu đài Collioure, Pháp
     author: Palauenc05
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -45,8 +45,9 @@ Trước khi có đồng hồ cơ, con người xem giờ bằng **đồng hồ 
 
 Ở **Bắc bán cầu**, khi nhìn về phía nam, Mặt Trời mọc ở phía đông (bên trái), lên cao ở phía nam rồi lặn ở phía tây (bên phải). Bóng của que đổ theo hướng ngược lại, và trên mặt đồng hồ đặt nằm ngang, nó di chuyển **từ trái qua trên rồi sang phải**. Đó chính là chiều quay mà ngày nay ta gọi là "chiều kim đồng hồ".
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-kim-dong-ho-quay-theo-chieu-kim-dong-ho/2.jpg" alt="A Sundial by a church wall in Lannion, Brittany, France." loading="lazy" /><figcaption>A Sundial by a church wall in Lannion, Brittany, France. <span class="credit">Ảnh: DocteurCosmos / <a href="https://commons.wikimedia.org/wiki/File:Sundial_Lannion_Brittany_France.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-kim-dong-ho-quay-theo-chieu-kim-dong-ho/2.jpg" alt="Đồng hồ mặt trời trên tường nhà thờ ở Lannion, Pháp" loading="lazy" /><figcaption>Đồng hồ mặt trời trên tường nhà thờ ở Lannion, Pháp. <span class="credit">Ảnh: DocteurCosmos / <a href="https://commons.wikimedia.org/wiki/File:Sundial_Lannion_Brittany_France.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đồng hồ cơ bắt chước đồng hồ Mặt Trời
@@ -55,8 +56,9 @@ Những chiếc **đồng hồ cơ** đầu tiên xuất hiện ở **châu Âu*
 
 Nếu đồng hồ cơ được phát minh ở **Nam bán cầu**, nơi bóng nắng di chuyển theo chiều ngược lại, có lẽ ngày nay kim đồng hồ đã quay theo chiều ngược.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-kim-dong-ho-quay-theo-chieu-kim-dong-ho/3.jpg" alt="Fragmentary sundial in the inner court of Château Royal de Collioure" loading="lazy" /><figcaption>Fragmentary sundial in the inner court of Château Royal de Collioure. <span class="credit">Ảnh: Palauenc05 / <a href="https://commons.wikimedia.org/wiki/File:Collioure_Ch%C3%A2teau_Royal_sundial.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-kim-dong-ho-quay-theo-chieu-kim-dong-ho/3.jpg" alt="Đồng hồ mặt trời cổ ở lâu đài Collioure, Pháp" loading="lazy" /><figcaption>Đồng hồ mặt trời cổ ở lâu đài Collioure, Pháp. <span class="credit">Ảnh: Palauenc05 / <a href="https://commons.wikimedia.org/wiki/File:Collioure_Ch%C3%A2teau_Royal_sundial.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những chiếc đồng hồ "nổi loạn"

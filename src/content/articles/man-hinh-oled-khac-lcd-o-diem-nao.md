@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Liquid-crystal_display
 images:
   - src: /images/man-hinh-oled-khac-lcd-o-diem-nao/1.jpg
-    alt: The currently (September 2010) largest OLED display in the world, shown during the opening ceremony of Merck's Material Research Center in D
+    alt: Màn hình OLED lớn được trình diễn năm 2010
     author: Kuebi = Armin Kübelbeck
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:OLED_02.jpg
   - src: /images/man-hinh-oled-khac-lcd-o-diem-nao/2.jpg
-    alt: Nintendo Switch – OLED Model
+    alt: Máy chơi game Nintendo Switch bản màn hình OLED
     author: KK IN HK
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Nintendo_Switch_-_OLED.jpg
   - src: /images/man-hinh-oled-khac-lcd-o-diem-nao/3.jpg
-    alt: Damaged by a physical impact.
+    alt: Màn hình bị hư hỏng do va đập
     author: Eavesdropper6735
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -49,8 +49,9 @@ Khi mua điện thoại hay TV, bạn thường gặp hai cái tên: **LCD** và
 
 Vì đèn nền luôn bật, khi hiển thị màu **đen**, tinh thể lỏng chỉ chặn được phần lớn chứ không hoàn toàn. Ánh sáng vẫn lọt qua một chút, nên màu đen trên LCD thường hơi **xám**, nhất là khi xem trong phòng tối.
 
+
 <!-- auto-img -->
-<figure><img src="/images/man-hinh-oled-khac-lcd-o-diem-nao/2.jpg" alt="Nintendo Switch – OLED Model" loading="lazy" /><figcaption>Nintendo Switch – OLED Model. <span class="credit">Ảnh: KK IN HK / <a href="https://commons.wikimedia.org/wiki/File:Nintendo_Switch_-_OLED.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/man-hinh-oled-khac-lcd-o-diem-nao/2.jpg" alt="Máy chơi game Nintendo Switch bản màn hình OLED" loading="lazy" /><figcaption>Máy chơi game Nintendo Switch bản màn hình OLED. <span class="credit">Ảnh: KK IN HK / <a href="https://commons.wikimedia.org/wiki/File:Nintendo_Switch_-_OLED.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## OLED: mỗi điểm ảnh là một bóng đèn
@@ -59,8 +60,9 @@ Vì đèn nền luôn bật, khi hiển thị màu **đen**, tinh thể lỏng c
 
 Mỗi điểm ảnh trên màn hình OLED là một **nguồn sáng riêng biệt**, có thể bật, tắt và điều chỉnh độ sáng độc lập. Không cần đèn nền.
 
+
 <!-- auto-img -->
-<figure><img src="/images/man-hinh-oled-khac-lcd-o-diem-nao/3.jpg" alt="Damaged by a physical impact." loading="lazy" /><figcaption>Damaged by a physical impact. <span class="credit">Ảnh: Eavesdropper6735 / <a href="https://commons.wikimedia.org/wiki/File:Google_Pixel_7a_with_a_cracked_display.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/man-hinh-oled-khac-lcd-o-diem-nao/3.jpg" alt="Màn hình bị hư hỏng do va đập" loading="lazy" /><figcaption>Màn hình bị hư hỏng do va đập. <span class="credit">Ảnh: Eavesdropper6735 / <a href="https://commons.wikimedia.org/wiki/File:Google_Pixel_7a_with_a_cracked_display.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ưu điểm của OLED

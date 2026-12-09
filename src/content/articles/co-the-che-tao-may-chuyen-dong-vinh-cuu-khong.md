@@ -17,19 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Conservation_of_energy
 images:
   - src: /images/co-the-che-tao-may-chuyen-dong-vinh-cuu-khong/1.jpg
-    alt: Das Mersseburgische Perpetuum Mobile!
+    alt: Bản vẽ cỗ máy "chuyển động vĩnh cửu" Merseburg
     author: Johann Ernst Elias Bessler (Orffyreus)
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Orffyreus_Das_Mersseburgische_Perpetuum_Mobile.jpg
   - src: /images/co-the-che-tao-may-chuyen-dong-vinh-cuu-khong/2.jpg
-    alt: Parodies of inventions that might be made by the year 2000.
+    alt: Tranh biếm họa về những phát minh tưởng tượng
     author: Không rõ
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:The_century_of_invention_Anno_Domini_2000_or_the_march_of_aerostation,_steam,_rail_roads,_moveable_houses_%26_perpetual_motion_(BM_1952,0702.1).jpg
   - src: /images/co-the-che-tao-may-chuyen-dong-vinh-cuu-khong/3.png
-    alt: Perpetuum Mobile, drawing by Paul Scheerbart (1910)
+    alt: Bản vẽ máy chuyển động vĩnh cửu của Paul Scheerbart (1910)
     author: Paul Scheerbart
     license: Public domain
     source: Wikimedia Commons
@@ -48,8 +48,9 @@ Một cỗ máy tự chạy mãi mãi mà không cần nạp điện, đổ xăn
 
 Tất cả đều thất bại. Có những người còn **lừa đảo**: năm 1812, **Charles Redheffer** trưng bày một "máy vĩnh cửu" ở Philadelphia. Sau đó người ta phát hiện có một sợi dây ngầm nối máy với một ông già quay tay trong phòng kín bên cạnh.
 
+
 <!-- auto-img -->
-<figure><img src="/images/co-the-che-tao-may-chuyen-dong-vinh-cuu-khong/2.jpg" alt="Parodies of inventions that might be made by the year 2000." loading="lazy" /><figcaption>Parodies of inventions that might be made by the year 2000. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:The_century_of_invention_Anno_Domini_2000_or_the_march_of_aerostation,_steam,_rail_roads,_moveable_houses_%26_perpetual_motion_(BM_1952,0702.1).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/co-the-che-tao-may-chuyen-dong-vinh-cuu-khong/2.jpg" alt="Tranh biếm họa về những phát minh tưởng tượng" loading="lazy" /><figcaption>Tranh biếm họa về những phát minh tưởng tượng. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:The_century_of_invention_Anno_Domini_2000_or_the_march_of_aerostation,_steam,_rail_roads,_moveable_houses_%26_perpetual_motion_(BM_1952,0702.1).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Định luật thứ nhất: năng lượng không tự sinh ra
@@ -58,8 +59,9 @@ Tất cả đều thất bại. Có những người còn **lừa đảo**: năm
 
 Một cỗ máy muốn sinh công (làm việc có ích) mà không nhận năng lượng từ đâu cả là vi phạm định luật này. Đây là **máy vĩnh cửu loại một**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/co-the-che-tao-may-chuyen-dong-vinh-cuu-khong/3.png" alt="Perpetuum Mobile, drawing by Paul Scheerbart (1910)" loading="lazy" /><figcaption>Perpetuum Mobile, drawing by Paul Scheerbart (1910). <span class="credit">Ảnh: Paul Scheerbart / <a href="https://commons.wikimedia.org/wiki/File:Paul_Scheerbart_-_Perpetuum_mobile_(1910).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/co-the-che-tao-may-chuyen-dong-vinh-cuu-khong/3.png" alt="Bản vẽ máy chuyển động vĩnh cửu của Paul Scheerbart (1910)" loading="lazy" /><figcaption>Bản vẽ máy chuyển động vĩnh cửu của Paul Scheerbart (1910). <span class="credit">Ảnh: Paul Scheerbart / <a href="https://commons.wikimedia.org/wiki/File:Paul_Scheerbart_-_Perpetuum_mobile_(1910).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Định luật thứ hai: luôn có hao phí

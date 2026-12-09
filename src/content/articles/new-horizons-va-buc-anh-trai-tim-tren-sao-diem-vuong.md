@@ -17,19 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Tombaugh_Regio
 images:
   - src: /images/new-horizons-va-buc-anh-trai-tim-tren-sao-diem-vuong/1.jpg
-    alt: NASA's New Horizons spacecraft captured this high-resolution enhanced color view of Pluto on July 14, 2015.
+    alt: Sao Diêm Vương với vùng "trái tim" do tàu New Horizons chụp ngày 14/7/2015
     author: "NASA / Johns Hopkins University Applied Physics Laboratory / Southwest Research "
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Pluto-01_Stern_03_Pluto_Color_TXT.jpg
   - src: /images/new-horizons-va-buc-anh-trai-tim-tren-sao-diem-vuong/2.jpg
-    alt: Pluto's image taken by New Horizons on July 14, 2015, from a range of 22,025 miles (35,445 kilometers).
+    alt: Sao Diêm Vương chụp từ khoảng cách 35.445 km
     author: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Inst
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg
   - src: /images/new-horizons-va-buc-anh-trai-tim-tren-sao-diem-vuong/3.png
-    alt: This image, taken by NASA’s New Horizons spacecraft on July 14, 2015, is the most accurate natural color image of Pluto.
+    alt: Ảnh màu tự nhiên chính xác nhất của Sao Diêm Vương
     author: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Inst
     license: Public domain
     source: Wikimedia Commons
@@ -46,16 +46,18 @@ Năm 2007, tàu bay ngang **Sao Mộc** để mượn lực hấp dẫn tăng t�
 
 Điều trùng hợp xúc động: tàu mang theo một phần **tro cốt** của **Clyde Tombaugh**, nhà thiên văn đã phát hiện Sao Diêm Vương năm 1930.
 
+
 <!-- auto-img -->
-<figure><img src="/images/new-horizons-va-buc-anh-trai-tim-tren-sao-diem-vuong/2.jpg" alt="Pluto's image taken by New Horizons on July 14, 2015, from a range of 22,025 miles (35,445 kilometers)." loading="lazy" /><figcaption>Pluto's image taken by New Horizons on July 14, 2015, from a range of 22,025 miles (35,445 kilometers). <span class="credit">Ảnh: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Inst / <a href="https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/new-horizons-va-buc-anh-trai-tim-tren-sao-diem-vuong/2.jpg" alt="Sao Diêm Vương chụp từ khoảng cách 35.445 km" loading="lazy" /><figcaption>Sao Diêm Vương chụp từ khoảng cách 35.445 km. <span class="credit">Ảnh: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Inst / <a href="https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chỉ vài tháng sau khi phóng...
 
 Tháng **8/2006**, Liên đoàn Thiên văn Quốc tế xếp Sao Diêm Vương vào nhóm **hành tinh lùn**. Khi New Horizons rời Trái Đất, nó vẫn đang bay đến một "hành tinh". Khi đến nơi, đích đến đã đổi tên gọi.
 
+
 <!-- auto-img -->
-<figure><img src="/images/new-horizons-va-buc-anh-trai-tim-tren-sao-diem-vuong/3.png" alt="This image, taken by NASA’s New Horizons spacecraft on July 14, 2015, is the most accurate natural color image of Pluto." loading="lazy" /><figcaption>This image, taken by NASA’s New Horizons spacecraft on July 14, 2015, is the most accurate natural color image of Pluto. <span class="credit">Ảnh: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Inst / <a href="https://commons.wikimedia.org/wiki/File:This_image,_taken_by_New_Horizons_on_July_14,_2015,_is_the_most_accurate_natural_color_image_of_Pluto.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/new-horizons-va-buc-anh-trai-tim-tren-sao-diem-vuong/3.png" alt="Ảnh màu tự nhiên chính xác nhất của Sao Diêm Vương" loading="lazy" /><figcaption>Ảnh màu tự nhiên chính xác nhất của Sao Diêm Vương. <span class="credit">Ảnh: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Inst / <a href="https://commons.wikimedia.org/wiki/File:This_image,_taken_by_New_Horizons_on_July_14,_2015,_is_the_most_accurate_natural_color_image_of_Pluto.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## "Trái tim" của Sao Diêm Vương

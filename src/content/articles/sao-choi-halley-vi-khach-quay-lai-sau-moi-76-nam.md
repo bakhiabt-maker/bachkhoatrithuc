@@ -17,19 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Giotto_(spacecraft)
 images:
   - src: /images/sao-choi-halley-vi-khach-quay-lai-sau-moi-76-nam/1.jpg
-    alt: C-141 Kuiper Airborne Imagery of Comet Halley (New Zealand Expedition) PHOTO CREDIT Photo taken with equipment designed, mounted on the head
+    alt: Sao chổi Halley chụp từ đài quan sát trên máy bay năm 1986
     author: NASA/Kuiper Airborne Observatory
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Comet_Halley_ARC-1986-AC86-0720-4~orig.jpg
   - src: /images/sao-choi-halley-vi-khach-quay-lai-sau-moi-76-nam/2.jpg
-    alt: Comet 1P/Halley as taken March 8, 1986 by W.
+    alt: Sao chổi Halley ngày 8/3/1986
     author: NASA/W. Liller
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg
   - src: /images/sao-choi-halley-vi-khach-quay-lai-sau-moi-76-nam/3.jpg
-    alt: Halley's Comet January 10, 1986
+    alt: Sao chổi Halley ngày 10/1/1986
     author: Doug West
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -47,8 +47,9 @@ Halley kết luận đây là **cùng một sao chổi** quay quanh Mặt Trời
 
 Halley mất năm 1742, không kịp chứng kiến. Đêm Giáng sinh năm **1758**, một nông dân và nhà thiên văn nghiệp dư người Đức phát hiện sao chổi đúng như dự đoán. Sao chổi được đặt theo tên ông, và lời tiên đoán trở thành một trong những bằng chứng mạnh mẽ cho **cơ học Newton**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/sao-choi-halley-vi-khach-quay-lai-sau-moi-76-nam/2.jpg" alt="Comet 1P/Halley as taken March 8, 1986 by W." loading="lazy" /><figcaption>Comet 1P/Halley as taken March 8, 1986 by W. <span class="credit">Ảnh: NASA/W. Liller / <a href="https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/sao-choi-halley-vi-khach-quay-lai-sau-moi-76-nam/2.jpg" alt="Sao chổi Halley ngày 8/3/1986" loading="lazy" /><figcaption>Sao chổi Halley ngày 8/3/1986. <span class="credit">Ảnh: NASA/W. Liller / <a href="https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Xuất hiện trong lịch sử
@@ -60,8 +61,9 @@ Sao chổi Halley đã được ghi chép từ rất lâu:
 - Năm **1301**, họa sĩ Ý **Giotto** có lẽ đã lấy cảm hứng từ sao chổi này để vẽ **ngôi sao Bethlehem** trong bức tranh "Sự tôn thờ của các nhà thông thái".
 - Nhà văn **Mark Twain** sinh năm **1835** khi sao chổi xuất hiện. Ông từng nói mình sẽ "ra đi cùng nó". Ông mất năm **1910**, đúng một ngày sau khi sao chổi đi qua điểm gần Mặt Trời nhất.
 
+
 <!-- auto-img -->
-<figure><img src="/images/sao-choi-halley-vi-khach-quay-lai-sau-moi-76-nam/3.jpg" alt="Halley's Comet January 10, 1986" loading="lazy" /><figcaption>Halley's Comet January 10, 1986. <span class="credit">Ảnh: Doug West / <a href="https://commons.wikimedia.org/wiki/File:Halleys_Comet_01_10_1986.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/sao-choi-halley-vi-khach-quay-lai-sau-moi-76-nam/3.jpg" alt="Sao chổi Halley ngày 10/1/1986" loading="lazy" /><figcaption>Sao chổi Halley ngày 10/1/1986. <span class="credit">Ảnh: Doug West / <a href="https://commons.wikimedia.org/wiki/File:Halleys_Comet_01_10_1986.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nỗi sợ năm 1910

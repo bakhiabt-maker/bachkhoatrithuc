@@ -15,26 +15,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Meissner_effect
 images:
   - src: /images/sieu-dan-la-gi-khi-dong-dien-chay-mai-khong-mat-nang-luong/1.jpg
-    alt: levitation of a magnet on top of a superconductor of cuprate type YBa2Cu3O7 cooled at -196°C.
+    alt: Nam châm lơ lửng trên vật liệu siêu dẫn được làm lạnh tới -196°C
     author: Julien Bobroff ( user:Jubobroff ), Frederic Bouquet ( user:Fbouquet ), Jeffrey Q
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Levitation_of_a_magnet_on_top_of_a_superconductor_2.jpg
   - src: /images/sieu-dan-la-gi-khi-dong-dien-chay-mai-khong-mat-nang-luong/2.jpg
-    alt: levitation of a magnet in a ring made of a superconductor of cuprate type YBa2Cu3O7 cooled at -196°C.
+    alt: Nam châm lơ lửng trong vòng siêu dẫn
     author: Julien Bobroff ( user:Jubobroff ), Frederic Bouquet ( user:Fbouquet ), LPS , Ors
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Superconductor_ring_and_magnet_in_levitation.JPG
-  - src: /images/sieu-dan-la-gi-khi-dong-dien-chay-mai-khong-mat-nang-luong/3.png
-    alt: The above picture tells how two superconductors in the maglev can be pretended to be a normal magnet.
-    author: Jerine Victor
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Superconductor_in_SC_Maglev_(3).png
 ---
 
 Dây điện bình thường luôn có **điện trở**: một phần năng lượng biến thành nhiệt khi dòng điện chạy qua. Nhưng có những vật liệu, khi được làm lạnh đủ sâu, điện trở bỗng rơi về đúng bằng **0**. Đó là hiện tượng siêu dẫn.
@@ -45,8 +38,9 @@ Nhà vật lý Hà Lan **Heike Kamerlingh Onnes** làm lạnh thủy ngân bằn
 
 Trong các thí nghiệm sau này, người ta cho dòng điện chạy trong một vòng dây siêu dẫn và thấy nó vẫn chạy sau nhiều năm mà gần như không suy giảm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/sieu-dan-la-gi-khi-dong-dien-chay-mai-khong-mat-nang-luong/2.jpg" alt="levitation of a magnet in a ring made of a superconductor of cuprate type YBa2Cu3O7 cooled at -196°C." loading="lazy" /><figcaption>levitation of a magnet in a ring made of a superconductor of cuprate type YBa2Cu3O7 cooled at -196°C. <span class="credit">Ảnh: Julien Bobroff ( user:Jubobroff ), Frederic Bouquet ( user:Fbouquet ), LPS , Ors / <a href="https://commons.wikimedia.org/wiki/File:Superconductor_ring_and_magnet_in_levitation.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/sieu-dan-la-gi-khi-dong-dien-chay-mai-khong-mat-nang-luong/2.jpg" alt="Nam châm lơ lửng trong vòng siêu dẫn" loading="lazy" /><figcaption>Nam châm lơ lửng trong vòng siêu dẫn. <span class="credit">Ảnh: Julien Bobroff ( user:Jubobroff ), Frederic Bouquet ( user:Fbouquet ), LPS , Ors / <a href="https://commons.wikimedia.org/wiki/File:Superconductor_ring_and_magnet_in_levitation.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hiệu ứng Meissner: nam châm lơ lửng
@@ -55,9 +49,6 @@ Siêu dẫn không chỉ là "không có điện trở". Vật liệu siêu dẫ
 
 Nhờ đó, một viên nam châm đặt trên tấm siêu dẫn được làm lạnh sẽ **bay lơ lửng** trong không khí. Đây là thí nghiệm nổi tiếng thường thấy trong các bảo tàng khoa học.
 
-<!-- auto-img -->
-<figure><img src="/images/sieu-dan-la-gi-khi-dong-dien-chay-mai-khong-mat-nang-luong/3.png" alt="The above picture tells how two superconductors in the maglev can be pretended to be a normal magnet." loading="lazy" /><figcaption>The above picture tells how two superconductors in the maglev can be pretended to be a normal magnet. <span class="credit">Ảnh: Jerine Victor / <a href="https://commons.wikimedia.org/wiki/File:Superconductor_in_SC_Maglev_(3).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Siêu dẫn "nhiệt độ cao"
 

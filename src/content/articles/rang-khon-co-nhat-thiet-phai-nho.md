@@ -15,20 +15,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Impacted_wisdom_teeth
 images:
   - src: /images/rang-khon-co-nhat-thiet-phai-nho/1.jpg
-    alt: RVG / Intraoral Periapical Xray of Impacted Lower Left Third Molar No.
+    alt: Phim X-quang răng khôn hàm dưới mọc lệch, bị kẹt
     author: Nizil Shah
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Impacted_Wisdom_Tooth_aka_Lower_Left_Third_Molar_38_RVG_IOPA_Xray.jpg
   - src: /images/rang-khon-co-nhat-thiet-phai-nho/2.jpg
-    alt: Dental X-rays, showing improperly growned wisdom teeth.
+    alt: Phim X-quang cho thấy răng khôn mọc không đúng hướng
     author: Dmitry G
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Dental_X-rays.JPG
   - src: /images/rang-khon-co-nhat-thiet-phai-nho/3.jpg
-    alt: The upper left (picture right) and upper right (picture left) wisdom tooth are distoangularly impacted.
+    alt: Răng khôn hàm trên mọc lệch về phía sau
     author: Ka-ho Chu uploaded by R-E-AL ( talk | contribs | Gallery ) (German Wikipedia)
     license: Public domain
     source: Wikimedia Commons
@@ -47,8 +47,9 @@ Răng khôn có thể:
 - **Mọc ngầm** nằm hoàn toàn hoặc một phần dưới nướu, dưới xương.
 - **Mọc kẹt** chỉ nhú một phần, tạo túi lợi dễ giắt thức ăn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/rang-khon-co-nhat-thiet-phai-nho/2.jpg" alt="Dental X-rays, showing improperly growned wisdom teeth." loading="lazy" /><figcaption>Dental X-rays, showing improperly growned wisdom teeth. <span class="credit">Ảnh: Dmitry G / <a href="https://commons.wikimedia.org/wiki/File:Dental_X-rays.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/rang-khon-co-nhat-thiet-phai-nho/2.jpg" alt="Phim X-quang cho thấy răng khôn mọc không đúng hướng" loading="lazy" /><figcaption>Phim X-quang cho thấy răng khôn mọc không đúng hướng. <span class="credit">Ảnh: Dmitry G / <a href="https://commons.wikimedia.org/wiki/File:Dental_X-rays.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Biến chứng có thể gặp
@@ -58,8 +59,9 @@ Răng khôn có thể:
 - **Tiêu xương, đẩy lệch** các răng khác.
 - Hiếm hơn là **u nang** quanh răng mọc ngầm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/rang-khon-co-nhat-thiet-phai-nho/3.jpg" alt="The upper left (picture right) and upper right (picture left) wisdom tooth are distoangularly impacted." loading="lazy" /><figcaption>The upper left (picture right) and upper right (picture left) wisdom tooth are distoangularly impacted. <span class="credit">Ảnh: Ka-ho Chu uploaded by R-E-AL ( talk | contribs | Gallery ) (German Wikipedia) / <a href="https://commons.wikimedia.org/wiki/File:Impacted_wisdom_teeth.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/rang-khon-co-nhat-thiet-phai-nho/3.jpg" alt="Răng khôn hàm trên mọc lệch về phía sau" loading="lazy" /><figcaption>Răng khôn hàm trên mọc lệch về phía sau. <span class="credit">Ảnh: Ka-ho Chu uploaded by R-E-AL ( talk | contribs | Gallery ) (German Wikipedia) / <a href="https://commons.wikimedia.org/wiki/File:Impacted_wisdom_teeth.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Khi nào nên nhổ?

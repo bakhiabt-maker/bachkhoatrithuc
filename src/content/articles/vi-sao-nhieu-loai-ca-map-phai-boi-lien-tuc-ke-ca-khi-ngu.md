@@ -14,22 +14,15 @@ sources:
   - name: Wikipedia (English) – Great white shark
     url: https://en.wikipedia.org/wiki/Great_white_shark
 images:
-  - src: /images/vi-sao-nhieu-loai-ca-map-phai-boi-lien-tuc-ke-ca-khi-ngu/1.jpg
-    alt: Sea lion with fish
-    author: Elias Levy
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Zalophus_californianus_swimming_past_fish,_Guadalupe_Island,_Mexico_(14917375665).jpg
   - src: /images/vi-sao-nhieu-loai-ca-map-phai-boi-lien-tuc-ke-ca-khi-ngu/2.jpg
-    alt: A great white shark at Isla Guadalupe , Mexico is catching a bait of a tuna while swimming at his back.
+    alt: Cá mập trắng ở đảo Guadalupe, Mexico
     author: Brocken Inaglory
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Great_white_shark_at_his_back.JPG
   - src: /images/vi-sao-nhieu-loai-ca-map-phai-boi-lien-tuc-ke-ca-khi-ngu/3.png
-    alt: Great white shark swimming near two surfers
+    alt: Cá mập trắng bơi gần hai người lướt sóng
     author: Rex et al.
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -47,8 +40,9 @@ Cá lấy oxy từ nước nhờ **mang**. Nước phải liên tục chảy qua
 
 **2. Thông khí bằng cách bơi.** Cá mập há miệng và bơi tới, để nước tự chảy qua mang. Các loài bơi nhanh ở biển khơi như **cá mập trắng lớn, cá mập mako** và **cá mập voi** phụ thuộc chủ yếu vào cách này. Nếu dừng lại quá lâu, chúng có thể bị ngạt.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-nhieu-loai-ca-map-phai-boi-lien-tuc-ke-ca-khi-ngu/2.jpg" alt="A great white shark at Isla Guadalupe , Mexico is catching a bait of a tuna while swimming at his back." loading="lazy" /><figcaption>A great white shark at Isla Guadalupe , Mexico is catching a bait of a tuna while swimming at his back. <span class="credit">Ảnh: Brocken Inaglory / <a href="https://commons.wikimedia.org/wiki/File:Great_white_shark_at_his_back.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-nhieu-loai-ca-map-phai-boi-lien-tuc-ke-ca-khi-ngu/3.png" alt="Cá mập trắng bơi gần hai người lướt sóng" loading="lazy" /><figcaption>Cá mập trắng bơi gần hai người lướt sóng. <span class="credit">Ảnh: Rex et al. / <a href="https://commons.wikimedia.org/wiki/File:Figure_S2_Rex_et_al_White_Shark_drone.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vậy chúng ngủ thế nào?
@@ -57,9 +51,6 @@ Cá mập không ngủ như con người. Các nhà khoa học cho rằng chúng
 
 Năm 2016, một đoạn phim hiếm ghi lại **cá mập trắng lớn** bơi chậm với miệng mở, dường như đang ở trạng thái nửa tỉnh nửa mê, đi ngược dòng nước gần bờ biển Mexico để nước tự chảy qua mang.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-nhieu-loai-ca-map-phai-boi-lien-tuc-ke-ca-khi-ngu/3.png" alt="Great white shark swimming near two surfers" loading="lazy" /><figcaption>Great white shark swimming near two surfers. <span class="credit">Ảnh: Rex et al. / <a href="https://commons.wikimedia.org/wiki/File:Figure_S2_Rex_et_al_White_Shark_drone.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Không có bóng bơi
 

@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/51_Pegasi_b
 images:
   - src: /images/lam-sao-cac-nha-khoa-hoc-tim-ra-hanh-tinh-quanh-nhung-ngoi-sao-khac/1.png
-    alt: Illustration of the transit method for the detection of extrasolar planets
+    alt: "Minh họa phương pháp quá cảnh: hành tinh đi qua làm ngôi sao mờ đi"
     author: Hans Deeg
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Exoplanet_transit_detection.png
   - src: /images/lam-sao-cac-nha-khoa-hoc-tim-ra-hanh-tinh-quanh-nhung-ngoi-sao-khac/2.png
-    alt: Light curve of TIC 349582831
+    alt: Đường cong ánh sáng của một ngôi sao khi có hành tinh đi qua
     author: Dmytro Tvardovskyi
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Exoplanet_transit_tess_lightcurve.png
   - src: /images/lam-sao-cac-nha-khoa-hoc-tim-ra-hanh-tinh-quanh-nhung-ngoi-sao-khac/3.png
-    alt: "Discovery Alert: Webb has captured the first clear evidence of carbon dioxide (CO2) in the atmosphere of a planet outside of our solar syste"
+    alt: Kính James Webb phát hiện CO₂ trong khí quyển một hành tinh ngoài Hệ Mặt Trời
     author: NASA's James Webb Space Telescope
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -47,8 +47,9 @@ Một hành tinh không tự phát sáng, chỉ phản chiếu ánh sáng ngôi 
 
 Vì thế, các nhà thiên văn dùng những cách gián tiếp.
 
+
 <!-- auto-img -->
-<figure><img src="/images/lam-sao-cac-nha-khoa-hoc-tim-ra-hanh-tinh-quanh-nhung-ngoi-sao-khac/2.png" alt="Light curve of TIC 349582831" loading="lazy" /><figcaption>Light curve of TIC 349582831. <span class="credit">Ảnh: Dmytro Tvardovskyi / <a href="https://commons.wikimedia.org/wiki/File:Exoplanet_transit_tess_lightcurve.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/lam-sao-cac-nha-khoa-hoc-tim-ra-hanh-tinh-quanh-nhung-ngoi-sao-khac/2.png" alt="Đường cong ánh sáng của một ngôi sao khi có hành tinh đi qua" loading="lazy" /><figcaption>Đường cong ánh sáng của một ngôi sao khi có hành tinh đi qua. <span class="credit">Ảnh: Dmytro Tvardovskyi / <a href="https://commons.wikimedia.org/wiki/File:Exoplanet_transit_tess_lightcurve.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Phương pháp quá cảnh: chờ ngôi sao "chớp"
@@ -60,8 +61,9 @@ Khi một hành tinh đi ngang qua giữa ngôi sao và Trái Đất, nó che b�
 
 Kính **Kepler** (2009–2018) theo dõi khoảng 150.000 ngôi sao cùng lúc và phát hiện hàng nghìn hành tinh bằng cách này. Hiện nay kính **TESS** tiếp tục quét gần như toàn bộ bầu trời.
 
+
 <!-- auto-img -->
-<figure><img src="/images/lam-sao-cac-nha-khoa-hoc-tim-ra-hanh-tinh-quanh-nhung-ngoi-sao-khac/3.png" alt="Discovery Alert: Webb has captured the first clear evidence of carbon dioxide (CO2) in the atmosphere of a planet outside of our solar syste" loading="lazy" /><figcaption>Discovery Alert: Webb has captured the first clear evidence of carbon dioxide (CO2) in the atmosphere of a planet outside of our solar syste. <span class="credit">Ảnh: NASA's James Webb Space Telescope / <a href="https://commons.wikimedia.org/wiki/File:Hot_Gas_Giant_Exoplanet_WASP-39_b_(NIRSpec_Transit_Light_Curves).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/lam-sao-cac-nha-khoa-hoc-tim-ra-hanh-tinh-quanh-nhung-ngoi-sao-khac/3.png" alt="Kính James Webb phát hiện CO₂ trong khí quyển một hành tinh ngoài Hệ Mặt Trời" loading="lazy" /><figcaption>Kính James Webb phát hiện CO₂ trong khí quyển một hành tinh ngoài Hệ Mặt Trời. <span class="credit">Ảnh: NASA's James Webb Space Telescope / <a href="https://commons.wikimedia.org/wiki/File:Hot_Gas_Giant_Exoplanet_WASP-39_b_(NIRSpec_Transit_Light_Curves).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Phương pháp vận tốc xuyên tâm: ngôi sao "lắc lư"

@@ -15,20 +15,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week
 images:
   - src: /images/vi-sao-mot-tuan-co-7-ngay/1.jpg
-    alt: A diary of space and weather observations from the year 323-322 BC that records the death of Alexander the Great , referring to him simply a
+    alt: Nhật ký thiên văn của người Babylon năm 323–322 TCN, ghi lại cái chết của Alexander Đại đế
     author: Shaunnol
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Babylonian_astronomical_diary_recording_the_death_of_Alexander_the_Great_(British_Museum).jpg
   - src: /images/vi-sao-mot-tuan-co-7-ngay/2.jpg
-    alt: Exhibit in the Oriental Institute Museum, University of Chicago, Chicago, Illinois, USA.
+    alt: Hiện vật tại Bảo tàng Viện Phương Đông, Đại học Chicago
     author: Daderot
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Tablet_giving_daily_motion_of_the_sun_for_Seleucid_year_124,_187-186_BC_-_Oriental_Institute_Museum,_University_of_Chicago_-_DSC07190.JPG
   - src: /images/vi-sao-mot-tuan-co-7-ngay/3.jpg
-    alt: Fragment of a tablet from the astrological series MUL.APIN, "Constellation of the plow", Neo Babylonian period.
+    alt: Mảnh phiến đất sét thuộc bộ chiêm tinh MUL.APIN của Babylon
     author: Zunkir
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -44,8 +44,9 @@ Người **Babylon** ở Lưỡng Hà cổ đại là những nhà quan sát b�
 
 Thêm vào đó, chu kỳ Mặt Trăng khoảng **29,5 ngày** có thể chia thành **bốn pha** (trăng non, thượng huyền, trăng tròn, hạ huyền), mỗi pha khoảng **7 ngày**. Người Babylon đã có những ngày đặc biệt rơi vào khoảng mỗi bảy ngày theo tuần trăng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-mot-tuan-co-7-ngay/2.jpg" alt="Exhibit in the Oriental Institute Museum, University of Chicago, Chicago, Illinois, USA." loading="lazy" /><figcaption>Exhibit in the Oriental Institute Museum, University of Chicago, Chicago, Illinois, USA. <span class="credit">Ảnh: Daderot / <a href="https://commons.wikimedia.org/wiki/File:Tablet_giving_daily_motion_of_the_sun_for_Seleucid_year_124,_187-186_BC_-_Oriental_Institute_Museum,_University_of_Chicago_-_DSC07190.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-mot-tuan-co-7-ngay/2.jpg" alt="Hiện vật tại Bảo tàng Viện Phương Đông, Đại học Chicago" loading="lazy" /><figcaption>Hiện vật tại Bảo tàng Viện Phương Đông, Đại học Chicago. <span class="credit">Ảnh: Daderot / <a href="https://commons.wikimedia.org/wiki/File:Tablet_giving_daily_motion_of_the_sun_for_Seleucid_year_124,_187-186_BC_-_Oriental_Institute_Museum,_University_of_Chicago_-_DSC07190.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Lan rộng khắp thế giới
@@ -54,8 +55,9 @@ Thêm vào đó, chu kỳ Mặt Trăng khoảng **29,5 ngày** có thể chia th
 - Người **La Mã** ban đầu dùng chu kỳ 8 ngày, rồi dần chấp nhận tuần 7 ngày. Năm **321**, hoàng đế **Constantine** chính thức quy định Chủ nhật là ngày nghỉ.
 - Từ đó, tuần 7 ngày lan ra khắp thế giới qua thương mại, tôn giáo và lịch Gregory.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-mot-tuan-co-7-ngay/3.jpg" alt="Fragment of a tablet from the astrological series MUL.APIN, &quot;Constellation of the plow&quot;, Neo Babylonian period." loading="lazy" /><figcaption>Fragment of a tablet from the astrological series MUL.APIN, &quot;Constellation of the plow&quot;, Neo Babylonian period. <span class="credit">Ảnh: Zunkir / <a href="https://commons.wikimedia.org/wiki/File:Fragment_MUL_APIN_AO_7540.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-mot-tuan-co-7-ngay/3.jpg" alt="Mảnh phiến đất sét thuộc bộ chiêm tinh MUL.APIN của Babylon" loading="lazy" /><figcaption>Mảnh phiến đất sét thuộc bộ chiêm tinh MUL.APIN của Babylon. <span class="credit">Ảnh: Zunkir / <a href="https://commons.wikimedia.org/wiki/File:Fragment_MUL_APIN_AO_7540.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tên các ngày bắt nguồn từ hành tinh

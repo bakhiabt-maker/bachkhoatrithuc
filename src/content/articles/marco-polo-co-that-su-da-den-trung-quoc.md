@@ -15,19 +15,19 @@ sources:
     url: https://en.wikipedia.org/wiki/The_Travels_of_Marco_Polo
 images:
   - src: /images/marco-polo-co-that-su-da-den-trung-quoc/1.jpg
-    alt: Illustration from Le livre des merveilles de Marco Polo ("The Adventures of Marco Polo").
+    alt: Tranh minh họa trong sách "Những điều kỳ diệu" của Marco Polo
     author: Maître de Boucicaut et Maître de Mazarine
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Le_livre_des_merveilles_de_Marco_Polo-pepper.jpg
   - src: /images/marco-polo-co-that-su-da-den-trung-quoc/2.png
-    alt: The travels of Odorico da Pordenone OFM, compiled around 1441–1480.
+    alt: Hành trình của nhà truyền giáo Odorico da Pordenone
     author: Own work, based on work of Odorico da Pordenone.
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Relatio,_Odorico_da_Pordenone.png
   - src: /images/marco-polo-co-that-su-da-den-trung-quoc/3.jpg
-    alt: '"The Delta of Yangtze", an inset map from "The Sung, Liao, and Chin Dynasties, 960–1280 A.D." depicting the medieval Yangtze River Delta wit'
+    alt: Bản đồ vùng châu thổ sông Dương Tử thời Tống – Liêu – Kim
     author: Albert Herrmann & Georg Westermann
     license: Public domain
     source: Wikimedia Commons
@@ -42,8 +42,9 @@ Năm **1298**, trong cuộc chiến giữa Venice và Genoa, Marco Polo bị b�
 
 Cuốn sách nhanh chóng được chép tay, dịch ra nhiều thứ tiếng và lan truyền khắp châu Âu.
 
+
 <!-- auto-img -->
-<figure><img src="/images/marco-polo-co-that-su-da-den-trung-quoc/2.png" alt="The travels of Odorico da Pordenone OFM, compiled around 1441–1480." loading="lazy" /><figcaption>The travels of Odorico da Pordenone OFM, compiled around 1441–1480. <span class="credit">Ảnh: Own work, based on work of Odorico da Pordenone. / <a href="https://commons.wikimedia.org/wiki/File:Relatio,_Odorico_da_Pordenone.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/marco-polo-co-that-su-da-den-trung-quoc/2.png" alt="Hành trình của nhà truyền giáo Odorico da Pordenone" loading="lazy" /><figcaption>Hành trình của nhà truyền giáo Odorico da Pordenone. <span class="credit">Ảnh: Own work, based on work of Odorico da Pordenone. / <a href="https://commons.wikimedia.org/wiki/File:Relatio,_Odorico_da_Pordenone.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những điều "khó tin"
@@ -57,8 +58,9 @@ Marco Polo kể rằng ông được **Hốt Tất Liệt**, hoàng đế nhà N
 
 Người châu Âu thời đó cho rằng ông **phóng đại**. Tương truyền khi sắp mất, bạn bè khuyên ông rút lại những điều không thật, ông đáp: "Tôi còn chưa kể được một nửa những gì tôi đã thấy."
 
+
 <!-- auto-img -->
-<figure><img src="/images/marco-polo-co-that-su-da-den-trung-quoc/3.jpg" alt="&quot;The Delta of Yangtze&quot;, an inset map from &quot;The Sung, Liao, and Chin Dynasties, 960–1280 A.D.&quot; depicting the medieval Yangtze River Delta wit" loading="lazy" /><figcaption>&quot;The Delta of Yangtze&quot;, an inset map from &quot;The Sung, Liao, and Chin Dynasties, 960–1280 A.D.&quot; depicting the medieval Yangtze River Delta wit. <span class="credit">Ảnh: Albert Herrmann &amp; Georg Westermann / <a href="https://commons.wikimedia.org/wiki/File:The_Delta_of_Yangtse.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/marco-polo-co-that-su-da-den-trung-quoc/3.jpg" alt="Bản đồ vùng châu thổ sông Dương Tử thời Tống – Liêu – Kim" loading="lazy" /><figcaption>Bản đồ vùng châu thổ sông Dương Tử thời Tống – Liêu – Kim. <span class="credit">Ảnh: Albert Herrmann &amp; Georg Westermann / <a href="https://commons.wikimedia.org/wiki/File:The_Delta_of_Yangtse.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những nghi ngờ

@@ -17,13 +17,13 @@ sources:
     url: https://en.wikipedia.org/wiki/Anal_gland
 images:
   - src: /images/vi-sao-cho-thich-ngui-mong-nhau-khi-gap-mat/1.jpg
-    alt: Two dogs, one a shih-tzu and one of indeterminate breed, greeting one another.
+    alt: Hai chú chó chào hỏi nhau bằng cách ngửi
     author: No machine-readable author provided. Visviva assumed (based on copyright claims)
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Twodogs_sniffing.jpg
   - src: /images/vi-sao-cho-thich-ngui-mong-nhau-khi-gap-mat/2.jpg
-    alt: A little nose-to-nose communication.
+    alt: Hai chú chó "giao tiếp" mũi chạm mũi
     author: Jon Hurd
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -41,8 +41,9 @@ Khứu giác của chó nhạy hơn con người **hàng chục nghìn lần**:
 - Vùng não xử lý mùi của chó lớn hơn rất nhiều so với con người, tính theo tỷ lệ.
 - Chó còn có **cơ quan Jacobson** (cơ quan lá mía) ở vòm miệng, chuyên phát hiện **pheromone**, những tín hiệu hóa học giao tiếp giữa các cá thể cùng loài.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-cho-thich-ngui-mong-nhau-khi-gap-mat/2.jpg" alt="A little nose-to-nose communication." loading="lazy" /><figcaption>A little nose-to-nose communication. <span class="credit">Ảnh: Jon Hurd / <a href="https://commons.wikimedia.org/wiki/File:What_Kind_of_Dane_Are_You%3F.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-cho-thich-ngui-mong-nhau-khi-gap-mat/2.jpg" alt="Hai chú chó &quot;giao tiếp&quot; mũi chạm mũi" loading="lazy" /><figcaption>Hai chú chó &quot;giao tiếp&quot; mũi chạm mũi. <span class="credit">Ảnh: Jon Hurd / <a href="https://commons.wikimedia.org/wiki/File:What_Kind_of_Dane_Are_You%3F.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## "Danh thiếp" hóa học

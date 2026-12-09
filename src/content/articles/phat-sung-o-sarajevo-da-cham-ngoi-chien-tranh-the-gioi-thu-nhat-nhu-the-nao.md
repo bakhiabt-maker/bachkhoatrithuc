@@ -17,20 +17,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Causes_of_World_War_I
 images:
   - src: /images/phat-sung-o-sarajevo-da-cham-ngoi-chien-tranh-the-gioi-thu-nhat-nhu-the-nao/1.jpg
-    alt: Official report of the incidents in June 28, 1914.
+    alt: Báo cáo chính thức về vụ ám sát ngày 28/6/1914
     author: Sarajevo Archive
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:1914_Sarajevo_assassination_map.jpg
   - src: /images/phat-sung-o-sarajevo-da-cham-ngoi-chien-tranh-the-gioi-thu-nhat-nhu-the-nao/2.jpg
-    alt: Franz Ferdinand and his wife Sophie leave the Sarajevo Guildhall after reading a speech on June 28 1914.
+    alt: Thái tử Franz Ferdinand và vợ rời tòa thị chính Sarajevo ngày 28/6/1914
     author: Walter Tausch
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Postcard_for_the_assassination_of_Archduke_Franz_Ferdinand_in_Sarajevo.jpg
   - src: /images/phat-sung-o-sarajevo-da-cham-ngoi-chien-tranh-the-gioi-thu-nhat-nhu-the-nao/3.jpg
-    alt: Aftermath of attack on Archduke Franz Ferdinand in Sarajewo
+    alt: Hiện trường sau vụ ám sát Thái tử Franz Ferdinand
     author: Csh012
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -48,8 +48,9 @@ Sau buổi tiếp đón ở tòa thị chính, Thái tử quyết định đến
 
 Tình cờ, đúng chỗ đó, **Gavrilo Princip**, một thanh niên 19 tuổi người Serbia ở Bosnia trong nhóm ám sát, đang đứng gần một cửa hàng. Anh ta bước tới và bắn hai phát. Cả Thái tử và vợ đều tử vong.
 
+
 <!-- auto-img -->
-<figure><img src="/images/phat-sung-o-sarajevo-da-cham-ngoi-chien-tranh-the-gioi-thu-nhat-nhu-the-nao/2.jpg" alt="Franz Ferdinand and his wife Sophie leave the Sarajevo Guildhall after reading a speech on June 28 1914." loading="lazy" /><figcaption>Franz Ferdinand and his wife Sophie leave the Sarajevo Guildhall after reading a speech on June 28 1914. <span class="credit">Ảnh: Walter Tausch / <a href="https://commons.wikimedia.org/wiki/File:Postcard_for_the_assassination_of_Archduke_Franz_Ferdinand_in_Sarajevo.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/phat-sung-o-sarajevo-da-cham-ngoi-chien-tranh-the-gioi-thu-nhat-nhu-the-nao/2.jpg" alt="Thái tử Franz Ferdinand và vợ rời tòa thị chính Sarajevo ngày 28/6/1914" loading="lazy" /><figcaption>Thái tử Franz Ferdinand và vợ rời tòa thị chính Sarajevo ngày 28/6/1914. <span class="credit">Ảnh: Walter Tausch / <a href="https://commons.wikimedia.org/wiki/File:Postcard_for_the_assassination_of_Archduke_Franz_Ferdinand_in_Sarajevo.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao một vụ ám sát lại dẫn tới thế chiến?
@@ -61,8 +62,9 @@ Vụ ám sát chỉ là **"tia lửa"**. Châu Âu khi đó đã như một **"t
 - **Tranh giành thuộc địa** và ảnh hưởng.
 - **Hệ thống liên minh** chằng chịt.
 
+
 <!-- auto-img -->
-<figure><img src="/images/phat-sung-o-sarajevo-da-cham-ngoi-chien-tranh-the-gioi-thu-nhat-nhu-the-nao/3.jpg" alt="Aftermath of attack on Archduke Franz Ferdinand in Sarajewo" loading="lazy" /><figcaption>Aftermath of attack on Archduke Franz Ferdinand in Sarajewo. <span class="credit">Ảnh: Csh012 / <a href="https://commons.wikimedia.org/wiki/File:Assassination_of_Archduke_Franz_Ferdinand_1914.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/phat-sung-o-sarajevo-da-cham-ngoi-chien-tranh-the-gioi-thu-nhat-nhu-the-nao/3.jpg" alt="Hiện trường sau vụ ám sát Thái tử Franz Ferdinand" loading="lazy" /><figcaption>Hiện trường sau vụ ám sát Thái tử Franz Ferdinand. <span class="credit">Ảnh: Csh012 / <a href="https://commons.wikimedia.org/wiki/File:Assassination_of_Archduke_Franz_Ferdinand_1914.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hiệu ứng domino

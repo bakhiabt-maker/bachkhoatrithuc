@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Lidar
 images:
   - src: /images/xe-tu-lai-nhin-duong-bang-nhung-giac-quan-nao/1.jpg
-    alt: A Waymo self-driving car on the road in Mountain View.
+    alt: Xe tự lái Waymo trên đường ở Mountain View, Mỹ
     author: Grendelkhan
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_front_view.gk.jpg
   - src: /images/xe-tu-lai-nhin-duong-bang-nhung-giac-quan-nao/2.jpg
-    alt: Curious to see these around in San Francisco.
+    alt: Xe tự lái chạy trên phố San Francisco
     author: Daniel Ramirez from Honolulu, USA
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car._(52194843144).jpg
   - src: /images/xe-tu-lai-nhin-duong-bang-nhung-giac-quan-nao/3.jpg
-    alt: Self-driving car, Miami, Florida
+    alt: Xe tự lái ở Miami, Mỹ
     author: Phillip Pessar
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -43,16 +43,18 @@ Người lái xe dùng mắt, tai và kinh nghiệm. Xe tự lái thì dùng m�
 
 Camera giúp xe đọc **biển báo, đèn giao thông, vạch kẻ đường** và nhận ra người đi bộ. Nhược điểm là camera kém hiệu quả khi trời tối, mưa to, sương mù hoặc bị lóa nắng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/xe-tu-lai-nhin-duong-bang-nhung-giac-quan-nao/2.jpg" alt="Curious to see these around in San Francisco." loading="lazy" /><figcaption>Curious to see these around in San Francisco. <span class="credit">Ảnh: Daniel Ramirez from Honolulu, USA / <a href="https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car._(52194843144).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/xe-tu-lai-nhin-duong-bang-nhung-giac-quan-nao/2.jpg" alt="Xe tự lái chạy trên phố San Francisco" loading="lazy" /><figcaption>Xe tự lái chạy trên phố San Francisco. <span class="credit">Ảnh: Daniel Ramirez from Honolulu, USA / <a href="https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car._(52194843144).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Radar: nhìn xuyên mưa
 
 Radar phát **sóng vô tuyến** và đo sóng dội lại để biết khoảng cách và tốc độ của xe phía trước. Radar hoạt động tốt trong thời tiết xấu và đã có mặt trên nhiều ô tô thường với tính năng **ga tự động thích ứng**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/xe-tu-lai-nhin-duong-bang-nhung-giac-quan-nao/3.jpg" alt="Self-driving car, Miami, Florida" loading="lazy" /><figcaption>Self-driving car, Miami, Florida. <span class="credit">Ảnh: Phillip Pessar / <a href="https://commons.wikimedia.org/wiki/File:Waymo_Self_Driving_Car_in_West_Miami.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/xe-tu-lai-nhin-duong-bang-nhung-giac-quan-nao/3.jpg" alt="Xe tự lái ở Miami, Mỹ" loading="lazy" /><figcaption>Xe tự lái ở Miami, Mỹ. <span class="credit">Ảnh: Phillip Pessar / <a href="https://commons.wikimedia.org/wiki/File:Waymo_Self_Driving_Car_in_West_Miami.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Lidar: quét laser 3D

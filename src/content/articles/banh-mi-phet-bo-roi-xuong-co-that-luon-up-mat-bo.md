@@ -15,26 +15,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Murphy%27s_law
 images:
   - src: /images/banh-mi-phet-bo-roi-xuong-co-that-luon-up-mat-bo/1.jpg
-    alt: Murphy's law in action.
+    alt: Lát bánh mì rơi úp mặt phết xuống sàn – "định luật Murphy" trong đời thường
     author: EgoVolo
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:LA_LEY_DE_MURPHY.jpg
   - src: /images/banh-mi-phet-bo-roi-xuong-co-that-luon-up-mat-bo/2.jpg
-    alt: Toast, toasted
+    alt: Bánh mì nướng vàng giòn
     author: Rainer Z ...
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Toast-2.jpg
-  - src: /images/banh-mi-phet-bo-roi-xuong-co-that-luon-up-mat-bo/3.jpg
-    alt: Honey Butter Toast with Sea Salt
-    author: Andy Li
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Honey_Butter_Toast_with_Sea_Salt_-_Ikigai_Coffee_2025-02-23.jpg
 ---
 
 "Cái gì có thể hỏng thì sẽ hỏng" là nội dung của **luật Murphy** nổi tiếng. Ví dụ kinh điển nhất: lát bánh mì phết bơ rơi khỏi bàn **luôn úp mặt bơ** xuống sàn. Liệu đây chỉ là cảm giác xui xẻo hay có cơ sở khoa học?
@@ -43,8 +36,9 @@ images:
 
 Nhiều người nghĩ lớp bơ làm mặt đó nặng hơn nên úp xuống. Thực tế, lớp bơ rất mỏng, chỉ làm thay đổi trọng lượng không đáng kể. Bí mật nằm ở **chuyển động quay**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/banh-mi-phet-bo-roi-xuong-co-that-luon-up-mat-bo/2.jpg" alt="Toast, toasted" loading="lazy" /><figcaption>Toast, toasted. <span class="credit">Ảnh: Rainer Z ... / <a href="https://commons.wikimedia.org/wiki/File:Toast-2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/banh-mi-phet-bo-roi-xuong-co-that-luon-up-mat-bo/2.jpg" alt="Bánh mì nướng vàng giòn" loading="lazy" /><figcaption>Bánh mì nướng vàng giòn. <span class="credit">Ảnh: Rainer Z ... / <a href="https://commons.wikimedia.org/wiki/File:Toast-2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vật lý của lát bánh mì
@@ -59,9 +53,6 @@ Khi lát bánh mì trượt khỏi mép bàn:
 
 Kết quả: lát bánh ban đầu ngửa mặt bơ lên, sau nửa vòng quay sẽ **úp mặt bơ xuống**. Đó không phải xui xẻo, mà là vật lý.
 
-<!-- auto-img -->
-<figure><img src="/images/banh-mi-phet-bo-roi-xuong-co-that-luon-up-mat-bo/3.jpg" alt="Honey Butter Toast with Sea Salt" loading="lazy" /><figcaption>Honey Butter Toast with Sea Salt. <span class="credit">Ảnh: Andy Li / <a href="https://commons.wikimedia.org/wiki/File:Honey_Butter_Toast_with_Sea_Salt_-_Ikigai_Coffee_2025-02-23.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Thử nghiệm thực tế
 

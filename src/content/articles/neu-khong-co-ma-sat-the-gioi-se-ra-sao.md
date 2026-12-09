@@ -3,7 +3,7 @@ title: Nếu không có ma sát, thế giới sẽ ra sao?
 description: Ma sát khiến xe hao xăng và máy móc mòn hỏng. Nhưng nếu ma sát biến mất, ta không thể đi bộ, cầm nắm hay thậm chí buộc dây giày.
 date: 2026-12-08
 category: khoa-hoc
-imageQuery: friction tire road
+imageQuery: tire tread friction road
 tags:
   - ma sát
   - vật lý
@@ -13,14 +13,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Friction
   - name: Wikipedia (English) – Leonardo da Vinci
     url: https://en.wikipedia.org/wiki/Leonardo_da_Vinci
-images:
-  - src: /images/neu-khong-co-ma-sat-the-gioi-se-ra-sao/1.jpg
-    alt: "Identifier: railwaylocomotiv15newy Title: Railway and locomotive engineering : a practical journal of railway motive power and rolling stock"
-    author: Internet Archive Book Images
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Image_from_page_8_of_%22Railway_and_locomotive_engineering_-_a_practical_journal_of_railway_motive_power_and_rolling_stock%22_(1901).jpg
 ---
 
 Ma sát thường bị coi là "kẻ phá hoại": nó làm mòn lốp xe, đế giày, khiến máy móc nóng lên và tốn năng lượng. Nhưng hãy tưởng tượng một ngày ma sát biến mất, bạn sẽ thấy nó quan trọng đến mức nào.

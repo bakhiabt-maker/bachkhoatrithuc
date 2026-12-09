@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Allotropes_of_carbon
 images:
   - src: /images/kim-cuong-va-than-chi-deu-la-carbon-vi-sao-mot-cung-mot-mem/1.jpg
-    alt: Diamond and graphite samples with their respective structures.
+    alt: Mẫu kim cương và than chì cùng cấu trúc nguyên tử của chúng
     author: User:Itub
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Diamond_and_graphite.jpg
   - src: /images/kim-cuong-va-than-chi-deu-la-carbon-vi-sao-mot-cung-mot-mem/2.jpg
-    alt: Graphite is most commonly a minor disseminated mineral in metamorphic rocks.
+    alt: Than chì trong đá biến chất
     author: Darla Sondrol
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Graphite_(GeoDIL_number_-_913).jpg
   - src: /images/kim-cuong-va-than-chi-deu-la-carbon-vi-sao-mot-cung-mot-mem/3.jpg
-    alt: Diamond crystal from Russia.
+    alt: Tinh thể kim cương từ Nga
     author: James St. John
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -48,8 +48,9 @@ Trong kim cương, mỗi nguyên tử carbon liên kết với **bốn nguyên t
 
 Muốn làm xước kim cương, bạn phải bẻ gãy hàng loạt liên kết cùng lúc. Vì vậy, kim cương đứng đầu **thang độ cứng Mohs** với điểm 10, và được dùng làm mũi khoan, lưỡi cưa cắt đá.
 
+
 <!-- auto-img -->
-<figure><img src="/images/kim-cuong-va-than-chi-deu-la-carbon-vi-sao-mot-cung-mot-mem/2.jpg" alt="Graphite is most commonly a minor disseminated mineral in metamorphic rocks." loading="lazy" /><figcaption>Graphite is most commonly a minor disseminated mineral in metamorphic rocks. <span class="credit">Ảnh: Darla Sondrol / <a href="https://commons.wikimedia.org/wiki/File:Graphite_(GeoDIL_number_-_913).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/kim-cuong-va-than-chi-deu-la-carbon-vi-sao-mot-cung-mot-mem/2.jpg" alt="Than chì trong đá biến chất" loading="lazy" /><figcaption>Than chì trong đá biến chất. <span class="credit">Ảnh: Darla Sondrol / <a href="https://commons.wikimedia.org/wiki/File:Graphite_(GeoDIL_number_-_913).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Than chì: những tờ giấy chồng lên nhau
@@ -58,8 +59,9 @@ Trong than chì, mỗi nguyên tử carbon chỉ liên kết chặt với **ba n
 
 Kết quả là các lớp **trượt lên nhau** dễ dàng, như một xấp giấy. Khi ta viết, những lớp than chì mỏng bong ra và bám lên giấy. Than chì cũng dùng làm chất bôi trơn và dẫn điện tốt, nên có mặt trong pin và điện cực.
 
+
 <!-- auto-img -->
-<figure><img src="/images/kim-cuong-va-than-chi-deu-la-carbon-vi-sao-mot-cung-mot-mem/3.jpg" alt="Diamond crystal from Russia." loading="lazy" /><figcaption>Diamond crystal from Russia. <span class="credit">Ảnh: James St. John / <a href="https://commons.wikimedia.org/wiki/File:Octahedral_diamond_(Mir_Kimberlite;_Mirnyy,_Siberia,_Russia)_1_(25177430258).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/kim-cuong-va-than-chi-deu-la-carbon-vi-sao-mot-cung-mot-mem/3.jpg" alt="Tinh thể kim cương từ Nga" loading="lazy" /><figcaption>Tinh thể kim cương từ Nga. <span class="credit">Ảnh: James St. John / <a href="https://commons.wikimedia.org/wiki/File:Octahedral_diamond_(Mir_Kimberlite;_Mirnyy,_Siberia,_Russia)_1_(25177430258).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Graphene: lớp than chì mỏng nhất

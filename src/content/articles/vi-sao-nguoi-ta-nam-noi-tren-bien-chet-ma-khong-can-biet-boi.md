@@ -15,14 +15,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Jordan_River
 images:
   - src: /images/vi-sao-nguoi-ta-nam-noi-tren-bien-chet-ma-khong-can-biet-boi/1.jpg
-    alt: Dead Sea
+    alt: Biển Chết
     author: Rob Bye robertbye
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Dead_Sea_floating_(Unsplash).jpg
   - src: /images/vi-sao-nguoi-ta-nam-noi-tren-bien-chet-ma-khong-can-biet-boi/2.jpg
-    alt: Floating on the waters of the Dead Sea.
+    alt: Du khách nằm nổi trên mặt nước Biển Chết
     author: IPPA photographer
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -38,8 +38,9 @@ Dù mang tên "biển", Biển Chết thực chất là một **hồ nước m�
 
 Bề mặt Biển Chết nằm ở độ cao khoảng **430 m dưới mực nước biển**, là **điểm thấp nhất trên mặt đất liền** của Trái Đất.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-nguoi-ta-nam-noi-tren-bien-chet-ma-khong-can-biet-boi/2.jpg" alt="Floating on the waters of the Dead Sea." loading="lazy" /><figcaption>Floating on the waters of the Dead Sea. <span class="credit">Ảnh: IPPA photographer / <a href="https://commons.wikimedia.org/wiki/File:Floating_on_the_waters_of_the_Dead_Sea_(FL62136399).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-nguoi-ta-nam-noi-tren-bien-chet-ma-khong-can-biet-boi/2.jpg" alt="Du khách nằm nổi trên mặt nước Biển Chết" loading="lazy" /><figcaption>Du khách nằm nổi trên mặt nước Biển Chết. <span class="credit">Ảnh: IPPA photographer / <a href="https://commons.wikimedia.org/wiki/File:Floating_on_the_waters_of_the_Dead_Sea_(FL62136399).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao mặn đến vậy?

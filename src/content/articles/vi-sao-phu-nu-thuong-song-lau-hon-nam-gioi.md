@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Sex_differences_in_human_physiology
 images:
   - src: /images/vi-sao-phu-nu-thuong-song-lau-hon-nam-gioi/1.jpg
-    alt: "Tibet: An elderly Tibetan women holding a prayer wheel on the Lhasa's pilgrimage circuit of Barkhor."
+    alt: Cụ bà Tây Tạng cầm bánh xe cầu nguyện ở Lhasa
     author: Luca Galuzzi ( Lucag )
     license: CC BY-SA 2.5
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.5
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:An_elderly_Tibetan_women_holding_a_prayer_wheel_on_Lhasa,_Barkhor.jpg
   - src: /images/vi-sao-phu-nu-thuong-song-lau-hon-nam-gioi/2.jpg
-    alt: Elderly women walking past a roasted chestnuts vendor, Praça de Londres, Lisbon, Portugal
+    alt: Hai cụ bà đi dạo ở Lisbon, Bồ Đào Nha
     author: Jules Verne Times Two
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Elderly_women_walking_past_a_roasted_chestnuts_vendor,_Pra%C3%A7a_de_Londres,_Lisbon,_Portugal_julesvernex2.jpg
   - src: /images/vi-sao-phu-nu-thuong-song-lau-hon-nam-gioi/3.jpg
-    alt: Elderly gentleman speaking at a celebration for two elderly women
+    alt: Buổi mừng thọ hai cụ bà
     author: Geoff Charles
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -54,8 +54,9 @@ Ngược lại, **testosterone** ở nam giới có liên quan tới việc tăn
 **3. Hệ miễn dịch mạnh hơn**
 Phụ nữ thường có phản ứng miễn dịch mạnh hơn trước vi khuẩn, virus và đáp ứng tốt hơn với vắc-xin. Tuy nhiên, mặt trái là phụ nữ dễ mắc các **bệnh tự miễn** hơn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-phu-nu-thuong-song-lau-hon-nam-gioi/2.jpg" alt="Elderly women walking past a roasted chestnuts vendor, Praça de Londres, Lisbon, Portugal" loading="lazy" /><figcaption>Elderly women walking past a roasted chestnuts vendor, Praça de Londres, Lisbon, Portugal. <span class="credit">Ảnh: Jules Verne Times Two / <a href="https://commons.wikimedia.org/wiki/File:Elderly_women_walking_past_a_roasted_chestnuts_vendor,_Pra%C3%A7a_de_Londres,_Lisbon,_Portugal_julesvernex2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-phu-nu-thuong-song-lau-hon-nam-gioi/2.jpg" alt="Hai cụ bà đi dạo ở Lisbon, Bồ Đào Nha" loading="lazy" /><figcaption>Hai cụ bà đi dạo ở Lisbon, Bồ Đào Nha. <span class="credit">Ảnh: Jules Verne Times Two / <a href="https://commons.wikimedia.org/wiki/File:Elderly_women_walking_past_a_roasted_chestnuts_vendor,_Pra%C3%A7a_de_Londres,_Lisbon,_Portugal_julesvernex2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Lý do lối sống và xã hội
@@ -65,8 +66,9 @@ Phụ nữ thường có phản ứng miễn dịch mạnh hơn trước vi khu�
 - **Nghề nghiệp nguy hiểm:** công việc nặng nhọc, độc hại thường do nam giới đảm nhận.
 - **Ít đi khám bệnh:** nam giới thường ngại đi khám, chủ quan với triệu chứng và phát hiện bệnh muộn hơn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-phu-nu-thuong-song-lau-hon-nam-gioi/3.jpg" alt="Elderly gentleman speaking at a celebration for two elderly women" loading="lazy" /><figcaption>Elderly gentleman speaking at a celebration for two elderly women. <span class="credit">Ảnh: Geoff Charles / <a href="https://commons.wikimedia.org/wiki/File:Elderly_gentleman_speaking_at_a_celebration_for_two_elderly_women_(1498564).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-phu-nu-thuong-song-lau-hon-nam-gioi/3.jpg" alt="Buổi mừng thọ hai cụ bà" loading="lazy" /><figcaption>Buổi mừng thọ hai cụ bà. <span class="credit">Ảnh: Geoff Charles / <a href="https://commons.wikimedia.org/wiki/File:Elderly_gentleman_speaking_at_a_celebration_for_two_elderly_women_(1498564).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Khoảng cách đang thu hẹp

@@ -15,21 +15,21 @@ sources:
     url: https://www.who.int/news-room/fact-sheets/detail/asthma
 images:
   - src: /images/hen-suyen-vi-sao-duong-tho-bong-co-that-va-cach-xu-ly-con-hen/1.jpg
-    alt: Person holding an asthma inhaler.
+    alt: Bình xịt hít điều trị hen suyễn
     author: NIAID
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Asthma_Inhaler_(29172634251).jpg
   - src: /images/hen-suyen-vi-sao-duong-tho-bong-co-that-va-cach-xu-ly-con-hen/2.png
-    alt: A medical illustration depicting a metered-dose inhaler for a child.
+    alt: Minh họa trẻ em dùng bình xịt định liều
     author: BruceBlaus
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Metered-Dose_Inhaler_(Child).png
   - src: /images/hen-suyen-vi-sao-duong-tho-bong-co-that-va-cach-xu-ly-con-hen/3.png
-    alt: A medical illustration depicting a mask metered-dose inhaler for children.
+    alt: Minh họa bình xịt có mặt nạ dành cho trẻ nhỏ
     author: BruceBlaus
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -49,8 +49,9 @@ Theo Tổ chức Y tế Thế giới, khoảng **260 triệu người** trên th
 
 Kết quả là lòng phế quản bị **hẹp lại**, không khí khó đi qua, đặc biệt là khi thở ra.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hen-suyen-vi-sao-duong-tho-bong-co-that-va-cach-xu-ly-con-hen/2.png" alt="A medical illustration depicting a metered-dose inhaler for a child." loading="lazy" /><figcaption>A medical illustration depicting a metered-dose inhaler for a child. <span class="credit">Ảnh: BruceBlaus / <a href="https://commons.wikimedia.org/wiki/File:Metered-Dose_Inhaler_(Child).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/hen-suyen-vi-sao-duong-tho-bong-co-that-va-cach-xu-ly-con-hen/2.png" alt="Minh họa trẻ em dùng bình xịt định liều" loading="lazy" /><figcaption>Minh họa trẻ em dùng bình xịt định liều. <span class="credit">Ảnh: BruceBlaus / <a href="https://commons.wikimedia.org/wiki/File:Metered-Dose_Inhaler_(Child).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Dấu hiệu của cơn hen
@@ -60,8 +61,9 @@ Kết quả là lòng phế quản bị **hẹp lại**, không khí khó đi qu
 - **Nặng ngực**, tức ngực.
 - **Ho**, thường nặng hơn về đêm và sáng sớm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hen-suyen-vi-sao-duong-tho-bong-co-that-va-cach-xu-ly-con-hen/3.png" alt="A medical illustration depicting a mask metered-dose inhaler for children." loading="lazy" /><figcaption>A medical illustration depicting a mask metered-dose inhaler for children. <span class="credit">Ảnh: BruceBlaus / <a href="https://commons.wikimedia.org/wiki/File:Metered-Dose_Inhaler_Mask_(Child).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/hen-suyen-vi-sao-duong-tho-bong-co-that-va-cach-xu-ly-con-hen/3.png" alt="Minh họa bình xịt có mặt nạ dành cho trẻ nhỏ" loading="lazy" /><figcaption>Minh họa bình xịt có mặt nạ dành cho trẻ nhỏ. <span class="credit">Ảnh: BruceBlaus / <a href="https://commons.wikimedia.org/wiki/File:Metered-Dose_Inhaler_Mask_(Child).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Yếu tố kích phát thường gặp

@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Feathered_dinosaur
 images:
   - src: /images/con-ga-co-thuc-su-la-hau-due-cua-khung-long/1.jpg
-    alt: Archaeopteryx lithographica, found in the Jurassic Solnhofen Limestone of southern Germany.
+    alt: Hóa thạch Archaeopteryx – loài mang đặc điểm của cả khủng long và chim
     author: James L. Amos
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Archaeopteryx_fossil.jpg
   - src: /images/con-ga-co-thuc-su-la-hau-due-cua-khung-long/2.jpg
-    alt: The 12th specimen of Archaeopteryx from the Upper Jurassic limestone deposits near Schamhaupten.
+    alt: Mẫu hóa thạch Archaeopteryx thứ 12 tìm thấy ở Đức
     author: JensKunstfreund
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Das_12._Exemplar_des_Archaeopteryx_(8).jpg
   - src: /images/con-ga-co-thuc-su-la-hau-due-cua-khung-long/3.jpg
-    alt: Detail of arm & plumage of Archaeopteryx lithographica fossil displayed at the Museum für Naturkunde in Berlin.
+    alt: Dấu vết lông vũ trên cánh hóa thạch Archaeopteryx, Bảo tàng Lịch sử Tự nhiên Berlin
     author: Emily Willoughby (emily.a.willoughby@gmail.com)
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -50,8 +50,9 @@ Năm **1861**, chỉ hai năm sau khi Darwin công bố thuyết tiến hóa, c�
 
 Archaeopteryx sống khoảng **150 triệu năm trước** và được xem là bằng chứng đầu tiên cho mối liên hệ giữa bò sát và chim.
 
+
 <!-- auto-img -->
-<figure><img src="/images/con-ga-co-thuc-su-la-hau-due-cua-khung-long/2.jpg" alt="The 12th specimen of Archaeopteryx from the Upper Jurassic limestone deposits near Schamhaupten." loading="lazy" /><figcaption>The 12th specimen of Archaeopteryx from the Upper Jurassic limestone deposits near Schamhaupten. <span class="credit">Ảnh: JensKunstfreund / <a href="https://commons.wikimedia.org/wiki/File:Das_12._Exemplar_des_Archaeopteryx_(8).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/con-ga-co-thuc-su-la-hau-due-cua-khung-long/2.jpg" alt="Mẫu hóa thạch Archaeopteryx thứ 12 tìm thấy ở Đức" loading="lazy" /><figcaption>Mẫu hóa thạch Archaeopteryx thứ 12 tìm thấy ở Đức. <span class="credit">Ảnh: JensKunstfreund / <a href="https://commons.wikimedia.org/wiki/File:Das_12._Exemplar_des_Archaeopteryx_(8).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Khủng long có lông vũ
@@ -64,8 +65,9 @@ Từ những năm **1990**, các nhà cổ sinh vật học ở **Liêu Ninh (Tr
 
 Bây giờ, các nhà khoa học cho rằng nhiều loài khủng long chân thú có lông, dù không phải loài nào cũng bay được. Lông ban đầu có lẽ để **giữ ấm và thu hút bạn tình**, sau mới được dùng để bay.
 
+
 <!-- auto-img -->
-<figure><img src="/images/con-ga-co-thuc-su-la-hau-due-cua-khung-long/3.jpg" alt="Detail of arm &amp; plumage of Archaeopteryx lithographica fossil displayed at the Museum für Naturkunde in Berlin." loading="lazy" /><figcaption>Detail of arm &amp; plumage of Archaeopteryx lithographica fossil displayed at the Museum für Naturkunde in Berlin. <span class="credit">Ảnh: Emily Willoughby (emily.a.willoughby@gmail.com) / <a href="https://commons.wikimedia.org/wiki/File:Berlin_Archaeopteryx_-_detail_of_arm.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/con-ga-co-thuc-su-la-hau-due-cua-khung-long/3.jpg" alt="Dấu vết lông vũ trên cánh hóa thạch Archaeopteryx, Bảo tàng Lịch sử Tự nhiên Berlin" loading="lazy" /><figcaption>Dấu vết lông vũ trên cánh hóa thạch Archaeopteryx, Bảo tàng Lịch sử Tự nhiên Berlin. <span class="credit">Ảnh: Emily Willoughby (emily.a.willoughby@gmail.com) / <a href="https://commons.wikimedia.org/wiki/File:Berlin_Archaeopteryx_-_detail_of_arm.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bằng chứng từ cơ thể

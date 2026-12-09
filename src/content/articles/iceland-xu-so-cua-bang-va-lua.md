@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Þingvellir
 images:
   - src: /images/iceland-xu-so-cua-bang-va-lua/1.jpg
-    alt: View of the glacier of Öræfajökull volcano in Hornafjörður municipality, Iceland
+    alt: Sông băng trên núi lửa Öræfajökull, Iceland
     author: Jakub Hałun
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:View_of_the_glacier_of_%C3%96r%C3%A6faj%C3%B6kull_volcano_in_Hornafj%C3%B6r%C3%B0ur_municipality,_Iceland,_20240719_1738_2793.jpg
   - src: /images/iceland-xu-so-cua-bang-va-lua/2.jpg
-    alt: Grimsvötn in Vatna Jökull glacier in Iceland on 29 Jul 1972.
+    alt: Núi lửa Grímsvötn nằm dưới sông băng Vatnajökull
     author: Roger McLassus
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Iceland_Grimsvoetn_1972-B.jpg
   - src: /images/iceland-xu-so-cua-bang-va-lua/3.jpg
-    alt: Tindfjallajökull seen from aeroplane
+    alt: Núi Tindfjallajökull nhìn từ máy bay
     author: Martin Barth
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
@@ -47,8 +47,9 @@ Iceland nằm ngay trên **sống núi giữa Đại Tây Dương**, nơi hai m�
 
 Phần lớn sống núi này nằm sâu dưới đáy biển. Iceland là một trong số ít nơi nó **nhô lên khỏi mặt nước**. Ngoài ra, bên dưới Iceland còn có một **điểm nóng** (chùm manti), nơi vật chất nóng từ sâu trong lòng Trái Đất trào lên. Sự kết hợp này tạo nên hoạt động núi lửa rất mạnh.
 
+
 <!-- auto-img -->
-<figure><img src="/images/iceland-xu-so-cua-bang-va-lua/2.jpg" alt="Grimsvötn in Vatna Jökull glacier in Iceland on 29 Jul 1972." loading="lazy" /><figcaption>Grimsvötn in Vatna Jökull glacier in Iceland on 29 Jul 1972. <span class="credit">Ảnh: Roger McLassus / <a href="https://commons.wikimedia.org/wiki/File:Iceland_Grimsvoetn_1972-B.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/iceland-xu-so-cua-bang-va-lua/2.jpg" alt="Núi lửa Grímsvötn nằm dưới sông băng Vatnajökull" loading="lazy" /><figcaption>Núi lửa Grímsvötn nằm dưới sông băng Vatnajökull. <span class="credit">Ảnh: Roger McLassus / <a href="https://commons.wikimedia.org/wiki/File:Iceland_Grimsvoetn_1972-B.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đi bộ giữa hai lục địa
@@ -57,8 +58,9 @@ Tại **Công viên Quốc gia Þingvellir** (Thingvellir), du khách có thể 
 
 Þingvellir cũng là nơi họp của **Althing**, một trong những nghị viện lâu đời nhất thế giới, thành lập năm **930**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/iceland-xu-so-cua-bang-va-lua/3.jpg" alt="Tindfjallajökull seen from aeroplane" loading="lazy" /><figcaption>Tindfjallajökull seen from aeroplane. <span class="credit">Ảnh: Martin Barth / <a href="https://commons.wikimedia.org/wiki/File:Tindfjallaj%C3%B6kull_from_aeroplane.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/iceland-xu-so-cua-bang-va-lua/3.jpg" alt="Núi Tindfjallajökull nhìn từ máy bay" loading="lazy" /><figcaption>Núi Tindfjallajökull nhìn từ máy bay. <span class="credit">Ảnh: Martin Barth / <a href="https://commons.wikimedia.org/wiki/File:Tindfjallaj%C3%B6kull_from_aeroplane.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Núi lửa hoạt động liên tục

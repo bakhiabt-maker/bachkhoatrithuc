@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Traffic_enforcement_camera
 images:
   - src: /images/camera-phat-nguoi-nhan-dien-bien-so-xe-nhu-the-nao/1.jpg
-    alt: NovoaGlobal is a leading developer and manufacturer of advanced traffic management, photo enforcement and intelligence solutions designed to
+    alt: Hệ thống camera giám sát và xử phạt giao thông tự động
     author: NovoaGlobal
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:D-Armor_-_NovoaGlobal_Photo_Enforcement_Camera.jpg
   - src: /images/camera-phat-nguoi-nhan-dien-bien-so-xe-nhu-the-nao/2.jpg
-    alt: Single gantry traffic management assembly with communication and data processing components used in the Hungarian highway network.
+    alt: Giàn camera giám sát giao thông trên đường cao tốc ở Hungary
     author: Cameramann
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:ARH_TrafficSpot_Gantry.jpg
   - src: /images/camera-phat-nguoi-nhan-dien-bien-so-xe-nhu-the-nao/3.jpg
-    alt: TrafficSpot variable sensing and monitoring system installed on a single, fixed detection point for vehicle traffic surveillance and data ga
+    alt: Hệ thống cảm biến theo dõi phương tiện đặt tại một điểm cố định
     author: Cameramann
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -50,8 +50,9 @@ Camera giám sát liên tục một khu vực như **ngã tư, làn đường, �
   - **Dừng đỗ** ở nơi cấm.
   - **Chạy quá tốc độ:** đo bằng **radar** hoặc tính toán thời gian xe đi giữa hai điểm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/camera-phat-nguoi-nhan-dien-bien-so-xe-nhu-the-nao/2.jpg" alt="Single gantry traffic management assembly with communication and data processing components used in the Hungarian highway network." loading="lazy" /><figcaption>Single gantry traffic management assembly with communication and data processing components used in the Hungarian highway network. <span class="credit">Ảnh: Cameramann / <a href="https://commons.wikimedia.org/wiki/File:ARH_TrafficSpot_Gantry.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/camera-phat-nguoi-nhan-dien-bien-so-xe-nhu-the-nao/2.jpg" alt="Giàn camera giám sát giao thông trên đường cao tốc ở Hungary" loading="lazy" /><figcaption>Giàn camera giám sát giao thông trên đường cao tốc ở Hungary. <span class="credit">Ảnh: Cameramann / <a href="https://commons.wikimedia.org/wiki/File:ARH_TrafficSpot_Gantry.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bước 2: Chụp và đọc biển số
@@ -63,8 +64,9 @@ Khi phát hiện vi phạm, hệ thống chụp **hình ảnh, video** rõ nét 
 3. **Tách từng ký tự** chữ và số.
 4. Dùng **nhận dạng ký tự quang học (OCR)** hoặc mạng nơ-ron để đọc từng ký tự.
 
+
 <!-- auto-img -->
-<figure><img src="/images/camera-phat-nguoi-nhan-dien-bien-so-xe-nhu-the-nao/3.jpg" alt="TrafficSpot variable sensing and monitoring system installed on a single, fixed detection point for vehicle traffic surveillance and data ga" loading="lazy" /><figcaption>TrafficSpot variable sensing and monitoring system installed on a single, fixed detection point for vehicle traffic surveillance and data ga. <span class="credit">Ảnh: Cameramann / <a href="https://commons.wikimedia.org/wiki/File:ARH_TrafficSpot_Gantry_Data_Point_Back.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/camera-phat-nguoi-nhan-dien-bien-so-xe-nhu-the-nao/3.jpg" alt="Hệ thống cảm biến theo dõi phương tiện đặt tại một điểm cố định" loading="lazy" /><figcaption>Hệ thống cảm biến theo dõi phương tiện đặt tại một điểm cố định. <span class="credit">Ảnh: Cameramann / <a href="https://commons.wikimedia.org/wiki/File:ARH_TrafficSpot_Gantry_Data_Point_Back.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nhìn rõ cả ban đêm

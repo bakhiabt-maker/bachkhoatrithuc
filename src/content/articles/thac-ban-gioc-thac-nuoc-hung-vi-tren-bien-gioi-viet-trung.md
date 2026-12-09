@@ -16,21 +16,21 @@ sources:
     url: https://vi.wikipedia.org/wiki/Thác_Bản_Giốc
 images:
   - src: /images/thac-ban-gioc-thac-nuoc-hung-vi-tren-bien-gioi-viet-trung/1.jpg
-    alt: Ban Gioc – Detian Falls in the Sino-Vietnamese border
+    alt: Thác Bản Giốc trên biên giới Việt – Trung
     author: jankgo
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ban_Gioc_-_Detian_Falls2.jpg
   - src: /images/thac-ban-gioc-thac-nuoc-hung-vi-tren-bien-gioi-viet-trung/2.jpg
-    alt: Ban Gioc Waterfall - Trung Kanh District - Cao Bang Province - Vietnam - 11
+    alt: Thác Bản Giốc, huyện Trùng Khánh, Cao Bằng
     author: Adam Jones from Kelowna, BC, Canada
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ban_Gioc_Waterfall_-_Trung_Kanh_District_-_Cao_Bang_Province_-_Vietnam_-_11_(48119809353).jpg
   - src: /images/thac-ban-gioc-thac-nuoc-hung-vi-tren-bien-gioi-viet-trung/3.jpg
-    alt: Ban Gioc Waterfalls on the Vietnamese/Chinese border
+    alt: Toàn cảnh thác Bản Giốc
     author: Ekrem Canli
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -46,16 +46,18 @@ Thác Bản Giốc nằm trên **biên giới Việt Nam – Trung Quốc**. Ph�
 
 Thác rộng khoảng **300 m**, cao khoảng **30 m**, đổ xuống qua **ba tầng** đá vôi.
 
+
 <!-- auto-img -->
-<figure><img src="/images/thac-ban-gioc-thac-nuoc-hung-vi-tren-bien-gioi-viet-trung/2.jpg" alt="Ban Gioc Waterfall - Trung Kanh District - Cao Bang Province - Vietnam - 11" loading="lazy" /><figcaption>Ban Gioc Waterfall - Trung Kanh District - Cao Bang Province - Vietnam - 11. <span class="credit">Ảnh: Adam Jones from Kelowna, BC, Canada / <a href="https://commons.wikimedia.org/wiki/File:Ban_Gioc_Waterfall_-_Trung_Kanh_District_-_Cao_Bang_Province_-_Vietnam_-_11_(48119809353).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/thac-ban-gioc-thac-nuoc-hung-vi-tren-bien-gioi-viet-trung/2.jpg" alt="Thác Bản Giốc, huyện Trùng Khánh, Cao Bằng" loading="lazy" /><figcaption>Thác Bản Giốc, huyện Trùng Khánh, Cao Bằng. <span class="credit">Ảnh: Adam Jones from Kelowna, BC, Canada / <a href="https://commons.wikimedia.org/wiki/File:Ban_Gioc_Waterfall_-_Trung_Kanh_District_-_Cao_Bang_Province_-_Vietnam_-_11_(48119809353).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tên gọi
 
 Theo tiếng Tày – Nùng, "Bản Giốc" có thể hiểu là tên một bản làng cổ ven sông. Người dân địa phương còn gọi thác là **"Đoỏng Bản Giốc"**, nghĩa là thác của bản Giốc.
 
+
 <!-- auto-img -->
-<figure><img src="/images/thac-ban-gioc-thac-nuoc-hung-vi-tren-bien-gioi-viet-trung/3.jpg" alt="Ban Gioc Waterfalls on the Vietnamese/Chinese border" loading="lazy" /><figcaption>Ban Gioc Waterfalls on the Vietnamese/Chinese border. <span class="credit">Ảnh: Ekrem Canli / <a href="https://commons.wikimedia.org/wiki/File:Ban_Gioc_Waterfalls_II.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/thac-ban-gioc-thac-nuoc-hung-vi-tren-bien-gioi-viet-trung/3.jpg" alt="Toàn cảnh thác Bản Giốc" loading="lazy" /><figcaption>Toàn cảnh thác Bản Giốc. <span class="credit">Ảnh: Ekrem Canli / <a href="https://commons.wikimedia.org/wiki/File:Ban_Gioc_Waterfalls_II.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thiên nhiên tạo nên thác như thế nào?

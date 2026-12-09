@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Industrial_Revolution
 images:
   - src: /images/may-hoi-nuoc-cua-james-watt-da-mo-ra-cach-mang-cong-nghiep-nhu-the-nao/1.jpg
-    alt: A beam engine of the Watt type, built by D.
+    alt: Máy hơi nước kiểu Watt
     author: Nicolás Pérez
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Maquina_vapor_Watt_ETSIIM.jpg
   - src: /images/may-hoi-nuoc-cua-james-watt-da-mo-ra-cach-mang-cong-nghiep-nhu-the-nao/2.jpg
-    alt: Boulton & Watt steam engine built in 1785 and decommissioned in 1887 - Powerhouse Museum - 14/10/2014
+    alt: Máy hơi nước Boulton & Watt chế tạo năm 1785, Bảo tàng Powerhouse, Úc
     author: David Maciulaitis from Auckland, New Zealand
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Boulton_%26_Watt_steam_engine,_Sydney_Powerhouse_Museum,_2014_(15240699214).jpg
   - src: /images/may-hoi-nuoc-cua-james-watt-da-mo-ra-cach-mang-cong-nghiep-nhu-the-nao/3.jpg
-    alt: The flywheel is around 4 metres in diameter, fabricated from (I am guessing) cast iron pieces rivetted together.
+    alt: Bánh đà khổng lồ đường kính khoảng 4 mét của máy hơi nước
     author: Newtown grafitti from Sydney, Australia
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -47,8 +47,9 @@ Năm **1712**, **Thomas Newcomen** chế tạo máy hơi nước để bơm nư�
 
 Vấn đề là mỗi lần như vậy, **cả xi lanh bị làm lạnh** rồi lại phải đun nóng. Máy tốn rất nhiều than, chỉ có lợi khi đặt ngay ở mỏ than.
 
+
 <!-- auto-img -->
-<figure><img src="/images/may-hoi-nuoc-cua-james-watt-da-mo-ra-cach-mang-cong-nghiep-nhu-the-nao/2.jpg" alt="Boulton &amp; Watt steam engine built in 1785 and decommissioned in 1887 - Powerhouse Museum - 14/10/2014" loading="lazy" /><figcaption>Boulton &amp; Watt steam engine built in 1785 and decommissioned in 1887 - Powerhouse Museum - 14/10/2014. <span class="credit">Ảnh: David Maciulaitis from Auckland, New Zealand / <a href="https://commons.wikimedia.org/wiki/File:Boulton_%26_Watt_steam_engine,_Sydney_Powerhouse_Museum,_2014_(15240699214).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/may-hoi-nuoc-cua-james-watt-da-mo-ra-cach-mang-cong-nghiep-nhu-the-nao/2.jpg" alt="Máy hơi nước Boulton &amp; Watt chế tạo năm 1785, Bảo tàng Powerhouse, Úc" loading="lazy" /><figcaption>Máy hơi nước Boulton &amp; Watt chế tạo năm 1785, Bảo tàng Powerhouse, Úc. <span class="credit">Ảnh: David Maciulaitis from Auckland, New Zealand / <a href="https://commons.wikimedia.org/wiki/File:Boulton_%26_Watt_steam_engine,_Sydney_Powerhouse_Museum,_2014_(15240699214).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ý tưởng đến khi đi dạo
@@ -57,8 +58,9 @@ Năm **1763**, Watt, khi ấy là thợ chế tạo dụng cụ tại Đại h�
 
 Nhờ **bình ngưng tách rời**, xi lanh luôn nóng, còn bình ngưng luôn lạnh. Máy của Watt tiết kiệm khoảng **75% nhiên liệu** so với máy Newcomen.
 
+
 <!-- auto-img -->
-<figure><img src="/images/may-hoi-nuoc-cua-james-watt-da-mo-ra-cach-mang-cong-nghiep-nhu-the-nao/3.jpg" alt="The flywheel is around 4 metres in diameter, fabricated from (I am guessing) cast iron pieces rivetted together." loading="lazy" /><figcaption>The flywheel is around 4 metres in diameter, fabricated from (I am guessing) cast iron pieces rivetted together. <span class="credit">Ảnh: Newtown grafitti from Sydney, Australia / <a href="https://commons.wikimedia.org/wiki/File:Flywheel_of_the_Boulton-Watt_steam_engine_(4803665199).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/may-hoi-nuoc-cua-james-watt-da-mo-ra-cach-mang-cong-nghiep-nhu-the-nao/3.jpg" alt="Bánh đà khổng lồ đường kính khoảng 4 mét của máy hơi nước" loading="lazy" /><figcaption>Bánh đà khổng lồ đường kính khoảng 4 mét của máy hơi nước. <span class="credit">Ảnh: Newtown grafitti from Sydney, Australia / <a href="https://commons.wikimedia.org/wiki/File:Flywheel_of_the_Boulton-Watt_steam_engine_(4803665199).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Từ bơm nước đến quay bánh xe

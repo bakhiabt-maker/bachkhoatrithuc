@@ -17,20 +17,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Refraction
 images:
   - src: /images/kinh-lup-phong-to-hinh-anh-bang-cach-nao/1.jpg
-    alt: Philately, Magnifying glass shows the magnified image of the Deutsche Post 1 Reichsmark postage stamp issued on May 12 1946.
+    alt: Kính lúp phóng to con tem bưu chính
     author: Heptagon
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Magnifying_glass2.jpg
   - src: /images/kinh-lup-phong-to-hinh-anh-bang-cach-nao/2.jpg
-    alt: Magnifying glass / biconvex lens creates a distant scene upside-down and smaller.
+    alt: Kính lúp tạo ảnh ngược và nhỏ hơn khi nhìn cảnh ở xa
     author: AntanO
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Convex_lens_(magnifying_glass)_and_upside-down_image.jpg
   - src: /images/kinh-lup-phong-to-hinh-anh-bang-cach-nao/3.jpg
-    alt: Large magnifier after customization
+    alt: Kính lúp lớn
     author: Renato.pierri
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -46,8 +46,9 @@ Khi ánh sáng đi từ không khí vào thủy tinh, rồi từ thủy tinh ra 
 
 Kính lúp là một **thấu kính lồi**: dày ở giữa, mỏng ở mép. Hình dạng này khiến các tia sáng song song đi qua sẽ bị bẻ cong và **hội tụ** lại tại một điểm gọi là **tiêu điểm**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/kinh-lup-phong-to-hinh-anh-bang-cach-nao/2.jpg" alt="Magnifying glass / biconvex lens creates a distant scene upside-down and smaller." loading="lazy" /><figcaption>Magnifying glass / biconvex lens creates a distant scene upside-down and smaller. <span class="credit">Ảnh: AntanO / <a href="https://commons.wikimedia.org/wiki/File:Convex_lens_(magnifying_glass)_and_upside-down_image.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/kinh-lup-phong-to-hinh-anh-bang-cach-nao/2.jpg" alt="Kính lúp tạo ảnh ngược và nhỏ hơn khi nhìn cảnh ở xa" loading="lazy" /><figcaption>Kính lúp tạo ảnh ngược và nhỏ hơn khi nhìn cảnh ở xa. <span class="credit">Ảnh: AntanO / <a href="https://commons.wikimedia.org/wiki/File:Convex_lens_(magnifying_glass)_and_upside-down_image.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ảnh ảo phóng to
@@ -62,8 +63,9 @@ Thứ bạn nhìn thấy là một **ảnh ảo**: cùng chiều với vật, to
 
 Thấu kính càng **cong** (tiêu cự càng ngắn), độ phóng đại càng lớn. Kính lúp thông thường phóng đại khoảng **2–10 lần**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/kinh-lup-phong-to-hinh-anh-bang-cach-nao/3.jpg" alt="Large magnifier after customization" loading="lazy" /><figcaption>Large magnifier after customization. <span class="credit">Ảnh: Renato.pierri / <a href="https://commons.wikimedia.org/wiki/File:Large_magnifier_after_customization_03.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/kinh-lup-phong-to-hinh-anh-bang-cach-nao/3.jpg" alt="Kính lúp lớn" loading="lazy" /><figcaption>Kính lúp lớn. <span class="credit">Ảnh: Renato.pierri / <a href="https://commons.wikimedia.org/wiki/File:Large_magnifier_after_customization_03.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Kính lúp làm bùng cháy giấy

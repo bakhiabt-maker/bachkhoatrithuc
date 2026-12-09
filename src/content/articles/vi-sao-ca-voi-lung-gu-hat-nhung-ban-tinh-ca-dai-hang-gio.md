@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Songs_of_the_Humpback_Whale_(album)
 images:
   - src: /images/vi-sao-ca-voi-lung-gu-hat-nhung-ban-tinh-ca-dai-hang-gio/1.jpg
-    alt: Humpback whale breaching in Ballena Marine National Park, Costa Rica.
+    alt: Cá voi lưng gù nhảy khỏi mặt nước ở Costa Rica
     author: Giles Laurent
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:001_Humpback_whale_breaching_in_Ballena_Marine_National_Park_Photo_by_Giles_Laurent.jpg
   - src: /images/vi-sao-ca-voi-lung-gu-hat-nhung-ban-tinh-ca-dai-hang-gio/2.jpg
-    alt: Humpback whale ( Megaptera novaeangliae ) jumping in the air and splashing the water at Ísafjarðardjúp (Iceland).
+    alt: Cá voi lưng gù tung mình lên không trung ở Iceland
     author: Giles Laurent
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:026b_Humpback_whale_jump_and_splash_Photo_by_Giles_Laurent.jpg
   - src: /images/vi-sao-ca-voi-lung-gu-hat-nhung-ban-tinh-ca-dai-hang-gio/3.jpg
-    alt: Breaching is one of the visually exciting cetacean surfacing behaviour with the entire body of the whale being airborne for a few seconds be
+    alt: Cá voi lưng gù nhảy lên khỏi mặt biển
     author: NPS / Kaitlin Thoreson
     license: Public domain
     source: Wikimedia Commons
@@ -46,8 +46,9 @@ Năm **1970**, một album nhạc đặc biệt được phát hành: **"Songs o
 
 Chỉ **con đực** mới hát những bài hát dài và phức tạp, chủ yếu trong **mùa sinh sản** ở vùng biển nhiệt đới ấm áp.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-ca-voi-lung-gu-hat-nhung-ban-tinh-ca-dai-hang-gio/2.jpg" alt="Humpback whale ( Megaptera novaeangliae ) jumping in the air and splashing the water at Ísafjarðardjúp (Iceland)." loading="lazy" /><figcaption>Humpback whale ( Megaptera novaeangliae ) jumping in the air and splashing the water at Ísafjarðardjúp (Iceland). <span class="credit">Ảnh: Giles Laurent / <a href="https://commons.wikimedia.org/wiki/File:026b_Humpback_whale_jump_and_splash_Photo_by_Giles_Laurent.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-ca-voi-lung-gu-hat-nhung-ban-tinh-ca-dai-hang-gio/2.jpg" alt="Cá voi lưng gù tung mình lên không trung ở Iceland" loading="lazy" /><figcaption>Cá voi lưng gù tung mình lên không trung ở Iceland. <span class="credit">Ảnh: Giles Laurent / <a href="https://commons.wikimedia.org/wiki/File:026b_Humpback_whale_jump_and_splash_Photo_by_Giles_Laurent.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Cấu trúc như một bản nhạc
@@ -61,8 +62,9 @@ Năm 1971, hai nhà khoa học **Roger Payne** và **Scott McVay** phân tích c
 
 Cá voi có thể hát đi hát lại bài hát này **liên tục hàng giờ**. Âm thanh trầm có thể truyền xa **hàng chục km** dưới nước.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-ca-voi-lung-gu-hat-nhung-ban-tinh-ca-dai-hang-gio/3.jpg" alt="Breaching is one of the visually exciting cetacean surfacing behaviour with the entire body of the whale being airborne for a few seconds be" loading="lazy" /><figcaption>Breaching is one of the visually exciting cetacean surfacing behaviour with the entire body of the whale being airborne for a few seconds be. <span class="credit">Ảnh: NPS / Kaitlin Thoreson / <a href="https://commons.wikimedia.org/wiki/File:Humpback_Whale_Breaching_in_Hervey_Bay,_Alaska.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/vi-sao-ca-voi-lung-gu-hat-nhung-ban-tinh-ca-dai-hang-gio/3.jpg" alt="Cá voi lưng gù nhảy lên khỏi mặt biển" loading="lazy" /><figcaption>Cá voi lưng gù nhảy lên khỏi mặt biển. <span class="credit">Ảnh: NPS / Kaitlin Thoreson / <a href="https://commons.wikimedia.org/wiki/File:Humpback_Whale_Breaching_in_Hervey_Bay,_Alaska.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bài hát của cả cộng đồng

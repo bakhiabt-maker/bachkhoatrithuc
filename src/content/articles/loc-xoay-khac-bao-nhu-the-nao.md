@@ -17,20 +17,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Tornado_Alley
 images:
   - src: /images/loc-xoay-khac-bao-nhu-the-nao/1.jpg
-    alt: A supercell thunderstorm producing a tornado near Stratton, Colorado.
+    alt: Đám mây dông siêu tế bào sinh ra lốc xoáy gần Stratton, Colorado (Mỹ)
     author: BusyWikipedian
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Supercell_with_Tornado.jpg
   - src: /images/loc-xoay-khac-bao-nhu-the-nao/2.jpg
-    alt: During the late afternoon and early evening of April 3, 2004, this supercell thunderstorm dropped 2 inch-diameter hail over Chaparral, N.M.
+    alt: Đám mây dông siêu tế bào gây mưa đá năm 2004
     author: Greg Lundeen ( NWS El Paso staff member at the time )
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Chaparral_Supercell_2.JPG
   - src: /images/loc-xoay-khac-bao-nhu-the-nao/3.jpg
-    alt: A large tornado with dusty inflow winds churns underneath a ground-scraping wall cloud near the rural town of Yuma, Colorado.
+    alt: Lốc xoáy lớn cuốn bụi dưới chân mây gần Yuma, Colorado
     author: Stefan Klein
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -49,8 +49,9 @@ images:
 - Có thể dự báo trước nhiều ngày đường đi và cường độ.
 - Gây mưa lớn, gió mạnh, nước dâng trên diện rộng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/loc-xoay-khac-bao-nhu-the-nao/2.jpg" alt="During the late afternoon and early evening of April 3, 2004, this supercell thunderstorm dropped 2 inch-diameter hail over Chaparral, N.M." loading="lazy" /><figcaption>During the late afternoon and early evening of April 3, 2004, this supercell thunderstorm dropped 2 inch-diameter hail over Chaparral, N.M. <span class="credit">Ảnh: Greg Lundeen ( NWS El Paso staff member at the time ) / <a href="https://commons.wikimedia.org/wiki/File:Chaparral_Supercell_2.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/loc-xoay-khac-bao-nhu-the-nao/2.jpg" alt="Đám mây dông siêu tế bào gây mưa đá năm 2004" loading="lazy" /><figcaption>Đám mây dông siêu tế bào gây mưa đá năm 2004. <span class="credit">Ảnh: Greg Lundeen ( NWS El Paso staff member at the time ) / <a href="https://commons.wikimedia.org/wiki/File:Chaparral_Supercell_2.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Lốc xoáy: nhỏ nhưng dữ dội
@@ -62,8 +63,9 @@ images:
 - Rất **khó dự báo** chính xác vị trí, chỉ cảnh báo được trước vài phút đến vài chục phút.
 - Nhưng sức gió có thể vượt **300 km/h**, mạnh nhất trong các hiện tượng thời tiết.
 
+
 <!-- auto-img -->
-<figure><img src="/images/loc-xoay-khac-bao-nhu-the-nao/3.jpg" alt="A large tornado with dusty inflow winds churns underneath a ground-scraping wall cloud near the rural town of Yuma, Colorado." loading="lazy" /><figcaption>A large tornado with dusty inflow winds churns underneath a ground-scraping wall cloud near the rural town of Yuma, Colorado. <span class="credit">Ảnh: Stefan Klein / <a href="https://commons.wikimedia.org/wiki/File:Dusty_Cone_Tornado_near_Yuma,_CO.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/loc-xoay-khac-bao-nhu-the-nao/3.jpg" alt="Lốc xoáy lớn cuốn bụi dưới chân mây gần Yuma, Colorado" loading="lazy" /><figcaption>Lốc xoáy lớn cuốn bụi dưới chân mây gần Yuma, Colorado. <span class="credit">Ảnh: Stefan Klein / <a href="https://commons.wikimedia.org/wiki/File:Dusty_Cone_Tornado_near_Yuma,_CO.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Lốc xoáy hình thành thế nào?

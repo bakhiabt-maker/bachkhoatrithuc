@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Wind_power
 images:
   - src: /images/tua-bin-gio-bien-gio-thanh-dien-nhu-the-nao/1.jpg
-    alt: Offshore wind turbines at Barrow Offshore Wind Farm off Walney Island in the Irish Sea .
+    alt: Tua-bin gió ngoài khơi ở biển Ireland
     author: "Original: Andy Dingley ; Edit: Muhammad"
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Barrow_Offshore_wind_turbines_NR.jpg
   - src: /images/tua-bin-gio-bien-gio-thanh-dien-nhu-the-nao/2.jpg
-    alt: "Deutsch: Schleppen von Offshorewindkraftanlagenteilen English: Tugging of offshore wind turbine parts"
+    alt: Kéo các bộ phận tua-bin gió ra khơi
     author: Kenny McFly
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Tugging_of_offshore_wind_turbine_parts_(Kenny_McFly).jpg
   - src: /images/tua-bin-gio-bien-gio-thanh-dien-nhu-the-nao/3.jpg
-    alt: View of the Burbo Offshore Wind Farm as seen from Crosby beach at low tide.
+    alt: Trang trại gió ngoài khơi Burbo nhìn từ bãi biển Crosby, Anh
     author: Sudzie
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -43,8 +43,9 @@ Dọc bờ biển Bạc Liêu, Sóc Trăng hay trên đồi núi Ninh Thuận, Q
 
 Cánh tua-bin không phải tấm phẳng mà có tiết diện giống **cánh máy bay**. Khi gió thổi qua, chênh lệch áp suất giữa hai mặt cánh tạo ra **lực nâng**, đẩy cánh quay. Vì vậy tua-bin quay được ngay cả khi gió không quá mạnh.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tua-bin-gio-bien-gio-thanh-dien-nhu-the-nao/2.jpg" alt="Deutsch: Schleppen von Offshorewindkraftanlagenteilen English: Tugging of offshore wind turbine parts" loading="lazy" /><figcaption>Deutsch: Schleppen von Offshorewindkraftanlagenteilen English: Tugging of offshore wind turbine parts. <span class="credit">Ảnh: Kenny McFly / <a href="https://commons.wikimedia.org/wiki/File:Tugging_of_offshore_wind_turbine_parts_(Kenny_McFly).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/tua-bin-gio-bien-gio-thanh-dien-nhu-the-nao/2.jpg" alt="Kéo các bộ phận tua-bin gió ra khơi" loading="lazy" /><figcaption>Kéo các bộ phận tua-bin gió ra khơi. <span class="credit">Ảnh: Kenny McFly / <a href="https://commons.wikimedia.org/wiki/File:Tugging_of_offshore_wind_turbine_parts_(Kenny_McFly).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Từ chuyển động thành điện
@@ -54,8 +55,9 @@ Cánh tua-bin không phải tấm phẳng mà có tiết diện giống **cánh 
 3. **Máy phát điện** biến chuyển động quay thành dòng điện.
 4. Điện được đưa xuống chân tháp, qua máy biến áp rồi hòa vào lưới điện.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tua-bin-gio-bien-gio-thanh-dien-nhu-the-nao/3.jpg" alt="View of the Burbo Offshore Wind Farm as seen from Crosby beach at low tide." loading="lazy" /><figcaption>View of the Burbo Offshore Wind Farm as seen from Crosby beach at low tide. <span class="credit">Ảnh: Sudzie / <a href="https://commons.wikimedia.org/wiki/File:Burbo_Offshore_Wind_Farm,_Crosby.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/tua-bin-gio-bien-gio-thanh-dien-nhu-the-nao/3.jpg" alt="Trang trại gió ngoài khơi Burbo nhìn từ bãi biển Crosby, Anh" loading="lazy" /><figcaption>Trang trại gió ngoài khơi Burbo nhìn từ bãi biển Crosby, Anh. <span class="credit">Ảnh: Sudzie / <a href="https://commons.wikimedia.org/wiki/File:Burbo_Offshore_Wind_Farm,_Crosby.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tua-bin "biết" xoay theo gió

@@ -17,14 +17,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Glass_transition
 images:
   - src: /images/thuy-tinh-la-chat-ran-hay-chat-long-chay-rat-cham/1.jpg
-    alt: Old Stained glass window, St Cornelius' church, Linwood
+    alt: Cửa sổ kính màu cổ ở nhà thờ St Cornelius
     author: Julian P Guffogg
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Old_Stained_glass_window,_St_Cornelius_church,_Linwood_(geograph_4822853).jpg
   - src: /images/thuy-tinh-la-chat-ran-hay-chat-long-chay-rat-cham/2.jpg
-    alt: "Old Shoreham, St. Nicolas Church: Stained glass window"
+    alt: Cửa sổ kính màu ở nhà thờ St. Nicolas, Old Shoreham
     author: Michael Garlick
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
@@ -40,8 +40,9 @@ Phần lớn chất rắn như muối, kim loại, đá quý có cấu trúc **t
 
 Thủy tinh thì khác. Các nguyên tử của nó sắp xếp **lộn xộn**, giống như chất lỏng bị "đóng băng" tức thời. Các nhà khoa học gọi thủy tinh là **chất rắn vô định hình**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/thuy-tinh-la-chat-ran-hay-chat-long-chay-rat-cham/2.jpg" alt="Old Shoreham, St. Nicolas Church: Stained glass window" loading="lazy" /><figcaption>Old Shoreham, St. Nicolas Church: Stained glass window. <span class="credit">Ảnh: Michael Garlick / <a href="https://commons.wikimedia.org/wiki/File:Old_Shoreham,_St._Nicolas_Church,_Stained_glass_window_-_geograph.org.uk_-_6301770.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/thuy-tinh-la-chat-ran-hay-chat-long-chay-rat-cham/2.jpg" alt="Cửa sổ kính màu ở nhà thờ St. Nicolas, Old Shoreham" loading="lazy" /><figcaption>Cửa sổ kính màu ở nhà thờ St. Nicolas, Old Shoreham. <span class="credit">Ảnh: Michael Garlick / <a href="https://commons.wikimedia.org/wiki/File:Old_Shoreham,_St._Nicolas_Church,_Stained_glass_window_-_geograph.org.uk_-_6301770.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thủy tinh hình thành thế nào?

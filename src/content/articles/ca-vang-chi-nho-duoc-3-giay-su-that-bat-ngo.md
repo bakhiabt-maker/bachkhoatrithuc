@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Fish_intelligence
 images:
   - src: /images/ca-vang-chi-nho-duoc-3-giay-su-that-bat-ngo/1.jpg
-    alt: "Carassius auratus auratus (Linnaeus, 1758) - goldfish (captive, Lake Superior Aquarium, Duluth, Minnesota, USA) Classification: Animalia, Ch"
+    alt: Cá vàng trong thủy cung Lake Superior, Mỹ
     author: James St. John
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Carassius_auratus_auratus_(goldfish)_2.jpg
   - src: /images/ca-vang-chi-nho-duoc-3-giay-su-that-bat-ngo/2.jpg
-    alt: A picture of a carrot-coloured fantail goldfish in a home aquarium
+    alt: Cá vàng đuôi quạt màu cam trong bể cá gia đình
     author: Ry362
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Fantail_Goldfish_Carrot.jpg
   - src: /images/ca-vang-chi-nho-duoc-3-giay-su-that-bat-ngo/3.jpg
-    alt: Goldfish kept in aquarium
+    alt: Cá vàng nuôi trong bể kính
     author: Wikibluff
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -47,8 +47,9 @@ Nhiều nghiên cứu đã chứng minh cá vàng có trí nhớ tốt hơn nhi�
 - Một số thí nghiệm khác dùng **âm thanh**: phát một tiếng động mỗi lần cho ăn. Cá vàng học được cách bơi đến khi nghe âm thanh, và vẫn **nhớ phản xạ đó sau nhiều tháng**.
 - Năm 2008, một học sinh 15 tuổi ở Úc tên **Rory Stokes** làm thí nghiệm cho khoa học: anh thả một vật đánh dấu vào bể mỗi lần cho ăn trong ba tuần. Sau đó, dù dừng huấn luyện 6 ngày, cá vàng vẫn bơi đến vật đánh dấu khi nó xuất hiện.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ca-vang-chi-nho-duoc-3-giay-su-that-bat-ngo/2.jpg" alt="A picture of a carrot-coloured fantail goldfish in a home aquarium" loading="lazy" /><figcaption>A picture of a carrot-coloured fantail goldfish in a home aquarium. <span class="credit">Ảnh: Ry362 / <a href="https://commons.wikimedia.org/wiki/File:Fantail_Goldfish_Carrot.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/ca-vang-chi-nho-duoc-3-giay-su-that-bat-ngo/2.jpg" alt="Cá vàng đuôi quạt màu cam trong bể cá gia đình" loading="lazy" /><figcaption>Cá vàng đuôi quạt màu cam trong bể cá gia đình. <span class="credit">Ảnh: Ry362 / <a href="https://commons.wikimedia.org/wiki/File:Fantail_Goldfish_Carrot.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Cá vàng học được gì?
@@ -58,8 +59,9 @@ Nhiều nghiên cứu đã chứng minh cá vàng có trí nhớ tốt hơn nhi�
 - **Định hướng** trong mê cung đơn giản.
 - Được huấn luyện để **đẩy bóng vào gôn**, bơi qua vòng nhỏ.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ca-vang-chi-nho-duoc-3-giay-su-that-bat-ngo/3.jpg" alt="Goldfish kept in aquarium" loading="lazy" /><figcaption>Goldfish kept in aquarium. <span class="credit">Ảnh: Wikibluff / <a href="https://commons.wikimedia.org/wiki/File:Goldfish_3.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/ca-vang-chi-nho-duoc-3-giay-su-that-bat-ngo/3.jpg" alt="Cá vàng nuôi trong bể kính" loading="lazy" /><figcaption>Cá vàng nuôi trong bể kính. <span class="credit">Ảnh: Wikibluff / <a href="https://commons.wikimedia.org/wiki/File:Goldfish_3.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thị giác và các giác quan

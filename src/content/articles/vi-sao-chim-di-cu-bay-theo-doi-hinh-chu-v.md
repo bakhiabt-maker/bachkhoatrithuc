@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Bird_migration
 images:
   - src: /images/vi-sao-chim-di-cu-bay-theo-doi-hinh-chu-v/1.jpg
-    alt: Pink-footed geese flying from roost to feeding site in typical 'V' flock formation, Lancashire, NW England
+    alt: Đàn ngỗng bay theo đội hình chữ V ở Lancashire, Anh
     author: Apricaria
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Skein_of_pink-footed_geese_in_%27V%27.jpg
   - src: /images/vi-sao-chim-di-cu-bay-theo-doi-hinh-chu-v/2.jpg
-    alt: Canada Geese flying in a V-shaped formation.
+    alt: Ngỗng Canada bay theo hình chữ V
     author: John Benson
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:CanadianGeeseFlyingInVFormation.jpg
   - src: /images/vi-sao-chim-di-cu-bay-theo-doi-hinh-chu-v/3.jpg
-    alt: Canada Geese flying in a flock above Lake Michigan
+    alt: Đàn ngỗng Canada bay trên hồ Michigan
     author: Kelly Martin
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
@@ -45,8 +45,9 @@ Khi một con chim vỗ cánh, không khí ở **đầu mút cánh** cuộn thà
 
 Nếu con chim phía sau bay ở vị trí chếch sang bên, đúng chỗ luồng khí đi lên, nó sẽ được **"nâng" miễn phí** một phần, giống như lướt trên một làn sóng. Nhờ vậy, nó tốn ít sức hơn để giữ độ cao.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-chim-di-cu-bay-theo-doi-hinh-chu-v/2.jpg" alt="Canada Geese flying in a V-shaped formation." loading="lazy" /><figcaption>Canada Geese flying in a V-shaped formation. <span class="credit">Ảnh: John Benson / <a href="https://commons.wikimedia.org/wiki/File:CanadianGeeseFlyingInVFormation.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-chim-di-cu-bay-theo-doi-hinh-chu-v/2.jpg" alt="Ngỗng Canada bay theo hình chữ V" loading="lazy" /><figcaption>Ngỗng Canada bay theo hình chữ V. <span class="credit">Ảnh: John Benson / <a href="https://commons.wikimedia.org/wiki/File:CanadianGeeseFlyingInVFormation.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bằng chứng khoa học
@@ -57,8 +58,9 @@ Kết quả cho thấy chim không chỉ bay đúng vị trí có luồng khí �
 
 Các nghiên cứu trên chim bồ nông cũng cho thấy chim bay trong đội hình có **nhịp tim thấp hơn** khi bay một mình.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-chim-di-cu-bay-theo-doi-hinh-chu-v/3.jpg" alt="Canada Geese flying in a flock above Lake Michigan" loading="lazy" /><figcaption>Canada Geese flying in a flock above Lake Michigan. <span class="credit">Ảnh: Kelly Martin / <a href="https://commons.wikimedia.org/wiki/File:KM_6149_flocking_geese.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-chim-di-cu-bay-theo-doi-hinh-chu-v/3.jpg" alt="Đàn ngỗng Canada bay trên hồ Michigan" loading="lazy" /><figcaption>Đàn ngỗng Canada bay trên hồ Michigan. <span class="credit">Ảnh: Kelly Martin / <a href="https://commons.wikimedia.org/wiki/File:KM_6149_flocking_geese.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thay phiên dẫn đầu

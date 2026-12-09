@@ -19,19 +19,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Planetary_nebula
 images:
   - src: /images/mat-troi-se-chet-nhu-the-nao/1.jpg
-    alt: This is a mosaic image, one of the largest ever taken by NASA's Hubble Space Telescope, of the Crab Nebula , a six-light-year-wide expanding
+    alt: Tinh vân Con Cua – tàn tích của một vụ nổ siêu tân tinh
     author: NASA , ESA , J. Hester and A. Loll (Arizona State University)
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg
   - src: /images/mat-troi-se-chet-nhu-the-nao/2.jpg
-    alt: The Keyhole Nebula, within NGC 3372 .
+    alt: Tinh vân Lỗ Khóa trong NGC 3372
     author: NASA, The Hubble Heritage Team (AURA/STScI)
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Keyhole_Nebula_-_Hubble_1999.jpg
   - src: /images/mat-troi-se-chet-nhu-the-nao/3.jpg
-    alt: This infrared image from NASA's Spitzer Space Telescope shows the Helix Nebula , a cosmic starlet often photographed by amateur astronomers
+    alt: Tinh vân Xoắn Ốc – số phận tương lai của những ngôi sao như Mặt Trời
     author: NASA/JPL-Caltech/Univ. of Ariz.
     license: Public domain
     source: Wikimedia Commons
@@ -46,8 +46,9 @@ Trong lõi Mặt Trời, các nguyên tử **hydro** liên tục tổng hợp th
 
 Dù vậy, Mặt Trời vẫn đang sáng dần lên một cách rất chậm. Khoảng 1 tỷ năm nữa, nó sẽ sáng hơn hiện nay khoảng 10%. Mức đó có thể đủ làm nước trên Trái Đất bốc hơi dần, rất lâu trước khi Mặt Trời "chết".
 
+
 <!-- auto-img -->
-<figure><img src="/images/mat-troi-se-chet-nhu-the-nao/2.jpg" alt="The Keyhole Nebula, within NGC 3372 ." loading="lazy" /><figcaption>The Keyhole Nebula, within NGC 3372. <span class="credit">Ảnh: NASA, The Hubble Heritage Team (AURA/STScI) / <a href="https://commons.wikimedia.org/wiki/File:Keyhole_Nebula_-_Hubble_1999.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/mat-troi-se-chet-nhu-the-nao/2.jpg" alt="Tinh vân Lỗ Khóa trong NGC 3372" loading="lazy" /><figcaption>Tinh vân Lỗ Khóa trong NGC 3372. <span class="credit">Ảnh: NASA, The Hubble Heritage Team (AURA/STScI) / <a href="https://commons.wikimedia.org/wiki/File:Keyhole_Nebula_-_Hubble_1999.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Khổng lồ đỏ
@@ -56,8 +57,9 @@ Khoảng **5 tỷ năm nữa**, hydro trong lõi cạn kiệt. Lõi co lại và
 
 Khi đó, Mặt Trời có thể nuốt chửng Sao Thủy và Sao Kim. Trái Đất có bị nuốt hay không vẫn còn tranh cãi, vì Mặt Trời cũng mất bớt khối lượng, khiến quỹ đạo các hành tinh nới rộng ra. Dù sao, Trái Đất cũng sẽ bị nung cháy thành một hòn đá trơ trụi.
 
+
 <!-- auto-img -->
-<figure><img src="/images/mat-troi-se-chet-nhu-the-nao/3.jpg" alt="This infrared image from NASA's Spitzer Space Telescope shows the Helix Nebula , a cosmic starlet often photographed by amateur astronomers" loading="lazy" /><figcaption>This infrared image from NASA's Spitzer Space Telescope shows the Helix Nebula , a cosmic starlet often photographed by amateur astronomers. <span class="credit">Ảnh: NASA/JPL-Caltech/Univ. of Ariz. / <a href="https://commons.wikimedia.org/wiki/File:Comets_Kick_up_Dust_in_Helix_Nebula_(PIA09178).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/mat-troi-se-chet-nhu-the-nao/3.jpg" alt="Tinh vân Xoắn Ốc – số phận tương lai của những ngôi sao như Mặt Trời" loading="lazy" /><figcaption>Tinh vân Xoắn Ốc – số phận tương lai của những ngôi sao như Mặt Trời. <span class="credit">Ảnh: NASA/JPL-Caltech/Univ. of Ariz. / <a href="https://commons.wikimedia.org/wiki/File:Comets_Kick_up_Dust_in_Helix_Nebula_(PIA09178).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tinh vân hành tinh và sao lùn trắng

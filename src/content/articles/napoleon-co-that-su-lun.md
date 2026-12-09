@@ -15,14 +15,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Napoleon_complex
 images:
   - src: /images/napoleon-co-that-su-lun/1.jpg
-    alt: French; Medallion; Medals and Plaquettes
+    alt: Huy chương in hình Napoleon
     author: David d'Angers
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Napoleon_Bonaparte,_depicted_about_the_time_of_his_first_campaign_(1796)_MET_217914.jpg
   - src: /images/napoleon-co-that-su-lun/2.jpg
-    alt: Portrait de Napoléon Bonaparte, Premier Consul (détail)
+    alt: Chân dung Napoleon Bonaparte khi làm Đệ nhất Tổng tài
     author: anonymous
     license: Public domain
     source: Wikimedia Commons
@@ -39,8 +39,9 @@ Vấn đề là **"inch" Pháp** (pouce) dài hơn **inch Anh**: 1 pouce khoản
 
 Quy đổi đúng theo đơn vị Pháp, Napoleon cao khoảng **1,68–1,70 m**. Vào thời đó, đàn ông Pháp trưởng thành cao trung bình khoảng **1,64–1,65 m**. Như vậy, Napoleon có chiều cao **trung bình hoặc nhỉnh hơn** người cùng thời.
 
+
 <!-- auto-img -->
-<figure><img src="/images/napoleon-co-that-su-lun/2.jpg" alt="Portrait de Napoléon Bonaparte, Premier Consul (détail)" loading="lazy" /><figcaption>Portrait de Napoléon Bonaparte, Premier Consul (détail). <span class="credit">Ảnh: anonymous / <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Napoleon_Bonaparte_as_First_Consul,_by_French_School_early_19th_century_(detail).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/napoleon-co-that-su-lun/2.jpg" alt="Chân dung Napoleon Bonaparte khi làm Đệ nhất Tổng tài" loading="lazy" /><figcaption>Chân dung Napoleon Bonaparte khi làm Đệ nhất Tổng tài. <span class="credit">Ảnh: anonymous / <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Napoleon_Bonaparte_as_First_Consul,_by_French_School_early_19th_century_(detail).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tranh biếm họa của kẻ thù

@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Cat
 images:
   - src: /images/vi-sao-meo-me-man-nhung-chiec-hop-giay/1.jpg
-    alt: Cats in cardboard boxes
+    alt: Những chú mèo nằm trong hộp các-tông
     author: FBenjr123
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Cats_in_cardboard_boxes_Philippines.jpg
   - src: /images/vi-sao-meo-me-man-nhung-chiec-hop-giay/2.jpg
-    alt: Two Cats in a Box - Mid-City New Orleans April 2021
+    alt: Hai chú mèo trong một chiếc hộp
     author: Bart Everson
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Two_Cats_in_a_Box_-_Mid-City_New_Orleans_April_2021.jpg
   - src: /images/vi-sao-meo-me-man-nhung-chiec-hop-giay/3.jpg
-    alt: My cat Topi in a paper box
+    alt: Chú mèo nằm trong hộp giấy
     author: me
     license: Public domain
     source: Wikimedia Commons
@@ -48,8 +48,9 @@ Mèo nhà có tổ tiên là **mèo rừng châu Phi**, vừa là thợ săn v�
 
 Chiếc hộp giấy chính là "hang động" hiện đại, cho phép mèo quan sát xung quanh mà vẫn được che chắn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-meo-me-man-nhung-chiec-hop-giay/2.jpg" alt="Two Cats in a Box - Mid-City New Orleans April 2021" loading="lazy" /><figcaption>Two Cats in a Box - Mid-City New Orleans April 2021. <span class="credit">Ảnh: Bart Everson / <a href="https://commons.wikimedia.org/wiki/File:Two_Cats_in_a_Box_-_Mid-City_New_Orleans_April_2021.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-meo-me-man-nhung-chiec-hop-giay/2.jpg" alt="Hai chú mèo trong một chiếc hộp" loading="lazy" /><figcaption>Hai chú mèo trong một chiếc hộp. <span class="credit">Ảnh: Bart Everson / <a href="https://commons.wikimedia.org/wiki/File:Two_Cats_in_a_Box_-_Mid-City_New_Orleans_April_2021.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hộp giấy giúp mèo bớt căng thẳng
@@ -60,8 +61,9 @@ Kết quả: mèo có hộp **giảm căng thẳng nhanh hơn rõ rệt** và th
 
 Mèo không giỏi giải quyết mâu thuẫn bằng cách đối đầu. Khi gặp chuyện khó chịu, chúng thường **bỏ đi và trốn**. Chiếc hộp là nơi lý tưởng để làm điều đó.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-meo-me-man-nhung-chiec-hop-giay/3.jpg" alt="My cat Topi in a paper box" loading="lazy" /><figcaption>My cat Topi in a paper box. <span class="credit">Ảnh: me / <a href="https://commons.wikimedia.org/wiki/File:Cat_into_the_box.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/vi-sao-meo-me-man-nhung-chiec-hop-giay/3.jpg" alt="Chú mèo nằm trong hộp giấy" loading="lazy" /><figcaption>Chú mèo nằm trong hộp giấy. <span class="credit">Ảnh: me / <a href="https://commons.wikimedia.org/wiki/File:Cat_into_the_box.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ấm áp hơn

@@ -15,7 +15,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Triboelectric_effect
 images:
   - src: /images/vi-sao-cham-vao-tay-nam-cua-doi-khi-bi-giat-tach-mot-cai/1.jpg
-    alt: demonstration of attractive electric force between hair and balloon
+    alt: Tóc dựng lên bị bóng bay hút – thí nghiệm tĩnh điện
     author: MikeRun
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0

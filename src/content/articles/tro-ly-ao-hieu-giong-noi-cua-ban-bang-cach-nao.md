@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Speech_synthesis
 images:
   - src: /images/tro-ly-ao-hieu-giong-noi-cua-ban-bang-cach-nao/1.jpg
-    alt: Photo was created by Smart Home Perfected for use in a post on the topic of smart speakers.
+    alt: Loa thông minh có trợ lý ảo
     author: Smart Home Perfected
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Alexa_Amazon_Echo_Smart_Speaker_-_Flashing_Red_Ring_(Creative_Commons)_(51048329348).jpg
   - src: /images/tro-ly-ao-hieu-giong-noi-cua-ban-bang-cach-nao/2.jpg
-    alt: Amazon Echo Dot (virtual digital assistant) with normal coffee mug as size comparison.
+    alt: Loa Amazon Echo Dot đặt cạnh cốc cà phê để so sánh kích thước
     author: Pittigrilli
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(virtual_digital_assistant)_with_normal_coffee_mug_as_size_comparison.jpg
   - src: /images/tro-ly-ao-hieu-giong-noi-cua-ban-bang-cach-nao/3.jpg
-    alt: Amazon Echo Dot (RS03QR)
+    alt: Loa thông minh Amazon Echo Dot
     author: Raimond Spekking
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -47,8 +47,9 @@ images:
 
 Chỉ khi nhận ra từ đánh thức, thiết bị mới bắt đầu ghi âm và xử lý câu lệnh tiếp theo.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tro-ly-ao-hieu-giong-noi-cua-ban-bang-cach-nao/2.jpg" alt="Amazon Echo Dot (virtual digital assistant) with normal coffee mug as size comparison." loading="lazy" /><figcaption>Amazon Echo Dot (virtual digital assistant) with normal coffee mug as size comparison. <span class="credit">Ảnh: Pittigrilli / <a href="https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(virtual_digital_assistant)_with_normal_coffee_mug_as_size_comparison.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/tro-ly-ao-hieu-giong-noi-cua-ban-bang-cach-nao/2.jpg" alt="Loa Amazon Echo Dot đặt cạnh cốc cà phê để so sánh kích thước" loading="lazy" /><figcaption>Loa Amazon Echo Dot đặt cạnh cốc cà phê để so sánh kích thước. <span class="credit">Ảnh: Pittigrilli / <a href="https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(virtual_digital_assistant)_with_normal_coffee_mug_as_size_comparison.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bước 2: Biến âm thanh thành chữ
@@ -57,8 +58,9 @@ Giọng nói được chuyển thành **tín hiệu số** và phân tích thàn
 
 Đây là bước khó vì mỗi người có **giọng, tốc độ, ngữ điệu** khác nhau, lại thêm tiếng ồn xung quanh. Với tiếng Việt, khó khăn còn nhân lên vì có **sáu thanh điệu** và nhiều phương ngữ Bắc, Trung, Nam. "Ma", "má", "mà", "mả", "mã", "mạ" khác nhau hoàn toàn về nghĩa.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tro-ly-ao-hieu-giong-noi-cua-ban-bang-cach-nao/3.jpg" alt="Amazon Echo Dot (RS03QR)" loading="lazy" /><figcaption>Amazon Echo Dot (RS03QR). <span class="credit">Ảnh: Raimond Spekking / <a href="https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(RS03QR)-0483.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/tro-ly-ao-hieu-giong-noi-cua-ban-bang-cach-nao/3.jpg" alt="Loa thông minh Amazon Echo Dot" loading="lazy" /><figcaption>Loa thông minh Amazon Echo Dot. <span class="credit">Ảnh: Raimond Spekking / <a href="https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(RS03QR)-0483.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bước 3: Hiểu ý định

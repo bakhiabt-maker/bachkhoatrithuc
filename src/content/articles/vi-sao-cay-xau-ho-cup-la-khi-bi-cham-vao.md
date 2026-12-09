@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Pulvinus
 images:
   - src: /images/vi-sao-cay-xau-ho-cup-la-khi-bi-cham-vao/1.jpg
-    alt: Close up shot of four Mimosa pudica leaves, three of them open and one partially closed
+    alt: "Lá cây xấu hổ: ba lá đang xòe và một lá đang cụp lại"
     author: NonNerd
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Mimosa_pudica_leaves_close_up.jpg
   - src: /images/vi-sao-cay-xau-ho-cup-la-khi-bi-cham-vao/2.jpg
-    alt: Mimosa pudica_flowers and leaves
+    alt: Hoa và lá cây xấu hổ
     author: Vijayanrajapuram
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Mimosa_pudica_flowers_and_leaves_vijayanrajapuram_03.jpg
   - src: /images/vi-sao-cay-xau-ho-cup-la-khi-bi-cham-vao/3.jpg
-    alt: Mimosa pudica is commonly known as sensitive plant.
+    alt: Cây xấu hổ (trinh nữ)
     author: John Tann from Sydney, Australia
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -43,8 +43,9 @@ Hồi nhỏ, nhiều người từng thích thú chạm vào những chiếc lá
 
 Ở gốc mỗi lá và mỗi lá chét của cây xấu hổ có một chỗ phình nhỏ gọi là **thể gối**. Bên trong là những tế bào chứa đầy nước, căng phồng như những quả bóng, giữ cho lá xòe ra.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-cay-xau-ho-cup-la-khi-bi-cham-vao/2.jpg" alt="Mimosa pudica_flowers and leaves" loading="lazy" /><figcaption>Mimosa pudica_flowers and leaves. <span class="credit">Ảnh: Vijayanrajapuram / <a href="https://commons.wikimedia.org/wiki/File:Mimosa_pudica_flowers_and_leaves_vijayanrajapuram_03.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-cay-xau-ho-cup-la-khi-bi-cham-vao/2.jpg" alt="Hoa và lá cây xấu hổ" loading="lazy" /><figcaption>Hoa và lá cây xấu hổ. <span class="credit">Ảnh: Vijayanrajapuram / <a href="https://commons.wikimedia.org/wiki/File:Mimosa_pudica_flowers_and_leaves_vijayanrajapuram_03.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chuỗi phản ứng trong vài giây
@@ -57,8 +58,9 @@ Hồi nhỏ, nhiều người từng thích thú chạm vào những chiếc lá
 
 Nếu chạm mạnh hơn, tín hiệu lan rộng và cả cành lá có thể cụp xuống. Khoảng **10–20 phút** sau, các tế bào hút nước trở lại và lá từ từ xòe ra.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-cay-xau-ho-cup-la-khi-bi-cham-vao/3.jpg" alt="Mimosa pudica is commonly known as sensitive plant." loading="lazy" /><figcaption>Mimosa pudica is commonly known as sensitive plant. <span class="credit">Ảnh: John Tann from Sydney, Australia / <a href="https://commons.wikimedia.org/wiki/File:Mimosa_pudica_leaves_(5731553284).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-cay-xau-ho-cup-la-khi-bi-cham-vao/3.jpg" alt="Cây xấu hổ (trinh nữ)" loading="lazy" /><figcaption>Cây xấu hổ (trinh nữ). <span class="credit">Ảnh: John Tann from Sydney, Australia / <a href="https://commons.wikimedia.org/wiki/File:Mimosa_pudica_leaves_(5731553284).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao cây lại làm vậy?

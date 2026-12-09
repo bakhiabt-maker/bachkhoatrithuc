@@ -15,25 +15,18 @@ sources:
     url: https://en.wikipedia.org/wiki/Fingernails_on_a_chalkboard
 images:
   - src: /images/vi-sao-tieng-mong-tay-cao-bang-lai-khien-ta-son-gai-oc/1.jpg
-    alt: t-test blackboard
+    alt: Chiếc bảng đen trong lớp học
     author: Joxemai
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:T_test_blackboard_001.JPG
   - src: /images/vi-sao-tieng-mong-tay-cao-bang-lai-khien-ta-son-gai-oc/2.jpg
-    alt: Teacher pointing to blackboard, from a 1924 advertisement
+    alt: Giáo viên chỉ lên bảng đen (quảng cáo năm 1924)
     author: Anonymous Unknown author
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Teacher_at_blackboard_(1924).jpg
-  - src: /images/vi-sao-tieng-mong-tay-cao-bang-lai-khien-ta-son-gai-oc/3.jpg
-    alt: foto of blackboard picture of a construction of a model for the integers
-    author: Darapti
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Construction_blackboard_integers.jpg
 ---
 
 Chỉ cần nghĩ đến tiếng móng tay cào lên bảng đen, nhiều người đã rùng mình. Tiếng phấn rít, tiếng dĩa cào đĩa sứ hay tiếng xốp cọ vào nhau cũng gây cảm giác tương tự. Vì sao những âm thanh này lại "tra tấn" ta đến vậy?
@@ -42,8 +35,9 @@ Chỉ cần nghĩ đến tiếng móng tay cào lên bảng đen, nhiều ngư�
 
 Năm **1986**, ba nhà khoa học Mỹ ghi âm tiếng cào bảng và lọc bỏ dần từng dải tần số. Họ ngạc nhiên khi thấy: bỏ đi các âm **cao chói** thì người nghe vẫn thấy khó chịu. Chỉ khi bỏ đi dải **tần số trung bình** thì âm thanh mới dễ chịu hơn. Nghiên cứu này về sau đoạt giải Ig Nobel năm 2006.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-tieng-mong-tay-cao-bang-lai-khien-ta-son-gai-oc/2.jpg" alt="Teacher pointing to blackboard, from a 1924 advertisement" loading="lazy" /><figcaption>Teacher pointing to blackboard, from a 1924 advertisement. <span class="credit">Ảnh: Anonymous Unknown author / <a href="https://commons.wikimedia.org/wiki/File:Teacher_at_blackboard_(1924).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/vi-sao-tieng-mong-tay-cao-bang-lai-khien-ta-son-gai-oc/2.jpg" alt="Giáo viên chỉ lên bảng đen (quảng cáo năm 1924)" loading="lazy" /><figcaption>Giáo viên chỉ lên bảng đen (quảng cáo năm 1924). <span class="credit">Ảnh: Anonymous Unknown author / <a href="https://commons.wikimedia.org/wiki/File:Teacher_at_blackboard_(1924).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tai người khuếch đại đúng dải đó
@@ -52,9 +46,6 @@ Năm 2011, một nghiên cứu khác phát hiện những phần khó chịu nh�
 
 Kết quả là tiếng cào được tai "phóng to" lên, trở nên chói tai hơn so với thực tế.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-tieng-mong-tay-cao-bang-lai-khien-ta-son-gai-oc/3.jpg" alt="foto of blackboard picture of a construction of a model for the integers" loading="lazy" /><figcaption>foto of blackboard picture of a construction of a model for the integers. <span class="credit">Ảnh: Darapti / <a href="https://commons.wikimedia.org/wiki/File:Construction_blackboard_integers.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Bộ não báo động
 

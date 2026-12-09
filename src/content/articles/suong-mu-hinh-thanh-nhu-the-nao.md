@@ -15,21 +15,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Radiation_fog
 images:
   - src: /images/suong-mu-hinh-thanh-nhu-the-nao/1.jpg
-    alt: Early morning fog over Mill Valley, as seen from Pickleweed Inlet, Richardson Bay on May 15, 2012.
+    alt: Sương mù sáng sớm trên thung lũng Mill Valley, California
     author: Frank Schulenburg
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Early_morning_fog_over_Mill_Valley_(Panorama).jpg
   - src: /images/suong-mu-hinh-thanh-nhu-the-nao/2.jpg
-    alt: 'Izborsko-Malskaya valley: 15 km south-east of the city of Pechora within the boundaries of the municipalities "Pechory", "Izborskaya volost"'
+    alt: Sương mù phủ thung lũng Izborsko-Malskaya, Nga
     author: Александр Байдуков
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Morning_in_the_valley.jpg
   - src: /images/suong-mu-hinh-thanh-nhu-the-nao/3.jpg
-    alt: Morning fog in Eglinton Valley with frost on the ground
+    alt: Sương mù buổi sáng và sương giá trên thung lũng Eglinton, New Zealand
     author: Pseudopanax at English Wikipedia
     license: Public domain
     source: Wikimedia Commons
@@ -44,8 +44,9 @@ Về bản chất, sương mù và mây giống hệt nhau: đều là vô số 
 
 Theo quy ước khí tượng quốc tế, gọi là sương mù khi tầm nhìn xa dưới **1 km**. Nếu tầm nhìn từ 1 km trở lên, đó là **mù** hoặc sương mỏng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/suong-mu-hinh-thanh-nhu-the-nao/2.jpg" alt="Izborsko-Malskaya valley: 15 km south-east of the city of Pechora within the boundaries of the municipalities &quot;Pechory&quot;, &quot;Izborskaya volost&quot;" loading="lazy" /><figcaption>Izborsko-Malskaya valley: 15 km south-east of the city of Pechora within the boundaries of the municipalities &quot;Pechory&quot;, &quot;Izborskaya volost&quot;. <span class="credit">Ảnh: Александр Байдуков / <a href="https://commons.wikimedia.org/wiki/File:Morning_in_the_valley.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/suong-mu-hinh-thanh-nhu-the-nao/2.jpg" alt="Sương mù phủ thung lũng Izborsko-Malskaya, Nga" loading="lazy" /><figcaption>Sương mù phủ thung lũng Izborsko-Malskaya, Nga. <span class="credit">Ảnh: Александр Байдуков / <a href="https://commons.wikimedia.org/wiki/File:Morning_in_the_valley.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Khi nào sương mù hình thành?
@@ -58,8 +59,9 @@ Không khí luôn chứa hơi nước. Khi không khí bị làm lạnh tới **
 
 Ngoài ra còn có sương mù **trên sườn núi** khi không khí ẩm bị đẩy lên cao và lạnh đi.
 
+
 <!-- auto-img -->
-<figure><img src="/images/suong-mu-hinh-thanh-nhu-the-nao/3.jpg" alt="Morning fog in Eglinton Valley with frost on the ground" loading="lazy" /><figcaption>Morning fog in Eglinton Valley with frost on the ground. <span class="credit">Ảnh: Pseudopanax at English Wikipedia / <a href="https://commons.wikimedia.org/wiki/File:Morning_fog_in_Eglinton_Valley_with_frost_on_the_ground.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/suong-mu-hinh-thanh-nhu-the-nao/3.jpg" alt="Sương mù buổi sáng và sương giá trên thung lũng Eglinton, New Zealand" loading="lazy" /><figcaption>Sương mù buổi sáng và sương giá trên thung lũng Eglinton, New Zealand. <span class="credit">Ảnh: Pseudopanax at English Wikipedia / <a href="https://commons.wikimedia.org/wiki/File:Morning_fog_in_Eglinton_Valley_with_frost_on_the_ground.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao sương tan khi trời nắng?

@@ -15,20 +15,20 @@ sources:
     url: https://en.wikipedia.org/wiki/John_Shepherd-Barron
 images:
   - src: /images/may-atm-duoc-phat-minh-the-nao-va-hoat-dong-ra-sao/1.jpg
-    alt: First cash machine blue plaque in Enfield
+    alt: Tấm biển kỷ niệm máy rút tiền đầu tiên ở Enfield, London
     author: LondonHistoryatHome
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:First_cash_machine_blue_plaque_in_Enfield.jpg
   - src: /images/may-atm-duoc-phat-minh-the-nao-va-hoat-dong-ra-sao/2.jpg
-    alt: Bankomat Euronetu RCNQ0Q56 w Galerii Tomaszów w Tomaszowie Mazowieckim, woj.
+    alt: Một máy ATM trong trung tâm thương mại
     author: WrS.tm.pl
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Euronet_ATM_and_cash_deposit_machine_RCNQ0Q56_in_Galeria_Tomasz%C3%B3w_in_Tomasz%C3%B3w_Mazowiecki,_Poland.jpg
   - src: /images/may-atm-duoc-phat-minh-the-nao-va-hoat-dong-ra-sao/3.jpg
-    alt: Cash machine / ATM
+    alt: Máy rút tiền tự động
     author: Bjarne Henning Kvaal…
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -44,8 +44,9 @@ Kỹ sư người Anh **John Shepherd-Barron** kể rằng một ngày thứ B�
 
 Ngày **27/6/1967**, chiếc ATM đầu tiên của ông được ngân hàng **Barclays** lắp đặt tại một chi nhánh ở Enfield, phía bắc London.
 
+
 <!-- auto-img -->
-<figure><img src="/images/may-atm-duoc-phat-minh-the-nao-va-hoat-dong-ra-sao/2.jpg" alt="Bankomat Euronetu RCNQ0Q56 w Galerii Tomaszów w Tomaszowie Mazowieckim, woj." loading="lazy" /><figcaption>Bankomat Euronetu RCNQ0Q56 w Galerii Tomaszów w Tomaszowie Mazowieckim, woj. <span class="credit">Ảnh: WrS.tm.pl / <a href="https://commons.wikimedia.org/wiki/File:Euronet_ATM_and_cash_deposit_machine_RCNQ0Q56_in_Galeria_Tomasz%C3%B3w_in_Tomasz%C3%B3w_Mazowiecki,_Poland.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/may-atm-duoc-phat-minh-the-nao-va-hoat-dong-ra-sao/2.jpg" alt="Một máy ATM trong trung tâm thương mại" loading="lazy" /><figcaption>Một máy ATM trong trung tâm thương mại. <span class="credit">Ảnh: WrS.tm.pl / <a href="https://commons.wikimedia.org/wiki/File:Euronet_ATM_and_cash_deposit_machine_RCNQ0Q56_in_Galeria_Tomasz%C3%B3w_in_Tomasz%C3%B3w_Mazowiecki,_Poland.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chiếc ATM đầu tiên khác xa ngày nay
@@ -54,8 +55,9 @@ Ngày **27/6/1967**, chiếc ATM đầu tiên của ông được ngân hàng **
 - Mỗi lần chỉ rút được tối đa **10 bảng Anh**.
 - Mã PIN có **6 chữ số**. Nhưng vợ ông nói chỉ nhớ được 4 số, nên ông rút gọn lại. Từ đó, **mã PIN 4 số** trở thành tiêu chuẩn phổ biến.
 
+
 <!-- auto-img -->
-<figure><img src="/images/may-atm-duoc-phat-minh-the-nao-va-hoat-dong-ra-sao/3.jpg" alt="Cash machine / ATM" loading="lazy" /><figcaption>Cash machine / ATM. <span class="credit">Ảnh: Bjarne Henning Kvaal… / <a href="https://commons.wikimedia.org/wiki/File:Cash_machine_-_ATM_-_panoramio.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/may-atm-duoc-phat-minh-the-nao-va-hoat-dong-ra-sao/3.jpg" alt="Máy rút tiền tự động" loading="lazy" /><figcaption>Máy rút tiền tự động. <span class="credit">Ảnh: Bjarne Henning Kvaal… / <a href="https://commons.wikimedia.org/wiki/File:Cash_machine_-_ATM_-_panoramio.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## ATM hiện đại hoạt động thế nào?

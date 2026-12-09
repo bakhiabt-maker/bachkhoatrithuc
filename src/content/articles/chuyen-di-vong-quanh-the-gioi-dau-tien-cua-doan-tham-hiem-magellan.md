@@ -17,20 +17,13 @@ sources:
     url: https://en.wikipedia.org/wiki/Juan_Sebastián_Elcano
 images:
   - src: /images/chuyen-di-vong-quanh-the-gioi-dau-tien-cua-doan-tham-hiem-magellan/1.jpg
-    alt: A ca. 1592 allegorical illustration by Joannes Stradanus of Magellan’s tenacity amid uncertainties and his eventual legacy to humanity—the d
+    alt: Tranh minh họa Magellan vượt đại dương của Joannes Stradanus (khoảng năm 1592)
     author: Johannes Stradanus (Jan van der Straet)
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Magellan_expedition_by_Stradanus.jpg
-  - src: /images/chuyen-di-vong-quanh-the-gioi-dau-tien-cua-doan-tham-hiem-magellan/2.jpg
-    alt: QUANDO TUDO ACONTECEU...
-    author: Vitor Oliveira from Torres Vedras, PORTUGAL
-    license: CC BY-SA 2.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Monumento_a_Fern%C3%A3o_de_Magalh%C3%A3es_(_Fernando_de_Magallanes_Ferdinand_Magellan_)_-_Sabrosa_-_Portugal_(12124133115).jpg
   - src: /images/chuyen-di-vong-quanh-the-gioi-dau-tien-cua-doan-tham-hiem-magellan/3.jpg
-    alt: Memorial to the return of Ferdinand Magellan's Nao Victoria, first ship to circumnavigate the world, 1522 AD - Cathedral of Seville - Sevill
+    alt: Đài tưởng niệm con tàu Victoria – con tàu đầu tiên đi vòng quanh thế giới năm 1522
     author: Daderot
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -46,8 +39,9 @@ Vào thời đó, **gia vị** như đinh hương, nhục đậu khấu, hạt t
 
 Tây Ban Nha muốn tìm một con đường khác. Magellan tin rằng có thể đi vòng qua châu Mỹ để đến châu Á. Vua Tây Ban Nha **Charles I** đồng ý tài trợ.
 
+
 <!-- auto-img -->
-<figure><img src="/images/chuyen-di-vong-quanh-the-gioi-dau-tien-cua-doan-tham-hiem-magellan/2.jpg" alt="QUANDO TUDO ACONTECEU..." loading="lazy" /><figcaption>QUANDO TUDO ACONTECEU. <span class="credit">Ảnh: Vitor Oliveira from Torres Vedras, PORTUGAL / <a href="https://commons.wikimedia.org/wiki/File:Monumento_a_Fern%C3%A3o_de_Magalh%C3%A3es_(_Fernando_de_Magallanes_Ferdinand_Magellan_)_-_Sabrosa_-_Portugal_(12124133115).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/chuyen-di-vong-quanh-the-gioi-dau-tien-cua-doan-tham-hiem-magellan/3.jpg" alt="Đài tưởng niệm con tàu Victoria – con tàu đầu tiên đi vòng quanh thế giới năm 1522" loading="lazy" /><figcaption>Đài tưởng niệm con tàu Victoria – con tàu đầu tiên đi vòng quanh thế giới năm 1522. <span class="credit">Ảnh: Daderot / <a href="https://commons.wikimedia.org/wiki/File:Magellan_Nao_Victoria_return_memorial,_1522_AD_-_Cathedral_of_Seville_-_Sevilla,_Spain_-_DSC07584.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hành trình đầy gian khổ
@@ -56,9 +50,6 @@ Tây Ban Nha muốn tìm một con đường khác. Magellan tin rằng có th�
 - **Eo biển Magellan:** tháng **10–11/1520**, đoàn tàu tìm được một eo biển hẹp, hiểm trở ở cực nam Nam Mỹ, mất hơn một tháng để vượt qua. Ngày nay eo biển này mang tên Magellan.
 - **Đại dương "yên bình":** ra khỏi eo biển, đoàn tàu gặp vùng biển lặng sóng, Magellan đặt tên là **"Thái Bình Dương"**. Nhưng ông không ngờ nó **rộng đến vậy**. Hơn ba tháng lênh đênh, thủy thủ phải ăn bánh quy mục lẫn sâu, da bò, mùn cưa, chuột. Nhiều người chết vì **bệnh scorbut** do thiếu vitamin C.
 
-<!-- auto-img -->
-<figure><img src="/images/chuyen-di-vong-quanh-the-gioi-dau-tien-cua-doan-tham-hiem-magellan/3.jpg" alt="Memorial to the return of Ferdinand Magellan's Nao Victoria, first ship to circumnavigate the world, 1522 AD - Cathedral of Seville - Sevill" loading="lazy" /><figcaption>Memorial to the return of Ferdinand Magellan's Nao Victoria, first ship to circumnavigate the world, 1522 AD - Cathedral of Seville - Sevill. <span class="credit">Ảnh: Daderot / <a href="https://commons.wikimedia.org/wiki/File:Magellan_Nao_Victoria_return_memorial,_1522_AD_-_Cathedral_of_Seville_-_Sevilla,_Spain_-_DSC07584.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Magellan tử trận
 

@@ -15,7 +15,7 @@ sources:
     url: https://www.nhs.uk/conditions/nosebleed/
 images:
   - src: /images/chay-mau-cam-ngua-dau-ra-sau-la-sai-hay-lam-the-nay/1.jpg
-    alt: Nosebleed aid
+    alt: "Sơ cứu chảy máu cam: ngồi hơi cúi người về trước và bóp chặt cánh mũi"
     author: TenarAiuola
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0

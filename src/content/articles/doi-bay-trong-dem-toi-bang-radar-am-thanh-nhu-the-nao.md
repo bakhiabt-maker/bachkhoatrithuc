@@ -15,7 +15,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Animal_echolocation
 images:
   - src: /images/doi-bay-trong-dem-toi-bang-radar-am-thanh-nhu-the-nao/1.jpg
-    alt: The California Leaf-nosed Bat (Macrotus californicus) flying at night, Copper Mountains, Cabeza Prieta National Wildlife Refuge, Arizona.
+    alt: Dơi mũi lá California bay trong đêm
     author: mypubliclands
     license: Public domain
     source: Wikimedia Commons
