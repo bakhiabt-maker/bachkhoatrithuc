@@ -1,0 +1,62 @@
+---
+title: "Ngộ độc khí CO: \"sát thủ vô hình\" khi sưởi than, chạy máy phát trong phòng kín"
+description: "Khí CO không màu, không mùi, có thể gây tử vong cả gia đình trong lúc ngủ. Mỗi mùa đông, nhiều thảm kịch xảy ra chỉ vì một lò than sưởi ấm trong phòng đóng kín."
+date: 2026-12-07
+category: suc-khoe
+imageQuery: "carbon monoxide detector"
+tags:
+  - "ngộ độc khí CO"
+  - "sưởi ấm mùa đông"
+  - "an toàn gia đình"
+  - "cấp cứu"
+sources:
+  - name: "Wikipedia (English) – Carbon monoxide poisoning"
+    url: "https://en.wikipedia.org/wiki/Carbon_monoxide_poisoning"
+  - name: "Wikipedia – Cacbon monoxit"
+    url: "https://vi.wikipedia.org/wiki/Cacbon_monoxit"
+  - name: "Wikipedia (English) – Carbon monoxide detector"
+    url: "https://en.wikipedia.org/wiki/Carbon_monoxide_detector"
+---
+
+Mỗi mùa đông, báo chí lại đưa tin về những gia đình **tử vong khi ngủ** vì đốt than sưởi ấm trong phòng kín, hoặc những người chết trong ô tô nổ máy, bật điều hòa trong gara đóng cửa. Thủ phạm chung là **khí carbon monoxide (CO)**.
+
+## CO là gì và đến từ đâu?
+
+CO là khí sinh ra khi nhiên liệu cháy **không hoàn toàn** do thiếu oxy. Nguồn CO thường gặp:
+
+- **Lò than, bếp than tổ ong**, than hoa đốt trong phòng.
+- **Máy phát điện**, động cơ xe máy, ô tô nổ máy trong không gian kín.
+- Bình nóng lạnh dùng gas, bếp gas lắp đặt không đúng, ống khói bị tắc.
+
+CO **không màu, không mùi, không vị, không gây kích ứng** – người hít phải không hề nhận ra.
+
+## Vì sao CO gây chết người?
+
+Trong máu, **hemoglobin** của hồng cầu có nhiệm vụ mang oxy đi nuôi cơ thể. CO gắn vào hemoglobin **mạnh hơn oxy khoảng 200–250 lần**, chiếm chỗ của oxy. Kết quả là não, tim và các cơ quan bị **thiếu oxy** dù người bệnh vẫn đang thở bình thường.
+
+## Dấu hiệu ngộ độc
+
+- **Đau đầu**, chóng mặt, buồn nôn, mệt mỏi – dễ nhầm với cảm cúm.
+- **Lú lẫn**, buồn ngủ, yếu cơ, nhìn mờ.
+- Nặng hơn: **ngất, co giật, hôn mê, ngừng tim**.
+
+Nguy hiểm nhất là khi đang **ngủ**: nạn nhân không tỉnh dậy để thoát ra. Nếu nhiều người trong cùng nhà **cùng đau đầu, buồn nôn**, và đỡ hơn khi ra ngoài, hãy nghĩ ngay tới ngộ độc CO.
+
+## Sơ cứu
+
+1. **Mở ngay cửa sổ, cửa ra vào** để thông khí; tắt nguồn phát CO nếu làm được an toàn.
+2. **Đưa nạn nhân ra nơi thoáng khí**. Người cứu cần cẩn thận, không ở lâu trong khu vực có khí độc.
+3. **Gọi cấp cứu 115**.
+4. Nếu nạn nhân ngừng thở, ngừng tim: **ép tim, thổi ngạt** ngay.
+5. Không bật lửa, công tắc điện nếu nghi có rò rỉ gas.
+
+Người bị ngộ độc CO cần được điều trị **thở oxy** tại cơ sở y tế; một số trường hợp nặng cần **oxy cao áp**. Ngay cả khi đã tỉnh, vẫn cần đi khám vì CO có thể để lại **di chứng thần kinh** sau nhiều ngày, nhiều tuần.
+
+## Phòng ngừa
+
+- **Tuyệt đối không đốt than, củi để sưởi trong phòng ngủ đóng kín**, kể cả khi hé cửa.
+- Dùng **máy sưởi điện, chăn điện** đạt chuẩn thay cho than; tắt máy sưởi khi ngủ hoặc dùng loại có hẹn giờ.
+- **Không chạy máy phát điện** trong nhà, gara, tầng hầm; đặt máy ở ngoài trời, xa cửa sổ.
+- **Không ngồi trong ô tô nổ máy** ở gara đóng kín; không ngủ trong ô tô nổ máy bật điều hòa lâu.
+- Kiểm tra **bếp gas, bình nóng lạnh gas, ống khói** định kỳ.
+- Lắp **thiết bị báo khí CO** – giá không đắt nhưng có thể cứu cả gia đình.
