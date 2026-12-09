@@ -3,7 +3,7 @@ title: Vì sao táo, chuối cắt ra để lâu lại bị thâm?
 description: Miếng táo chuyển nâu chỉ sau vài phút là do một phản ứng hóa học giữa enzyme trong quả và oxy trong không khí. Hiểu cơ chế này, ta có vài mẹo đơn giản để giữ trái cây tươi lâu hơn.
 date: 2026-12-09
 category: khoa-hoc
-imageQuery: enzymatic browning apple
+imageQuery: "apple slices"
 tags:
   - hóa học
   - enzyme

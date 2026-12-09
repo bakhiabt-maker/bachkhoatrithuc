@@ -3,7 +3,7 @@ title: "Núi lửa Krakatoa 1883: tiếng nổ to nhất trong lịch sử ghi n
 description: Vụ phun trào Krakatoa ở Indonesia tạo ra tiếng nổ nghe thấy cách gần 5.000 km, sóng thần cao hơn 30 m và khiến bầu trời khắp thế giới đỏ rực suốt nhiều tháng.
 date: 2026-12-05
 category: trai-dat
-imageQuery: Krakatoa eruption lithograph 1888
+imageQuery: "Anak Krakatau"
 tags:
   - núi lửa
   - Indonesia
