@@ -3,7 +3,7 @@ title: "Mã hóa đầu cuối là gì? Vì sao ngay cả nhà mạng cũng khô
 description: "Với mã hóa đầu cuối, chỉ người gửi và người nhận giữ chìa khóa giải mã. Máy chủ trung gian chỉ chuyển đi những dãy ký tự vô nghĩa."
 date: 2026-12-08
 category: cong-nghe
-imageQuery: "end-to-end encryption padlock"
+imageQuery: "public key cryptography"
 tags:
   - "mã hóa"
   - "bảo mật"

@@ -3,7 +3,7 @@ title: "Kính cường lực vì sao vỡ thành hạt nhỏ mà không thành m
 description: "Kính cửa xe ô tô khi vỡ tan thành những hạt nhỏ gần như không cắt tay. Đó là nhờ một \"ứng suất ẩn\" được tạo ra bằng cách nung nóng rồi làm lạnh thật nhanh."
 date: 2026-12-07
 category: khoa-hoc
-imageQuery: "tempered glass shattered"
+imageQuery: "broken tempered glass"
 tags:
   - "kính cường lực"
   - "vật liệu"

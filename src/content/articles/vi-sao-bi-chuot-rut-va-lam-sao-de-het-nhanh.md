@@ -3,7 +3,7 @@ title: "Vì sao bị chuột rút và làm sao để hết nhanh?"
 description: "Cơn chuột rút đến bất ngờ khiến bắp chân co cứng đau điếng, nhất là lúc nửa đêm hay khi đang bơi. Kéo giãn đúng cách giúp cơ thả lỏng nhanh chóng."
 date: 2026-12-09
 category: suc-khoe
-imageQuery: "leg cramp calf muscle"
+imageQuery: "gastrocnemius muscle"
 tags:
   - "chuột rút"
   - "cơ bắp"
