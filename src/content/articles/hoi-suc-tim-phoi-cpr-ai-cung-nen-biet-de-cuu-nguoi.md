@@ -18,19 +18,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Automated_external_defibrillator
 images:
   - src: /images/hoi-suc-tim-phoi-cpr-ai-cung-nen-biet-de-cuu-nguoi/1.jpg
-    alt: A military police Soldier assigned to Regional Command-East, Kosovo Force, administers CPR to a medical manikin during training at Camp Bond
+    alt: Thực hành ép tim trên mô hình trong một buổi tập huấn sơ cứu
     author: U.S. Army National Guard photo by Sgt. Zachary Zippe
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:KFOR_conducts_CPR_training_(6519586).jpg
   - src: /images/hoi-suc-tim-phoi-cpr-ai-cung-nen-biet-de-cuu-nguoi/2.jpg
-    alt: A School Principal of Weno Island performs cardiopulmonary resuscitation on an adult CPR manikin during a CPR practical application session
+    alt: Học viên thực hành hồi sức tim phổi trên mô hình người lớn
     author: U.S. Marine Corps photo by Lance Cpl. Trent A. Henry
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:KM23-_Chuuk_State_Department_of_Education_CPR_Training_(7988228).jpg
   - src: /images/hoi-suc-tim-phoi-cpr-ai-cung-nen-biet-de-cuu-nguoi/3.jpg
-    alt: A worker of the Chuuk State Department of Education simulates breath to breath on an adult cardiopulmonary resuscitation manikin during a CP
+    alt: Thực hành thổi ngạt trên mô hình hồi sức tim phổi
     author: U.S. Marine Corps photo by Lance Cpl. Trent A. Henry
     license: Public domain
     source: Wikimedia Commons
@@ -48,8 +48,9 @@ Nạn nhân:
 
 Khi đó, đừng mất thời gian bắt mạch – hãy bắt đầu ngay.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hoi-suc-tim-phoi-cpr-ai-cung-nen-biet-de-cuu-nguoi/2.jpg" alt="A School Principal of Weno Island performs cardiopulmonary resuscitation on an adult CPR manikin during a CPR practical application session" loading="lazy" /><figcaption>A School Principal of Weno Island performs cardiopulmonary resuscitation on an adult CPR manikin during a CPR practical application session. <span class="credit">Ảnh: U.S. Marine Corps photo by Lance Cpl. Trent A. Henry / <a href="https://commons.wikimedia.org/wiki/File:KM23-_Chuuk_State_Department_of_Education_CPR_Training_(7988228).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/hoi-suc-tim-phoi-cpr-ai-cung-nen-biet-de-cuu-nguoi/2.jpg" alt="Học viên thực hành hồi sức tim phổi trên mô hình người lớn" loading="lazy" /><figcaption>Học viên thực hành hồi sức tim phổi trên mô hình người lớn. <span class="credit">Ảnh: U.S. Marine Corps photo by Lance Cpl. Trent A. Henry / <a href="https://commons.wikimedia.org/wiki/File:KM23-_Chuuk_State_Department_of_Education_CPR_Training_(7988228).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Các bước hồi sức tim phổi
@@ -66,8 +67,9 @@ Khi đó, đừng mất thời gian bắt mạch – hãy bắt đầu ngay.
 5. Nếu đã được huấn luyện: cứ **30 lần ép** thì **thổi 2 hơi**. Nếu chưa được học hoặc ngại, chỉ cần **ép tim liên tục** – vẫn rất có ích.
 6. **Không dừng lại** cho tới khi nhân viên y tế đến, có AED, hoặc nạn nhân tỉnh lại. Nếu có người khác, hãy **đổi người** mỗi 2 phút vì ép tim rất mệt.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hoi-suc-tim-phoi-cpr-ai-cung-nen-biet-de-cuu-nguoi/3.jpg" alt="A worker of the Chuuk State Department of Education simulates breath to breath on an adult cardiopulmonary resuscitation manikin during a CP" loading="lazy" /><figcaption>A worker of the Chuuk State Department of Education simulates breath to breath on an adult cardiopulmonary resuscitation manikin during a CP. <span class="credit">Ảnh: U.S. Marine Corps photo by Lance Cpl. Trent A. Henry / <a href="https://commons.wikimedia.org/wiki/File:KM23-_Chuuk_State_Department_of_Education_CPR_Training_(7988095).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/hoi-suc-tim-phoi-cpr-ai-cung-nen-biet-de-cuu-nguoi/3.jpg" alt="Thực hành thổi ngạt trên mô hình hồi sức tim phổi" loading="lazy" /><figcaption>Thực hành thổi ngạt trên mô hình hồi sức tim phổi. <span class="credit">Ảnh: U.S. Marine Corps photo by Lance Cpl. Trent A. Henry / <a href="https://commons.wikimedia.org/wiki/File:KM23-_Chuuk_State_Department_of_Education_CPR_Training_(7988095).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Máy khử rung tim (AED)

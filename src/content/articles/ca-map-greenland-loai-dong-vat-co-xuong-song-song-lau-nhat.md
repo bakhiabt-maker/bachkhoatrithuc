@@ -16,19 +16,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Maximum_life_span
 images:
   - src: /images/ca-map-greenland-loai-dong-vat-co-xuong-song-song-lau-nhat/1.jpg
-    alt: Greenland shark ( Somniosus microcephalus )
+    alt: Cá mập Greenland (Somniosus microcephalus)
     author: NOAA Okeanos Explorer Program
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Somniosus_microcephalus_okeanos.jpg
   - src: /images/ca-map-greenland-loai-dong-vat-co-xuong-song-song-lau-nhat/2.jpg
-    alt: Plate 16. 1600 lb Greenland shark in workshop.
+    alt: Một con cá mập Greenland nặng khoảng 725 kg trong xưởng
     author: Uncredited
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Taxidermied_Greenland_shark.jpg
   - src: /images/ca-map-greenland-loai-dong-vat-co-xuong-song-song-lau-nhat/3.png
-    alt: Distribution map for Somniosus microcephalus
+    alt: Bản đồ phân bố của cá mập Greenland ở Bắc Đại Tây Dương và Bắc Băng Dương
     author: Chris_huh
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
@@ -48,8 +48,9 @@ images:
 
 Kết quả: con lớn nhất, dài hơn **5 m**, được ước tính khoảng **392 tuổi** (với sai số lớn, trong khoảng 272–512 năm). Như vậy, cá mập Greenland sống **ít nhất khoảng 270 năm**, đánh bại kỷ lục cũ của **cá voi đầu cong** (khoảng 211 năm).
 
+
 <!-- auto-img -->
-<figure><img src="/images/ca-map-greenland-loai-dong-vat-co-xuong-song-song-lau-nhat/2.jpg" alt="Plate 16. 1600 lb Greenland shark in workshop." loading="lazy" /><figcaption>Plate 16. 1600 lb Greenland shark in workshop. <span class="credit">Ảnh: Uncredited / <a href="https://commons.wikimedia.org/wiki/File:Taxidermied_Greenland_shark.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/ca-map-greenland-loai-dong-vat-co-xuong-song-song-lau-nhat/2.jpg" alt="Một con cá mập Greenland nặng khoảng 725 kg trong xưởng" loading="lazy" /><figcaption>Một con cá mập Greenland nặng khoảng 725 kg trong xưởng. <span class="credit">Ảnh: Uncredited / <a href="https://commons.wikimedia.org/wiki/File:Taxidermied_Greenland_shark.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Sống chậm, sống lâu
@@ -61,8 +62,9 @@ Bí quyết trường thọ của chúng có lẽ nằm ở **lối sống cực
 - Bơi rất chậm – khoảng **1 km/h** – được mệnh danh là một trong những loài cá **chậm nhất** so với kích thước.
 - Theo ước tính, cá cái phải tới khoảng **150 tuổi** mới trưởng thành và sinh sản.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ca-map-greenland-loai-dong-vat-co-xuong-song-song-lau-nhat/3.png" alt="Distribution map for Somniosus microcephalus" loading="lazy" /><figcaption>Distribution map for Somniosus microcephalus. <span class="credit">Ảnh: Chris_huh / <a href="https://commons.wikimedia.org/wiki/File:Somniosus_microcephalus_distmap.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/ca-map-greenland-loai-dong-vat-co-xuong-song-song-lau-nhat/3.png" alt="Bản đồ phân bố của cá mập Greenland ở Bắc Đại Tây Dương và Bắc Băng Dương" loading="lazy" /><figcaption>Bản đồ phân bố của cá mập Greenland ở Bắc Đại Tây Dương và Bắc Băng Dương. <span class="credit">Ảnh: Chris_huh / <a href="https://commons.wikimedia.org/wiki/File:Somniosus_microcephalus_distmap.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những bí ẩn khác

@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Svalbard_Global_Seed_Vault
 images:
   - src: /images/hat-giong-ngu-hang-nghin-nam-van-co-the-nay-mam/1.jpg
-    alt: Date palm seedlings in hand
+    alt: Cây chà là con trên tay
     author: Srianix
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Date_palm_seedlings.jpg
   - src: /images/hat-giong-ngu-hang-nghin-nam-van-co-the-nay-mam/2.jpg
-    alt: HDR image of 3 date palm seedlings (which I think are California date palm) that I directly planted as seeds.
+    alt: Ba cây chà là con mọc từ hạt
     author: Supportstorm
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Date_Palm_seedlings_2010.jpg
   - src: /images/hat-giong-ngu-hang-nghin-nam-van-co-the-nay-mam/3.jpg
-    alt: Date seedling
+    alt: Cây chà là non
     author: Setor33
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -52,8 +52,9 @@ Mỗi hạt giống chứa:
 
 Khi hạt chín và khô đi, lượng nước trong hạt giảm xuống chỉ còn khoảng **5–15%**. Hoạt động sống gần như dừng lại, hạt bước vào trạng thái **ngủ nghỉ** (dormancy). Ít nước thì các phản ứng hóa học diễn ra cực chậm, phôi tiêu hao rất ít năng lượng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hat-giong-ngu-hang-nghin-nam-van-co-the-nay-mam/2.jpg" alt="HDR image of 3 date palm seedlings (which I think are California date palm) that I directly planted as seeds." loading="lazy" /><figcaption>HDR image of 3 date palm seedlings (which I think are California date palm) that I directly planted as seeds. <span class="credit">Ảnh: Supportstorm / <a href="https://commons.wikimedia.org/wiki/File:Date_Palm_seedlings_2010.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<figure><img src="/images/hat-giong-ngu-hang-nghin-nam-van-co-the-nay-mam/2.jpg" alt="Ba cây chà là con mọc từ hạt" loading="lazy" /><figcaption>Ba cây chà là con mọc từ hạt. <span class="credit">Ảnh: Supportstorm / <a href="https://commons.wikimedia.org/wiki/File:Date_Palm_seedlings_2010.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Khi nào hạt "thức dậy"?
@@ -66,8 +67,9 @@ Hạt chỉ nảy mầm khi gặp đủ điều kiện: **nước, nhiệt độ
 
 Nhờ vậy, cây con chỉ mọc vào thời điểm có cơ hội sống sót cao nhất.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hat-giong-ngu-hang-nghin-nam-van-co-the-nay-mam/3.jpg" alt="Date seedling" loading="lazy" /><figcaption>Date seedling. <span class="credit">Ảnh: Setor33 / <a href="https://commons.wikimedia.org/wiki/File:Phoenix_dactylifera_(date_seedling).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/hat-giong-ngu-hang-nghin-nam-van-co-the-nay-mam/3.jpg" alt="Cây chà là non" loading="lazy" /><figcaption>Cây chà là non. <span class="credit">Ảnh: Setor33 / <a href="https://commons.wikimedia.org/wiki/File:Phoenix_dactylifera_(date_seedling).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những hạt giống "thọ" nhất

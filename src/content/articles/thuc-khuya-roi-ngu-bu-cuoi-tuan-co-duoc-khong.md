@@ -18,18 +18,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Social_jetlag
 images:
   - src: /images/thuc-khuya-roi-ngu-bu-cuoi-tuan-co-duoc-khong/1.jpg
-    alt: A nightstand , alternatively night table, bedside table or bedside cabinet , is a small table or cabinet designed to stand beside a bed or e
+    alt: Đèn ngủ và đồng hồ bên giường
     author: Brad Coy
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:The_use_of_Nightstand.jpg
-  - src: /images/thuc-khuya-roi-ngu-bu-cuoi-tuan-co-duoc-khong/2.jpg
-    alt: "Manuscript letter Archives Number: 1011/002.001-011#006 At sea."
-    author: Fanny (Appleton) Longfellow (1817-1861)
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Emmeline_(Austin)_Wadsworth,_10_May_1841_(add38c71-ae92-489e-9c91-cbf2271cb6bc).jpg
 ---
 
 Cả tuần ngủ 5–6 tiếng mỗi đêm, đến thứ Bảy, Chủ nhật thì ngủ một mạch tới trưa. Rất nhiều người làm vậy với suy nghĩ "**ngủ bù là được**". Thực tế không đơn giản thế.
@@ -42,9 +36,6 @@ Người trưởng thành cần khoảng **7–9 giờ ngủ** mỗi đêm. Nế
 - Tăng cảm giác **thèm ăn** đồ ngọt, dễ tăng cân.
 - Tăng nguy cơ **tiểu đường type 2, tăng huyết áp**, suy giảm miễn dịch.
 
-<!-- auto-img -->
-<figure><img src="/images/thuc-khuya-roi-ngu-bu-cuoi-tuan-co-duoc-khong/2.jpg" alt="Manuscript letter Archives Number: 1011/002.001-011#006 At sea." loading="lazy" /><figcaption>Manuscript letter Archives Number: 1011/002.001-011#006 At sea. <span class="credit">Ảnh: Fanny (Appleton) Longfellow (1817-1861) / <a href="https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Emmeline_(Austin)_Wadsworth,_10_May_1841_(add38c71-ae92-489e-9c91-cbf2271cb6bc).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Ngủ bù có tác dụng không?
 

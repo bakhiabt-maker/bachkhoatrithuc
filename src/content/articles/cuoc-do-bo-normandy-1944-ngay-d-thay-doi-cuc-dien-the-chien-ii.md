@@ -18,20 +18,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Operation_Fortitude
 images:
   - src: /images/cuoc-do-bo-normandy-1944-ngay-d-thay-doi-cuc-dien-the-chien-ii/1.jpg
-    alt: A LCVP (Landing Craft, Vehicle, Personnel) from the U.S.
+    alt: Binh sĩ Mỹ rời tàu đổ bộ LCVP tiến vào bãi biển Omaha, ngày 6/6/1944
     author: Chief Photographer's Mate (CPHoM) Robert F. Sargent
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg
   - src: /images/cuoc-do-bo-normandy-1944-ngay-d-thay-doi-cuc-dien-the-chien-ii/2.jpg
-    alt: On 6 June 1944 a huge military machine embarked on the invasion of German-occupied France.
+    alt: Đoàn tàu Đồng minh khổng lồ vượt eo biển Manche tiến về Normandy
     author: Archives New Zealand from New Zealand
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:%27D-Day%27_Normandy_Landings,_6_June_1944_(42410920432).jpg
   - src: /images/cuoc-do-bo-normandy-1944-ngay-d-thay-doi-cuc-dien-the-chien-ii/3.png
-    alt: Normandy Invasion, Mulberries, June 1944.
+    alt: Cảng nhân tạo Mulberry giúp đưa người và hàng hóa lên bờ Normandy, tháng 6/1944
     author: Official U.S. Navy photograph
     license: Public domain
     source: Wikimedia Commons
@@ -48,8 +48,9 @@ Chỉ riêng ngày đầu tiên:
 - Gần **7.000 tàu thuyền** và hơn **11.000 máy bay** tham gia.
 - Bờ biển dài khoảng **80 km** được chia thành **5 bãi**: Utah, Omaha (quân Mỹ), Gold, Sword (quân Anh) và Juno (quân Canada).
 
+
 <!-- auto-img -->
-<figure><img src="/images/cuoc-do-bo-normandy-1944-ngay-d-thay-doi-cuc-dien-the-chien-ii/2.jpg" alt="On 6 June 1944 a huge military machine embarked on the invasion of German-occupied France." loading="lazy" /><figcaption>On 6 June 1944 a huge military machine embarked on the invasion of German-occupied France. <span class="credit">Ảnh: Archives New Zealand from New Zealand / <a href="https://commons.wikimedia.org/wiki/File:%27D-Day%27_Normandy_Landings,_6_June_1944_(42410920432).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/cuoc-do-bo-normandy-1944-ngay-d-thay-doi-cuc-dien-the-chien-ii/2.jpg" alt="Đoàn tàu Đồng minh khổng lồ vượt eo biển Manche tiến về Normandy" loading="lazy" /><figcaption>Đoàn tàu Đồng minh khổng lồ vượt eo biển Manche tiến về Normandy. <span class="credit">Ảnh: Archives New Zealand from New Zealand / <a href="https://commons.wikimedia.org/wiki/File:%27D-Day%27_Normandy_Landings,_6_June_1944_(42410920432).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đánh lừa đối phương
@@ -58,8 +59,9 @@ Quân Đức biết Đồng minh sẽ đổ bộ, nhưng **không biết ở đ�
 
 Ngay cả khi cuộc đổ bộ đã bắt đầu, nhiều chỉ huy Đức vẫn nghĩ Normandy chỉ là đòn nghi binh và giữ quân dự bị ở Calais thêm nhiều tuần.
 
+
 <!-- auto-img -->
-<figure><img src="/images/cuoc-do-bo-normandy-1944-ngay-d-thay-doi-cuc-dien-the-chien-ii/3.png" alt="Normandy Invasion, Mulberries, June 1944." loading="lazy" /><figcaption>Normandy Invasion, Mulberries, June 1944. <span class="credit">Ảnh: Official U.S. Navy photograph / <a href="https://commons.wikimedia.org/wiki/File:80-G-285176-_Normandy_Invasion,_Mulberries,_June_1944.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/cuoc-do-bo-normandy-1944-ngay-d-thay-doi-cuc-dien-the-chien-ii/3.png" alt="Cảng nhân tạo Mulberry giúp đưa người và hàng hóa lên bờ Normandy, tháng 6/1944" loading="lazy" /><figcaption>Cảng nhân tạo Mulberry giúp đưa người và hàng hóa lên bờ Normandy, tháng 6/1944. <span class="credit">Ảnh: Official U.S. Navy photograph / <a href="https://commons.wikimedia.org/wiki/File:80-G-285176-_Normandy_Invasion,_Mulberries,_June_1944.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thời tiết – một "nhân vật" quan trọng

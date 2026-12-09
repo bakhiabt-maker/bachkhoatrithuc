@@ -20,21 +20,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Elisha_Gray
 images:
   - src: /images/dien-thoai-ra-doi-nhu-the-nao-cuoc-dua-giua-bell-va-nhung-nguoi-khac/1.jpg
-    alt: Northern Electric telephone, model number N415H, circa 1950 (probably)
+    alt: Chiếc điện thoại bàn Northern Electric khoảng năm 1950
     author: Cephas
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Northern_Electric_N415H_02.jpg
   - src: /images/dien-thoai-ra-doi-nhu-the-nao-cuoc-dua-giua-bell-va-nhung-nguoi-khac/2.jpg
-    alt: Telephone in the Botanical Garden of Sao Paulo
+    alt: Điện thoại quay số kiểu cũ
     author: Wilfredo Rodríguez (Wilfredor)
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Telephone_in_the_Botanical_Garden_of_Sao_Paulo.jpg
   - src: /images/dien-thoai-ra-doi-nhu-the-nao-cuoc-dua-giua-bell-va-nhung-nguoi-khac/3.jpg
-    alt: Exhibit in the National Museum of American History, Washington, DC, USA.
+    alt: Điện thoại thời kỳ đầu trưng bày tại Bảo tàng Lịch sử Hoa Kỳ, Washington
     author: Daderot
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -50,8 +50,9 @@ Giữa thế kỷ 19, **điện báo** đã có thể gửi tín hiệu dài –
 
 **Alexander Graham Bell** (1847–1922), sinh ở Scotland, sống ở Mỹ, là một **giáo viên dạy người khiếm thính**. Mẹ và vợ ông đều bị khiếm thính. Hiểu biết sâu về âm thanh và giọng nói giúp ông theo đuổi ý tưởng biến **dao động âm thanh thành dòng điện** dao động tương ứng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/dien-thoai-ra-doi-nhu-the-nao-cuoc-dua-giua-bell-va-nhung-nguoi-khac/2.jpg" alt="Telephone in the Botanical Garden of Sao Paulo" loading="lazy" /><figcaption>Telephone in the Botanical Garden of Sao Paulo. <span class="credit">Ảnh: Wilfredo Rodríguez (Wilfredor) / <a href="https://commons.wikimedia.org/wiki/File:Telephone_in_the_Botanical_Garden_of_Sao_Paulo.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/dien-thoai-ra-doi-nhu-the-nao-cuoc-dua-giua-bell-va-nhung-nguoi-khac/2.jpg" alt="Điện thoại quay số kiểu cũ" loading="lazy" /><figcaption>Điện thoại quay số kiểu cũ. <span class="credit">Ảnh: Wilfredo Rodríguez (Wilfredor) / <a href="https://commons.wikimedia.org/wiki/File:Telephone_in_the_Botanical_Garden_of_Sao_Paulo.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Một ngày hai đơn sáng chế
@@ -60,8 +61,9 @@ Ngày **14/2/1876**, luật sư của Bell nộp đơn xin cấp bằng sáng ch
 
 Đến nay, vẫn có tranh cãi về việc ai nộp trước, và liệu Bell có tham khảo ý tưởng của Gray hay không.
 
+
 <!-- auto-img -->
-<figure><img src="/images/dien-thoai-ra-doi-nhu-the-nao-cuoc-dua-giua-bell-va-nhung-nguoi-khac/3.jpg" alt="Exhibit in the National Museum of American History, Washington, DC, USA." loading="lazy" /><figcaption>Exhibit in the National Museum of American History, Washington, DC, USA. <span class="credit">Ảnh: Daderot / <a href="https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell%27s_big_box_telephone,_1876,_one_of_the_first_commercially_available_telephones_-_National_Museum_of_American_History_-_DSC06223.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/dien-thoai-ra-doi-nhu-the-nao-cuoc-dua-giua-bell-va-nhung-nguoi-khac/3.jpg" alt="Điện thoại thời kỳ đầu trưng bày tại Bảo tàng Lịch sử Hoa Kỳ, Washington" loading="lazy" /><figcaption>Điện thoại thời kỳ đầu trưng bày tại Bảo tàng Lịch sử Hoa Kỳ, Washington. <span class="credit">Ảnh: Daderot / <a href="https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell%27s_big_box_telephone,_1876,_one_of_the_first_commercially_available_telephones_-_National_Museum_of_American_History_-_DSC06223.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## "Ông Watson, lại đây!"

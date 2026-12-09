@@ -18,18 +18,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Environmental_impact_of_meat_production
 images:
   - src: /images/dau-chan-carbon-la-gi-va-lam-sao-de-giam/1.jpg
-    alt: This is a concept image that represents the carbon footprint of cryptocurrencies and their impact on the environment.
+    alt: Hình minh họa khái niệm dấu chân carbon và tác động tới môi trường
     author: edwinchuen
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Crypto_Carbon_Footprint_-_Mining_Unsustainably.jpg
-  - src: /images/dau-chan-carbon-la-gi-va-lam-sao-de-giam/2.jpg
-    alt: Sullys Hill National Game Preserve (NGP) received the Service’s 2010 Environmental Award for Refuge of the Year.
-    author: USFWS Mountain Prairie
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Sullys_Hill_Staff_with_Award_(5882155696).jpg
 ---
 
 **Dấu chân carbon** (carbon footprint) là **tổng lượng khí nhà kính** mà một người, một sản phẩm, một công ty hay một quốc gia thải ra, thường quy đổi ra **tấn CO₂ tương đương** (CO₂e). Các khí khác như methane được quy đổi theo mức độ làm nóng Trái Đất so với CO₂.
@@ -44,9 +38,6 @@ Con số chênh lệch rất lớn giữa các nước:
 
 Theo nhiều nghiên cứu, để giữ mức nóng lên dưới 1,5°C, mỗi người trên Trái Đất cần giảm dấu chân carbon xuống khoảng **2 tấn/năm** vào năm 2050 hoặc thấp hơn.
 
-<!-- auto-img -->
-<figure><img src="/images/dau-chan-carbon-la-gi-va-lam-sao-de-giam/2.jpg" alt="Sullys Hill National Game Preserve (NGP) received the Service’s 2010 Environmental Award for Refuge of the Year." loading="lazy" /><figcaption>Sullys Hill National Game Preserve (NGP) received the Service’s 2010 Environmental Award for Refuge of the Year. <span class="credit">Ảnh: USFWS Mountain Prairie / <a href="https://commons.wikimedia.org/wiki/File:Sullys_Hill_Staff_with_Award_(5882155696).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Dấu chân carbon đến từ đâu?
 

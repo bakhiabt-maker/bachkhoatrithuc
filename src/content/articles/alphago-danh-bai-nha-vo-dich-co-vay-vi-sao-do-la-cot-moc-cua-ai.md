@@ -18,21 +18,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)
 images:
   - src: /images/alphago-danh-bai-nha-vo-dich-co-vay-vi-sao-do-la-cot-moc-cua-ai/1.jpg
-    alt: Go (game) with game pieces The board with 13×13 nodes is suitable for short games or for training.
+    alt: Bàn cờ vây 13×13 với quân đen và trắng
     author: Dietmar Rabich
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Go_(13%C3%9713)_--_2021_--_6741.jpg
-  - src: /images/alphago-danh-bai-nha-vo-dich-co-vay-vi-sao-do-la-cot-moc-cua-ai/2.jpg
-    alt: Sinan Shipwreck Gallery, National Museum of Korea, Seoul.
-    author: Gary Todd from Xinzheng, China
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Stone_Pieces_for_Baduk_(Board_Game)_(17173187033).jpg
   - src: /images/alphago-danh-bai-nha-vo-dich-co-vay-vi-sao-do-la-cot-moc-cua-ai/3.jpg
-    alt: Go (game) with game pieces
+    alt: Quân cờ vây trên bàn cờ
     author: Dietmar Rabich
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -52,8 +45,9 @@ Năm **1997**, máy tính **Deep Blue** của IBM đã thắng nhà vô địch 
 
 Deep Blue thắng chủ yếu nhờ **tính toán vét cạn** hàng trăm triệu nước mỗi giây. Cách đó không dùng được cho cờ vây. Trước AlphaGo, nhiều chuyên gia nghĩ máy phải mất thêm **khoảng 10 năm** nữa mới thắng được người giỏi nhất.
 
+
 <!-- auto-img -->
-<figure><img src="/images/alphago-danh-bai-nha-vo-dich-co-vay-vi-sao-do-la-cot-moc-cua-ai/2.jpg" alt="Sinan Shipwreck Gallery, National Museum of Korea, Seoul." loading="lazy" /><figcaption>Sinan Shipwreck Gallery, National Museum of Korea, Seoul. <span class="credit">Ảnh: Gary Todd from Xinzheng, China / <a href="https://commons.wikimedia.org/wiki/File:Stone_Pieces_for_Baduk_(Board_Game)_(17173187033).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/alphago-danh-bai-nha-vo-dich-co-vay-vi-sao-do-la-cot-moc-cua-ai/3.jpg" alt="Quân cờ vây trên bàn cờ" loading="lazy" /><figcaption>Quân cờ vây trên bàn cờ. <span class="credit">Ảnh: Dietmar Rabich / <a href="https://commons.wikimedia.org/wiki/File:Go_--_2021_--_6732.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## AlphaGo "học" như thế nào?
@@ -65,9 +59,6 @@ AlphaGo kết hợp hai **mạng nơ-ron sâu**:
 
 Ban đầu, nó học từ khoảng **30 triệu nước đi** trong các ván của kỳ thủ chuyên nghiệp. Sau đó, nó **tự chơi với chính mình** hàng triệu ván để tiến bộ – phương pháp gọi là **học tăng cường**. Kết hợp với thuật toán tìm kiếm cây Monte Carlo, AlphaGo chỉ cần xét những nước "đáng giá" thay vì mọi khả năng.
 
-<!-- auto-img -->
-<figure><img src="/images/alphago-danh-bai-nha-vo-dich-co-vay-vi-sao-do-la-cot-moc-cua-ai/3.jpg" alt="Go (game) with game pieces" loading="lazy" /><figcaption>Go (game) with game pieces. <span class="credit">Ảnh: Dietmar Rabich / <a href="https://commons.wikimedia.org/wiki/File:Go_--_2021_--_6732.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## "Nước đi 37" và "nước đi 78"
 

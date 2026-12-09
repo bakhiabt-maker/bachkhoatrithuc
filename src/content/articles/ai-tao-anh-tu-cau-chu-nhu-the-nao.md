@@ -18,24 +18,17 @@ sources:
     url: https://en.wikipedia.org/wiki/Contrastive_Language-Image_Pre-training
 images:
   - src: /images/ai-tao-anh-tu-cau-chu-nhu-the-nao/1.png
-    alt: Stable Diffusion - In Spain
+    alt: Một bức ảnh do mô hình Stable Diffusion tạo ra từ câu mô tả
     author: Stable Diffusion / Tullius Detritus
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Stable_Diffusion_-_In_Spain_-_1.png
   - src: /images/ai-tao-anh-tu-cau-chu-nhu-the-nao/2.png
-    alt: Result of a Stable Diffusion prompt asking for a simple Venn diagram, in the context of the English Wikipedia RfC on AI-generated content ().
+    alt: Sơ đồ Venn đơn giản do Stable Diffusion vẽ theo yêu cầu – AI vẫn hay lúng túng với hình và chữ
     author: Stable Diffusion
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Stable_Diffusion_Venn_diagram.png
-  - src: /images/ai-tao-anh-tu-cau-chu-nhu-the-nao/3.png
-    alt: Wooden mannequin techniques to generate an pose.To be used in Wikibooks
-    author: MrAlanKoh
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Automatic1111_with_3D_Model_Pose.png
 ---
 
 Từ năm **2022**, các công cụ như **DALL·E, Midjourney, Stable Diffusion** khiến nhiều người kinh ngạc: gõ một câu mô tả, AI trả về bức ảnh như thật hoặc như tranh vẽ. Chúng hoạt động thế nào?
@@ -46,8 +39,9 @@ AI được cho xem **hàng trăm triệu đến hàng tỷ cặp ảnh – chú
 
 Nhờ vậy, AI "hiểu" được rằng **"hoàng hôn"** thường gắn với màu cam, đỏ; **"tranh sơn dầu"** có nét cọ dày; **"phi hành gia"** mặc bộ đồ trắng có mũ kính.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ai-tao-anh-tu-cau-chu-nhu-the-nao/2.png" alt="Result of a Stable Diffusion prompt asking for a simple Venn diagram, in the context of the English Wikipedia RfC on AI-generated content ()." loading="lazy" /><figcaption>Result of a Stable Diffusion prompt asking for a simple Venn diagram, in the context of the English Wikipedia RfC on AI-generated content (). <span class="credit">Ảnh: Stable Diffusion / <a href="https://commons.wikimedia.org/wiki/File:Stable_Diffusion_Venn_diagram.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/ai-tao-anh-tu-cau-chu-nhu-the-nao/2.png" alt="Sơ đồ Venn đơn giản do Stable Diffusion vẽ theo yêu cầu – AI vẫn hay lúng túng với hình và chữ" loading="lazy" /><figcaption>Sơ đồ Venn đơn giản do Stable Diffusion vẽ theo yêu cầu – AI vẫn hay lúng túng với hình và chữ. <span class="credit">Ảnh: Stable Diffusion / <a href="https://commons.wikimedia.org/wiki/File:Stable_Diffusion_Venn_diagram.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bước 2: Học cách "khử nhiễu"
@@ -60,9 +54,6 @@ Phần cốt lõi của đa số công cụ hiện nay là **mô hình khuếch 
 
 Sau hàng tỷ lần luyện tập, mô hình trở nên rất giỏi việc "lọc" nhiễu.
 
-<!-- auto-img -->
-<figure><img src="/images/ai-tao-anh-tu-cau-chu-nhu-the-nao/3.png" alt="Wooden mannequin techniques to generate an pose.To be used in Wikibooks" loading="lazy" /><figcaption>Wooden mannequin techniques to generate an pose.To be used in Wikibooks. <span class="credit">Ảnh: MrAlanKoh / <a href="https://commons.wikimedia.org/wiki/File:Automatic1111_with_3D_Model_Pose.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Bước 3: Vẽ từ con số không
 

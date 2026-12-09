@@ -18,19 +18,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Typhoon_Yagi
 images:
   - src: /images/bien-doi-khi-hau-co-lam-bao-manh-hon-khong/1.jpg
-    alt: Super Typhoon Oscar SE of Japan near peak intensity.
+    alt: Siêu bão Oscar ở phía đông nam Nhật Bản khi gần đạt cường độ cực đại
     author: NOAA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Super_Typhoon_Oscar_SE_of_Japan_near_peak_intensity_(2268-432).jpg
   - src: /images/bien-doi-khi-hau-co-lam-bao-manh-hon-khong/2.jpg
-    alt: Super Typhoon Kent ENE of Luzon and threatening Taiwan.
+    alt: Siêu bão Kent trên Thái Bình Dương, đe dọa Đài Loan
     author: NOAA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Super_Typhoon_Kent_ENE_of_Luzon_and_threatening_Taiwan_(2268-433).jpg
   - src: /images/bien-doi-khi-hau-co-lam-bao-manh-hon-khong/3.jpg
-    alt: Super Typhoon Chaba churns away in the western Pacific Ocean while Typhoon Aerepasses over Taiwan.
+    alt: Siêu bão Chaba (trái) và bão Aere đi qua Đài Loan nhìn từ vệ tinh
     author: NOAA
     license: Public domain
     source: Wikimedia Commons
@@ -49,8 +49,9 @@ Bão nhiệt đới (ở Tây Thái Bình Dương gọi là **typhoon**, ở Đ�
 
 **Biển càng ấm, bão càng có nhiều "nhiên liệu".** Đại dương đã hấp thụ hơn **90%** lượng nhiệt dư thừa do khí nhà kính giữ lại.
 
+
 <!-- auto-img -->
-<figure><img src="/images/bien-doi-khi-hau-co-lam-bao-manh-hon-khong/2.jpg" alt="Super Typhoon Kent ENE of Luzon and threatening Taiwan." loading="lazy" /><figcaption>Super Typhoon Kent ENE of Luzon and threatening Taiwan. <span class="credit">Ảnh: NOAA / <a href="https://commons.wikimedia.org/wiki/File:Super_Typhoon_Kent_ENE_of_Luzon_and_threatening_Taiwan_(2268-433).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/bien-doi-khi-hau-co-lam-bao-manh-hon-khong/2.jpg" alt="Siêu bão Kent trên Thái Bình Dương, đe dọa Đài Loan" loading="lazy" /><figcaption>Siêu bão Kent trên Thái Bình Dương, đe dọa Đài Loan. <span class="credit">Ảnh: NOAA / <a href="https://commons.wikimedia.org/wiki/File:Super_Typhoon_Kent_ENE_of_Luzon_and_threatening_Taiwan_(2268-433).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Khoa học nói gì?
@@ -64,8 +65,9 @@ Theo báo cáo của **IPCC** và nhiều nghiên cứu:
 - **Nước biển dâng** khiến **nước dâng do bão** tràn sâu vào đất liền hơn.
 - Một số nghiên cứu cho thấy bão có xu hướng **di chuyển chậm hơn** và hoạt động ở **vĩ độ cao hơn**, khiến một vùng phải hứng mưa lâu hơn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/bien-doi-khi-hau-co-lam-bao-manh-hon-khong/3.jpg" alt="Super Typhoon Chaba churns away in the western Pacific Ocean while Typhoon Aerepasses over Taiwan." loading="lazy" /><figcaption>Super Typhoon Chaba churns away in the western Pacific Ocean while Typhoon Aerepasses over Taiwan. <span class="credit">Ảnh: NOAA / <a href="https://commons.wikimedia.org/wiki/File:Super_Typhoon_Chaba_churns_away_in_the_western_Pacific_Ocean_while_Typhoon_Aere_passes_over_Taiwan_(2268-314).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/bien-doi-khi-hau-co-lam-bao-manh-hon-khong/3.jpg" alt="Siêu bão Chaba (trái) và bão Aere đi qua Đài Loan nhìn từ vệ tinh" loading="lazy" /><figcaption>Siêu bão Chaba (trái) và bão Aere đi qua Đài Loan nhìn từ vệ tinh. <span class="credit">Ảnh: NOAA / <a href="https://commons.wikimedia.org/wiki/File:Super_Typhoon_Chaba_churns_away_in_the_western_Pacific_Ocean_while_Typhoon_Aere_passes_over_Taiwan_(2268-314).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Có thể nói một cơn bão cụ thể "do biến đổi khí hậu" không?

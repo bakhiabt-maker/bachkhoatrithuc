@@ -18,7 +18,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Biomimetics
 images:
   - src: /images/bang-dinh-gai-velcro-ra-doi-tu-nhung-hat-ke-bam-vao-long-cho/1.jpg
-    alt: A burr. This fruit attaches to animal fur via the hooks on its surface to improve distribution.
+    alt: Quả ngưu bàng với những gai móc nhỏ – nguồn cảm hứng cho băng dính gai
     author: Zephyris
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0

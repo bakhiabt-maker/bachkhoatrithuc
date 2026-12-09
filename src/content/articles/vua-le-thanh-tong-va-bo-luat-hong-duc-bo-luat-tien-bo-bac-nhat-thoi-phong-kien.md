@@ -17,15 +17,8 @@ sources:
   - name: Wikipedia (English) – Lê Code
     url: https://en.wikipedia.org/wiki/Lê_Code
 images:
-  - src: /images/vua-le-thanh-tong-va-bo-luat-hong-duc-bo-luat-tien-bo-bac-nhat-thoi-phong-kien/1.jpg
-    alt: Saint Philip Church, Saigon
-    author: 源義信
-    license: CC BY 4.0
-    licenseUrl: https://creativecommons.org/licenses/by/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:2023-12-10_Saint_Philip_Church,_Saigon_05.jpg
   - src: /images/vua-le-thanh-tong-va-bo-luat-hong-duc-bo-luat-tien-bo-bac-nhat-thoi-phong-kien/2.jpg
-    alt: A small structure besides the Thien Quang pool contains several stone tablets, each of them set on the back of a stone turtle.
+    alt: Bia tiến sĩ đặt trên lưng rùa đá ở Văn Miếu – Quốc Tử Giám, Hà Nội – được dựng từ thời Lê Thánh Tông
     author: shankar s. from Dubai, united arab emirates
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -44,9 +37,6 @@ Bộ luật được hoàn thiện qua nhiều năm dưới thời Lê Thánh T�
 - Hôn nhân gia đình.
 - Tố tụng: cách xét xử, thời hạn xét án.
 
-<!-- auto-img -->
-<figure><img src="/images/vua-le-thanh-tong-va-bo-luat-hong-duc-bo-luat-tien-bo-bac-nhat-thoi-phong-kien/2.jpg" alt="A small structure besides the Thien Quang pool contains several stone tablets, each of them set on the back of a stone turtle." loading="lazy" /><figcaption>A small structure besides the Thien Quang pool contains several stone tablets, each of them set on the back of a stone turtle. <span class="credit">Ảnh: shankar s. from Dubai, united arab emirates / <a href="https://commons.wikimedia.org/wiki/File:Tablets_on_turtle_backs-_a_sign_of_permanence_(31338345051).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Điểm tiến bộ: bảo vệ phụ nữ
 

@@ -18,20 +18,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Hornet
 images:
   - src: /images/bi-ong-dot-can-lam-gi-khi-nao-phai-di-vien-ngay/1.jpg
-    alt: Giant Flying Eye - The male of Xylocopa virginica or Virginia Carpenter Bee.
+    alt: Ong đục gỗ – một trong nhiều loài ong có thể đốt người
     author: USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Xylocopa_virginica_male_face.jpg
   - src: /images/bi-ong-dot-can-lam-gi-khi-nao-phai-di-vien-ngay/2.jpg
-    alt: Sting of a honey bee.
+    alt: Ngòi đốt của ong mật còn cắm lại trên da
     author: Waugsberg
     license: CC BY-SA 3.0
     licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Stechende_Biene_12a.jpg
   - src: /images/bi-ong-dot-can-lam-gi-khi-nao-phai-di-vien-ngay/3.jpg
-    alt: This photograph depicts the Africanized honeybee (left) and the European honeybee (right).
+    alt: Ong mật lai châu Phi (trái) và ong mật châu Âu (phải)
     author: USDAgov
     license: Public domain
     source: Wikimedia Commons
@@ -45,8 +45,9 @@ Mùa hè, mùa thu là thời điểm ong làm tổ nhiều, các vụ **ong đ�
 - **Ong mật** chỉ đốt được **một lần**: ngòi có ngạnh nên bị giữ lại trong da, kéo theo cả túi nọc, và con ong chết sau đó.
 - **Ong vò vẽ, ong bắp cày, ong đất**: ngòi trơn, có thể đốt **nhiều lần**, nọc độc mạnh hơn, và thường **tấn công theo đàn** khi tổ bị động.
 
+
 <!-- auto-img -->
-<figure><img src="/images/bi-ong-dot-can-lam-gi-khi-nao-phai-di-vien-ngay/2.jpg" alt="Sting of a honey bee." loading="lazy" /><figcaption>Sting of a honey bee. <span class="credit">Ảnh: Waugsberg / <a href="https://commons.wikimedia.org/wiki/File:Stechende_Biene_12a.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/bi-ong-dot-can-lam-gi-khi-nao-phai-di-vien-ngay/2.jpg" alt="Ngòi đốt của ong mật còn cắm lại trên da" loading="lazy" /><figcaption>Ngòi đốt của ong mật còn cắm lại trên da. <span class="credit">Ảnh: Waugsberg / <a href="https://commons.wikimedia.org/wiki/File:Stechende_Biene_12a.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Sơ cứu vết ong đốt thông thường
@@ -59,8 +60,9 @@ Mùa hè, mùa thu là thời điểm ong làm tổ nhiều, các vụ **ong đ�
 
 **Không nên**: đắp lá, đắp vôi, bôi dầu nóng, nặn vết đốt, hay chích rạch – dễ gây nhiễm trùng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/bi-ong-dot-can-lam-gi-khi-nao-phai-di-vien-ngay/3.jpg" alt="This photograph depicts the Africanized honeybee (left) and the European honeybee (right)." loading="lazy" /><figcaption>This photograph depicts the Africanized honeybee (left) and the European honeybee (right). <span class="credit">Ảnh: USDAgov / <a href="https://commons.wikimedia.org/wiki/File:Historical_Black_and_White_(20120106-OC-AMW-0647).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/bi-ong-dot-can-lam-gi-khi-nao-phai-di-vien-ngay/3.jpg" alt="Ong mật lai châu Phi (trái) và ong mật châu Âu (phải)" loading="lazy" /><figcaption>Ong mật lai châu Phi (trái) và ong mật châu Âu (phải). <span class="credit">Ảnh: USDAgov / <a href="https://commons.wikimedia.org/wiki/File:Historical_Black_and_White_(20120106-OC-AMW-0647).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Khi nào phải đến bệnh viện ngay?

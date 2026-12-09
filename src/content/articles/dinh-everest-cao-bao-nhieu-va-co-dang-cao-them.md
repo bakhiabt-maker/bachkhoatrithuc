@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Tenzing_Norgay
 images:
   - src: /images/dinh-everest-cao-bao-nhieu-va-co-dang-cao-them/1.jpg
-    alt: View northward to Mount Everest from an aircraft from airline company Drukair in Bhutan .
+    alt: Đỉnh Everest nhìn từ máy bay bay qua Bhutan
     author: "Mount_Everest_as_seen_from_Drukair2.jpg : shrimpo1967 derivative work: Papa Lima"
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Mount_Everest_as_seen_from_Drukair2_PLW_edit_Cropped.jpg
   - src: /images/dinh-everest-cao-bao-nhieu-va-co-dang-cao-them/2.jpg
-    alt: Mount Everest is the Himalaya mountain range located in the Mahalangur Himal sub-range of the Himalayas.
+    alt: Everest giữa dãy Himalaya
     author: Nir B. Gurung
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Sunset_view_of_Everest.jpg
   - src: /images/dinh-everest-cao-bao-nhieu-va-co-dang-cao-them/3.jpg
-    alt: Bhawna Dehariya Mount Everest Summit Photo
+    alt: Nhà leo núi trên đỉnh Everest
     author: Mahim6785
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -52,8 +52,9 @@ Trong lịch sử, Everest có nhiều con số khác nhau:
 
 Đo núi khó vì phải xác định chính xác **mực nước biển** ở sâu trong lục địa, độ dày lớp tuyết thay đổi theo mùa, và người đo phải mang thiết bị **GPS** lên tận đỉnh.
 
+
 <!-- auto-img -->
-<figure><img src="/images/dinh-everest-cao-bao-nhieu-va-co-dang-cao-them/2.jpg" alt="Mount Everest is the Himalaya mountain range located in the Mahalangur Himal sub-range of the Himalayas." loading="lazy" /><figcaption>Mount Everest is the Himalaya mountain range located in the Mahalangur Himal sub-range of the Himalayas. <span class="credit">Ảnh: Nir B. Gurung / <a href="https://commons.wikimedia.org/wiki/File:Sunset_view_of_Everest.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/dinh-everest-cao-bao-nhieu-va-co-dang-cao-them/2.jpg" alt="Everest giữa dãy Himalaya" loading="lazy" /><figcaption>Everest giữa dãy Himalaya. <span class="credit">Ảnh: Nir B. Gurung / <a href="https://commons.wikimedia.org/wiki/File:Sunset_view_of_Everest.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Everest vẫn đang cao thêm
@@ -64,8 +65,9 @@ Bằng chứng thú vị: trên đỉnh Everest có **đá vôi chứa hóa th�
 
 Tuy vậy, **xói mòn** và **động đất** cũng có thể làm núi thấp đi chút ít. Một nghiên cứu năm 2024 còn cho rằng sự xói mòn của một hệ thống sông gần đó làm vỏ Trái Đất "bật" lên, góp phần khiến Everest cao thêm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/dinh-everest-cao-bao-nhieu-va-co-dang-cao-them/3.jpg" alt="Bhawna Dehariya Mount Everest Summit Photo" loading="lazy" /><figcaption>Bhawna Dehariya Mount Everest Summit Photo. <span class="credit">Ảnh: Mahim6785 / <a href="https://commons.wikimedia.org/wiki/File:Bhawna_Dehariya_Mount_Everest_Summit_Photo.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/dinh-everest-cao-bao-nhieu-va-co-dang-cao-them/3.jpg" alt="Nhà leo núi trên đỉnh Everest" loading="lazy" /><figcaption>Nhà leo núi trên đỉnh Everest. <span class="credit">Ảnh: Mahim6785 / <a href="https://commons.wikimedia.org/wiki/File:Bhawna_Dehariya_Mount_Everest_Summit_Photo.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đỉnh cao nhất nhưng không phải xa tâm Trái Đất nhất

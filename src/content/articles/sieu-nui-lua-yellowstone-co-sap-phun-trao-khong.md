@@ -18,20 +18,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Supervolcano
 images:
   - src: /images/sieu-nui-lua-yellowstone-co-sap-phun-trao-khong/1.jpg
-    alt: Grand Prismatic Spring , Yellowstone National Park , Wyoming , USA Yellowstone National Park was founded on March 1, 1872, and is considered
+    alt: Suối nước nóng Grand Prismatic ở Công viên quốc gia Yellowstone (Mỹ)
     author: Dietmar Rabich
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_(WY,_USA),_Grand_Prismatic_Spring_--_2022_--_2514.jpg
   - src: /images/sieu-nui-lua-yellowstone-co-sap-phun-trao-khong/2.jpg
-    alt: Aerial view of Grand Prismatic Spring ; Hot Springs, Midway & Lower Geyser Basin, Yellowstone National Park .
+    alt: Suối Grand Prismatic nhìn từ trên cao
     author: Jim Peaco, National Park Service
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Grand_prismatic_spring.jpg
   - src: /images/sieu-nui-lua-yellowstone-co-sap-phun-trao-khong/3.jpg
-    alt: Aerial image of Grand Prismatic Spring in Yellowstone National Park (view from the south)
+    alt: Toàn cảnh suối Grand Prismatic nhìn từ phía nam
     author: Carsten Steger
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -47,8 +47,9 @@ images:
 
 Siêu núi lửa không có hình nón như núi Phú Sĩ. Sau khi phun, mặt đất sụp xuống tạo thành một **hõm chảo** (caldera) khổng lồ. Hõm chảo Yellowstone rộng khoảng **45 × 85 km**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/sieu-nui-lua-yellowstone-co-sap-phun-trao-khong/2.jpg" alt="Aerial view of Grand Prismatic Spring ; Hot Springs, Midway &amp; Lower Geyser Basin, Yellowstone National Park ." loading="lazy" /><figcaption>Aerial view of Grand Prismatic Spring ; Hot Springs, Midway &amp; Lower Geyser Basin, Yellowstone National Park. <span class="credit">Ảnh: Jim Peaco, National Park Service / <a href="https://commons.wikimedia.org/wiki/File:Grand_prismatic_spring.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/sieu-nui-lua-yellowstone-co-sap-phun-trao-khong/2.jpg" alt="Suối Grand Prismatic nhìn từ trên cao" loading="lazy" /><figcaption>Suối Grand Prismatic nhìn từ trên cao. <span class="credit">Ảnh: Jim Peaco, National Park Service / <a href="https://commons.wikimedia.org/wiki/File:Grand_prismatic_spring.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ba lần "thức giấc" khổng lồ
@@ -61,8 +62,9 @@ Yellowstone nằm trên một **điểm nóng** – nơi dòng vật chất nón
 
 Ngoài ra còn nhiều đợt phun dung nham nhỏ hơn, gần nhất khoảng **70.000 năm** trước.
 
+
 <!-- auto-img -->
-<figure><img src="/images/sieu-nui-lua-yellowstone-co-sap-phun-trao-khong/3.jpg" alt="Aerial image of Grand Prismatic Spring in Yellowstone National Park (view from the south)" loading="lazy" /><figcaption>Aerial image of Grand Prismatic Spring in Yellowstone National Park (view from the south). <span class="credit">Ảnh: Carsten Steger / <a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_Grand_Prismatic_Spring_(view_from_the_south).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/sieu-nui-lua-yellowstone-co-sap-phun-trao-khong/3.jpg" alt="Toàn cảnh suối Grand Prismatic nhìn từ phía nam" loading="lazy" /><figcaption>Toàn cảnh suối Grand Prismatic nhìn từ phía nam. <span class="credit">Ảnh: Carsten Steger / <a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_Grand_Prismatic_Spring_(view_from_the_south).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Có sắp phun trào không?

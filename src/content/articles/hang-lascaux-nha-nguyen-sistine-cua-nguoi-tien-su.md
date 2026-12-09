@@ -16,19 +16,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Cave_painting
 images:
   - src: /images/hang-lascaux-nha-nguyen-sistine-cua-nguoi-tien-su/1.jpg
-    alt: A REPLICA of depiction at the cave of Lascaux.
+    alt: Bản sao tranh vẽ trong hang Lascaux
     author: HTO
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Lascaux,_Megaloceros.jpg
   - src: /images/hang-lascaux-nha-nguyen-sistine-cua-nguoi-tien-su/2.jpg
-    alt: Lascaux, replica in the Brno museum Anthropos
+    alt: Bản sao tranh Lascaux tại bảo tàng Anthropos (Brno, Séc)
     author: HTO
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Lascaux,_replica_03.JPG
   - src: /images/hang-lascaux-nha-nguyen-sistine-cua-nguoi-tien-su/3.jpg
-    alt: A horse from Lascaux.
+    alt: Hình con ngựa trong hang Lascaux
     author: HTO
     license: Public domain
     source: Wikimedia Commons
@@ -45,8 +45,9 @@ Các nhà khoa học đã thống kê khoảng **600 hình vẽ** và gần **1.
 - Ngựa, hươu đực với gạc lớn, bò bison, dê núi, mèo lớn.
 - Rất ít hình người. Nổi tiếng nhất là cảnh bí ẩn một **người đầu chim** nằm cạnh một con bò bison bị thương.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hang-lascaux-nha-nguyen-sistine-cua-nguoi-tien-su/2.jpg" alt="Lascaux, replica in the Brno museum Anthropos" loading="lazy" /><figcaption>Lascaux, replica in the Brno museum Anthropos. <span class="credit">Ảnh: HTO / <a href="https://commons.wikimedia.org/wiki/File:Lascaux,_replica_03.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/hang-lascaux-nha-nguyen-sistine-cua-nguoi-tien-su/2.jpg" alt="Bản sao tranh Lascaux tại bảo tàng Anthropos (Brno, Séc)" loading="lazy" /><figcaption>Bản sao tranh Lascaux tại bảo tàng Anthropos (Brno, Séc). <span class="credit">Ảnh: HTO / <a href="https://commons.wikimedia.org/wiki/File:Lascaux,_replica_03.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Người xưa vẽ bằng gì?
@@ -60,8 +61,9 @@ Họa sĩ tiền sử dùng:
 
 Họ còn tận dụng **các chỗ lồi lõm** của vách đá để con vật trông như có khối, và vẽ chân chồng lên nhau để gợi cảm giác **chuyển động**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hang-lascaux-nha-nguyen-sistine-cua-nguoi-tien-su/3.jpg" alt="A horse from Lascaux." loading="lazy" /><figcaption>A horse from Lascaux. <span class="credit">Ảnh: HTO / <a href="https://commons.wikimedia.org/wiki/File:Lascaux,_horse.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/hang-lascaux-nha-nguyen-sistine-cua-nguoi-tien-su/3.jpg" alt="Hình con ngựa trong hang Lascaux" loading="lazy" /><figcaption>Hình con ngựa trong hang Lascaux. <span class="credit">Ảnh: HTO / <a href="https://commons.wikimedia.org/wiki/File:Lascaux,_horse.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vẽ để làm gì?

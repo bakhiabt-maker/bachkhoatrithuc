@@ -18,20 +18,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Radiosonde
 images:
   - src: /images/du-bao-thoi-tiet-duoc-lam-nhu-the-nao/1.jpg
-    alt: Garage, satellite dishes and vehicles at the National Weather Service Weather Forecast Office in Elko, Nevada (NWS WFO LKN)
+    alt: Trạm dự báo thời tiết với các ăng-ten vệ tinh ở Elko, Nevada (Mỹ)
     author: Famartin
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:2015-04-28_19_13_48_Garage,_satellite_dishes_and_vehicles_at_the_National_Weather_Service_Weather_Forecast_Office_in_Elko,_Nevada_(NWS_WFO_LKN).jpg
   - src: /images/du-bao-thoi-tiet-duoc-lam-nhu-the-nao/2.png
-    alt: The incredibly accurate 5-day forecasts for Hurricanes Irene and Sandy have illustrated the improvements in both observations and numerical
+    alt: Dự báo đường đi của các cơn bão ngày càng chính xác nhờ mô hình số trị
     author: NOAA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Polar-Orbiting_Satellites_are_Key_to_Accurate_Hurricane_Forecasts_(NESDIS_2012-12-10).png
   - src: /images/du-bao-thoi-tiet-duoc-lam-nhu-the-nao/3.jpg
-    alt: The GOES-13 Satellite captured a visible image of the system today, April 26, 2011 as daytime heating was boiling up strong and severe thund
+    alt: Ảnh vệ tinh GOES-13 chụp các đám mây giông hình thành, tháng 4/2011
     author: NASA Goddard Space Flight Center from Greenbelt, MD, USA
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -51,8 +51,9 @@ Dữ liệu được thu thập liên tục từ:
 - **Radar thời tiết**: "nhìn" thấy các đám mây mưa, giông trong bán kính vài trăm km.
 - **Máy bay, tàu biển, phao** trên đại dương.
 
+
 <!-- auto-img -->
-<figure><img src="/images/du-bao-thoi-tiet-duoc-lam-nhu-the-nao/2.png" alt="The incredibly accurate 5-day forecasts for Hurricanes Irene and Sandy have illustrated the improvements in both observations and numerical" loading="lazy" /><figcaption>The incredibly accurate 5-day forecasts for Hurricanes Irene and Sandy have illustrated the improvements in both observations and numerical. <span class="credit">Ảnh: NOAA / <a href="https://commons.wikimedia.org/wiki/File:Polar-Orbiting_Satellites_are_Key_to_Accurate_Hurricane_Forecasts_(NESDIS_2012-12-10).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/du-bao-thoi-tiet-duoc-lam-nhu-the-nao/2.png" alt="Dự báo đường đi của các cơn bão ngày càng chính xác nhờ mô hình số trị" loading="lazy" /><figcaption>Dự báo đường đi của các cơn bão ngày càng chính xác nhờ mô hình số trị. <span class="credit">Ảnh: NOAA / <a href="https://commons.wikimedia.org/wiki/File:Polar-Orbiting_Satellites_are_Key_to_Accurate_Hurricane_Forecasts_(NESDIS_2012-12-10).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bước 2: Siêu máy tính "chạy" khí quyển
@@ -61,8 +62,9 @@ Bầu khí quyển tuân theo các định luật vật lý về **chuyển đ�
 
 Phương pháp này gọi là **dự báo thời tiết số trị**. Ý tưởng có từ năm 1922 của nhà khoa học Anh **Lewis Fry Richardson**, nhưng phải đến năm **1950**, với máy tính điện tử ENIAC, mới thực hiện được bản dự báo đầu tiên.
 
+
 <!-- auto-img -->
-<figure><img src="/images/du-bao-thoi-tiet-duoc-lam-nhu-the-nao/3.jpg" alt="The GOES-13 Satellite captured a visible image of the system today, April 26, 2011 as daytime heating was boiling up strong and severe thund" loading="lazy" /><figcaption>The GOES-13 Satellite captured a visible image of the system today, April 26, 2011 as daytime heating was boiling up strong and severe thund. <span class="credit">Ảnh: NASA Goddard Space Flight Center from Greenbelt, MD, USA / <a href="https://commons.wikimedia.org/wiki/File:GOES-13_Satellite_Eyeing_System_With_a_High_Risk_of_Severe_Weather_(5659164350).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/du-bao-thoi-tiet-duoc-lam-nhu-the-nao/3.jpg" alt="Ảnh vệ tinh GOES-13 chụp các đám mây giông hình thành, tháng 4/2011" loading="lazy" /><figcaption>Ảnh vệ tinh GOES-13 chụp các đám mây giông hình thành, tháng 4/2011. <span class="credit">Ảnh: NASA Goddard Space Flight Center from Greenbelt, MD, USA / <a href="https://commons.wikimedia.org/wiki/File:GOES-13_Satellite_Eyeing_System_With_a_High_Risk_of_Severe_Weather_(5659164350).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bước 3: Dự báo viên tổng hợp

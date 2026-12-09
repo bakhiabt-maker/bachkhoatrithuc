@@ -16,21 +16,21 @@ sources:
     url: https://en.wikipedia.org/wiki/South_Tyrol_Museum_of_Archaeology
 images:
   - src: /images/nguoi-bang-otzi-xac-uop-5-300-nam-ke-chuyen-thoi-do-dong/1.jpg
-    alt: Die Fundstelle des Manns vom Tisenjoch (Ötzi) in der Gebirgswelt der Ötztaler Alpen.
+    alt: Nơi tìm thấy Ötzi trên dãy Ötztal Alps, biên giới Áo – Ý
     author: Mai-Sachme
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Fundstelle_%C3%96tzi.jpg
   - src: /images/nguoi-bang-otzi-xac-uop-5-300-nam-ke-chuyen-thoi-do-dong/2.jpg
-    alt: 전곡선사박물관에 전시된 외찌 관련 유물 모형.
+    alt: Mô hình các hiện vật mang theo người của Ötzi
     author: Aspere
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:250207_%EC%A0%84%EA%B3%A1%EC%84%A0%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80_24.jpg
   - src: /images/nguoi-bang-otzi-xac-uop-5-300-nam-ke-chuyen-thoi-do-dong/3.jpg
-    alt: 전곡선사박물관에 전시된 외찌의 모형.
+    alt: Mô hình tái hiện hình dáng Ötzi
     author: Aspere
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -51,8 +51,9 @@ Khác với xác ướp Ai Cập được ướp bằng hóa chất, Ötzi đư�
 - **Dao đá lửa**, cung dài chưa hoàn thiện, ống đựng tên, bộ đồ nhóm lửa.
 - Túi đựng **nấm** có tác dụng như "thuốc" và bùi nhùi.
 
+
 <!-- auto-img -->
-<figure><img src="/images/nguoi-bang-otzi-xac-uop-5-300-nam-ke-chuyen-thoi-do-dong/2.jpg" alt="전곡선사박물관에 전시된 외찌 관련 유물 모형." loading="lazy" /><figcaption>전곡선사박물관에 전시된 외찌 관련 유물 모형. <span class="credit">Ảnh: Aspere / <a href="https://commons.wikimedia.org/wiki/File:250207_%EC%A0%84%EA%B3%A1%EC%84%A0%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80_24.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/nguoi-bang-otzi-xac-uop-5-300-nam-ke-chuyen-thoi-do-dong/2.jpg" alt="Mô hình các hiện vật mang theo người của Ötzi" loading="lazy" /><figcaption>Mô hình các hiện vật mang theo người của Ötzi. <span class="credit">Ảnh: Aspere / <a href="https://commons.wikimedia.org/wiki/File:250207_%EC%A0%84%EA%B3%A1%EC%84%A0%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80_24.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ötzi là ai?
@@ -64,8 +65,9 @@ Phân tích hiện đại cho thấy:
 - Ông bị **đau khớp**, sâu răng, có trứng giun trong ruột.
 - Bữa ăn cuối cùng có **thịt dê núi**, thịt hươu và lúa mì cổ, ăn chỉ vài giờ trước khi chết.
 
+
 <!-- auto-img -->
-<figure><img src="/images/nguoi-bang-otzi-xac-uop-5-300-nam-ke-chuyen-thoi-do-dong/3.jpg" alt="전곡선사박물관에 전시된 외찌의 모형." loading="lazy" /><figcaption>전곡선사박물관에 전시된 외찌의 모형. <span class="credit">Ảnh: Aspere / <a href="https://commons.wikimedia.org/wiki/File:250207_%EC%A0%84%EA%B3%A1%EC%84%A0%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80_19.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/nguoi-bang-otzi-xac-uop-5-300-nam-ke-chuyen-thoi-do-dong/3.jpg" alt="Mô hình tái hiện hình dáng Ötzi" loading="lazy" /><figcaption>Mô hình tái hiện hình dáng Ötzi. <span class="credit">Ảnh: Aspere / <a href="https://commons.wikimedia.org/wiki/File:250207_%EC%A0%84%EA%B3%A1%EC%84%A0%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80_19.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Một vụ án 5.000 năm

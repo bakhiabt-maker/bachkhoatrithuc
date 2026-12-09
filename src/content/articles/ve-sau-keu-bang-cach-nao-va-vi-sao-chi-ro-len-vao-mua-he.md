@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Tymbal
 images:
   - src: /images/ve-sau-keu-bang-cach-nao-va-vi-sao-chi-ro-len-vao-mua-he/1.jpg
-    alt: The cicada is called "Large Brown Cicada".
+    alt: Một con ve sầu nâu lớn
     author: Takashi Hososhima from Tokyo, Japan
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:A_cicada_on_a_maple_tree_(7777619404).jpg
   - src: /images/ve-sau-keu-bang-cach-nao-va-vi-sao-chi-ro-len-vao-mua-he/2.jpg
-    alt: Cicada on a tree near the Visitor's Center at Mason Neck
+    alt: Ve sầu bám trên cây
     author: vastateparksstaff
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Cicada_on_a_tree_near_the_Visitor%27s_Center_at_Mason_Neck_(14800175281).jpg
   - src: /images/ve-sau-keu-bang-cach-nao-va-vi-sao-chi-ro-len-vao-mua-he/3.jpg
-    alt: Cicada on the trunk of a Koroneiki olive tree.
+    alt: Ve sầu trên thân cây ô liu
     author: Petro Stelte
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -52,16 +52,18 @@ Chỉ **ve đực** mới kêu. Ở hai bên phần bụng sát ngực, ve đự
 
 Bụng ve gần như **rỗng**, hoạt động như một **hộp cộng hưởng** khuếch đại âm thanh. Một số loài ve kêu to tới khoảng **100 decibel** ở khoảng cách gần – ngang tiếng máy khoan. Để không tự làm điếc mình, ve có thể "**gập**" màng nhĩ lại khi kêu.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ve-sau-keu-bang-cach-nao-va-vi-sao-chi-ro-len-vao-mua-he/2.jpg" alt="Cicada on a tree near the Visitor's Center at Mason Neck" loading="lazy" /><figcaption>Cicada on a tree near the Visitor's Center at Mason Neck. <span class="credit">Ảnh: vastateparksstaff / <a href="https://commons.wikimedia.org/wiki/File:Cicada_on_a_tree_near_the_Visitor%27s_Center_at_Mason_Neck_(14800175281).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/ve-sau-keu-bang-cach-nao-va-vi-sao-chi-ro-len-vao-mua-he/2.jpg" alt="Ve sầu bám trên cây" loading="lazy" /><figcaption>Ve sầu bám trên cây. <span class="credit">Ảnh: vastateparksstaff / <a href="https://commons.wikimedia.org/wiki/File:Cicada_on_a_tree_near_the_Visitor%27s_Center_at_Mason_Neck_(14800175281).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Kêu để làm gì?
 
 Tiếng kêu là **lời gọi bạn tình**. Mỗi loài ve có "bài hát" riêng về nhịp và cao độ để con cái cùng loài nhận ra. Ve đực thường kêu thành **dàn đồng ca**, khiến kẻ săn mồi như chim khó xác định vị trí từng con.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ve-sau-keu-bang-cach-nao-va-vi-sao-chi-ro-len-vao-mua-he/3.jpg" alt="Cicada on the trunk of a Koroneiki olive tree." loading="lazy" /><figcaption>Cicada on the trunk of a Koroneiki olive tree. <span class="credit">Ảnh: Petro Stelte / <a href="https://commons.wikimedia.org/wiki/File:Cicada-Sitia-Crete-Greece.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/ve-sau-keu-bang-cach-nao-va-vi-sao-chi-ro-len-vao-mua-he/3.jpg" alt="Ve sầu trên thân cây ô liu" loading="lazy" /><figcaption>Ve sầu trên thân cây ô liu. <span class="credit">Ảnh: Petro Stelte / <a href="https://commons.wikimedia.org/wiki/File:Cicada-Sitia-Crete-Greece.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao ve kêu vào mùa hè?

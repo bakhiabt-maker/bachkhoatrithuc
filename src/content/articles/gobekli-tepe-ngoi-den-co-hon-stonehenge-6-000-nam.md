@@ -16,21 +16,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic_A
 images:
   - src: /images/gobekli-tepe-ngoi-den-co-hon-stonehenge-6-000-nam/1.jpg
-    alt: Göbekli Tepe artifacts representing birthing scenes.
+    alt: Hiện vật chạm khắc tìm thấy ở Göbekli Tepe
     author: Bernietaylor
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe_Birthing_Women.jpg
   - src: /images/gobekli-tepe-ngoi-den-co-hon-stonehenge-6-000-nam/2.jpg
-    alt: Engraving of squatting woman between two Leopard Pillars at Göbekli Tepe, Turkey.
+    alt: Hình khắc giữa hai cột đá chạm báo ở Göbekli Tepe, Thổ Nhĩ Kỳ
     author: Bernietaylor
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe_Birthing_Woman_in_Leopard_Pillar_Building.jpg
   - src: /images/gobekli-tepe-ngoi-den-co-hon-stonehenge-6-000-nam/3.jpg
-    alt: Building F is situated on the Southwest Mound.
+    alt: Một vòng tròn cột đá hình chữ T ở Göbekli Tepe
     author: Dosseman
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -47,8 +47,9 @@ Dưới lòng đồi là các **vòng tròn** lớn gồm những **cột đá v
 - Thú vật: **cáo, lợn rừng, rắn, kền kền, bọ cạp**…
 - Có cột mang hình **cánh tay, bàn tay** và thắt lưng, cho thấy chúng có thể tượng trưng cho **con người** hoặc thần linh.
 
+
 <!-- auto-img -->
-<figure><img src="/images/gobekli-tepe-ngoi-den-co-hon-stonehenge-6-000-nam/2.jpg" alt="Engraving of squatting woman between two Leopard Pillars at Göbekli Tepe, Turkey." loading="lazy" /><figcaption>Engraving of squatting woman between two Leopard Pillars at Göbekli Tepe, Turkey. <span class="credit">Ảnh: Bernietaylor / <a href="https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe_Birthing_Woman_in_Leopard_Pillar_Building.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/gobekli-tepe-ngoi-den-co-hon-stonehenge-6-000-nam/2.jpg" alt="Hình khắc giữa hai cột đá chạm báo ở Göbekli Tepe, Thổ Nhĩ Kỳ" loading="lazy" /><figcaption>Hình khắc giữa hai cột đá chạm báo ở Göbekli Tepe, Thổ Nhĩ Kỳ. <span class="credit">Ảnh: Bernietaylor / <a href="https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe_Birthing_Woman_in_Leopard_Pillar_Building.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Cổ đến mức khó tin
@@ -61,8 +62,9 @@ Dưới lòng đồi là các **vòng tròn** lớn gồm những **cột đá v
 
 Göbekli Tepe được dựng lên khi con người **chưa có đồ gốm**, chưa có kim loại, chưa có bánh xe – và theo hiểu biết lúc khai quật, vẫn đang sống bằng **săn bắt, hái lượm**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/gobekli-tepe-ngoi-den-co-hon-stonehenge-6-000-nam/3.jpg" alt="Building F is situated on the Southwest Mound." loading="lazy" /><figcaption>Building F is situated on the Southwest Mound. <span class="credit">Ảnh: Dosseman / <a href="https://commons.wikimedia.org/wiki/File:Gobekli_Tepe_Building_F_in_2014_3208.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/gobekli-tepe-ngoi-den-co-hon-stonehenge-6-000-nam/3.jpg" alt="Một vòng tròn cột đá hình chữ T ở Göbekli Tepe" loading="lazy" /><figcaption>Một vòng tròn cột đá hình chữ T ở Göbekli Tepe. <span class="credit">Ảnh: Dosseman / <a href="https://commons.wikimedia.org/wiki/File:Gobekli_Tepe_Building_F_in_2014_3208.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đảo ngược câu hỏi "cái nào có trước"

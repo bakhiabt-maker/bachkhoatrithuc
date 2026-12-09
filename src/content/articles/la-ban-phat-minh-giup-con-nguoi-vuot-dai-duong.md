@@ -18,21 +18,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Four_Great_Inventions
 images:
   - src: /images/la-ban-phat-minh-giup-con-nguoi-vuot-dai-duong/1.jpg
-    alt: Photo of a Chinese compass from c.
+    alt: La bàn cổ của Trung Hoa
     author: Victoria C
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Chinese_Mariner%27s_Compass_c._1760_(NAV0240),_National_Maritime_Museum.JPG
-  - src: /images/la-ban-phat-minh-giup-con-nguoi-vuot-dai-duong/2.jpg
-    alt: 香港太空館 , Salisburgy Road, Tsim Sha Tsui, Hong Kong
-    author: Relammik
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:HKSM_%E9%A6%99%E6%B8%AF%E5%A4%AA%E7%A9%BA%E9%A4%A8_Hong_Kong_Space_Museum_%E6%8C%87%E5%8D%97%E9%87%9D_compass_Jan-2013.JPG
   - src: /images/la-ban-phat-minh-giup-con-nguoi-vuot-dai-duong/3.jpg
-    alt: '"Guide to fish"(指南魚), a tool functioned as compass make by sheet iron in ancient China.'
+    alt: '"Chỉ nam ngư" – la bàn hình cá bằng sắt lá của Trung Hoa cổ'
     author: Pauloleong2002
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -51,8 +44,9 @@ images:
 
 Cuối thế kỷ 12, la bàn cũng xuất hiện trong các ghi chép ở **châu Âu**, và sau đó ở thế giới Hồi giáo.
 
+
 <!-- auto-img -->
-<figure><img src="/images/la-ban-phat-minh-giup-con-nguoi-vuot-dai-duong/2.jpg" alt="香港太空館 , Salisburgy Road, Tsim Sha Tsui, Hong Kong" loading="lazy" /><figcaption>香港太空館 , Salisburgy Road, Tsim Sha Tsui, Hong Kong. <span class="credit">Ảnh: Relammik / <a href="https://commons.wikimedia.org/wiki/File:HKSM_%E9%A6%99%E6%B8%AF%E5%A4%AA%E7%A9%BA%E9%A4%A8_Hong_Kong_Space_Museum_%E6%8C%87%E5%8D%97%E9%87%9D_compass_Jan-2013.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/la-ban-phat-minh-giup-con-nguoi-vuot-dai-duong/3.jpg" alt="&quot;Chỉ nam ngư&quot; – la bàn hình cá bằng sắt lá của Trung Hoa cổ" loading="lazy" /><figcaption>&quot;Chỉ nam ngư&quot; – la bàn hình cá bằng sắt lá của Trung Hoa cổ. <span class="credit">Ảnh: Pauloleong2002 / <a href="https://commons.wikimedia.org/wiki/File:Compass_and_%22Guide_to_fish%22.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## La bàn hoạt động thế nào?
@@ -61,9 +55,6 @@ Trái Đất giống như một **thanh nam châm khổng lồ**, do dòng sắt
 
 Lưu ý: **cực bắc từ** không trùng với **Bắc Cực địa lý** và đang **di chuyển** liên tục, hiện về phía Siberia với tốc độ hàng chục km mỗi năm. Vì vậy, bản đồ hàng hải phải ghi rõ độ lệch từ.
 
-<!-- auto-img -->
-<figure><img src="/images/la-ban-phat-minh-giup-con-nguoi-vuot-dai-duong/3.jpg" alt="&quot;Guide to fish&quot;(指南魚), a tool functioned as compass make by sheet iron in ancient China." loading="lazy" /><figcaption>&quot;Guide to fish&quot;(指南魚), a tool functioned as compass make by sheet iron in ancient China. <span class="credit">Ảnh: Pauloleong2002 / <a href="https://commons.wikimedia.org/wiki/File:Compass_and_%22Guide_to_fish%22.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Mở ra thời đại khám phá
 

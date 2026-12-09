@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Tepui
 images:
   - src: /images/thac-angel-thac-nuoc-cao-nhat-the-gioi/1.jpg
-    alt: Salto Angel, Canaima, Venezuela
+    alt: Thác Angel ở Vườn quốc gia Canaima, Venezuela
     author: Diego Delso
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Salto_del_Angel-Canaima-Venezuela18.JPG
   - src: /images/thac-angel-thac-nuoc-cao-nhat-the-gioi/2.jpg
-    alt: Angel Falls Venezuela
+    alt: Dòng thác Angel đổ xuống từ đỉnh Auyán-tepui
     author: Mr.Angelfish
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Angel_Falls_Venezuela.jpg
   - src: /images/thac-angel-thac-nuoc-cao-nhat-the-gioi/3.jpg
-    alt: SkySat satellite image of Salto Angel , Venezuela
+    alt: Thác Angel nhìn từ vệ tinh SkySat
     author: Planet Labs, Inc
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -50,8 +50,9 @@ Giữa rừng rậm **Vườn quốc gia Canaima** ở **Venezuela** (Nam Mỹ),
 
 Nước rơi từ độ cao lớn đến mức, vào mùa khô, phần lớn dòng nước bị gió thổi tan thành **sương mù** trước khi chạm tới chân thác.
 
+
 <!-- auto-img -->
-<figure><img src="/images/thac-angel-thac-nuoc-cao-nhat-the-gioi/2.jpg" alt="Angel Falls Venezuela" loading="lazy" /><figcaption>Angel Falls Venezuela. <span class="credit">Ảnh: Mr.Angelfish / <a href="https://commons.wikimedia.org/wiki/File:Angel_Falls_Venezuela.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/thac-angel-thac-nuoc-cao-nhat-the-gioi/2.jpg" alt="Dòng thác Angel đổ xuống từ đỉnh Auyán-tepui" loading="lazy" /><figcaption>Dòng thác Angel đổ xuống từ đỉnh Auyán-tepui. <span class="credit">Ảnh: Mr.Angelfish / <a href="https://commons.wikimedia.org/wiki/File:Angel_Falls_Venezuela.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Đổ xuống từ một "ngọn núi bàn"
@@ -60,8 +61,9 @@ Thác chảy từ đỉnh **Auyán-tepui**, một **tepui** – loại núi có 
 
 Trên đỉnh các tepui, do bị cô lập hàng triệu năm, có nhiều loài thực vật và động vật **không tìm thấy ở nơi nào khác**. Những ngọn núi này từng truyền cảm hứng cho tiểu thuyết "**Thế giới đã mất**" của Arthur Conan Doyle.
 
+
 <!-- auto-img -->
-<figure><img src="/images/thac-angel-thac-nuoc-cao-nhat-the-gioi/3.jpg" alt="SkySat satellite image of Salto Angel , Venezuela" loading="lazy" /><figcaption>SkySat satellite image of Salto Angel , Venezuela. <span class="credit">Ảnh: Planet Labs, Inc / <a href="https://commons.wikimedia.org/wiki/File:Salto_Angel_Venezuela_23Mar2018_SkySat.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/thac-angel-thac-nuoc-cao-nhat-the-gioi/3.jpg" alt="Thác Angel nhìn từ vệ tinh SkySat" loading="lazy" /><figcaption>Thác Angel nhìn từ vệ tinh SkySat. <span class="credit">Ảnh: Planet Labs, Inc / <a href="https://commons.wikimedia.org/wiki/File:Salto_Angel_Venezuela_23Mar2018_SkySat.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao tên là "Angel"?

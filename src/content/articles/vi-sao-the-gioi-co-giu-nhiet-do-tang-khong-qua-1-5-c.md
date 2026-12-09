@@ -18,20 +18,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Instrumental_temperature_record
 images:
   - src: /images/vi-sao-the-gioi-co-giu-nhiet-do-tang-khong-qua-1-5-c/1.jpg
-    alt: Global temperatures for the month of September, baseline 1880-1910, October 2023
+    alt: Bản đồ nhiệt độ toàn cầu tháng 9/2023 so với giai đoạn 1880–1910
     author: Stefan Rahmstorf
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Global_temperatures_for_the_month_of_September,_baseline_1880-1910.jpg
   - src: /images/vi-sao-the-gioi-co-giu-nhiet-do-tang-khong-qua-1-5-c/2.png
-    alt: Temperature data (in degrees Celsius) from four international science institutions.
+    alt: Số liệu nhiệt độ toàn cầu từ bốn tổ chức khoa học quốc tế cho kết quả gần như trùng khớp
     author: Earth Science Communications Team, Jet Propulsion Laboratory/California Institut
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Scientific_consensus_-_Earth%27s_climate_is_warming_(Temperature_Anomaly_%E2%84%83).png
   - src: /images/vi-sao-the-gioi-co-giu-nhiet-do-tang-khong-qua-1-5-c/3.jpg
-    alt: "Stacked line chart showing monthly global surface temperature since 1940, emphasizing 2023 Source: The 2023 Annual Climate Summary / Global"
+    alt: Nhiệt độ bề mặt toàn cầu theo tháng từ năm 1940, năm 2023 nổi bật vượt xa các năm trước
     author: Copernicus Programme
     license: Attribution
     source: Wikimedia Commons
@@ -46,8 +46,9 @@ Nhiệt độ trong ngày có thể dao động 10°C, nên tăng 1,5°C nghe ch
 
 Hiện tại, Trái Đất đã ấm lên khoảng **1,2–1,3°C**. Năm **2024** là năm đầu tiên nhiệt độ trung bình cả năm vượt mức **1,5°C** – dù mục tiêu Paris tính theo trung bình **nhiều năm**, đây là lời cảnh báo rõ ràng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-the-gioi-co-giu-nhiet-do-tang-khong-qua-1-5-c/2.png" alt="Temperature data (in degrees Celsius) from four international science institutions." loading="lazy" /><figcaption>Temperature data (in degrees Celsius) from four international science institutions. <span class="credit">Ảnh: Earth Science Communications Team, Jet Propulsion Laboratory/California Institut / <a href="https://commons.wikimedia.org/wiki/File:Scientific_consensus_-_Earth%27s_climate_is_warming_(Temperature_Anomaly_%E2%84%83).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/vi-sao-the-gioi-co-giu-nhiet-do-tang-khong-qua-1-5-c/2.png" alt="Số liệu nhiệt độ toàn cầu từ bốn tổ chức khoa học quốc tế cho kết quả gần như trùng khớp" loading="lazy" /><figcaption>Số liệu nhiệt độ toàn cầu từ bốn tổ chức khoa học quốc tế cho kết quả gần như trùng khớp. <span class="credit">Ảnh: Earth Science Communications Team, Jet Propulsion Laboratory/California Institut / <a href="https://commons.wikimedia.org/wiki/File:Scientific_consensus_-_Earth%27s_climate_is_warming_(Temperature_Anomaly_%E2%84%83).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Khác biệt giữa 1,5°C và 2°C
@@ -62,8 +63,9 @@ Báo cáo đặc biệt năm **2018** của **IPCC** (Ủy ban Liên chính ph�
 
 Mỗi **0,1°C** đều quan trọng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-the-gioi-co-giu-nhiet-do-tang-khong-qua-1-5-c/3.jpg" alt="Stacked line chart showing monthly global surface temperature since 1940, emphasizing 2023 Source: The 2023 Annual Climate Summary / Global" loading="lazy" /><figcaption>Stacked line chart showing monthly global surface temperature since 1940, emphasizing 2023 Source: The 2023 Annual Climate Summary / Global. <span class="credit">Ảnh: Copernicus Programme / <a href="https://commons.wikimedia.org/wiki/File:1940-2023_Global_surface_temperature_-_stacked_-_Copernicus.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
+<figure><img src="/images/vi-sao-the-gioi-co-giu-nhiet-do-tang-khong-qua-1-5-c/3.jpg" alt="Nhiệt độ bề mặt toàn cầu theo tháng từ năm 1940, năm 2023 nổi bật vượt xa các năm trước" loading="lazy" /><figcaption>Nhiệt độ bề mặt toàn cầu theo tháng từ năm 1940, năm 2023 nổi bật vượt xa các năm trước. <span class="credit">Ảnh: Copernicus Programme / <a href="https://commons.wikimedia.org/wiki/File:1940-2023_Global_surface_temperature_-_stacked_-_Copernicus.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao khó đạt?
