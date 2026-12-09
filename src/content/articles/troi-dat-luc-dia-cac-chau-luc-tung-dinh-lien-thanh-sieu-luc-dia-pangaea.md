@@ -1,7 +1,7 @@
 ---
 title: "Trôi dạt lục địa: các châu lục từng dính liền thành siêu lục địa Pangaea"
 description: "Bờ biển châu Phi và Nam Mỹ khớp nhau như hai mảnh ghép. Đó không phải trùng hợp: khoảng 300 triệu năm trước, mọi lục địa từng là một khối duy nhất."
-date: 2026-12-09
+date: 2026-09-02
 category: trai-dat
 imageQuery: Pangaea continents map
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Màn hình cảm ứng nhận biết ngón tay bạn bằng cách nào?
 description: Màn hình điện dung trên điện thoại cảm nhận sự thay đổi điện tích khi ngón tay chạm vào. Đó là lý do đeo găng tay thường thì không bấm được.
-date: 2026-09-26
+date: 2026-07-07
 category: cong-nghe
 imageQuery: touchscreen
 tags:

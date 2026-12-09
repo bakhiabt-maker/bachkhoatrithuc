@@ -1,7 +1,7 @@
 ---
 title: "Chiếu dời đô năm 1010: vì sao Lý Thái Tổ chọn Thăng Long?"
 description: Năm 1010, vua Lý Công Uẩn rời Hoa Lư về thành Đại La, đổi tên là Thăng Long. Chiếu dời đô giải thích vì sao đây là vùng đất "đáng làm kinh đô của muôn đời".
-date: 2026-12-09
+date: 2026-10-10
 category: lich-su
 imageQuery: Ly Thai To statue Hanoi
 tags:

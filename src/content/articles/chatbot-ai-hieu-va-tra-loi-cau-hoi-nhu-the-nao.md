@@ -1,7 +1,7 @@
 ---
 title: Chatbot AI hiểu và trả lời câu hỏi như thế nào?
 description: Các chatbot như trợ lý AI dựa trên mô hình ngôn ngữ lớn, được huấn luyện để dự đoán từ tiếp theo trên khối lượng văn bản khổng lồ.
-date: 2026-10-04
+date: 2026-07-18
 category: cong-nghe
 imageQuery: chatbot
 tags:

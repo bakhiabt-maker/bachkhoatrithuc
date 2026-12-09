@@ -15,7 +15,7 @@ i=0
 while any(by.values()):
     c=order[i%8]; i+=1
     if by[c]: seq.append(by[c].pop(0))
-start=datetime.date(2026,12,7)
+start=datetime.date(2026,12,9)
 for k,f in enumerate(seq):
     d=start-datetime.timedelta(days=k//3)
     p=os.path.join(ART,f); s=open(p,encoding='utf-8').read()

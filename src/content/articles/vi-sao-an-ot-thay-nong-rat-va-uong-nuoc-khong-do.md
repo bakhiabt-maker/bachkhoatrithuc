@@ -1,7 +1,7 @@
 ---
 title: Vì sao ăn ớt thấy nóng rát và uống nước không đỡ?
 description: Chất capsaicin trong ớt "đánh lừa" thụ thể cảm nhận nhiệt trên lưỡi. Nó không tan trong nước nên uống nước lạnh gần như vô ích.
-date: 2026-10-08
+date: 2026-08-10
 category: suc-khoe
 imageQuery: red chili peppers
 tags:

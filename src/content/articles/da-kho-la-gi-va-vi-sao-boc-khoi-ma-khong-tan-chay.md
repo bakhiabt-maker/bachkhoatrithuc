@@ -1,7 +1,7 @@
 ---
 title: Đá khô là gì và vì sao "bốc khói" mà không tan chảy?
 description: Đá khô là CO₂ ở thể rắn, lạnh khoảng −78,5°C. Nó chuyển thẳng từ rắn sang khí, tạo hiệu ứng sương mù trên sân khấu.
-date: 2026-10-12
+date: 2026-08-24
 category: khoa-hoc
 imageQuery: dry ice fog
 tags:

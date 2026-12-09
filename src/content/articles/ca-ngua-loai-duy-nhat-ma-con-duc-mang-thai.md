@@ -1,7 +1,7 @@
 ---
 title: Cá ngựa – loài duy nhất mà con đực mang thai
 description: Ở loài cá ngựa, chính con đực mang trứng trong túi bụng và "sinh" ra hàng trăm con non. Chúng còn có cặp mắt nhìn hai hướng và cái đuôi biết cầm nắm.
-date: 2026-12-09
+date: 2026-09-19
 category: sinh-hoc
 imageQuery: seahorse
 tags:

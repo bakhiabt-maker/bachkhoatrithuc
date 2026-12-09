@@ -1,7 +1,7 @@
 ---
 title: Sứa bất tử có thật không?
 description: Loài sứa Turritopsis dohrnii có thể quay ngược vòng đời, từ dạng trưởng thành trở về dạng non. Về lý thuyết, nó có thể không chết vì già.
-date: 2026-11-04
+date: 2026-10-05
 category: sinh-hoc
 imageQuery: Turritopsis dohrnii immortal jellyfish
 tags:

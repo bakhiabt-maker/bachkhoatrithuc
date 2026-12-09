@@ -1,7 +1,7 @@
 ---
 title: Nhà máy điện hạt nhân tạo ra điện như thế nào?
 description: Về bản chất, nhà máy điện hạt nhân là một "ấm đun nước" khổng lồ. Thay vì đốt than, nó dùng phản ứng phân hạch uranium để tạo nhiệt.
-date: 2026-12-08
+date: 2026-07-26
 category: cong-nghe
 imageQuery: nuclear power plant cooling towers
 tags:

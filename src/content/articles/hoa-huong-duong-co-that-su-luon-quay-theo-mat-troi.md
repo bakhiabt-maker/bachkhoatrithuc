@@ -1,7 +1,7 @@
 ---
 title: Hoa hướng dương có thật sự luôn quay theo Mặt Trời?
 description: Cây hướng dương non quay theo Mặt Trời từ đông sang tây mỗi ngày, nhưng khi hoa nở, chúng dừng lại và hầu hết quay về hướng đông. Điều đó có lý do rất thông minh.
-date: 2026-12-08
+date: 2026-10-19
 category: sinh-hoc
 imageQuery: sunflower field
 tags:

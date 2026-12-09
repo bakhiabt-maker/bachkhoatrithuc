@@ -1,7 +1,7 @@
 ---
 title: Mực ống phun mực và đổi màu để trốn kẻ thù như thế nào?
 description: Mực có thể đổi màu trong chớp mắt, phun "đám khói" đen làm kẻ thù bối rối rồi phóng đi như tên lửa. Đây là những bậc thầy ngụy trang của đại dương.
-date: 2026-12-08
+date: 2026-09-30
 category: sinh-hoc
 imageQuery: squid underwater
 tags:

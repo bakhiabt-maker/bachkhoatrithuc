@@ -1,7 +1,7 @@
 ---
 title: Vật chất tối là gì? 85% vật chất trong vũ trụ ta không nhìn thấy
 description: Các thiên hà quay nhanh tới mức lẽ ra phải văng ra. Thứ giữ chúng lại là một loại vật chất vô hình mà các nhà khoa học gọi là vật chất tối.
-date: 2026-10-15
+date: 2026-08-27
 category: vu-tru
 imageQuery: Bullet Cluster dark matter
 tags:

@@ -1,7 +1,7 @@
 ---
 title: "Vi khuẩn HP gây đau dạ dày: lây qua đường nào và có cần diệt?"
 description: Vi khuẩn HP sống được trong môi trường axit của dạ dày và nhiễm ở hơn một nửa dân số Việt Nam. Phát hiện ra nó, hai nhà khoa học Úc từng phải tự uống vi khuẩn để chứng minh.
-date: 2026-12-09
+date: 2026-08-29
 category: suc-khoe
 imageQuery: Helicobacter pylori bacteria
 tags:

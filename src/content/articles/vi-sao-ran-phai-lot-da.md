@@ -1,7 +1,7 @@
 ---
 title: Vì sao rắn phải lột da?
 description: Lớp da ngoài của rắn không lớn theo cơ thể và bị mài mòn dần. Rắn lột bỏ cả lớp da cũ, kể cả lớp vảy trong suốt che mắt.
-date: 2026-11-07
+date: 2026-10-11
 category: sinh-hoc
 imageQuery: snake shedding skin
 tags:

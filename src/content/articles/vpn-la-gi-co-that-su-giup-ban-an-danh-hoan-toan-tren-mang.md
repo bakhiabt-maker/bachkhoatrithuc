@@ -1,7 +1,7 @@
 ---
 title: VPN là gì? Có thật sự giúp bạn ẩn danh hoàn toàn trên mạng?
 description: VPN tạo một "đường hầm" mã hóa giữa thiết bị của bạn và máy chủ VPN. Nó hữu ích khi dùng Wi-Fi công cộng, nhưng không phải tấm áo tàng hình như quảng cáo.
-date: 2026-12-08
+date: 2026-10-30
 category: cong-nghe
 imageQuery: VPN network diagram
 tags:

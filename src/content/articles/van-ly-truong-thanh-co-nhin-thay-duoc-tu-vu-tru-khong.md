@@ -1,7 +1,7 @@
 ---
 title: Vạn Lý Trường Thành có nhìn thấy được từ vũ trụ không?
 description: Đây là một quan niệm sai lầm phổ biến. Bức tường dài nhưng rất hẹp, gần như không thể nhìn bằng mắt thường từ quỹ đạo.
-date: 2026-11-09
+date: 2026-10-21
 category: lich-su
 imageQuery: Great Wall of China
 tags:

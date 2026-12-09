@@ -1,7 +1,7 @@
 ---
 title: "Thế vận hội Olympic cổ đại: vận động viên khỏa thân, ngừng chiến tranh"
 description: Từ năm 776 TCN, người Hy Lạp tổ chức đại hội thể thao ở Olympia để tôn vinh thần Zeus, kéo dài hơn 1.000 năm trước khi bị bãi bỏ.
-date: 2026-11-12
+date: 2026-10-23
 category: lich-su
 imageQuery: Olympia ancient stadium Greece
 tags:

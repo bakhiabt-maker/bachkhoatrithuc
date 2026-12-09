@@ -1,7 +1,7 @@
 ---
 title: Phóng xạ là gì và có đáng sợ như ta nghĩ?
 description: Phóng xạ có ở khắp nơi trong tự nhiên, từ đất đá đến cơ thể người. Mức độ nguy hiểm phụ thuộc vào loại phóng xạ và liều lượng.
-date: 2026-11-10
+date: 2026-10-06
 category: khoa-hoc
 imageQuery: Geiger counter radiation
 tags:

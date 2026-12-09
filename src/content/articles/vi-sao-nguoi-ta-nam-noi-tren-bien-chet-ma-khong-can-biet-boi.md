@@ -1,7 +1,7 @@
 ---
 title: Vì sao người ta nằm nổi trên Biển Chết mà không cần biết bơi?
 description: Nước Biển Chết mặn gấp gần 10 lần nước biển thường, khiến cơ thể nổi bồng bềnh như phao. Nhưng "biển" này đang cạn dần với tốc độ đáng báo động.
-date: 2026-12-09
+date: 2026-11-13
 category: trai-dat
 imageQuery: Dead Sea floating
 tags:

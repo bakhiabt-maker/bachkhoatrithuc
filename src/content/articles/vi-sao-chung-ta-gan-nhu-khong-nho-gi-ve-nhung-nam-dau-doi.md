@@ -1,7 +1,7 @@
 ---
 title: Vì sao chúng ta gần như không nhớ gì về những năm đầu đời?
 description: Phần lớn người lớn không nhớ được gì trước khoảng 3 tuổi, dù đó là giai đoạn học hỏi nhiều nhất. Hiện tượng này được gọi là "chứng quên thời thơ ấu".
-date: 2026-12-08
+date: 2026-09-26
 category: kham-pha
 imageQuery: baby toddler playing
 tags:

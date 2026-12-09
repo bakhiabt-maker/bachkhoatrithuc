@@ -1,7 +1,7 @@
 ---
 title: Sạc không dây hoạt động như thế nào?
 description: Sạc không dây truyền năng lượng qua từ trường giữa hai cuộn dây, một nguyên lý được Michael Faraday khám phá từ năm 1831.
-date: 2026-10-28
+date: 2026-09-01
 category: cong-nghe
 imageQuery: Qi wireless charger
 tags:

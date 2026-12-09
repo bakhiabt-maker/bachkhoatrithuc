@@ -1,7 +1,7 @@
 ---
 title: Con chip nhỏ bằng móng tay chứa hàng tỷ bóng bán dẫn như thế nào?
 description: Bóng bán dẫn là "công tắc" nhỏ nhất của máy tính. Ngành bán dẫn đã thu nhỏ chúng đến mức chỉ rộng vài chục nguyên tử.
-date: 2026-12-04
+date: 2026-12-03
 category: cong-nghe
 imageQuery: silicon wafer integrated circuit
 tags:

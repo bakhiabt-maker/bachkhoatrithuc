@@ -1,7 +1,7 @@
 ---
 title: Phanh ABS giúp xe không bị trượt khi phanh gấp như thế nào?
 description: Khi phanh gấp, bánh xe dễ bị khóa cứng và trượt đi không lái được. Hệ thống ABS nhả – bóp phanh hàng chục lần mỗi giây để bánh xe vẫn quay và giữ được lái.
-date: 2026-12-07
+date: 2026-07-10
 category: cong-nghe
 imageQuery: ABS brake system wheel
 tags:

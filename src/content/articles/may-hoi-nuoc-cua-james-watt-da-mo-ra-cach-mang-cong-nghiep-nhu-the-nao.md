@@ -1,7 +1,7 @@
 ---
 title: Máy hơi nước của James Watt đã mở ra Cách mạng công nghiệp như thế nào?
 description: James Watt không phát minh ra máy hơi nước, nhưng cải tiến của ông giúp nó tiết kiệm nhiên liệu gấp nhiều lần, đủ sức kéo cả nền kinh tế bước sang thời đại máy móc.
-date: 2026-12-08
+date: 2026-11-22
 category: lich-su
 imageQuery: Watt steam engine
 tags:

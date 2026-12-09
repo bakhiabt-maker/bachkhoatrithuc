@@ -1,7 +1,7 @@
 ---
 title: Dơi bay trong đêm tối bằng "radar âm thanh" như thế nào?
 description: Dơi phát ra tiếng kêu siêu âm rồi lắng nghe tiếng vang để "nhìn" thế giới. Hệ thống này chính xác đến mức bắt được muỗi giữa không trung.
-date: 2026-12-09
+date: 2026-08-08
 category: sinh-hoc
 imageQuery: bat echolocation flying
 tags:

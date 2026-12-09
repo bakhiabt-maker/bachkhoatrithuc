@@ -1,7 +1,7 @@
 ---
 title: Chiến thắng Điện Biên Phủ 1954 "lừng lẫy năm châu, chấn động địa cầu"
 description: Sau 56 ngày đêm, quân đội Việt Nam đánh bại tập đoàn cứ điểm Điện Biên Phủ của Pháp, dẫn tới Hiệp định Genève chấm dứt chiến tranh Đông Dương.
-date: 2026-09-27
+date: 2026-07-11
 category: lich-su
 imageQuery: Dien Bien Phu victory flag
 tags:

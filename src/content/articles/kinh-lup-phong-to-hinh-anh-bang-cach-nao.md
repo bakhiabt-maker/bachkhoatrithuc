@@ -1,7 +1,7 @@
 ---
 title: Kính lúp phóng to hình ảnh bằng cách nào?
 description: Kính lúp là một thấu kính lồi bẻ cong ánh sáng, khiến mắt ta nhìn thấy ảnh ảo lớn hơn vật thật. Nguyên lý đơn giản này là nền tảng của kính hiển vi và kính thiên văn.
-date: 2026-12-08
+date: 2026-07-21
 category: khoa-hoc
 imageQuery: magnifying glass lens
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Thư viện Alexandria thực sự bị phá hủy như thế nào?
 description: Thư viện vĩ đại nhất thế giới cổ đại không biến mất trong một đám cháy duy nhất. Nó lụi tàn dần qua nhiều thế kỷ vì chiến tranh, cắt ngân sách và biến động chính trị.
-date: 2026-12-09
+date: 2026-07-03
 category: lich-su
 imageQuery: Bibliotheca Alexandrina
 tags:

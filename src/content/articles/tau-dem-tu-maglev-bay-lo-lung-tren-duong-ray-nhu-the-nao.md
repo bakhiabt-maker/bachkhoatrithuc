@@ -1,7 +1,7 @@
 ---
 title: Tàu đệm từ maglev bay lơ lửng trên đường ray như thế nào?
 description: Tàu maglev dùng lực từ để nâng tàu lên khỏi đường ray và đẩy tàu đi, không có ma sát bánh xe, đạt tốc độ trên 400 km/h.
-date: 2026-11-07
+date: 2026-09-28
 category: cong-nghe
 imageQuery: Shanghai maglev train
 tags:

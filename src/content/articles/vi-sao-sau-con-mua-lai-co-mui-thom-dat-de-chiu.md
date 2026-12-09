@@ -1,7 +1,7 @@
 ---
 title: Vì sao sau cơn mưa lại có mùi "thơm đất" dễ chịu?
 description: Mùi hương đặc trưng khi mưa rơi xuống đất khô có tên khoa học là petrichor. Nó đến từ một hợp chất do vi khuẩn trong đất tạo ra, và mũi người cực kỳ nhạy với nó.
-date: 2026-12-09
+date: 2026-08-17
 category: kham-pha
 imageQuery: rain on dry soil
 tags:

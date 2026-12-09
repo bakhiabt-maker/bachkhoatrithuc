@@ -1,7 +1,7 @@
 ---
 title: Vì sao ta thấy "deja vu" – cảm giác đã từng trải qua?
 description: Khoảng hai phần ba người từng có cảm giác một khoảnh khắc mới mẻ lại quen thuộc lạ lùng. Các nhà khoa học cho rằng đó là "lỗi nhỏ" của hệ thống trí nhớ.
-date: 2026-10-07
+date: 2026-08-09
 category: kham-pha
 imageQuery: deja vu illusion
 tags:

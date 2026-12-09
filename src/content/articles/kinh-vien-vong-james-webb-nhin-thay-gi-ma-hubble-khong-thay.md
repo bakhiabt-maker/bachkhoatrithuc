@@ -1,7 +1,7 @@
 ---
 title: Kính viễn vọng James Webb nhìn thấy gì mà Hubble không thấy?
 description: Webb quan sát chủ yếu bằng tia hồng ngoại, giúp nhìn xuyên mây bụi và thấy những thiên hà ra đời chỉ vài trăm triệu năm sau Vụ Nổ Lớn.
-date: 2026-10-28
+date: 2026-09-20
 category: vu-tru
 imageQuery: James Webb Space Telescope mirror
 tags:

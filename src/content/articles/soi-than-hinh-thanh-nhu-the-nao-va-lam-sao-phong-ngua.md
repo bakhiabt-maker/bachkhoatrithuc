@@ -1,7 +1,7 @@
 ---
 title: Sỏi thận hình thành như thế nào và làm sao phòng ngừa?
 description: Cơn đau quặn thận do sỏi được mô tả là một trong những cơn đau dữ dội nhất. Uống đủ nước là cách phòng ngừa đơn giản và hiệu quả nhất.
-date: 2026-12-08
+date: 2026-07-30
 category: suc-khoe
 imageQuery: kidney stones
 tags:

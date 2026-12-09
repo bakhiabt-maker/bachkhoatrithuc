@@ -1,7 +1,7 @@
 ---
 title: Vì sao hành tây làm ta chảy nước mắt?
 description: Khi dao cắt qua củ hành, một chuỗi phản ứng hóa học tạo ra một loại khí bay lên mắt và kích thích tuyến lệ.
-date: 2026-10-02
+date: 2026-07-29
 category: kham-pha
 imageQuery: chopped onion cutting board
 tags:

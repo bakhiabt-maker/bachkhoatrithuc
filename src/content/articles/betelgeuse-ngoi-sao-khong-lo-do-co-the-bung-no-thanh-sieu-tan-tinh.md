@@ -1,7 +1,7 @@
 ---
 title: Betelgeuse – ngôi sao khổng lồ đỏ có thể bùng nổ thành siêu tân tinh
 description: Ngôi sao màu cam đỏ ở vai chòm Lạp Hộ lớn đến mức nếu đặt vào vị trí Mặt Trời, nó có thể nuốt cả quỹ đạo Sao Hỏa. Một ngày nào đó, nó sẽ nổ tung.
-date: 2026-12-08
+date: 2026-07-26
 category: vu-tru
 imageQuery: Betelgeuse Orion
 tags:

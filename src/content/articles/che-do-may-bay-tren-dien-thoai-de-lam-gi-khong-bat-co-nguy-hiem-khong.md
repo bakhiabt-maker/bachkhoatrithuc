@@ -1,7 +1,7 @@
 ---
 title: Chế độ máy bay trên điện thoại để làm gì? Không bật có nguy hiểm không?
 description: Tiếp viên luôn nhắc hành khách bật chế độ máy bay. Điện thoại khó có thể làm rơi máy bay, nhưng sóng điện thoại có thể gây tiếng ồn khó chịu cho phi công.
-date: 2026-12-08
+date: 2026-08-04
 category: kham-pha
 imageQuery: airplane mode smartphone
 tags:

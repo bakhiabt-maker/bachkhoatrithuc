@@ -1,7 +1,7 @@
 ---
 title: Trợ lý ảo hiểu giọng nói của bạn bằng cách nào?
 description: Từ "Hey Siri" đến "OK Google", trợ lý ảo phải biến âm thanh thành chữ, hiểu ý định rồi đáp lại bằng giọng nói. Tất cả diễn ra trong vài giây.
-date: 2026-12-07
+date: 2026-07-04
 category: cong-nghe
 imageQuery: smart speaker voice assistant
 tags:

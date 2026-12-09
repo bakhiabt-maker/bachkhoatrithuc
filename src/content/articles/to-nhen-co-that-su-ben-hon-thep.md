@@ -1,7 +1,7 @@
 ---
 title: Tơ nhện có thật sự bền hơn thép?
 description: Tính theo cùng khối lượng, một số loại tơ nhện bền ngang hoặc hơn thép và dai hơn cả sợi Kevlar trong áo chống đạn. Các nhà khoa học vẫn đang cố bắt chước nó.
-date: 2026-12-07
+date: 2026-11-25
 category: sinh-hoc
 imageQuery: spider web dew
 tags:

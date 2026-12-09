@@ -1,7 +1,7 @@
 ---
 title: Óc Eo – dấu tích vương quốc Phù Nam từng là thương cảng quốc tế
 description: Dưới cánh đồng ở An Giang là dấu tích của một đô thị cổ từng buôn bán với La Mã, Ấn Độ, Trung Hoa từ gần 2.000 năm trước. Đó là văn hóa Óc Eo của vương quốc Phù Nam.
-date: 2026-12-09
+date: 2026-11-24
 category: lich-su
 imageQuery: Oc Eo archaeological site An Giang
 tags:

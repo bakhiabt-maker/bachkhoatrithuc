@@ -1,7 +1,7 @@
 ---
 title: "Áp suất khí quyển: không khí đang đè lên ta nặng cỡ nào?"
 description: Mỗi centimet vuông trên cơ thể ta đang chịu sức nặng khoảng 1 kg của không khí. Thí nghiệm hai bán cầu Magdeburg năm 1654 đã cho thấy sức mạnh ấy.
-date: 2026-12-07
+date: 2026-11-12
 category: khoa-hoc
 imageQuery: Magdeburg hemispheres
 tags:

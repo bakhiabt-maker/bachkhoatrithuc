@@ -1,7 +1,7 @@
 ---
 title: "Đuối nước: cách nhận biết và sơ cứu đúng có thể cứu một mạng người"
 description: Người đuối nước thường không la hét vẫy tay như trong phim mà chìm lặng lẽ. Biết dấu hiệu, cách cứu an toàn và hồi sức tim phổi là kỹ năng sống quan trọng.
-date: 2026-12-07
+date: 2026-07-04
 category: suc-khoe
 imageQuery: lifeguard beach
 tags:

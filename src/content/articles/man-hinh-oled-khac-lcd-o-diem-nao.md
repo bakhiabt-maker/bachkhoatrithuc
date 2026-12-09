@@ -1,7 +1,7 @@
 ---
 title: Màn hình OLED khác LCD ở điểm nào?
 description: LCD cần đèn nền chiếu sáng từ phía sau, còn mỗi điểm ảnh OLED tự phát sáng. Nhờ vậy OLED có màu đen tuyệt đối, mỏng hơn và có thể uốn cong.
-date: 2026-12-09
+date: 2026-11-23
 category: cong-nghe
 imageQuery: OLED display pixels
 tags:

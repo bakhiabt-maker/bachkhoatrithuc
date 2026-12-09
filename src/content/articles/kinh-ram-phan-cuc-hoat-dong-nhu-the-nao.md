@@ -1,7 +1,7 @@
 ---
 title: Kính râm phân cực hoạt động như thế nào?
 description: Ánh sáng phản chiếu từ mặt nước, mặt đường thường dao động theo phương ngang. Kính phân cực có "hàng rào" chỉ cho ánh sáng dao động dọc đi qua.
-date: 2026-10-15
+date: 2026-08-27
 category: khoa-hoc
 imageQuery: polarized sunglasses
 tags:

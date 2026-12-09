@@ -1,7 +1,7 @@
 ---
 title: Vì sao mặc áo đen ngoài nắng lại nóng hơn áo trắng?
 description: Hai chiếc áo cùng chất liệu, phơi nắng như nhau, chiếc đen nóng hơn rõ rệt. Nguyên nhân là màu sắc quyết định vật hấp thụ hay phản xạ ánh sáng.
-date: 2026-12-07
+date: 2026-11-26
 category: khoa-hoc
 imageQuery: black clothing
 tags:

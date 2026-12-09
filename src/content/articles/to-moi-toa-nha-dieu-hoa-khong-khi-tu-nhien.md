@@ -1,7 +1,7 @@
 ---
 title: Tổ mối – tòa nhà "điều hòa không khí" tự nhiên
 description: Những gò mối cao hơn người ở châu Phi có hệ thống thông gió tinh vi giữ nhiệt độ và độ ẩm ổn định. Kiến trúc sư đã học theo để thiết kế tòa nhà tiết kiệm năng lượng.
-date: 2026-12-09
+date: 2026-10-16
 category: sinh-hoc
 imageQuery: termite mound Africa
 tags:

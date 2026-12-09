@@ -1,7 +1,7 @@
 ---
 title: Cá thở dưới nước bằng cách nào?
 description: Mang cá có hàng nghìn sợi mảnh chứa mạch máu, lấy oxy hòa tan trong nước theo cơ chế "dòng chảy ngược" cực kỳ hiệu quả.
-date: 2026-11-10
+date: 2026-10-24
 category: sinh-hoc
 imageQuery: fish gills
 tags:

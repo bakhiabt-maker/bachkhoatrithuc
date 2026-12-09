@@ -1,7 +1,7 @@
 ---
 title: "Trận Chi Lăng – Xương Giang 1427: kết thúc 20 năm đô hộ nhà Minh"
 description: Nghĩa quân Lam Sơn của Lê Lợi phục kích tại ải Chi Lăng, chém tướng Liễu Thăng rồi vây diệt viện binh ở Xương Giang, buộc quân Minh rút về nước.
-date: 2026-12-09
+date: 2026-06-25
 category: lich-su
 imageQuery: Chi Lang pass Lang Son
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Mù màu là gì? Vì sao nam giới bị nhiều hơn nữ giới?
 description: Khoảng 8% nam giới và chỉ 0,5% nữ giới có thị giác màu khác thường. Nguyên nhân nằm ở nhiễm sắc thể X và ba loại tế bào cảm nhận màu trong mắt.
-date: 2026-12-07
+date: 2026-10-12
 category: kham-pha
 imageQuery: Ishihara color test plate
 tags:

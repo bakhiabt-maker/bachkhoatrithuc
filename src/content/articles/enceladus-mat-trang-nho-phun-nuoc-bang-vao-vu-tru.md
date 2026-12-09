@@ -1,7 +1,7 @@
 ---
 title: Enceladus – mặt trăng nhỏ phun nước băng vào vũ trụ
 description: Mặt trăng nhỏ bé của Sao Thổ có những mạch phun khổng lồ bắn hơi nước và băng vào không gian, cho thấy dưới lớp vỏ băng là một đại dương lỏng.
-date: 2026-12-09
+date: 2026-07-10
 category: vu-tru
 imageQuery: Enceladus Cassini plumes
 tags:

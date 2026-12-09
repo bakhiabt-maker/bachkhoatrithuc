@@ -1,7 +1,7 @@
 ---
 title: Hang Sơn Đoòng được hình thành như thế nào?
 description: Hang động lớn nhất thế giới ở Quảng Bình hình thành nhờ dòng sông ngầm bào mòn đá vôi suốt hàng triệu năm, rồi trần hang sập tạo nên những khu rừng trong lòng núi.
-date: 2026-10-24
+date: 2026-09-08
 category: trai-dat
 imageQuery: Son Doong cave
 tags:

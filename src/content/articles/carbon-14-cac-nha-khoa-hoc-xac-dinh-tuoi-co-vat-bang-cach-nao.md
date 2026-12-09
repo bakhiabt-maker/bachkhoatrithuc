@@ -1,7 +1,7 @@
 ---
 title: "Carbon-14: các nhà khoa học xác định tuổi cổ vật bằng cách nào?"
 description: Mọi sinh vật đều hấp thụ một lượng nhỏ carbon phóng xạ khi còn sống. Sau khi chết, lượng carbon-14 giảm đi một nửa sau khoảng 5.730 năm, như một chiếc đồng hồ tự nhiên.
-date: 2026-12-07
+date: 2026-09-12
 category: khoa-hoc
 imageQuery: radiocarbon dating laboratory
 tags:

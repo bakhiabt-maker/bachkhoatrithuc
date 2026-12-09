@@ -1,7 +1,7 @@
 ---
 title: Vì sao cảm thấy thời gian trôi nhanh hơn khi lớn tuổi?
 description: Hồi nhỏ, một mùa hè như dài vô tận. Khi trưởng thành, cả năm trôi vèo. Não bộ ghi nhớ và đo thời gian theo cách đặc biệt.
-date: 2026-10-18
+date: 2026-09-05
 category: kham-pha
 imageQuery: hourglass time
 tags:

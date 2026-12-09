@@ -1,7 +1,7 @@
 ---
 title: Vì sao nước tiểu có màu vàng?
 description: Màu vàng của nước tiểu đến từ quá trình cơ thể tái chế hồng cầu già. Quan sát màu nước tiểu là cách đơn giản để biết bạn đã uống đủ nước hay chưa.
-date: 2026-12-07
+date: 2026-08-28
 category: kham-pha
 imageQuery: urine color chart hydration
 tags:

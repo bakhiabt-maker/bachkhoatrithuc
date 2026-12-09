@@ -1,7 +1,7 @@
 ---
 title: Vì sao cá voi lưng gù "hát" những bản tình ca dài hàng giờ?
 description: Cá voi lưng gù đực hát những bài hát phức tạp có cấu trúc lặp lại, lan xa hàng chục km dưới nước. Kỳ lạ hơn, cả quần thể cùng thay đổi bài hát theo thời gian như một trào lưu.
-date: 2026-12-08
+date: 2026-08-21
 category: sinh-hoc
 imageQuery: humpback whale breaching
 tags:

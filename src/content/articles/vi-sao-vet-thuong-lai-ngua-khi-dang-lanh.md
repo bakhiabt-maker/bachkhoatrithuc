@@ -1,7 +1,7 @@
 ---
 title: Vì sao vết thương lại ngứa khi đang lành?
 description: Cảm giác ngứa ở vết thương đang lành là dấu hiệu của quá trình tái tạo da. Các tế bào và chất hóa học liên quan kích thích dây thần kinh cảm giác.
-date: 2026-10-19
+date: 2026-09-03
 category: suc-khoe
 imageQuery: healing wound scab
 tags:

@@ -1,7 +1,7 @@
 ---
 title: "Hiệu ứng Mpemba: nước nóng có đóng băng nhanh hơn nước lạnh?"
 description: Một học sinh Tanzania năm 1963 phát hiện kem làm từ sữa nóng đông nhanh hơn sữa nguội. Đến nay, các nhà khoa học vẫn tranh cãi về hiện tượng kỳ lạ này.
-date: 2026-12-07
+date: 2026-09-20
 category: khoa-hoc
 imageQuery: ice cubes freezing
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Voọc chà vá chân nâu – "nữ hoàng linh trưởng" của Việt Nam
 description: Với bộ lông năm màu rực rỡ, voọc chà vá chân nâu được xem là loài linh trưởng đẹp nhất thế giới. Bán đảo Sơn Trà ở Đà Nẵng là nơi dễ gặp chúng nhất.
-date: 2026-12-08
+date: 2026-10-08
 category: sinh-hoc
 imageQuery: red-shanked douc langur
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Máy in 3D tạo ra đồ vật như thế nào?
 description: Máy in 3D đắp vật liệu từng lớp mỏng theo bản thiết kế số. Công nghệ này đang được dùng từ làm đồ chơi đến in bộ phận cấy ghép y tế.
-date: 2026-11-23
+date: 2026-10-27
 category: cong-nghe
 imageQuery: 3D printer printing plastic object
 tags:

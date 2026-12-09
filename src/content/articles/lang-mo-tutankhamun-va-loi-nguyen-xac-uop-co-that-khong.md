@@ -1,7 +1,7 @@
 ---
 title: Lăng mộ Tutankhamun và "lời nguyền xác ướp" có thật không?
 description: Năm 1922, Howard Carter tìm thấy lăng mộ gần như nguyên vẹn của vị pharaoh trẻ Tutankhamun. Cái chết của người tài trợ sau đó đã khai sinh truyền thuyết về lời nguyền.
-date: 2026-12-08
+date: 2026-08-28
 category: lich-su
 imageQuery: Tutankhamun mask
 tags:

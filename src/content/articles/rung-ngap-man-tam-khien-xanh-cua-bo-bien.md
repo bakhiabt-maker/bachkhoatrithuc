@@ -1,7 +1,7 @@
 ---
 title: Rừng ngập mặn – "tấm khiên xanh" của bờ biển
 description: Rừng ngập mặn giảm sức tàn phá của sóng, bão, giữ đất chống sạt lở, là nơi ươm nuôi tôm cá và lưu trữ lượng carbon lớn hơn nhiều loại rừng trên cạn.
-date: 2026-10-21
+date: 2026-08-28
 category: trai-dat
 imageQuery: mangrove forest roots
 tags:

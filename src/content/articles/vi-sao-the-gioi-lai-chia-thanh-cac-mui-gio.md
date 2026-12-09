@@ -1,7 +1,7 @@
 ---
 title: Vì sao thế giới lại chia thành các múi giờ?
 description: Trước thế kỷ 19, mỗi thành phố tự đặt giờ theo Mặt Trời. Chính đường sắt đã buộc con người phải thống nhất thời gian và chia Trái Đất thành 24 múi giờ.
-date: 2026-12-09
+date: 2026-11-16
 category: kham-pha
 imageQuery: world time zones map
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Máy chụp X-quang và CT nhìn xuyên cơ thể như thế nào?
 description: Tia X đi xuyên qua mô mềm nhưng bị xương chặn lại, tạo nên tấm phim quen thuộc. Máy CT chụp hàng trăm góc rồi dùng máy tính dựng lại từng lát cắt cơ thể.
-date: 2026-12-07
+date: 2026-11-20
 category: cong-nghe
 imageQuery: CT scanner hospital
 tags:

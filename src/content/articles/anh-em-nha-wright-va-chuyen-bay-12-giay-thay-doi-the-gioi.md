@@ -1,7 +1,7 @@
 ---
 title: Anh em nhà Wright và chuyến bay 12 giây thay đổi thế giới
 description: Ngày 17/12/1903, Orville Wright bay được 12 giây, quãng đường 37 mét. Chỉ 66 năm sau, con người đặt chân lên Mặt Trăng.
-date: 2026-12-08
+date: 2026-07-17
 category: lich-su
 imageQuery: Wright Flyer first flight 1903
 tags:

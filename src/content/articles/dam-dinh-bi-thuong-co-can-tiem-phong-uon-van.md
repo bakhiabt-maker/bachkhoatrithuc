@@ -1,7 +1,7 @@
 ---
 title: Dẫm đinh, bị thương có cần tiêm phòng uốn ván?
 description: Vi khuẩn uốn ván sống trong đất, phân động vật và có thể xâm nhập qua vết thương nhỏ. Bệnh gây co cứng cơ nguy hiểm tính mạng nhưng hoàn toàn phòng được bằng vắc-xin.
-date: 2026-12-07
+date: 2026-10-29
 category: suc-khoe
 imageQuery: tetanus
 tags:

@@ -1,7 +1,7 @@
 ---
 title: "Chu trình đá: hòn đá trong tay bạn đã trải qua những gì?"
 description: Đá không đứng yên mãi mãi. Trong hàng triệu năm, chúng tan chảy, nguội đi, vỡ vụn, bị nén chặt rồi biến đổi, tạo nên ba nhóm đá chính trên Trái Đất.
-date: 2026-12-07
+date: 2026-09-16
 category: trai-dat
 imageQuery: rock cycle sedimentary layers
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao một đoạn nhạc cứ "mắc kẹt" trong đầu mãi không dứt?
 description: Khoảng 90% người từng bị một đoạn nhạc lặp đi lặp lại trong đầu. Các nhà khoa học gọi đó là "con sâu tai" và đã tìm ra vài cách để xua nó đi.
-date: 2026-12-09
+date: 2026-07-24
 category: kham-pha
 imageQuery: headphones music listening
 tags:

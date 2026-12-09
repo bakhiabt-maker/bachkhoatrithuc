@@ -1,7 +1,7 @@
 ---
 title: Vì sao nước sôi ở núi cao lại không đủ nóng để nấu chín?
 description: Trên đỉnh Everest, nước sôi ở chỉ khoảng 70°C. Nhiệt độ sôi của nước phụ thuộc vào áp suất không khí.
-date: 2026-11-29
+date: 2026-10-27
 category: khoa-hoc
 imageQuery: boiling water pot mountain
 tags:

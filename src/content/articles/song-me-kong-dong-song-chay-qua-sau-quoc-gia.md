@@ -1,7 +1,7 @@
 ---
 title: Sông Mê Kông – dòng sông chảy qua sáu quốc gia
 description: Bắt nguồn từ cao nguyên Tây Tạng, sông Mê Kông dài khoảng 4.900 km trước khi đổ ra biển qua chín cửa ở Việt Nam. Dòng sông nuôi sống hơn 60 triệu người.
-date: 2026-12-09
+date: 2026-11-16
 category: trai-dat
 imageQuery: Mekong River
 tags:

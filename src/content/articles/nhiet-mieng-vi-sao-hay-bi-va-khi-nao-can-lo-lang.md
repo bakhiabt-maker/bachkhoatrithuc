@@ -1,7 +1,7 @@
 ---
 title: "Nhiệt miệng: vì sao hay bị và khi nào cần lo lắng?"
 description: Vết loét nhỏ màu trắng trong miệng khiến ăn uống đau đớn. Nhiệt miệng thường tự lành sau 1–2 tuần, nhưng vết loét kéo dài trên 3 tuần cần được bác sĩ kiểm tra.
-date: 2026-12-08
+date: 2026-08-23
 category: suc-khoe
 imageQuery: mouth ulcer
 tags:

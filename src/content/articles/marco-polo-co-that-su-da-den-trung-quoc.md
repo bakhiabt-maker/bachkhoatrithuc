@@ -1,7 +1,7 @@
 ---
 title: Marco Polo có thật sự đã đến Trung Quốc?
 description: Cuốn sách kể về chuyến du hành của Marco Polo tới triều đình Hốt Tất Liệt đã khơi dậy trí tò mò của châu Âu suốt nhiều thế kỷ. Nhưng nhiều người từng nghi ngờ tính xác thực của nó.
-date: 2026-12-07
+date: 2026-08-23
 category: lich-su
 imageQuery: Marco Polo travels manuscript
 tags:

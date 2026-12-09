@@ -1,7 +1,7 @@
 ---
 title: Bình Ngô đại cáo – áng "thiên cổ hùng văn" của Nguyễn Trãi
 description: Năm 1428, Nguyễn Trãi thay lời Lê Lợi soạn Bình Ngô đại cáo, tổng kết cuộc kháng chiến mười năm và khẳng định nền độc lập của Đại Việt với tư tưởng nhân nghĩa sâu sắc.
-date: 2026-12-09
+date: 2026-07-06
 category: lich-su
 imageQuery: Nguyen Trai statue
 tags:

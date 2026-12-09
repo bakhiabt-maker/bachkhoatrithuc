@@ -1,7 +1,7 @@
 ---
 title: Gấu trúc là loài ăn thịt, sao lại chỉ ăn tre?
 description: Về mặt sinh học, gấu trúc thuộc bộ Ăn thịt và có hệ tiêu hóa của thú ăn thịt. Vậy mà 99% thức ăn của chúng là tre. Đó là một nghịch lý tiến hóa thú vị.
-date: 2026-12-08
+date: 2026-09-11
 category: sinh-hoc
 imageQuery: giant panda eating bamboo
 tags:

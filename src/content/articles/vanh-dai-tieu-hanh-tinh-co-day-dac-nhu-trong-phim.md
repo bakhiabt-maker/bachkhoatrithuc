@@ -1,7 +1,7 @@
 ---
 title: Vành đai tiểu hành tinh có dày đặc như trong phim?
 description: Phim ảnh thường cho tàu vũ trụ né đá liên tục khi bay qua vành đai tiểu hành tinh. Thực tế, các tiểu hành tinh ở đó cách nhau trung bình hàng trăm nghìn km.
-date: 2026-12-09
+date: 2026-08-25
 category: vu-tru
 imageQuery: asteroid belt artist concept
 tags:

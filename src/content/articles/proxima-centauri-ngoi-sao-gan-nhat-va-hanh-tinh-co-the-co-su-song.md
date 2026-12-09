@@ -1,7 +1,7 @@
 ---
 title: Proxima Centauri – ngôi sao gần nhất và hành tinh có thể có sự sống?
 description: Cách chúng ta 4,24 năm ánh sáng, Proxima Centauri là ngôi sao gần Mặt Trời nhất. Quanh nó có ít nhất một hành tinh nằm trong "vùng có thể sống được".
-date: 2026-12-09
+date: 2026-11-21
 category: vu-tru
 imageQuery: Proxima Centauri Hubble
 tags:

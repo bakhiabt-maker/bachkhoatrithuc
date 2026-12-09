@@ -1,7 +1,7 @@
 ---
 title: Vì sao ăn kẹo bạc hà lại thấy mát lạnh trong miệng?
 description: Kẹo bạc hà không hề lạnh hơn kẹo khác, nhưng miệng ta vẫn thấy mát rượi. Đó là vì tinh dầu bạc hà "đánh lừa" cảm biến nhiệt độ trên lưỡi.
-date: 2026-12-09
+date: 2026-08-08
 category: khoa-hoc
 imageQuery: mint leaves
 tags:

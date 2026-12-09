@@ -1,7 +1,7 @@
 ---
 title: Sao Mộc – "người khổng lồ" bảo vệ Trái Đất?
 description: Sao Mộc nặng gấp hơn 2,5 lần tất cả các hành tinh khác cộng lại. Lực hấp dẫn khổng lồ của nó đã định hình cả Hệ Mặt Trời.
-date: 2026-10-07
+date: 2026-08-06
 category: vu-tru
 imageQuery: Jupiter Juno spacecraft
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Machu Picchu – thành phố trên mây của người Inca
 description: Nằm trên sườn núi Andes cao gần 2.430 m, Machu Picchu được xây không cần vữa mà vẫn đứng vững qua động đất suốt hơn năm thế kỷ.
-date: 2026-12-08
+date: 2026-09-08
 category: lich-su
 imageQuery: Machu Picchu panorama
 tags:

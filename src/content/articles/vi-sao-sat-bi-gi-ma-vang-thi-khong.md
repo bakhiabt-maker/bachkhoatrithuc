@@ -1,7 +1,7 @@
 ---
 title: Vì sao sắt bị gỉ mà vàng thì không?
 description: Gỉ sắt là kết quả của phản ứng giữa sắt, oxy và nước. Vàng gần như không phản ứng với oxy nên sáng bóng hàng nghìn năm.
-date: 2026-10-04
+date: 2026-07-29
 category: khoa-hoc
 imageQuery: rusty iron chain
 tags:

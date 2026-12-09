@@ -1,7 +1,7 @@
 ---
 title: Cá hồi bơi ngược dòng hàng nghìn cây số để làm gì?
 description: Sau vài năm sống ngoài đại dương, cá hồi bơi ngược sông, vượt thác về đúng con suối nơi chúng chào đời để đẻ trứng rồi chết.
-date: 2026-12-07
+date: 2026-07-01
 category: sinh-hoc
 imageQuery: salmon jumping waterfall
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao chó thè lưỡi thở hổn hển khi nóng?
 description: Chó có rất ít tuyến mồ hôi trên da. Thở hổn hển giúp nước bay hơi từ lưỡi và đường hô hấp, mang nhiệt ra khỏi cơ thể.
-date: 2026-12-01
+date: 2026-11-30
 category: sinh-hoc
 imageQuery: dog panting tongue
 tags:

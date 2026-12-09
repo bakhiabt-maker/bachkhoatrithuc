@@ -1,7 +1,7 @@
 ---
 title: Lỗ đen là gì và vì sao ánh sáng cũng không thoát ra được?
 description: Lỗ đen là vùng không-thời gian có lực hấp dẫn mạnh đến mức ánh sáng cũng bị giữ lại. Chúng hình thành thế nào và ta "nhìn thấy" chúng ra sao?
-date: 2026-12-05
+date: 2026-12-07
 category: vu-tru
 imageQuery: black hole Event Horizon Telescope
 tags:

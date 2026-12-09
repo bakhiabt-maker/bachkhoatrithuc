@@ -1,7 +1,7 @@
 ---
 title: "Huỳnh quang và lân quang: vì sao có những vật phát sáng trong bóng tối?"
 description: Kim đồng hồ dạ quang, áo phản quang, nước bổ có ga dưới đèn tím... Các chất này hấp thụ năng lượng rồi nhả ra dưới dạng ánh sáng, nhanh hoặc chậm.
-date: 2026-12-07
+date: 2026-10-30
 category: khoa-hoc
 imageQuery: glow in the dark phosphorescence
 tags:

@@ -1,7 +1,7 @@
 ---
 title: 'Hố sụt: vì sao mặt đất đột nhiên "nuốt chửng" nhà cửa?'
 description: Hố sụt có thể mở ra chỉ trong vài phút, nhưng quá trình chuẩn bị đã kéo dài hàng nghìn năm dưới lòng đất. Vùng núi đá vôi là nơi thường xảy ra nhất.
-date: 2026-12-08
+date: 2026-07-27
 category: trai-dat
 imageQuery: sinkhole
 tags:

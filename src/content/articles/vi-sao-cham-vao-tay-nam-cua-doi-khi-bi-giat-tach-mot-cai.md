@@ -1,7 +1,7 @@
 ---
 title: Vì sao chạm vào tay nắm cửa đôi khi bị giật "tách" một cái?
 description: Những cú giật nhẹ vào mùa hanh khô là do tĩnh điện. Cơ thể ta tích điện khi cọ xát với thảm, quần áo rồi phóng điện khi chạm vào kim loại.
-date: 2026-12-09
+date: 2026-07-23
 category: khoa-hoc
 imageQuery: static electricity balloon hair
 tags:

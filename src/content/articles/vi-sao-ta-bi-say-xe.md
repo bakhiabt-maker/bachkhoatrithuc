@@ -1,7 +1,7 @@
 ---
 title: Vì sao ta bị say xe?
 description: Say xe xảy ra khi mắt và tai trong "báo cáo" cho não hai thông tin trái ngược nhau về chuyển động.
-date: 2026-10-11
+date: 2026-08-13
 category: suc-khoe
 imageQuery: motion sickness
 tags:

@@ -1,7 +1,7 @@
 ---
 title: '"Thứ nhất kinh kỳ, thứ nhì Phố Hiến": thương cảng sầm uất một thời'
 description: Thế kỷ 17, Phố Hiến ở Hưng Yên là trung tâm buôn bán quốc tế lớn của Đàng Ngoài, nơi thương nhân Hà Lan, Anh, Nhật, Hoa tụ hội. Vì sao thương cảng này suy tàn?
-date: 2026-12-08
+date: 2026-11-16
 category: lich-su
 imageQuery: Pho Hien Hung Yen
 tags:

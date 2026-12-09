@@ -1,7 +1,7 @@
 ---
 title: Vì sao móng tay mọc nhanh hơn móng chân?
 description: Móng tay mọc khoảng 3 mm mỗi tháng, nhanh gấp 2–3 lần móng chân. Tốc độ mọc phụ thuộc vào lưu lượng máu, tần suất sử dụng và cả mùa trong năm.
-date: 2026-11-11
+date: 2026-10-23
 category: kham-pha
 imageQuery: fingernails close-up
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Siêu tân tinh – cái chết rực rỡ nhất của các ngôi sao
 description: Một vụ nổ siêu tân tinh có thể sáng hơn cả thiên hà chứa nó. Những vụ nổ ấy đã tạo ra phần lớn các nguyên tố nặng làm nên cơ thể chúng ta.
-date: 2026-12-08
+date: 2026-08-17
 category: vu-tru
 imageQuery: Crab Nebula supernova remnant
 tags:

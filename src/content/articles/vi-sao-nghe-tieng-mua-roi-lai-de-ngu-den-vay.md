@@ -1,7 +1,7 @@
 ---
 title: Vì sao nghe tiếng mưa rơi lại dễ ngủ đến vậy?
 description: Tiếng mưa rì rào, tiếng quạt, tiếng sóng biển giúp nhiều người dễ ngủ hơn. Đó là sức mạnh của những âm thanh đều đặn có tên "tiếng ồn hồng".
-date: 2026-12-08
+date: 2026-11-05
 category: kham-pha
 imageQuery: rain on window night
 tags:

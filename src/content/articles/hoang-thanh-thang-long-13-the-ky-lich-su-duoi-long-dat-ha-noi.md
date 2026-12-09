@@ -1,7 +1,7 @@
 ---
 title: Hoàng thành Thăng Long – 13 thế kỷ lịch sử dưới lòng đất Hà Nội
 description: Khu khảo cổ 18 Hoàng Diệu làm lộ ra các lớp di tích chồng lên nhau từ thời Đại La đến triều Nguyễn, được UNESCO công nhận Di sản thế giới năm 2010.
-date: 2026-10-05
+date: 2026-08-10
 category: lich-su
 imageQuery: Imperial Citadel of Thang Long
 tags:

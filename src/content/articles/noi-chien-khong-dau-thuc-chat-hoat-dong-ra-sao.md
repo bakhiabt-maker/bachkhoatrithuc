@@ -1,7 +1,7 @@
 ---
 title: Nồi chiên không dầu thực chất hoạt động ra sao?
 description: Nồi chiên không dầu thực ra là một chiếc lò nướng đối lưu nhỏ gọn. Luồng khí nóng thổi mạnh quanh thức ăn tạo lớp vỏ giòn mà chỉ cần rất ít dầu.
-date: 2026-12-08
+date: 2026-09-09
 category: cong-nghe
 imageQuery: air fryer
 tags:

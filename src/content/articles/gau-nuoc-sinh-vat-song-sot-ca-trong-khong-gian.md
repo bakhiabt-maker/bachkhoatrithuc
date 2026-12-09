@@ -1,7 +1,7 @@
 ---
 title: Gấu nước – sinh vật sống sót cả trong không gian
 description: Gấu nước dài chưa tới 1 mm nhưng chịu được nhiệt độ gần độ không tuyệt đối, áp suất cực lớn và cả chân không vũ trụ.
-date: 2026-10-14
+date: 2026-08-24
 category: sinh-hoc
 imageQuery: tardigrade microscope
 tags:

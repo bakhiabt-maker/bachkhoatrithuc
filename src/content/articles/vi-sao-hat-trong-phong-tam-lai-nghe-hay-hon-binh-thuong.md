@@ -1,7 +1,7 @@
 ---
 title: Vì sao hát trong phòng tắm lại nghe hay hơn bình thường?
 description: 'Nhiều người tự tin hơn hẳn khi hát dưới vòi sen. Đó không phải ảo giác: bức tường gạch men và kích thước căn phòng đã "chỉnh âm" miễn phí cho bạn.'
-date: 2026-12-07
+date: 2026-06-27
 category: kham-pha
 imageQuery: shower bathroom
 tags:

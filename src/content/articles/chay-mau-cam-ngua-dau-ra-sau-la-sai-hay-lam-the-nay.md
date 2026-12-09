@@ -1,7 +1,7 @@
 ---
 title: "Chảy máu cam: ngửa đầu ra sau là sai, hãy làm thế này"
 description: Phản xạ ngửa cổ khi chảy máu mũi khiến máu chảy xuống họng. Cách đúng là ngồi hơi cúi người về trước và bóp chặt cánh mũi trong 10–15 phút.
-date: 2026-12-08
+date: 2026-07-20
 category: suc-khoe
 imageQuery: nosebleed first aid
 tags:

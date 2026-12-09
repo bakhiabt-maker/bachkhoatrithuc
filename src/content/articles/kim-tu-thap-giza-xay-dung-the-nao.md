@@ -1,7 +1,7 @@
 ---
 title: Người Ai Cập cổ đã xây Đại kim tự tháp Giza như thế nào?
 description: Hơn 2 triệu khối đá, hoàn thành trong khoảng 20 năm. Khảo cổ học hiện đại đã giải đáp được nhiều bí ẩn quanh công trình này.
-date: 2026-09-25
+date: 2026-07-01
 category: lich-su
 imageQuery: Great Pyramid of Giza
 tags:

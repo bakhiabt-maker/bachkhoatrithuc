@@ -1,7 +1,7 @@
 ---
 title: Vì sao mạng xã hội "biết" bạn thích xem gì?
 description: Mỗi lượt xem, thích, dừng lại vài giây đều được ghi nhận. Thuật toán gợi ý dùng những tín hiệu đó để chọn nội dung giữ bạn lại lâu nhất.
-date: 2026-12-08
+date: 2026-11-09
 category: cong-nghe
 imageQuery: social media
 tags:

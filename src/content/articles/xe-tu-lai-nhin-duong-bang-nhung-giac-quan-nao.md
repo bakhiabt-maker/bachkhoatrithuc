@@ -1,7 +1,7 @@
 ---
 title: Xe tự lái "nhìn" đường bằng những giác quan nào?
 description: Một chiếc xe tự lái kết hợp camera, radar, lidar và bản đồ số để hiểu thế giới xung quanh. Bộ não AI phải ra quyết định nhiều lần mỗi giây.
-date: 2026-12-09
+date: 2026-12-01
 category: cong-nghe
 imageQuery: Waymo self-driving car
 tags:

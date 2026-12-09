@@ -1,7 +1,7 @@
 ---
 title: Vì sao một giờ có 60 phút mà không phải 100?
 description: Con số 60 trong giờ, phút và độ của vòng tròn là di sản của người Sumer và Babylon cổ đại, những người đếm theo hệ cơ số 60.
-date: 2026-12-07
+date: 2026-09-23
 category: kham-pha
 imageQuery: Babylonian cuneiform tablet
 tags:

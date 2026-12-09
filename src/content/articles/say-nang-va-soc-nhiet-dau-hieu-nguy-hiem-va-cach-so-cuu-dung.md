@@ -1,7 +1,7 @@
 ---
 title: "Say nắng và sốc nhiệt: dấu hiệu nguy hiểm và cách sơ cứu đúng"
 description: Những ngày nắng nóng trên 37°C, sốc nhiệt có thể gây tử vong chỉ trong vài giờ. Nhận biết sớm và làm mát nhanh là chìa khóa cứu sống người bệnh.
-date: 2026-12-09
+date: 2026-06-28
 category: suc-khoe
 imageQuery: heat stroke
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao mèo mê mẩn những chiếc hộp giấy?
 description: Mua cho mèo món đồ chơi đắt tiền, cuối cùng chúng lại chui vào cái hộp đựng. Hộp giấy giúp mèo thấy an toàn, ấm áp và giảm căng thẳng.
-date: 2026-12-08
+date: 2026-08-12
 category: kham-pha
 imageQuery: cat in cardboard box
 tags:

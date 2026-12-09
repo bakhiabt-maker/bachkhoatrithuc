@@ -1,7 +1,7 @@
 ---
 title: Mã hóa đầu cuối là gì? Vì sao ngay cả nhà mạng cũng không đọc được tin nhắn?
 description: Với mã hóa đầu cuối, chỉ người gửi và người nhận giữ chìa khóa giải mã. Máy chủ trung gian chỉ chuyển đi những dãy ký tự vô nghĩa.
-date: 2026-12-08
+date: 2026-06-29
 category: cong-nghe
 imageQuery: public key cryptography
 tags:

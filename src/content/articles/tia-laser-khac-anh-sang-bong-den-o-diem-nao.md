@@ -1,7 +1,7 @@
 ---
 title: Tia laser khác ánh sáng bóng đèn ở điểm nào?
 description: 'Laser là ánh sáng "kỷ luật": cùng màu, cùng nhịp và đi thẳng một hướng. Nhờ vậy nó có thể đọc đĩa, cắt thép và đo khoảng cách tới Mặt Trăng.'
-date: 2026-12-09
+date: 2026-08-14
 category: khoa-hoc
 imageQuery: laser beam experiment
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Internet từ vệ tinh hoạt động thế nào?
 description: Các chòm vệ tinh quỹ đạo thấp gồm hàng nghìn vệ tinh giúp mang Internet tốc độ cao tới vùng núi, hải đảo, tàu biển mà cáp quang khó vươn tới.
-date: 2026-10-09
+date: 2026-07-23
 category: cong-nghe
 imageQuery: satellite internet dish
 tags:

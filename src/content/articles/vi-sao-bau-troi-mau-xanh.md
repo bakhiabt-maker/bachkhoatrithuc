@@ -1,7 +1,7 @@
 ---
 title: Vì sao bầu trời màu xanh còn hoàng hôn lại đỏ rực?
 description: Câu trả lời nằm ở cách ánh sáng Mặt Trời bị các phân tử không khí tán xạ – hiện tượng tán xạ Rayleigh.
-date: 2026-11-05
+date: 2026-09-28
 category: khoa-hoc
 imageQuery: sunset sky clouds
 tags:

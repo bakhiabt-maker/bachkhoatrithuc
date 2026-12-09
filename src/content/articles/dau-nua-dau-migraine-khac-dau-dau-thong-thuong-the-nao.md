@@ -1,7 +1,7 @@
 ---
 title: Đau nửa đầu (migraine) khác đau đầu thông thường thế nào?
 description: Migraine không chỉ là đau đầu. Đó là một bệnh lý thần kinh với cơn đau giật theo nhịp, kèm buồn nôn, sợ ánh sáng và có thể kéo dài nhiều giờ.
-date: 2026-12-09
+date: 2026-07-06
 category: suc-khoe
 imageQuery: migraine headache woman
 tags:

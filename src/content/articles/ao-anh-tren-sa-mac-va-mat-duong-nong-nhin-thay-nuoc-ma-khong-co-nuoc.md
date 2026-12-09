@@ -1,7 +1,7 @@
 ---
 title: "Ảo ảnh trên sa mạc và mặt đường nóng: nhìn thấy nước mà không có nước"
 description: Giữa trưa hè, đoạn đường nhựa phía xa như có vũng nước loang loáng, đến gần lại biến mất. Đó là ảo ảnh do ánh sáng bị bẻ cong khi đi qua các lớp không khí nóng lạnh khác nhau.
-date: 2026-12-07
+date: 2026-11-07
 category: khoa-hoc
 imageQuery: mirage
 tags:

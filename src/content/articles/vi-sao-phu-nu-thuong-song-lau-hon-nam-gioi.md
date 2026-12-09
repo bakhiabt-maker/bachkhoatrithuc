@@ -1,7 +1,7 @@
 ---
 title: Vì sao phụ nữ thường sống lâu hơn nam giới?
 description: Gần như ở mọi quốc gia, phụ nữ sống lâu hơn nam giới vài năm. Nguyên nhân là sự kết hợp giữa sinh học, hormone và lối sống.
-date: 2026-12-08
+date: 2026-08-14
 category: kham-pha
 imageQuery: elderly women
 tags:

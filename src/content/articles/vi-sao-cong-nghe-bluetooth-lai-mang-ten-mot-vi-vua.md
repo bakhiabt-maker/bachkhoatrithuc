@@ -1,7 +1,7 @@
 ---
 title: Vì sao công nghệ Bluetooth lại mang tên một vị vua?
 description: Bluetooth được đặt theo tên vua Harald "Răng Xanh" của Đan Mạch thế kỷ 10, người thống nhất các bộ tộc, như công nghệ này kết nối các thiết bị.
-date: 2026-10-25
+date: 2026-08-27
 category: cong-nghe
 imageQuery: Harald Bluetooth runestone Jelling
 tags:

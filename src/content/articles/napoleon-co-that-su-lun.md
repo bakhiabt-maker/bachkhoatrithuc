@@ -1,7 +1,7 @@
 ---
 title: Napoleon có thật sự lùn?
 description: Napoleon cao khoảng 1,68–1,70 m, ngang hoặc cao hơn đàn ông Pháp trung bình thời đó. Hình ảnh "hoàng đế lùn" là kết quả của nhầm lẫn đơn vị đo và tranh biếm họa của người Anh.
-date: 2026-12-09
+date: 2026-09-24
 category: lich-su
 imageQuery: Napoleon Bonaparte portrait
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Mưa axit là gì và vì sao ngày nay ít được nhắc tới?
 description: Khí thải lưu huỳnh và nitơ từ nhà máy, xe cộ biến thành axit trong mây, làm chết rừng, hồ và ăn mòn công trình. Nhờ luật kiểm soát khí thải, vấn đề đã giảm ở nhiều nơi.
-date: 2026-11-22
+date: 2026-11-21
 category: trai-dat
 imageQuery: acid rain damaged forest
 tags:

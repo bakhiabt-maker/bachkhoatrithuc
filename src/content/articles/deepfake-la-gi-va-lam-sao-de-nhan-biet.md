@@ -1,7 +1,7 @@
 ---
 title: Deepfake là gì và làm sao để nhận biết?
 description: Deepfake dùng trí tuệ nhân tạo để tạo video, giọng nói giả như thật. Kẻ lừa đảo đã dùng chúng để giả danh người thân, lãnh đạo.
-date: 2026-10-17
+date: 2026-08-05
 category: cong-nghe
 imageQuery: deepfake
 tags:

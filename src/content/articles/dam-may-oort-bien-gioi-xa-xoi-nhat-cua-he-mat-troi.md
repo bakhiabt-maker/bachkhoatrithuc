@@ -1,7 +1,7 @@
 ---
 title: Đám mây Oort – "biên giới" xa xôi nhất của Hệ Mặt Trời
 description: Bao quanh Hệ Mặt Trời có thể là một đám mây gồm hàng nghìn tỷ khối băng, trải dài tới gần nửa đường đến ngôi sao gần nhất. Đó là quê hương của nhiều sao chổi.
-date: 2026-12-09
+date: 2026-08-19
 category: vu-tru
 imageQuery: Oort cloud illustration
 tags:

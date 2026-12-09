@@ -1,7 +1,7 @@
 ---
 title: "Sơ cứu bỏng đúng cách: đừng bôi kem đánh răng hay nước mắm"
 description: Việc đầu tiên khi bị bỏng nhiệt là xả nước mát trong khoảng 20 phút. Nhiều mẹo dân gian như bôi kem đánh răng, mỡ, nước mắm có thể làm vết bỏng nặng hơn.
-date: 2026-11-20
+date: 2026-11-03
 category: suc-khoe
 imageQuery: first aid kit
 tags:

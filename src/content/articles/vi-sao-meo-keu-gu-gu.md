@@ -1,7 +1,7 @@
 ---
 title: Vì sao mèo kêu "gừ gừ"?
 description: Tiếng gừ gừ đến từ các cơ thanh quản rung nhanh. Mèo gừ gừ không chỉ khi vui mà cả khi đau hay căng thẳng.
-date: 2026-09-20
+date: 2026-06-26
 category: sinh-hoc
 imageQuery: domestic cat purring
 tags:

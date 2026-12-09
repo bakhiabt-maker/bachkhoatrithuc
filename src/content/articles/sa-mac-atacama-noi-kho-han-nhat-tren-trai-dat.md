@@ -1,7 +1,7 @@
 ---
 title: Sa mạc Atacama – nơi khô hạn nhất trên Trái Đất
 description: Có những trạm đo ở Atacama chưa từng ghi nhận một trận mưa đáng kể suốt nhiều năm. Vùng đất giống Sao Hỏa này lại là thiên đường của các nhà thiên văn.
-date: 2026-12-09
+date: 2026-10-07
 category: trai-dat
 imageQuery: Atacama Desert
 tags:

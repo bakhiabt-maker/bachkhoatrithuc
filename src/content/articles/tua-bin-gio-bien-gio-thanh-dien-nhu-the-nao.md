@@ -1,7 +1,7 @@
 ---
 title: Tua-bin gió biến gió thành điện như thế nào?
 description: Những cánh quạt khổng lồ dài hơn cánh máy bay quay chậm rãi nhưng tạo ra lượng điện đủ cho hàng nghìn hộ gia đình. Việt Nam cũng đang phát triển mạnh điện gió.
-date: 2026-12-07
+date: 2026-08-08
 category: cong-nghe
 imageQuery: offshore wind turbines
 tags:

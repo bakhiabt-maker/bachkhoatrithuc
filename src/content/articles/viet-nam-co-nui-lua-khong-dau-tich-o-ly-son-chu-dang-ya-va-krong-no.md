@@ -1,7 +1,7 @@
 ---
 title: Việt Nam có núi lửa không? Dấu tích ở Lý Sơn, Chư Đăng Ya và Krông Nô
 description: Việt Nam không có núi lửa đang phun, nhưng có hàng trăm miệng núi lửa đã tắt. Chính chúng tạo nên đảo tỏi Lý Sơn, đất đỏ bazan Tây Nguyên và hang động núi lửa dài nhất Đông Nam Á.
-date: 2026-12-09
+date: 2026-10-12
 category: trai-dat
 imageQuery: Ly Son island volcanic
 tags:

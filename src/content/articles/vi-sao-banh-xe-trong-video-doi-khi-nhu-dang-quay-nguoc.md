@@ -1,7 +1,7 @@
 ---
 title: Vì sao bánh xe trong video đôi khi như đang quay ngược?
 description: Xe chạy về phía trước nhưng bánh xe trên video lại quay chậm, đứng yên hoặc quay ngược. Đây là "hiệu ứng bánh xe ngựa", sinh ra từ cách máy quay ghi hình.
-date: 2026-12-08
+date: 2026-07-16
 category: kham-pha
 imageQuery: wagon-wheel effect
 tags:

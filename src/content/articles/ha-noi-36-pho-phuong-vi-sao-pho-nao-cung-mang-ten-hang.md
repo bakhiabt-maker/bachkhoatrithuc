@@ -1,7 +1,7 @@
 ---
 title: 'Hà Nội 36 phố phường: vì sao phố nào cũng mang tên "Hàng"?'
 description: Hàng Bạc, Hàng Đường, Hàng Mã... Tên các con phố cổ Hà Nội là tấm bản đồ ghi lại những phường nghề và mặt hàng buôn bán từ hàng trăm năm trước.
-date: 2026-12-07
+date: 2026-09-21
 category: lich-su
 imageQuery: Hanoi Old Quarter street
 tags:

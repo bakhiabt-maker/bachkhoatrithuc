@@ -1,7 +1,7 @@
 ---
 title: Sóng biển được tạo ra như thế nào và vì sao lại vỗ vào bờ?
 description: Phần lớn sóng biển ta thấy được sinh ra từ gió thổi trên mặt nước, có khi cách bờ hàng nghìn km. Nhưng nước không hề "chạy" theo sóng như ta tưởng.
-date: 2026-12-07
+date: 2026-09-10
 category: trai-dat
 imageQuery: ocean waves breaking beach
 tags:

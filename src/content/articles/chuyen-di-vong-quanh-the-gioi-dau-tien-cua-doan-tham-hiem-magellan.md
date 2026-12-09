@@ -1,7 +1,7 @@
 ---
 title: Chuyến đi vòng quanh thế giới đầu tiên của đoàn thám hiểm Magellan
 description: Năm 1519, năm con tàu với khoảng 270 thủy thủ rời Tây Ban Nha. Ba năm sau, chỉ một con tàu và 18 người trở về, hoàn thành chuyến đi vòng quanh Trái Đất đầu tiên.
-date: 2026-12-08
+date: 2026-10-13
 category: lich-su
 imageQuery: Ferdinand Magellan Victoria ship
 tags:

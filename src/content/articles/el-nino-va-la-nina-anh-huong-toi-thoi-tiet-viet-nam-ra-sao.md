@@ -1,7 +1,7 @@
 ---
 title: El Niño và La Niña ảnh hưởng tới thời tiết Việt Nam ra sao?
 description: El Niño là hiện tượng nước biển ở xích đạo Thái Bình Dương nóng lên bất thường, có thể gây hạn hán ở Việt Nam. La Niña thì ngược lại.
-date: 2026-11-03
+date: 2026-09-26
 category: trai-dat
 imageQuery: El Nino sea surface temperature
 tags:

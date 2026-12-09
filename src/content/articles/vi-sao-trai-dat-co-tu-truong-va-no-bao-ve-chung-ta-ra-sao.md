@@ -1,7 +1,7 @@
 ---
 title: Vì sao Trái Đất có từ trường và nó bảo vệ chúng ta ra sao?
 description: Sâu trong lõi Trái Đất, sắt nóng chảy chuyển động tạo ra một từ trường khổng lồ. Nó giúp la bàn chỉ hướng và che chắn sự sống khỏi gió Mặt Trời.
-date: 2026-12-07
+date: 2026-08-07
 category: trai-dat
 imageQuery: Earth magnetosphere
 tags:

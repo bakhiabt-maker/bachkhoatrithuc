@@ -1,7 +1,7 @@
 ---
 title: 'Bộ luật Hammurabi: "mắt đền mắt, răng đền răng" từ gần 4.000 năm trước'
 description: Khắc trên một tấm bia đá bazan đen cao hơn 2 mét, Bộ luật Hammurabi là một trong những bộ luật thành văn cổ và đầy đủ nhất mà nhân loại còn giữ được.
-date: 2026-12-08
+date: 2026-07-14
 category: lich-su
 imageQuery: Code of Hammurabi stele Louvre
 tags:

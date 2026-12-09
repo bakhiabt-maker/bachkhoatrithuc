@@ -1,7 +1,7 @@
 ---
 title: Căng thẳng kéo dài ảnh hưởng đến cơ thể ra sao?
 description: Phản ứng "chiến hay chạy" giúp tổ tiên ta thoát khỏi thú dữ. Nhưng khi căng thẳng kéo dài vì công việc, hóa đơn, cơ thể phải trả giá.
-date: 2026-12-07
+date: 2026-07-25
 category: suc-khoe
 imageQuery: stress office worker
 tags:

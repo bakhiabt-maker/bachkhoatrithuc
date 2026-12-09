@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm pháp Heimlich: cứu người bị hóc dị vật đường thở"
 description: Hóc dị vật có thể gây tử vong chỉ sau vài phút. Biết cách vỗ lưng, ấn bụng đúng kỹ thuật có thể cứu sống người thân.
-date: 2026-10-16
+date: 2026-08-26
 category: suc-khoe
 imageQuery: Heimlich maneuver first aid
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Nhóm máu là gì và vì sao truyền máu phải đúng nhóm?
 description: Hệ nhóm máu ABO và Rh quyết định ai có thể nhận máu của ai. Nhóm O Rh- được gọi là "người cho máu toàn cầu".
-date: 2026-10-27
+date: 2026-09-19
 category: suc-khoe
 imageQuery: blood donation bag
 tags:

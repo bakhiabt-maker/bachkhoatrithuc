@@ -1,7 +1,7 @@
 ---
 title: "Ngộ độc thực phẩm: dấu hiệu, cách xử trí và phòng tránh"
 description: Đau bụng, nôn, tiêu chảy sau bữa ăn là dấu hiệu thường gặp của ngộ độc thực phẩm. Phần lớn nhẹ, nhưng có trường hợp nguy hiểm cần cấp cứu.
-date: 2026-12-08
+date: 2026-08-18
 category: suc-khoe
 imageQuery: food safety kitchen
 tags:

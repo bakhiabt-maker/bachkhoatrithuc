@@ -1,7 +1,7 @@
 ---
 title: Máy in của Gutenberg đã thay đổi thế giới ra sao?
 description: Khoảng năm 1450, Johannes Gutenberg phát triển máy in với chữ rời bằng kim loại. Sách trở nên rẻ hơn, tri thức lan truyền nhanh chưa từng có.
-date: 2026-10-11
+date: 2026-08-15
 category: lich-su
 imageQuery: Gutenberg printing press replica
 tags:

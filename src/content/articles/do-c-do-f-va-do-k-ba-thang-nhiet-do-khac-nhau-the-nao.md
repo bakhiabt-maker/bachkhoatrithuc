@@ -1,7 +1,7 @@
 ---
 title: "Độ C, độ F và độ K: ba thang nhiệt độ khác nhau thế nào?"
 description: Người Việt quen dùng độ C, người Mỹ dùng độ F, còn các nhà khoa học dùng độ K. Mỗi thang đo ra đời với câu chuyện riêng.
-date: 2026-12-09
+date: 2026-11-18
 category: khoa-hoc
 imageQuery: thermometer Celsius Fahrenheit
 tags:

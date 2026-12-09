@@ -1,7 +1,7 @@
 ---
 title: 'San hô tẩy trắng: vì sao rạn san hô đang "mất màu"?'
 description: San hô sống nhờ những tảo nhỏ cộng sinh. Khi nước biển quá nóng, mối quan hệ ấy tan vỡ và cả rạn san hô trắng bệch.
-date: 2026-10-29
+date: 2026-09-18
 category: trai-dat
 imageQuery: coral bleaching Great Barrier Reef
 tags:

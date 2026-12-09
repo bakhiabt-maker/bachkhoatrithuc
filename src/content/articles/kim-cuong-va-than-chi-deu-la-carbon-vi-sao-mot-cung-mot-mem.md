@@ -1,7 +1,7 @@
 ---
 title: Kim cương và than chì đều là carbon, vì sao một cứng một mềm?
 description: Viên kim cương lấp lánh và ruột bút chì đều làm từ cùng một nguyên tố. Khác biệt duy nhất là cách các nguyên tử carbon nắm tay nhau.
-date: 2026-12-07
+date: 2026-11-20
 category: khoa-hoc
 imageQuery: diamond graphite structure
 tags:

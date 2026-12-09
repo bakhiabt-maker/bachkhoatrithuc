@@ -1,7 +1,7 @@
 ---
 title: Người sống lâu nhất thế giới đã sống bao nhiêu năm?
 description: Bà Jeanne Calment (Pháp) sống tới 122 tuổi 164 ngày, kỷ lục tuổi thọ được xác minh cao nhất. Những vùng có nhiều người sống thọ cho ta bài học gì?
-date: 2026-09-19
+date: 2026-06-22
 category: kham-pha
 imageQuery: Jeanne Calment
 tags:

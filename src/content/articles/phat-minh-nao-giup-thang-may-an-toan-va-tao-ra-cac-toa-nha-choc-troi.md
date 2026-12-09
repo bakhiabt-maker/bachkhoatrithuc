@@ -1,7 +1,7 @@
 ---
 title: Phát minh nào giúp thang máy an toàn và tạo ra các tòa nhà chọc trời?
 description: Trước năm 1853, ít ai dám đi thang máy vì sợ đứt cáp. Chiếc phanh an toàn của Elisha Otis đã thay đổi điều đó và mở đường cho các tòa nhà cao tầng.
-date: 2026-12-09
+date: 2026-09-12
 category: cong-nghe
 imageQuery: Elisha Otis elevator demonstration
 tags:

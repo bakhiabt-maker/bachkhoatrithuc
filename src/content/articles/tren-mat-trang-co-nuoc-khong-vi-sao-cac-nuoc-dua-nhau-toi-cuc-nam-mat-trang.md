@@ -1,7 +1,7 @@
 ---
 title: Trên Mặt Trăng có nước không? Vì sao các nước đua nhau tới cực nam Mặt Trăng?
 description: Trong những miệng hố tối vĩnh cửu ở cực nam Mặt Trăng có thể có băng nước. Đó là "mỏ vàng" cho các căn cứ tương lai và là đích đến của nhiều sứ mệnh.
-date: 2026-12-07
+date: 2026-10-14
 category: vu-tru
 imageQuery: Moon south pole
 tags:

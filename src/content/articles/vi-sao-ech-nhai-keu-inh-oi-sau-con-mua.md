@@ -1,7 +1,7 @@
 ---
 title: Vì sao ếch nhái kêu inh ỏi sau cơn mưa?
 description: Tiếng ếch kêu đêm mưa là bản tình ca của những con đực tìm bạn. Mưa tạo ra vũng nước, nơi lý tưởng để chúng đẻ trứng.
-date: 2026-12-07
+date: 2026-07-09
 category: sinh-hoc
 imageQuery: frog croaking vocal sac
 tags:

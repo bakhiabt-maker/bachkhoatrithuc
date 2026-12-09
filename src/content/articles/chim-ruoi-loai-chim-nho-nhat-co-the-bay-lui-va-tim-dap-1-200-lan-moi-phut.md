@@ -1,7 +1,7 @@
 ---
 title: Chim ruồi – loài chim nhỏ nhất có thể bay lùi và tim đập 1.200 lần mỗi phút
 description: Chim ruồi vỗ cánh hàng chục lần mỗi giây, có thể đứng yên giữa không trung và là loài chim duy nhất bay lùi được. Để duy trì "động cơ" ấy, chúng phải ăn gần như liên tục.
-date: 2026-12-09
+date: 2026-08-16
 category: sinh-hoc
 imageQuery: hummingbird hovering flower
 tags:

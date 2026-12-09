@@ -1,7 +1,7 @@
 ---
 title: Máy lọc nước RO hoạt động thế nào? Có loại bỏ hết khoáng chất?
 description: Màng RO có lỗ lọc cực nhỏ, chỉ cho phân tử nước đi qua, loại bỏ hầu hết vi khuẩn, kim loại nặng và muối hòa tan. Nhưng nó cũng lọc mất phần lớn khoáng chất.
-date: 2026-12-09
+date: 2026-09-25
 category: cong-nghe
 imageQuery: reverse osmosis water filter
 tags:

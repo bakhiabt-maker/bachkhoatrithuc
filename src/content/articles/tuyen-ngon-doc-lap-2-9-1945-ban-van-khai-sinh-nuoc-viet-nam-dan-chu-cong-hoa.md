@@ -1,7 +1,7 @@
 ---
 title: "Tuyên ngôn Độc lập 2/9/1945: bản văn khai sinh nước Việt Nam Dân chủ Cộng hòa"
 description: Chiều 2/9/1945, tại Quảng trường Ba Đình, Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập trước hàng chục vạn đồng bào, mở ra kỷ nguyên mới cho dân tộc.
-date: 2026-12-09
+date: 2026-07-09
 category: lich-su
 imageQuery: Ba Dinh Square Hanoi
 tags:

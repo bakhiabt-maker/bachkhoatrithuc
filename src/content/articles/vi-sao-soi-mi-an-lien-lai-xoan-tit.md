@@ -1,7 +1,7 @@
 ---
 title: Vì sao sợi mì ăn liền lại xoăn tít?
 description: Vắt mì gói xoăn không phải để trông đẹp mắt. Hình dạng ấy giúp mì chiên nhanh, khô đều, đóng gói gọn và nấu chín chỉ trong vài phút.
-date: 2026-12-09
+date: 2026-07-08
 category: kham-pha
 imageQuery: instant noodles block
 tags:

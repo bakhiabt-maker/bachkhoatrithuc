@@ -1,7 +1,7 @@
 ---
 title: "Bệnh tay chân miệng ở trẻ: dấu hiệu nguy hiểm cha mẹ cần biết"
 description: Tay chân miệng là bệnh truyền nhiễm hay gặp ở trẻ dưới 5 tuổi. Đa số tự khỏi, nhưng chủng EV71 có thể gây biến chứng thần kinh và tim mạch nguy hiểm.
-date: 2026-12-08
+date: 2026-09-11
 category: suc-khoe
 imageQuery: hand foot mouth disease rash
 tags:

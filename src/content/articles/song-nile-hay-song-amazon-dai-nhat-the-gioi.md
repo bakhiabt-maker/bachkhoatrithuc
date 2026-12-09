@@ -1,7 +1,7 @@
 ---
 title: Sông Nile hay sông Amazon dài nhất thế giới?
 description: Sông Nile thường được ghi là dài nhất với khoảng 6.650 km, nhưng một số nghiên cứu cho rằng sông Amazon còn dài hơn. Câu trả lời phụ thuộc vào cách đo.
-date: 2026-10-18
+date: 2026-08-23
 category: trai-dat
 imageQuery: Nile River aerial Egypt
 tags:

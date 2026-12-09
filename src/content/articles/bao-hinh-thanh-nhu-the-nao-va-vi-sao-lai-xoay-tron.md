@@ -1,7 +1,7 @@
 ---
 title: Bão hình thành như thế nào và vì sao lại xoáy tròn?
 description: Bão nhiệt đới là cỗ máy nhiệt khổng lồ được nuôi bằng nước biển ấm. Lực Coriolis do Trái Đất tự quay khiến chúng xoáy tròn.
-date: 2026-10-13
+date: 2026-08-17
 category: trai-dat
 imageQuery: typhoon satellite image eye
 tags:

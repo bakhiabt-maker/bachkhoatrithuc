@@ -1,7 +1,7 @@
 ---
 title: Thành Pompeii bị chôn vùi trong một ngày như thế nào?
 description: Năm 79, núi lửa Vesuvius phun trào, vùi lấp thành phố La Mã Pompeii dưới lớp tro dày. Nhờ vậy, đời sống thường nhật gần 2.000 năm trước được "đóng băng" nguyên vẹn.
-date: 2026-11-28
+date: 2026-11-19
 category: lich-su
 imageQuery: Pompeii ruins Vesuvius
 tags:

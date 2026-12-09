@@ -1,7 +1,7 @@
 ---
 title: Europa – mặt trăng có đại dương ngầm lớn hơn cả Trái Đất
 description: Dưới lớp băng dày của Europa, vệ tinh của Sao Mộc, có thể là một đại dương nước mặn chứa nhiều nước hơn tất cả đại dương trên Trái Đất cộng lại.
-date: 2026-12-09
+date: 2026-08-11
 category: vu-tru
 imageQuery: Europa moon Galileo
 tags:

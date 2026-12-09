@@ -1,7 +1,7 @@
 ---
 title: Vì sao đứng dậy quá nhanh lại bị tối sầm mắt, chóng mặt?
 description: Đang ngồi xổm đứng phắt dậy, mắt tối sầm, đầu choáng váng vài giây. Hiện tượng này liên quan đến trọng lực và cách mạch máu phản ứng với tư thế.
-date: 2026-12-07
+date: 2026-10-01
 category: kham-pha
 imageQuery: dizziness
 tags:

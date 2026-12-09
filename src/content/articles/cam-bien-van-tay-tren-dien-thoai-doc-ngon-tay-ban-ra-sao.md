@@ -1,7 +1,7 @@
 ---
 title: Cảm biến vân tay trên điện thoại "đọc" ngón tay bạn ra sao?
 description: 'Có ba công nghệ đọc vân tay phổ biến: điện dung, quang học và siêu âm. Mỗi loại "nhìn" các đường vân theo một cách khác nhau.'
-date: 2026-12-09
+date: 2026-09-22
 category: cong-nghe
 imageQuery: fingerprint sensor smartphone
 tags:

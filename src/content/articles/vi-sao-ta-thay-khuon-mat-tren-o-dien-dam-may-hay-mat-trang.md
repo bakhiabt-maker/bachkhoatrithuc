@@ -1,7 +1,7 @@
 ---
 title: Vì sao ta thấy "khuôn mặt" trên ổ điện, đám mây hay mặt trăng?
 description: Não người được "lập trình" để tìm kiếm khuôn mặt nhanh đến mức nhìn đâu cũng thấy. Hiện tượng này gọi là pareidolia, và nó hoàn toàn bình thường.
-date: 2026-12-07
+date: 2026-10-28
 category: kham-pha
 imageQuery: pareidolia face in object
 tags:

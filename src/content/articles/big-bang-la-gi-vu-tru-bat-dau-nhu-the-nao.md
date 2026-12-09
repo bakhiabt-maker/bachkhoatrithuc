@@ -1,7 +1,7 @@
 ---
 title: Big Bang là gì? Vũ trụ bắt đầu như thế nào?
 description: Big Bang không phải một vụ nổ trong không gian, mà là sự giãn nở của chính không gian từ trạng thái cực nóng và đặc cách đây khoảng 13,8 tỷ năm.
-date: 2026-11-24
+date: 2026-11-07
 category: vu-tru
 imageQuery: cosmic microwave background Planck
 tags:

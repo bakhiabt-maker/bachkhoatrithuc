@@ -1,7 +1,7 @@
 ---
 title: Vì sao có người thuận tay trái?
 description: Khoảng 10% dân số thế giới thuận tay trái. Tỷ lệ này ổn định qua hàng nghìn năm, và được quyết định bởi nhiều gen cùng yếu tố môi trường.
-date: 2026-10-31
+date: 2026-09-29
 category: kham-pha
 imageQuery: left-handed writing
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao Kon Tum liên tục có động đất? Có đáng lo ngại không?
 description: Từ năm 2021, huyện Kon Plông (Kon Tum) ghi nhận hàng trăm trận động đất nhỏ. Các nhà khoa học cho rằng có liên quan tới đứt gãy địa chất và hồ chứa thủy điện.
-date: 2026-12-09
+date: 2026-08-31
 category: trai-dat
 imageQuery: seismograph earthquake
 tags:

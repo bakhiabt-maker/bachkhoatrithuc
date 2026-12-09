@@ -1,7 +1,7 @@
 ---
 title: Áp vỏ ốc vào tai, có phải ta đang nghe "tiếng biển"?
 description: Đưa vỏ ốc lên tai, bạn nghe tiếng rì rào như sóng biển. Nhưng âm thanh đó thật ra là tiếng ồn quanh ta, được chiếc vỏ "lọc" và khuếch đại.
-date: 2026-12-09
+date: 2026-07-05
 category: kham-pha
 imageQuery: seashell conch
 tags:

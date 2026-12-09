@@ -1,7 +1,7 @@
 ---
 title: Máy ATM được phát minh thế nào và hoạt động ra sao?
 description: Chiếc máy rút tiền tự động đầu tiên ra đời ở London năm 1967 và dùng séc tẩm chất phóng xạ nhẹ. Ngày nay, ATM kết nối với hệ thống ngân hàng trong vài giây.
-date: 2026-12-07
+date: 2026-08-24
 category: cong-nghe
 imageQuery: ATM cash machine
 tags:

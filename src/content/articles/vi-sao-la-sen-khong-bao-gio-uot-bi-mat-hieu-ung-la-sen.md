@@ -1,7 +1,7 @@
 ---
 title: Vì sao lá sen không bao giờ ướt? Bí mật "hiệu ứng lá sen"
 description: '"Gần bùn mà chẳng hôi tanh mùi bùn" – lá sen luôn sạch vì nước lăn tròn trên bề mặt và cuốn theo bụi bẩn. Các nhà khoa học đã học theo để làm sơn, vải tự làm sạch.'
-date: 2026-12-09
+date: 2026-11-17
 category: sinh-hoc
 imageQuery: water droplet lotus leaf
 tags:

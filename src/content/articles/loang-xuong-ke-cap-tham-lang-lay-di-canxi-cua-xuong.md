@@ -1,7 +1,7 @@
 ---
 title: 'Loãng xương: "kẻ cắp" thầm lặng lấy đi canxi của xương'
 description: Loãng xương làm xương xốp và giòn, dễ gãy chỉ sau một cú ngã nhẹ. Bệnh không có triệu chứng cho tới khi gãy xương, nên phòng ngừa từ sớm rất quan trọng.
-date: 2026-12-09
+date: 2026-12-03
 category: suc-khoe
 imageQuery: osteoporosis bone comparison
 tags:

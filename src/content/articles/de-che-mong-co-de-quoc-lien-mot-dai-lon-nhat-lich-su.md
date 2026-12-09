@@ -1,7 +1,7 @@
 ---
 title: Đế chế Mông Cổ – đế quốc liền một dải lớn nhất lịch sử
 description: Từ những bộ lạc du mục rời rạc, Thành Cát Tư Hãn và con cháu đã xây dựng đế chế trải dài từ Triều Tiên đến Đông Âu. Nhưng ba lần xâm lược Đại Việt đều thất bại.
-date: 2026-12-08
+date: 2026-07-19
 category: lich-su
 imageQuery: Genghis Khan statue Mongolia
 tags:

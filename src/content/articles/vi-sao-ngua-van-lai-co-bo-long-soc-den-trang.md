@@ -1,7 +1,7 @@
 ---
 title: Vì sao ngựa vằn lại có bộ lông sọc đen trắng?
 description: "Các nhà khoa học tranh luận suốt hơn một thế kỷ về công dụng của sọc ngựa vằn. Bằng chứng mới nhất cho thấy câu trả lời bất ngờ: chống ruồi."
-date: 2026-12-09
+date: 2026-11-28
 category: sinh-hoc
 imageQuery: zebra herd savanna
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Hổ Đông Dương – chúa sơn lâm đang dần biến mất khỏi rừng Việt Nam
 description: Hổ Đông Dương từng sống khắp các cánh rừng nước ta. Nay số lượng hổ hoang dã ở Việt Nam còn rất ít hoặc có thể đã không còn, do săn bắt và mất rừng.
-date: 2026-12-08
+date: 2026-09-27
 category: sinh-hoc
 imageQuery: Indochinese tiger
 tags:

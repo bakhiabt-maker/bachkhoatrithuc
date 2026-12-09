@@ -1,7 +1,7 @@
 ---
 title: "Sâu biến thành bướm: điều gì xảy ra bên trong cái kén?"
 description: Trong nhộng, cơ thể sâu bị phân giải phần lớn thành một "món súp" tế bào, rồi những nhóm tế bào đặc biệt xây dựng lại thành con bướm.
-date: 2026-11-18
+date: 2026-11-09
 category: sinh-hoc
 imageQuery: monarch butterfly chrysalis emerging
 tags:

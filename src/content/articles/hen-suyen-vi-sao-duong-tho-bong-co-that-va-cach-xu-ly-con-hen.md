@@ -1,7 +1,7 @@
 ---
 title: 'Hen suyễn: vì sao đường thở bỗng "co thắt" và cách xử lý cơn hen'
 description: Hen suyễn là bệnh viêm mạn tính khiến đường thở nhạy cảm, dễ co thắt khi gặp khói bụi, lạnh, dị ứng. Dùng thuốc đúng cách giúp người bệnh sống gần như bình thường.
-date: 2026-12-07
+date: 2026-11-19
 category: suc-khoe
 imageQuery: asthma inhaler
 tags:

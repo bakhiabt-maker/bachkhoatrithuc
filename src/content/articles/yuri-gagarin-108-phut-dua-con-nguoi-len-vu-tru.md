@@ -1,7 +1,7 @@
 ---
 title: Yuri Gagarin – 108 phút đưa con người lên vũ trụ
 description: Ngày 12/4/1961, phi công Liên Xô 27 tuổi Yuri Gagarin bay một vòng quanh Trái Đất trên tàu Vostok 1, trở thành người đầu tiên bay vào vũ trụ.
-date: 2026-12-07
+date: 2026-06-27
 category: vu-tru
 imageQuery: Yuri Gagarin Vostok 1
 tags:

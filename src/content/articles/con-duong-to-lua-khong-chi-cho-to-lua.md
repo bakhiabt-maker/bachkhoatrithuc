@@ -1,7 +1,7 @@
 ---
 title: Con đường tơ lụa không chỉ chở tơ lụa
 description: Mạng lưới thương mại nối châu Á với châu Âu suốt hơn 1.500 năm mang theo hàng hóa, tôn giáo, công nghệ và cả dịch bệnh.
-date: 2026-11-06
+date: 2026-10-18
 category: lich-su
 imageQuery: Silk Road caravan map
 tags:

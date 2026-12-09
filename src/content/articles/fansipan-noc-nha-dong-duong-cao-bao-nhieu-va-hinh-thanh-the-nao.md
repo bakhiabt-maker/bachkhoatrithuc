@@ -1,7 +1,7 @@
 ---
 title: Fansipan – "nóc nhà Đông Dương" cao bao nhiêu và hình thành thế nào?
 description: Với độ cao 3.143 m, Fansipan là đỉnh núi cao nhất Việt Nam, Lào và Campuchia. Ngọn núi này thuộc dãy Hoàng Liên Sơn, nơi có hệ sinh thái độc đáo bậc nhất miền Bắc.
-date: 2026-12-08
+date: 2026-06-28
 category: trai-dat
 imageQuery: Fansipan summit
 tags:

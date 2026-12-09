@@ -1,7 +1,7 @@
 ---
 title: "Trạm Vũ trụ Quốc tế ISS: ngôi nhà bay quanh Trái Đất 16 lần mỗi ngày"
 description: ISS bay với tốc độ khoảng 28.000 km/h ở độ cao chừng 400 km. Con người đã sống liên tục trên đó từ năm 2000.
-date: 2026-10-26
+date: 2026-09-10
 category: vu-tru
 imageQuery: International Space Station
 tags:

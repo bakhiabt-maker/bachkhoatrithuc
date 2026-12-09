@@ -1,7 +1,7 @@
 ---
 title: "Rác vũ trụ: hàng triệu mảnh vỡ bay quanh Trái Đất"
 description: Có hơn 30.000 mảnh rác vũ trụ lớn được theo dõi và hàng triệu mảnh nhỏ hơn đang bay với tốc độ nhanh gấp nhiều lần viên đạn.
-date: 2026-10-23
+date: 2026-09-07
 category: vu-tru
 imageQuery: space debris orbit
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Gió Lào – gió phơn khô nóng của miền Trung
 description: Mùa hè, khi gió tây nam vượt dãy Trường Sơn, nó mất hơi ẩm và nóng lên, tràn xuống miền Trung thành thứ gió khô rát người dân gọi là gió Lào.
-date: 2026-12-09
+date: 2026-07-08
 category: trai-dat
 imageQuery: foehn wind
 tags:

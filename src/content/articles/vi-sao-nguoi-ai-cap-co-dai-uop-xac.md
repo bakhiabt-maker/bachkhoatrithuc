@@ -1,7 +1,7 @@
 ---
 title: Vì sao người Ai Cập cổ đại ướp xác?
 description: Người Ai Cập tin rằng thể xác cần được bảo tồn để linh hồn sống tiếp ở thế giới bên kia. Quy trình ướp xác có thể kéo dài khoảng 70 ngày.
-date: 2026-11-25
+date: 2026-11-14
 category: lich-su
 imageQuery: Egyptian mummy museum
 tags:

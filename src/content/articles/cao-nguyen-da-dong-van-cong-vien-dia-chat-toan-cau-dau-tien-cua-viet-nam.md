@@ -1,7 +1,7 @@
 ---
 title: Cao nguyên đá Đồng Văn – công viên địa chất toàn cầu đầu tiên của Việt Nam
 description: Ở cực bắc Hà Giang, những dãy núi đá vôi xám ghi lại lịch sử Trái Đất hơn 500 triệu năm. Người dân nơi đây trồng ngô trong từng hốc đá.
-date: 2026-12-07
+date: 2026-10-26
 category: trai-dat
 imageQuery: Dong Van Karst Plateau Ha Giang
 tags:

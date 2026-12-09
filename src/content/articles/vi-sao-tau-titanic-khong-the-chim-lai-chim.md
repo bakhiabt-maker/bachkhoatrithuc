@@ -1,7 +1,7 @@
 ---
 title: Vì sao tàu Titanic "không thể chìm" lại chìm?
 description: Đêm 14/4/1912, con tàu lớn nhất thế giới va phải băng trôi và chìm chưa đầy ba giờ sau, khiến hơn 1.500 người thiệt mạng.
-date: 2026-10-08
+date: 2026-08-12
 category: lich-su
 imageQuery: RMS Titanic
 tags:

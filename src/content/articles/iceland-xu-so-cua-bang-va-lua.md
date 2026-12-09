@@ -1,7 +1,7 @@
 ---
 title: Iceland – xứ sở của băng và lửa
 description: Iceland nằm ngay trên đường nứt giữa hai mảng kiến tạo, nơi núi lửa phun trào bên cạnh những sông băng khổng lồ. Đất nước này còn đang bị "xé" rộng ra mỗi năm.
-date: 2026-12-07
+date: 2026-06-25
 category: trai-dat
 imageQuery: Iceland volcano glacier
 tags:

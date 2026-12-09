@@ -1,7 +1,7 @@
 ---
 title: Đế chế La Mã đã sụp đổ như thế nào?
 description: Đế chế La Mã phương Tây không sụp đổ trong một ngày. Nó suy yếu qua hàng thế kỷ vì nội chiến, khủng hoảng kinh tế, áp lực từ các tộc người bên ngoài, rồi chấm dứt năm 476.
-date: 2026-12-08
+date: 2026-10-29
 category: lich-su
 imageQuery: Roman Forum ruins
 tags:

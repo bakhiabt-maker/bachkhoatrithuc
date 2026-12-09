@@ -1,7 +1,7 @@
 ---
 title: Sao Bắc Cực có thật sự đứng yên trên bầu trời?
 description: Suốt đêm, mọi ngôi sao đều xoay quanh một điểm, còn Sao Bắc Cực gần như đứng yên. Nhưng nó không phải ngôi sao sáng nhất, và cũng sẽ không mãi là "sao Bắc".
-date: 2026-12-09
+date: 2026-09-12
 category: vu-tru
 imageQuery: Polaris star trails
 tags:

@@ -1,7 +1,7 @@
 ---
 title: "Xâm nhập mặn ở Đồng bằng sông Cửu Long: vì sao ngày càng sâu vào đất liền?"
 description: Mùa khô, nước biển có thể lấn sâu 50–90 km vào các con sông miền Tây, làm cháy ruộng lúa và thiếu nước ngọt sinh hoạt. Vì sao hiện tượng này ngày càng nghiêm trọng?
-date: 2026-12-09
+date: 2026-09-05
 category: trai-dat
 imageQuery: Mekong Delta
 tags:

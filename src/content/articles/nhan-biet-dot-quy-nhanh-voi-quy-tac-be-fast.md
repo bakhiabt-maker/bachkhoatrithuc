@@ -1,7 +1,7 @@
 ---
 title: Nhận biết đột quỵ nhanh với quy tắc BE FAST
 description: Mỗi phút đột quỵ không được điều trị, hàng triệu tế bào não chết đi. Nhận biết sớm bằng quy tắc BE FAST và gọi 115 ngay có thể cứu mạng.
-date: 2026-09-28
+date: 2026-07-12
 category: suc-khoe
 imageQuery: stroke brain CT
 tags:

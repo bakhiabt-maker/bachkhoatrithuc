@@ -1,7 +1,7 @@
 ---
 title: Máy giặt vắt khô quần áo bằng cách nào?
 description: Khi máy giặt vắt, lồng giặt quay hơn nghìn vòng mỗi phút. Nước bị "văng" ra ngoài qua các lỗ nhỏ, còn quần áo bị giữ lại. Đây là ứng dụng quen thuộc của quán tính trong chuyển động tròn.
-date: 2026-12-08
+date: 2026-09-15
 category: khoa-hoc
 imageQuery: washing machine
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao Mặt Trăng có lúc tròn, lúc khuyết?
 description: Mặt Trăng không tự phát sáng và không hề bị "ăn mất" một phần. Tuần trăng thay đổi chỉ vì góc nhìn của chúng ta tới nửa được Mặt Trời chiếu sáng.
-date: 2026-12-08
+date: 2026-10-28
 category: vu-tru
 imageQuery: Moon phases
 tags:

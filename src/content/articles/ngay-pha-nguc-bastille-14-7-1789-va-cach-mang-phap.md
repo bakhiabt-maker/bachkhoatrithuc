@@ -1,7 +1,7 @@
 ---
 title: Ngày phá ngục Bastille 14/7/1789 và Cách mạng Pháp
 description: Sáng 14/7/1789, dân chúng Paris tấn công nhà ngục Bastille, biểu tượng của chế độ quân chủ chuyên chế. Sự kiện mở đầu cuộc Cách mạng Pháp làm thay đổi lịch sử thế giới.
-date: 2026-12-07
+date: 2026-08-31
 category: lich-su
 imageQuery: Storming of the Bastille
 tags:

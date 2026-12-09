@@ -1,7 +1,7 @@
 ---
 title: Vì sao đập ruồi khó đến vậy?
 description: Với ruồi, thế giới diễn ra như chuyển động chậm. Mắt ruồi xử lý hình ảnh nhanh gấp nhiều lần mắt người và não chúng lập kế hoạch thoát thân chỉ trong tích tắc.
-date: 2026-10-26
+date: 2026-09-15
 category: kham-pha
 imageQuery: Musca domestica housefly
 tags:

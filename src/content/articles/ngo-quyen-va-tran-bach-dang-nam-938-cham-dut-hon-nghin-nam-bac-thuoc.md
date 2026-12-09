@@ -1,7 +1,7 @@
 ---
 title: "Ngô Quyền và trận Bạch Đằng năm 938: chấm dứt hơn nghìn năm Bắc thuộc"
 description: Bằng trận địa cọc gỗ bịt sắt cắm dưới lòng sông và tận dụng con nước thủy triều, Ngô Quyền đánh tan quân Nam Hán, mở ra thời kỳ độc lập lâu dài cho dân tộc.
-date: 2026-12-09
+date: 2026-07-30
 category: lich-su
 imageQuery: Bach Dang river
 tags:

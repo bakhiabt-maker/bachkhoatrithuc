@@ -1,7 +1,7 @@
 ---
 title: "Kem chống nắng: chỉ số SPF, PA nghĩa là gì và thoa thế nào cho đúng?"
 description: SPF đo khả năng chống tia UVB gây cháy nắng, còn PA đo khả năng chống tia UVA gây lão hóa da. Thoa đủ lượng và thoa lại thường xuyên quan trọng không kém chỉ số.
-date: 2026-12-07
+date: 2026-11-17
 category: suc-khoe
 imageQuery: sunscreen
 tags:

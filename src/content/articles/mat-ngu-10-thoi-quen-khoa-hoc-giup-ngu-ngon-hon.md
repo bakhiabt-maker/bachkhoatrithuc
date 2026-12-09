@@ -1,7 +1,7 @@
 ---
 title: "Mất ngủ: 10 thói quen khoa học giúp ngủ ngon hơn"
 description: Khoảng một phần ba người trưởng thành từng gặp vấn đề về giấc ngủ. Thay đổi thói quen hằng ngày, gọi là vệ sinh giấc ngủ, thường hiệu quả hơn thuốc ngủ.
-date: 2026-12-08
+date: 2026-11-09
 category: suc-khoe
 imageQuery: bedroom sleep night
 tags:

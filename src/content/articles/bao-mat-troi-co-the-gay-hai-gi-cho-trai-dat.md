@@ -1,7 +1,7 @@
 ---
 title: Bão Mặt Trời có thể gây hại gì cho Trái Đất?
 description: Mặt Trời đôi khi phóng ra những đám mây hạt tích điện khổng lồ. Khi chúng đến Trái Đất, chúng tạo cực quang tuyệt đẹp nhưng cũng có thể làm hỏng vệ tinh và lưới điện.
-date: 2026-12-09
+date: 2026-11-15
 category: vu-tru
 imageQuery: solar flare coronal mass ejection
 tags:

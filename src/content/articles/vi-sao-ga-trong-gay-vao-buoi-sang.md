@@ -1,7 +1,7 @@
 ---
 title: Vì sao gà trống gáy vào buổi sáng?
 description: Gà trống gáy không phải vì thấy Mặt Trời mọc mà do đồng hồ sinh học bên trong. Thứ bậc trong đàn cũng quyết định con nào được gáy trước.
-date: 2026-12-07
+date: 2026-07-15
 category: sinh-hoc
 imageQuery: rooster crowing
 tags:

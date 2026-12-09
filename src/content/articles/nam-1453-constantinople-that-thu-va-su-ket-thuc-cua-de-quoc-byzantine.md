@@ -1,7 +1,7 @@
 ---
 title: "Năm 1453: Constantinople thất thủ và sự kết thúc của Đế quốc Byzantine"
 description: Những bức tường thành đứng vững hơn 1.000 năm đã bị những khẩu đại bác khổng lồ của Sultan Mehmed II phá vỡ. Sự kiện này thường được coi là cột mốc khép lại thời Trung cổ.
-date: 2026-12-08
+date: 2026-11-06
 category: lich-su
 imageQuery: Walls of Constantinople
 tags:

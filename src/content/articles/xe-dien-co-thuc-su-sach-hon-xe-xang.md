@@ -1,7 +1,7 @@
 ---
 title: Xe điện có thực sự sạch hơn xe xăng?
 description: Xe điện không thải khí khi chạy, nhưng việc sản xuất pin và nguồn điện để sạc cũng tạo phát thải. Các phân tích vòng đời cho thấy bức tranh tổng thể.
-date: 2026-11-21
+date: 2026-10-22
 category: cong-nghe
 imageQuery: electric car charging station
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Titan – mặt trăng có mưa, sông và biển… bằng khí metan
 description: Titan, vệ tinh lớn nhất của Sao Thổ, là nơi duy nhất ngoài Trái Đất có sông, hồ và biển chất lỏng trên bề mặt, nhưng đó là metan và etan lạnh giá.
-date: 2026-12-09
+date: 2026-09-02
 category: vu-tru
 imageQuery: Titan moon Cassini Huygens
 tags:

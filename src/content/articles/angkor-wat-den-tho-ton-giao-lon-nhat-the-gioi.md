@@ -1,7 +1,7 @@
 ---
 title: Angkor Wat – đền thờ tôn giáo lớn nhất thế giới
 description: Được xây vào thế kỷ 12, Angkor Wat ban đầu là đền thờ thần Vishnu, sau trở thành chùa Phật giáo và là biểu tượng trên quốc kỳ Campuchia.
-date: 2026-10-24
+date: 2026-09-16
 category: lich-su
 imageQuery: Angkor Wat sunrise
 tags:

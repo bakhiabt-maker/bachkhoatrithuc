@@ -1,7 +1,7 @@
 ---
 title: Lốc xoáy khác bão như thế nào?
 description: Bão có thể rộng hàng trăm km và kéo dài nhiều ngày. Lốc xoáy thì nhỏ hơn nhiều, chỉ vài chục đến vài trăm mét, nhưng có sức gió mạnh nhất trên Trái Đất.
-date: 2026-12-08
+date: 2026-12-07
 category: trai-dat
 imageQuery: tornado supercell
 tags:

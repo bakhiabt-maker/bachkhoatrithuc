@@ -1,7 +1,7 @@
 ---
 title: Làm sao các nhà khoa học tìm ra hành tinh quanh những ngôi sao khác?
 description: Ngoại hành tinh quá mờ để chụp trực tiếp. Các nhà thiên văn tìm chúng bằng cách đo độ "chớp tắt" và độ "lắc lư" của ngôi sao mẹ.
-date: 2026-12-08
+date: 2026-08-14
 category: vu-tru
 imageQuery: exoplanet transit method
 tags:

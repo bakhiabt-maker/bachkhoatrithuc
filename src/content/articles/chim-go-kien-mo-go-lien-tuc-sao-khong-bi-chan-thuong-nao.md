@@ -1,7 +1,7 @@
 ---
 title: Chim gõ kiến mổ gỗ liên tục sao không bị chấn thương não?
 description: Chim gõ kiến mổ vào thân cây tới 20 lần mỗi giây với gia tốc gấp hàng trăm lần trọng lực. Bộ não nhỏ và cấu trúc hộp sọ đặc biệt giúp chúng an toàn.
-date: 2026-12-09
+date: 2026-09-06
 category: sinh-hoc
 imageQuery: woodpecker pecking tree
 tags:

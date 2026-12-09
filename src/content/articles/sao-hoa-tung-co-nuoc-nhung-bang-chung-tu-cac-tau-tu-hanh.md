@@ -1,7 +1,7 @@
 ---
 title: Sao Hỏa từng có nước? Những bằng chứng từ các tàu tự hành
 description: Lòng sông cạn, khoáng chất hình thành trong nước và băng dưới cực cho thấy Sao Hỏa từng ẩm ướt hơn nhiều so với hôm nay.
-date: 2026-11-11
+date: 2026-10-06
 category: vu-tru
 imageQuery: Mars Jezero crater Perseverance
 tags:

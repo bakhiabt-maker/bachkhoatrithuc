@@ -1,7 +1,7 @@
 ---
 title: Camera ảnh nhiệt nhìn thấy gì trong bóng tối?
 description: Mọi vật có nhiệt độ đều phát ra tia hồng ngoại. Camera ảnh nhiệt bắt lấy bức xạ này và biến nhiệt độ thành hình ảnh, ngay cả trong đêm tối hoàn toàn.
-date: 2026-12-07
+date: 2026-11-07
 category: cong-nghe
 imageQuery: thermal imaging camera infrared
 tags:

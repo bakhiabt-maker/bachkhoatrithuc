@@ -1,7 +1,7 @@
 ---
 title: Vì sao gián sống dai đến vậy? Có thật sống sót sau thảm họa hạt nhân?
 description: Gián đã tồn tại từ trước thời khủng long, có thể sống nhiều ngày khi mất đầu và chịu phóng xạ tốt hơn người. Nhưng lời đồn "gián bất tử" có phần cường điệu.
-date: 2026-12-09
+date: 2026-07-31
 category: sinh-hoc
 imageQuery: American cockroach
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Dầu mỏ được hình thành như thế nào dưới lòng đất?
 description: Xăng trong bình xe của bạn có nguồn gốc từ những sinh vật phù du sống cách đây hàng chục đến hàng trăm triệu năm. Hành trình từ sinh vật thành dầu diễn ra ra sao?
-date: 2026-12-08
+date: 2026-11-19
 category: trai-dat
 imageQuery: oil drilling rig offshore
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao một tuần có 7 ngày?
 description: Năm, tháng và ngày đều dựa vào chuyển động của Trái Đất và Mặt Trăng. Riêng tuần 7 ngày là một quy ước của con người, bắt nguồn từ Lưỡng Hà cổ đại.
-date: 2026-12-09
+date: 2026-11-29
 category: kham-pha
 imageQuery: Babylonian astronomy tablet
 tags:

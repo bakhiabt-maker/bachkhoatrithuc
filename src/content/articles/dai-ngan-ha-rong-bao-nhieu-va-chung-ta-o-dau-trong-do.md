@@ -1,7 +1,7 @@
 ---
 title: Dải Ngân Hà rộng bao nhiêu và chúng ta ở đâu trong đó?
 description: Dải Ngân Hà là thiên hà xoắn ốc chứa hàng trăm tỷ ngôi sao. Hệ Mặt Trời nằm ở một nhánh xoắn, cách tâm khoảng 26.000 năm ánh sáng.
-date: 2026-11-16
+date: 2026-10-20
 category: vu-tru
 imageQuery: Milky Way night sky
 tags:

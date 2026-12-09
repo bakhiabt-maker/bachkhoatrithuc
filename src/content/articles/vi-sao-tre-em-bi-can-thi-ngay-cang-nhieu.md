@@ -1,7 +1,7 @@
 ---
 title: Vì sao trẻ em bị cận thị ngày càng nhiều?
 description: Cận thị ở trẻ em tăng nhanh trên toàn thế giới, đặc biệt ở Đông Á. Nghiên cứu cho thấy thời gian ở ngoài trời có tác dụng phòng ngừa rõ rệt.
-date: 2026-10-06
+date: 2026-08-07
 category: suc-khoe
 imageQuery: myopia eyeglasses
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao miền Bắc có những ngày "nồm" ẩm ướt?
 description: Nồm xảy ra khi không khí nóng ẩm từ biển tràn về gặp nền nhà, tường vẫn còn lạnh sau đợt rét, khiến hơi nước ngưng tụ thành nước đọng khắp nơi.
-date: 2026-10-02
+date: 2026-08-01
 category: trai-dat
 imageQuery: Hanoi fog
 tags:

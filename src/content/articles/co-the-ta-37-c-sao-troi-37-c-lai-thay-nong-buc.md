@@ -1,7 +1,7 @@
 ---
 title: Cơ thể ta 37°C, sao trời 37°C lại thấy nóng bức?
 description: Cơ thể luôn sinh ra nhiệt và cần thải bớt ra môi trường. Khi không khí nóng gần bằng thân nhiệt, nhiệt khó thoát ra, nhất là khi trời nồm ẩm.
-date: 2026-11-18
+date: 2026-10-17
 category: khoa-hoc
 imageQuery: heat wave thermometer city
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Mặt Trời sẽ "chết" như thế nào?
 description: Khoảng 5 tỷ năm nữa, Mặt Trời sẽ phình to thành sao khổng lồ đỏ rồi co lại thành một sao lùn trắng. Nó sẽ không nổ tung thành siêu tân tinh.
-date: 2026-12-08
+date: 2026-10-25
 category: vu-tru
 imageQuery: planetary nebula Hubble
 tags:

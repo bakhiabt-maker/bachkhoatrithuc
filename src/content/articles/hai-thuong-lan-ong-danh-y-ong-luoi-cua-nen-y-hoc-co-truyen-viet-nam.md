@@ -1,7 +1,7 @@
 ---
 title: Hải Thượng Lãn Ông – danh y "ông lười" của nền y học cổ truyền Việt Nam
 description: Từ bỏ con đường quan trường để làm thầy thuốc, Lê Hữu Trác để lại bộ sách y học đồ sộ và những lời dạy về y đức vẫn còn nguyên giá trị.
-date: 2026-12-07
+date: 2026-07-25
 category: lich-su
 imageQuery: Hai Thuong Lan Ong
 tags:

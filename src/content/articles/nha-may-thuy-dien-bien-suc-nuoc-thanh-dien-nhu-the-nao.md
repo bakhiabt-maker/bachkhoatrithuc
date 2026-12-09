@@ -1,7 +1,7 @@
 ---
 title: Nhà máy thủy điện biến sức nước thành điện như thế nào?
 description: Nước từ hồ chứa trên cao lao xuống qua đường ống, quay tua-bin và máy phát điện. Thủy điện Hòa Bình, Sơn La từng là những công trình lớn nhất Đông Nam Á.
-date: 2026-12-07
+date: 2026-11-01
 category: cong-nghe
 imageQuery: Hoa Binh hydroelectric dam
 tags:

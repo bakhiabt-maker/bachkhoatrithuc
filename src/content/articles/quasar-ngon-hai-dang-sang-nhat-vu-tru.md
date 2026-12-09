@@ -1,7 +1,7 @@
 ---
 title: Quasar – "ngọn hải đăng" sáng nhất vũ trụ
 description: Quasar là lỗ đen siêu khối lượng đang "ăn" ngấu nghiến ở trung tâm những thiên hà xa xôi. Một quasar có thể sáng gấp hàng nghìn lần cả Dải Ngân Hà.
-date: 2026-12-07
+date: 2026-11-18
 category: vu-tru
 imageQuery: quasar artist impression
 tags:

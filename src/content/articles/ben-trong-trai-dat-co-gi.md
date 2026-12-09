@@ -1,7 +1,7 @@
 ---
 title: Bên trong Trái Đất có gì?
 description: Chưa ai khoan xuyên được lớp vỏ Trái Đất, nhưng nhờ sóng động đất, các nhà khoa học biết bên dưới có lớp phủ, lõi ngoài lỏng và lõi trong rắn nóng như bề mặt Mặt Trời.
-date: 2026-09-19
+date: 2026-06-30
 category: trai-dat
 imageQuery: Earth internal structure crust mantle core
 tags:

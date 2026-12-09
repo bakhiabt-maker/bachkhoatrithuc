@@ -1,7 +1,7 @@
 ---
 title: Bánh mì phết bơ rơi xuống có thật luôn úp mặt bơ?
 description: Nghe như lời than vãn về "luật Murphy", nhưng các nhà khoa học đã thử nghiệm thật. Kết quả cho thấy chiều cao của bàn ăn có vai trò quyết định.
-date: 2026-12-07
+date: 2026-09-21
 category: kham-pha
 imageQuery: buttered toast
 tags:

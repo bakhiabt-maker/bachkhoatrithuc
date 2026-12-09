@@ -1,7 +1,7 @@
 ---
 title: Dị ứng là gì? Vì sao hệ miễn dịch lại "nhầm địch"?
 description: Dị ứng xảy ra khi hệ miễn dịch phản ứng quá mức với những chất vô hại như phấn hoa, bụi nhà hay một số thực phẩm.
-date: 2026-10-03
+date: 2026-08-05
 category: suc-khoe
 imageQuery: pollen allergy
 tags:

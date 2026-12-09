@@ -1,7 +1,7 @@
 ---
 title: Vì sao chúng ta có vân tay?
 description: Vân tay hình thành từ trong bụng mẹ và mỗi người một khác, kể cả cặp song sinh cùng trứng. Vậy những đường vân này để làm gì?
-date: 2026-11-22
+date: 2026-11-13
 category: kham-pha
 imageQuery: fingerprint
 tags:

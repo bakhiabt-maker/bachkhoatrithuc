@@ -1,7 +1,7 @@
 ---
 title: Camera phạt nguội nhận diện biển số xe như thế nào?
 description: Hệ thống camera giao thông dùng trí tuệ nhân tạo để phát hiện vi phạm, đọc biển số và đối chiếu dữ liệu chỉ trong tích tắc, kể cả ban đêm.
-date: 2026-12-08
+date: 2026-11-04
 category: cong-nghe
 imageQuery: traffic camera license plate recognition
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Thanh toán chạm bằng thẻ và điện thoại hoạt động ra sao? Có an toàn không?
 description: Chỉ cần chạm thẻ hay điện thoại vào máy POS là thanh toán xong. Công nghệ NFC và mã thanh toán dùng một lần giúp giao dịch nhanh mà vẫn an toàn.
-date: 2026-12-09
+date: 2026-06-24
 category: cong-nghe
 imageQuery: contactless payment card terminal
 tags:

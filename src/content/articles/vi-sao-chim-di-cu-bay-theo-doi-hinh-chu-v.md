@@ -1,7 +1,7 @@
 ---
 title: Vì sao chim di cư bay theo đội hình chữ V?
 description: Đội hình chữ V giúp đàn chim tiết kiệm sức nhờ "cưỡi" luồng khí xoáy từ cánh con bay trước. Các con chim còn thay phiên nhau dẫn đầu.
-date: 2026-12-09
+date: 2026-07-04
 category: sinh-hoc
 imageQuery: geese flying V formation
 tags:

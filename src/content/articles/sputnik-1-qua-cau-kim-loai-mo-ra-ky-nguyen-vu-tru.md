@@ -1,7 +1,7 @@
 ---
 title: Sputnik 1 – quả cầu kim loại mở ra kỷ nguyên vũ trụ
 description: Ngày 4/10/1957, Liên Xô phóng Sputnik 1, vệ tinh nhân tạo đầu tiên. Tiếng "bíp bíp" của nó đã khởi động cuộc chạy đua vào không gian.
-date: 2026-12-07
+date: 2026-10-09
 category: vu-tru
 imageQuery: Sputnik 1 replica
 tags:

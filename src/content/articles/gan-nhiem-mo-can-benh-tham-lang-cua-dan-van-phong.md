@@ -1,7 +1,7 @@
 ---
 title: "Gan nhiễm mỡ: căn bệnh thầm lặng của dân văn phòng"
 description: Cứ khoảng 3 người trưởng thành thì có 1 người bị gan nhiễm mỡ không do rượu. Tin tốt là bệnh có thể đảo ngược nếu phát hiện sớm và thay đổi lối sống.
-date: 2026-12-07
+date: 2026-06-23
 category: suc-khoe
 imageQuery: fatty liver ultrasound
 tags:

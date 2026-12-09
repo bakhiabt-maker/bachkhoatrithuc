@@ -1,7 +1,7 @@
 ---
 title: Vì sao điện thoại chụp đêm đẹp hơn cả máy ảnh nhỏ ngày xưa?
 description: 'Camera điện thoại có cảm biến nhỏ, nhưng bù lại bằng "nhiếp ảnh điện toán": chụp hàng loạt khung hình rồi dùng thuật toán ghép thành một bức ảnh.'
-date: 2026-11-26
+date: 2026-11-15
 category: cong-nghe
 imageQuery: smartphone night photography
 tags:

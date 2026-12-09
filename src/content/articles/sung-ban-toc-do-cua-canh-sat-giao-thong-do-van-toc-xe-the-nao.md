@@ -1,7 +1,7 @@
 ---
 title: Súng bắn tốc độ của cảnh sát giao thông đo vận tốc xe thế nào?
 description: Chỉ trong tích tắc, máy bắn tốc độ có thể biết xe bạn đang chạy bao nhiêu km/h từ khoảng cách hàng trăm mét. Thiết bị dùng radar Doppler hoặc tia laser.
-date: 2026-12-08
+date: 2026-10-14
 category: cong-nghe
 imageQuery: police speed radar gun
 tags:

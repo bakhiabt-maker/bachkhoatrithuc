@@ -1,7 +1,7 @@
 ---
 title: 'Columbus năm 1492: "tìm ra châu Mỹ" hay một sự nhầm lẫn vĩ đại?'
 description: Columbus đi tìm đường tới châu Á nhưng lại cập bến châu Mỹ, và đến cuối đời vẫn tin rằng mình đã tới Ấn Độ. Chuyến đi ấy thay đổi thế giới theo cả hai chiều tốt và xấu.
-date: 2026-12-09
+date: 2026-08-07
 category: lich-su
 imageQuery: Christopher Columbus ships Santa Maria
 tags:

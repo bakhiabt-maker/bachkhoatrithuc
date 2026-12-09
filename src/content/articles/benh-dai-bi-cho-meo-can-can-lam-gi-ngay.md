@@ -1,7 +1,7 @@
 ---
 title: "Bệnh dại: bị chó mèo cắn cần làm gì ngay?"
 description: Bệnh dại khi đã phát triệu chứng gần như luôn gây tử vong, nhưng có thể phòng ngừa gần như hoàn toàn nếu xử lý vết thương và tiêm vắc-xin kịp thời.
-date: 2026-12-09
+date: 2026-08-15
 category: suc-khoe
 imageQuery: rabies vaccine dog
 tags:

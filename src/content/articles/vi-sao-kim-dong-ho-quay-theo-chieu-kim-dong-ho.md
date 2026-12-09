@@ -1,7 +1,7 @@
 ---
 title: Vì sao kim đồng hồ quay theo chiều "kim đồng hồ"?
 description: Chiều quay của kim đồng hồ thực ra bắt chước bóng nắng trên đồng hồ Mặt Trời ở Bắc bán cầu, nơi những chiếc đồng hồ cơ đầu tiên ra đời.
-date: 2026-12-09
+date: 2026-07-11
 category: kham-pha
 imageQuery: sundial
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Có thể chế tạo máy chuyển động vĩnh cửu không?
 description: Suốt hàng trăm năm, nhiều nhà phát minh mơ về cỗ máy chạy mãi mà không cần năng lượng. Các định luật nhiệt động lực học cho thấy điều đó là không thể.
-date: 2026-12-08
+date: 2026-11-28
 category: khoa-hoc
 imageQuery: perpetual motion machine drawing
 tags:

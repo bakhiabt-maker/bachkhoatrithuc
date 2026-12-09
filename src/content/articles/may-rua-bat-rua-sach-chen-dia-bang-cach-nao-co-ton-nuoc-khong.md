@@ -1,7 +1,7 @@
 ---
 title: Máy rửa bát rửa sạch chén đĩa bằng cách nào? Có tốn nước không?
 description: Nhiều người nghĩ máy rửa bát tốn nước và điện. Thực tế, một chu trình chỉ dùng khoảng 10–15 lít nước, ít hơn rửa tay. Bí mật nằm ở nước nóng, áp lực và hóa chất.
-date: 2026-12-09
+date: 2026-08-03
 category: cong-nghe
 imageQuery: dishwasher
 tags:

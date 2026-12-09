@@ -1,7 +1,7 @@
 ---
 title: Hồ Ba Bể – hồ nước ngọt tự nhiên lớn nhất Việt Nam
 description: Nằm giữa núi rừng đá vôi Bắc Kạn, hồ Ba Bể gồm ba nhánh nối nhau, dài khoảng 8 km. Đây là hồ nước ngọt tự nhiên lớn nhất nước ta, gắn với truyền thuyết về bà góa và gói tro trấu.
-date: 2026-12-09
+date: 2026-06-22
 category: trai-dat
 imageQuery: Ba Be Lake
 tags:

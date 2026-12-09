@@ -1,7 +1,7 @@
 ---
 title: Núi Phú Sĩ – ngọn núi lửa biểu tượng của Nhật Bản vẫn còn hoạt động
 description: Đỉnh núi phủ tuyết cân đối của Phú Sĩ thực chất là một núi lửa tầng còn hoạt động. Lần phun trào gần nhất là năm 1707 và các nhà khoa học vẫn theo dõi nó rất sát.
-date: 2026-12-07
+date: 2026-07-19
 category: trai-dat
 imageQuery: Mount Fuji
 tags:

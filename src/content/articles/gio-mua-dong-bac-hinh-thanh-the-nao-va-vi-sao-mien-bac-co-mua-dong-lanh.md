@@ -1,7 +1,7 @@
 ---
 title: Gió mùa đông bắc hình thành thế nào và vì sao miền Bắc có mùa đông lạnh?
 description: Dù nằm trong vùng nhiệt đới, miền Bắc Việt Nam có mùa đông lạnh nhất so với các nước cùng vĩ độ. Thủ phạm là những đợt không khí lạnh từ cao nguyên Siberia tràn xuống.
-date: 2026-12-09
+date: 2026-07-03
 category: trai-dat
 imageQuery: winter Hanoi
 tags:

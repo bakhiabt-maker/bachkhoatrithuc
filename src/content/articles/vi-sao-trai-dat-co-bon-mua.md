@@ -1,7 +1,7 @@
 ---
 title: Vì sao Trái Đất có bốn mùa?
 description: Nhiều người nghĩ mùa hè là lúc Trái Đất gần Mặt Trời hơn. Thực ra nguyên nhân chính là trục quay nghiêng khoảng 23,4 độ.
-date: 2026-11-25
+date: 2026-11-24
 category: trai-dat
 imageQuery: North season.jpg
 tags:

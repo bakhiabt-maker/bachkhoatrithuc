@@ -1,7 +1,7 @@
 ---
 title: Chòm sao là gì? 12 cung hoàng đạo có phải là thiên văn học?
 description: Chòm sao là những hình vẽ con người tưởng tượng ra để ghi nhớ bầu trời. 12 cung hoàng đạo xuất phát từ thiên văn cổ đại, nhưng chiêm tinh học thì không phải khoa học.
-date: 2026-12-08
+date: 2026-07-18
 category: vu-tru
 imageQuery: zodiac constellations star chart
 tags:

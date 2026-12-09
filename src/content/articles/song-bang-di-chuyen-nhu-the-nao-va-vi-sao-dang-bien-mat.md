@@ -1,7 +1,7 @@
 ---
 title: Sông băng di chuyển như thế nào và vì sao đang biến mất?
 description: Sông băng trông như bất động nhưng thực ra vẫn trôi chậm như dòng sông. Hiện chúng đang tan với tốc độ chưa từng thấy, đe dọa nguồn nước của hàng tỷ người.
-date: 2026-12-07
+date: 2026-08-15
 category: trai-dat
 imageQuery: Aletsch Glacier
 tags:

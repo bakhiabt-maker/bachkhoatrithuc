@@ -1,7 +1,7 @@
 ---
 title: "Nam Cực: lục địa lạnh nhất, khô nhất và nhiều gió nhất"
 description: Nam Cực chứa khoảng 70% lượng nước ngọt trên Trái Đất dưới dạng băng. Nếu toàn bộ băng tan, mực nước biển sẽ dâng khoảng 58 m.
-date: 2026-09-30
+date: 2026-07-22
 category: trai-dat
 imageQuery: Antarctica ice sheet
 tags:

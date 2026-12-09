@@ -1,7 +1,7 @@
 ---
 title: Siêu dẫn là gì? Khi dòng điện chạy mãi không mất năng lượng
 description: Ở nhiệt độ cực thấp, một số vật liệu mất hoàn toàn điện trở. Hiện tượng siêu dẫn đang được dùng trong máy MRI, tàu đệm từ và máy gia tốc hạt.
-date: 2026-12-09
+date: 2026-12-04
 category: khoa-hoc
 imageQuery: superconductor levitation magnet
 tags:

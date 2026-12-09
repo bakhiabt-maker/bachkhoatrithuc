@@ -1,7 +1,7 @@
 ---
 title: "Bệnh zona (giời leo): không phải do con giời bò qua"
 description: Zona là do virus thủy đậu "ngủ yên" trong cơ thể nhiều năm rồi thức dậy. Bệnh gây đau rát dữ dội và có thể để lại đau dây thần kinh kéo dài.
-date: 2026-12-08
+date: 2026-10-16
 category: suc-khoe
 imageQuery: shingles rash
 tags:

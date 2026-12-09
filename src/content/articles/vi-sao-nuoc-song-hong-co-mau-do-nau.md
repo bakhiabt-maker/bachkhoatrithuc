@@ -1,7 +1,7 @@
 ---
 title: Vì sao nước sông Hồng có màu đỏ nâu?
 description: Sông Hồng mang theo lượng phù sa khổng lồ giàu sắt từ vùng đồi núi Vân Nam và Tây Bắc. Chính phù sa đó đã bồi đắp nên đồng bằng Bắc Bộ.
-date: 2026-12-08
+date: 2026-11-05
 category: trai-dat
 imageQuery: Red River Hanoi Long Bien bridge
 tags:

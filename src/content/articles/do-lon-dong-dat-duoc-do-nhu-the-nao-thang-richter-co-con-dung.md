@@ -1,7 +1,7 @@
 ---
 title: Độ lớn động đất được đo như thế nào? Thang Richter có còn dùng?
 description: Mỗi bậc độ lớn động đất tương ứng năng lượng gấp khoảng 32 lần. Ngày nay, các nhà địa chấn dùng thang độ lớn mô-men thay cho thang Richter gốc.
-date: 2026-11-30
+date: 2026-11-29
 category: trai-dat
 imageQuery: seismograph earthquake recording
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao chó thích ngửi mông nhau khi gặp mặt?
 description: Với loài chó, ngửi mông là cách "bắt tay" và đọc lý lịch của nhau. Chiếc mũi siêu nhạy giúp chúng biết giới tính, tuổi tác, sức khỏe và cả tâm trạng của bạn mới quen.
-date: 2026-12-08
+date: 2026-08-30
 category: kham-pha
 imageQuery: dogs sniffing greeting
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Ký hiệu @ (a còng) có từ bao giờ và vì sao có trong địa chỉ email?
 description: Ký hiệu @ đã xuất hiện trong các văn bản buôn bán từ hàng trăm năm trước. Năm 1971, một kỹ sư chọn nó cho email vì… nó gần như không ai dùng.
-date: 2026-12-07
+date: 2026-10-20
 category: kham-pha
 imageQuery: at sign keyboard
 tags:

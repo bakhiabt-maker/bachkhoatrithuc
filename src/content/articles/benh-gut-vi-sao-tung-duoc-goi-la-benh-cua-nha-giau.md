@@ -1,7 +1,7 @@
 ---
 title: 'Bệnh gút: vì sao từng được gọi là "bệnh của nhà giàu"?'
 description: Gút gây những cơn đau khớp dữ dội, thường ở ngón chân cái, do tinh thể axit uric lắng đọng. Bệnh ngày càng trẻ hóa vì bia rượu, đồ ngọt và thừa cân.
-date: 2026-12-07
+date: 2026-07-17
 category: suc-khoe
 imageQuery: gout foot joint
 tags:

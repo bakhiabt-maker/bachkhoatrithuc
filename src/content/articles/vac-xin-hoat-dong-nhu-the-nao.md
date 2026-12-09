@@ -1,7 +1,7 @@
 ---
 title: Vắc-xin hoạt động như thế nào?
 description: Vắc-xin "dạy" hệ miễn dịch nhận diện mầm bệnh trước khi gặp mầm bệnh thật. Nhờ vắc-xin, bệnh đậu mùa đã bị xóa sổ hoàn toàn.
-date: 2026-11-28
+date: 2026-11-14
 category: suc-khoe
 imageQuery: vaccine vial syringe
 tags:

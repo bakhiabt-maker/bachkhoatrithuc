@@ -1,7 +1,7 @@
 ---
 title: Mạng 5G khác 4G ở điểm nào?
 description: 5G không chỉ nhanh hơn mà còn có độ trễ thấp, kết nối được hàng triệu thiết bị trên mỗi km², mở đường cho xe tự lái, nhà máy thông minh.
-date: 2026-09-28
+date: 2026-07-12
 category: cong-nghe
 imageQuery: 5G antenna base station
 tags:

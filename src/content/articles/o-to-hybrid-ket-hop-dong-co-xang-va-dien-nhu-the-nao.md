@@ -1,7 +1,7 @@
 ---
 title: Ô tô hybrid kết hợp động cơ xăng và điện như thế nào?
 description: "Xe hybrid tận dụng thế mạnh của cả hai loại động cơ: điện chạy êm ở tốc độ thấp, xăng mạnh ở đường dài. Năng lượng khi phanh còn được thu hồi để sạc pin."
-date: 2026-12-09
+date: 2026-12-06
 category: cong-nghe
 imageQuery: hybrid car engine electric motor
 tags:

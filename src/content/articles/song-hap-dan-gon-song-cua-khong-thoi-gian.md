@@ -1,7 +1,7 @@
 ---
 title: Sóng hấp dẫn – "gợn sóng" của không–thời gian
 description: Năm 2015, LIGO lần đầu ghi nhận sóng hấp dẫn từ hai lỗ đen va nhau cách 1,3 tỷ năm ánh sáng, xác nhận dự đoán của Einstein từ 100 năm trước.
-date: 2026-12-07
+date: 2026-11-05
 category: vu-tru
 imageQuery: LIGO gravitational wave observatory
 tags:

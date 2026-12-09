@@ -1,7 +1,7 @@
 ---
 title: Đội quân đất nung của Tần Thủy Hoàng có gì đặc biệt?
 description: Hơn 8.000 tượng binh lính, ngựa và chiến xa bằng đất nung được chôn theo vị hoàng đế đầu tiên của Trung Hoa. Không có hai gương mặt nào giống hệt nhau.
-date: 2026-12-08
+date: 2026-10-05
 category: lich-su
 imageQuery: Terracotta Army Xian
 tags:

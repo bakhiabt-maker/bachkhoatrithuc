@@ -1,7 +1,7 @@
 ---
 title: "Lũ quét và sạt lở đất: vì sao miền núi ngày càng nguy hiểm?"
 description: Mưa lớn kéo dài làm đất ngấm no nước, mất liên kết và trượt xuống. Phá rừng, xẻ núi làm đường khiến nguy cơ sạt lở tăng mạnh.
-date: 2026-09-27
+date: 2026-07-16
 category: trai-dat
 imageQuery: landslide mountain road
 tags:

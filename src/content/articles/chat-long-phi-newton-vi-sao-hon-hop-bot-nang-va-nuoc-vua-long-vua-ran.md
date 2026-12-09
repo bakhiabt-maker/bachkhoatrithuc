@@ -1,7 +1,7 @@
 ---
 title: "Chất lỏng phi Newton: vì sao hỗn hợp bột năng và nước vừa lỏng vừa rắn?"
 description: Khuấy nhẹ thì nó chảy như nước, đấm mạnh thì nó cứng như đá. Hỗn hợp bột và nước là ví dụ dễ làm nhất về chất lỏng phi Newton.
-date: 2026-12-07
+date: 2026-06-27
 category: khoa-hoc
 imageQuery: oobleck cornstarch non-Newtonian
 tags:

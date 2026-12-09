@@ -1,7 +1,7 @@
 ---
 title: New Horizons và bức ảnh "trái tim" trên Sao Diêm Vương
 description: Năm 2015, sau 9 năm bay, tàu New Horizons lướt qua Sao Diêm Vương và gửi về những hình ảnh đầu tiên. Thế giới băng giá xa xôi hóa ra có núi, sông băng và bầu trời xanh.
-date: 2026-12-08
+date: 2026-06-24
 category: vu-tru
 imageQuery: Pluto New Horizons heart
 tags:

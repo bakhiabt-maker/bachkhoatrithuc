@@ -1,7 +1,7 @@
 ---
 title: Vì sao phi hành gia lơ lửng trên trạm ISS dù trọng lực ở đó vẫn rất mạnh?
 description: Ở độ cao của Trạm Vũ trụ Quốc tế, lực hấp dẫn vẫn còn khoảng 90% so với mặt đất. Vậy tại sao các phi hành gia lại bay lơ lửng? Câu trả lời là họ đang… rơi liên tục.
-date: 2026-12-09
+date: 2026-07-13
 category: vu-tru
 imageQuery: astronauts floating ISS
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Chảo chống dính hoạt động thế nào? Dùng sao cho an toàn?
 description: Lớp phủ chống dính được làm từ một trong những chất trơn nhất thế giới. Nó an toàn ở nhiệt độ nấu thông thường, nhưng cần dùng đúng cách để không bị hỏng.
-date: 2026-12-08
+date: 2026-11-04
 category: khoa-hoc
 imageQuery: non-stick frying pan
 tags:

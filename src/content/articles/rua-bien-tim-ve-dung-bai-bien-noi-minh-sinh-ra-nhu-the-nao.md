@@ -1,7 +1,7 @@
 ---
 title: Rùa biển tìm về đúng bãi biển nơi mình sinh ra như thế nào?
 description: Sau hàng chục năm lang thang trên đại dương, rùa biển cái quay về gần đúng bãi biển nơi nó nở ra để đẻ trứng, nhờ "đọc" từ trường Trái Đất.
-date: 2026-11-26
+date: 2026-11-20
 category: sinh-hoc
 imageQuery: sea turtle hatchlings beach
 tags:

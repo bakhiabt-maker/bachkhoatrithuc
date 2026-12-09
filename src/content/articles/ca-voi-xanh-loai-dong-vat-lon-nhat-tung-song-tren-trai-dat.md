@@ -1,7 +1,7 @@
 ---
 title: Cá voi xanh – loài động vật lớn nhất từng sống trên Trái Đất
 description: Cá voi xanh dài tới khoảng 30 m, nặng có thể hơn 150 tấn, lớn hơn cả khủng long lớn nhất. Vậy mà thức ăn chính của nó là những con nhuyễn thể nhỏ xíu.
-date: 2026-11-12
+date: 2026-10-29
 category: sinh-hoc
 imageQuery: blue whale
 tags:

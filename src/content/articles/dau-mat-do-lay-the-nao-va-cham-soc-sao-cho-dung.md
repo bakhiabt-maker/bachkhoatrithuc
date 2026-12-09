@@ -1,7 +1,7 @@
 ---
 title: "Đau mắt đỏ: lây thế nào và chăm sóc sao cho đúng?"
 description: Đau mắt đỏ (viêm kết mạc) thường bùng phát vào mùa hè – thu, lây rất nhanh trong trường học, gia đình. Phần lớn tự khỏi, nhưng tự ý nhỏ thuốc sai có thể làm bệnh nặng thêm.
-date: 2026-12-09
+date: 2026-10-18
 category: suc-khoe
 imageQuery: conjunctivitis eye
 tags:

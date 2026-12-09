@@ -1,7 +1,7 @@
 ---
 title: Sương mù hình thành như thế nào?
 description: Sương mù thực chất là một đám mây nằm sát mặt đất. Nó xuất hiện khi không khí ẩm bị làm lạnh đến điểm sương, thường vào sáng sớm sau một đêm trời quang.
-date: 2026-12-08
+date: 2026-08-25
 category: trai-dat
 imageQuery: morning fog valley
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Một ngày trên các hành tinh dài bao lâu?
 description: Một ngày trên Sao Mộc chỉ khoảng 10 giờ, còn một ngày trên Sao Kim còn dài hơn cả một năm của nó. Mỗi hành tinh có "đồng hồ" riêng rất khác nhau.
-date: 2026-12-08
+date: 2026-12-01
 category: vu-tru
 imageQuery: solar system planets scale
 tags:

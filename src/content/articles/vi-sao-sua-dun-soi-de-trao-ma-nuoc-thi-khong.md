@@ -1,7 +1,7 @@
 ---
 title: Vì sao sữa đun sôi dễ trào mà nước thì không?
 description: Khi đun sữa, protein và chất béo tạo thành một lớp váng trên mặt, nhốt hơi nước lại thành bọt. Khi bọt phồng lên, sữa trào ra ngoài trong chớp mắt.
-date: 2026-12-07
+date: 2026-07-18
 category: khoa-hoc
 imageQuery: milk boiling over pot
 tags:

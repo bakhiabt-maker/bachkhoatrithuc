@@ -1,7 +1,7 @@
 ---
 title: "Sốt xuất huyết: giai đoạn nguy hiểm nhất là khi... hết sốt"
 description: Nhiều người nghĩ hạ sốt là khỏi bệnh. Với sốt xuất huyết, ngày thứ 3 đến thứ 7, lúc sốt bắt đầu giảm, mới là giai đoạn dễ xảy ra biến chứng nặng nhất.
-date: 2026-12-08
+date: 2026-08-31
 category: suc-khoe
 imageQuery: Aedes aegypti mosquito
 tags:

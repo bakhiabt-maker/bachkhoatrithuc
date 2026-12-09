@@ -1,7 +1,7 @@
 ---
 title: Cholesterol "tốt" và cholesterol "xấu" khác nhau thế nào?
 description: Cholesterol không hoàn toàn là kẻ xấu. Cơ thể cần nó để tạo hormone và màng tế bào. Vấn đề nằm ở tỷ lệ giữa hai loại "xe chở" LDL và HDL.
-date: 2026-12-07
+date: 2026-07-28
 category: suc-khoe
 imageQuery: blood test tubes cholesterol
 tags:

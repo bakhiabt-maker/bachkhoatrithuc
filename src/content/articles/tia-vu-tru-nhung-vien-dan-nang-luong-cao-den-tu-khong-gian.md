@@ -1,7 +1,7 @@
 ---
 title: Tia vũ trụ – những "viên đạn" năng lượng cao đến từ không gian
 description: Mỗi giây, hàng trăm hạt từ vũ trụ xuyên qua cơ thể bạn. Một số tia vũ trụ mang năng lượng lớn gấp hàng triệu lần máy gia tốc mạnh nhất của con người.
-date: 2026-12-08
+date: 2026-10-12
 category: vu-tru
 imageQuery: cosmic ray air shower
 tags:

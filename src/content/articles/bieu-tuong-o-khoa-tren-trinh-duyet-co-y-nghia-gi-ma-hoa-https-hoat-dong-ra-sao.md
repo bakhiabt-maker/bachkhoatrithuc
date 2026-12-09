@@ -1,7 +1,7 @@
 ---
 title: Biểu tượng ổ khóa trên trình duyệt có ý nghĩa gì? Mã hóa HTTPS hoạt động ra sao
 description: HTTPS mã hóa dữ liệu giữa bạn và trang web, để người ở giữa không đọc trộm được. Nhưng ổ khóa không có nghĩa trang web đó đáng tin.
-date: 2026-09-23
+date: 2026-07-02
 category: cong-nghe
 imageQuery: HTTPS padlock address bar
 tags:

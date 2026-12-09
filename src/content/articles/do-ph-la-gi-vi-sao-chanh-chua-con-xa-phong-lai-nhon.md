@@ -1,7 +1,7 @@
 ---
 title: Độ pH là gì? Vì sao chanh chua còn xà phòng lại nhờn?
 description: Thang pH từ 0 đến 14 cho biết một chất có tính axit hay bazơ. Nó quan trọng từ cốc nước chanh, dạ dày ta cho tới đất trồng và đại dương.
-date: 2026-12-08
+date: 2026-09-25
 category: khoa-hoc
 imageQuery: pH scale indicator
 tags:

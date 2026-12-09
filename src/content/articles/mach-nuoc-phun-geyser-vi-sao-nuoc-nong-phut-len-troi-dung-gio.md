@@ -1,7 +1,7 @@
 ---
 title: "Mạch nước phun geyser: vì sao nước nóng phụt lên trời đúng giờ?"
 description: Mạch nước phun Old Faithful ở Yellowstone đã phun lên cao vài chục mét theo nhịp khá đều đặn suốt hơn trăm năm. Đằng sau là một "nồi áp suất" tự nhiên dưới lòng đất.
-date: 2026-12-09
+date: 2026-10-20
 category: trai-dat
 imageQuery: Old Faithful geyser Yellowstone
 tags:

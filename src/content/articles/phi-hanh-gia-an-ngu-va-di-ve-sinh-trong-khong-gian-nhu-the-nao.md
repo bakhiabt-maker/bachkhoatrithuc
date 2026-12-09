@@ -1,7 +1,7 @@
 ---
 title: Phi hành gia ăn, ngủ và đi vệ sinh trong không gian như thế nào?
 description: Trong môi trường không trọng lực, những việc đơn giản nhất như uống nước hay đi vệ sinh cũng cần thiết bị và kỹ năng đặc biệt.
-date: 2026-12-07
+date: 2026-09-18
 category: vu-tru
 imageQuery: astronauts eating International Space Station
 tags:

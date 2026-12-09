@@ -1,7 +1,7 @@
 ---
 title: Việt Nam có tuyết rơi không? Vì sao Sa Pa, Mẫu Sơn đôi khi phủ trắng?
 description: Dù nằm trong vùng nhiệt đới, một số đỉnh núi phía Bắc Việt Nam vẫn có tuyết và băng giá trong những đợt rét đậm. Điều kiện nào khiến điều này xảy ra?
-date: 2026-12-08
+date: 2026-11-03
 category: trai-dat
 imageQuery: Sa Pa snow
 tags:

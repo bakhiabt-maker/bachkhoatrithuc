@@ -1,7 +1,7 @@
 ---
 title: "Trào ngược dạ dày thực quản: vì sao hay ợ chua, nóng rát sau xương ức?"
 description: Khi van giữa dạ dày và thực quản đóng không kín, axit trào ngược lên gây ợ chua, nóng rát. Thay đổi thói quen ăn uống là bước điều trị quan trọng nhất.
-date: 2026-12-09
+date: 2026-09-24
 category: suc-khoe
 imageQuery: heartburn acid reflux
 tags:

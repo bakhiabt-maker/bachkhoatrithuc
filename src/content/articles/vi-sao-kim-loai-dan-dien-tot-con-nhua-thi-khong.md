@@ -1,7 +1,7 @@
 ---
 title: Vì sao kim loại dẫn điện tốt còn nhựa thì không?
 description: Trong kim loại có một "biển electron" tự do di chuyển, sẵn sàng tạo thành dòng điện. Nhựa, gỗ, cao su giữ electron rất chặt nên gần như không dẫn điện.
-date: 2026-12-09
+date: 2026-12-01
 category: khoa-hoc
 imageQuery: copper wire electrical cable
 tags:

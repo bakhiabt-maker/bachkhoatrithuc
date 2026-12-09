@@ -1,7 +1,7 @@
 ---
 title: Thác Bản Giốc – thác nước hùng vĩ trên biên giới Việt – Trung
 description: Thác Bản Giốc ở Cao Bằng đổ xuống thành ba tầng trắng xóa, là một trong những thác nước biên giới lớn nhất thế giới. Nó được tạo nên từ dòng sông Quây Sơn chảy qua vùng núi đá vôi.
-date: 2026-12-07
+date: 2026-07-11
 category: trai-dat
 imageQuery: Ban Gioc waterfall
 tags:

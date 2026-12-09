@@ -1,7 +1,7 @@
 ---
 title: "Quang Trung đại phá quân Thanh: thần tốc giải phóng Thăng Long dịp Tết Kỷ Dậu 1789"
 description: Chỉ trong khoảng năm ngày đêm đầu xuân 1789, đạo quân của vua Quang Trung đánh tan hàng vạn quân Thanh, tiến vào Thăng Long ngày mùng 5 Tết.
-date: 2026-12-09
+date: 2026-08-02
 category: lich-su
 imageQuery: Dong Da mound Hanoi
 tags:

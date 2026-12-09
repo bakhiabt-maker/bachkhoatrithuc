@@ -1,7 +1,7 @@
 ---
 title: Kim tự tháp không phải do nô lệ xây? Bằng chứng từ làng công nhân Giza
 description: Khảo cổ học phát hiện làng công nhân, lò bánh mì và mộ phần trang trọng gần Giza, cho thấy những người xây kim tự tháp là lao động được trả công.
-date: 2026-10-21
+date: 2026-09-13
 category: lich-su
 imageQuery: Giza workers village
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Sao Hải Vương – hành tinh được tìm thấy bằng toán học
 description: Sao Hải Vương là hành tinh duy nhất được "nhìn thấy" trên giấy trước khi quan sát bằng kính thiên văn. Đây cũng là nơi có gió mạnh nhất Hệ Mặt Trời.
-date: 2026-12-09
+date: 2026-06-30
 category: vu-tru
 imageQuery: Neptune Voyager 2
 tags:

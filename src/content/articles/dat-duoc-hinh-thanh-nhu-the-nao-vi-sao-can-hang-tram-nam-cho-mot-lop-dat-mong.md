@@ -1,7 +1,7 @@
 ---
 title: Đất được hình thành như thế nào? Vì sao cần hàng trăm năm cho một lớp đất mỏng?
 description: Lớp đất dưới chân ta là kết quả của đá vỡ vụn, sinh vật và khí hậu tác động qua rất nhiều năm. Có nơi cần hàng trăm năm mới tạo được vài centimet đất.
-date: 2026-12-07
+date: 2026-10-04
 category: trai-dat
 imageQuery: soil profile horizons
 tags:

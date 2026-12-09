@@ -1,7 +1,7 @@
 ---
 title: Con gà có thực sự là hậu duệ của khủng long?
 description: Các nhà khoa học xếp chim vào nhóm khủng long chân thú, cùng họ hàng với khủng long bạo chúa T. rex. Nói cách khác, khủng long chưa tuyệt chủng hoàn toàn.
-date: 2026-12-08
+date: 2026-08-13
 category: sinh-hoc
 imageQuery: Archaeopteryx fossil
 tags:

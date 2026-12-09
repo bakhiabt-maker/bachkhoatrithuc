@@ -1,7 +1,7 @@
 ---
 title: "Núi lửa phun trào: điều gì diễn ra dưới lòng đất?"
 description: Bên dưới mỗi ngọn núi lửa là một buồng magma nóng hơn 1.000°C. Khí bị nén trong đó quyết định núi lửa chảy dung nham êm ả hay nổ tung dữ dội.
-date: 2026-09-24
+date: 2026-07-14
 category: trai-dat
 imageQuery: volcano eruption lava
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Thác Niagara – dòng thác "đi lùi" và từng bị tắt nước
 description: Thác Niagara trên biên giới Mỹ – Canada đã lùi khoảng 11 km kể từ khi hình thành. Năm 1969, người ta còn cho "tắt" một phần thác để kiểm tra đá.
-date: 2026-12-07
+date: 2026-07-30
 category: trai-dat
 imageQuery: Niagara Falls
 tags:

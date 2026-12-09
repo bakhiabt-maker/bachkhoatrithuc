@@ -1,7 +1,7 @@
 ---
 title: Trong vũ trụ có nghe được âm thanh không?
 description: Phim ảnh hay cho tàu vũ trụ nổ "ầm" giữa không gian, nhưng thực tế vũ trụ gần như im lặng tuyệt đối. Lý do nằm ở bản chất của âm thanh.
-date: 2026-12-08
+date: 2026-12-09
 category: khoa-hoc
 imageQuery: sound wave oscilloscope
 tags:

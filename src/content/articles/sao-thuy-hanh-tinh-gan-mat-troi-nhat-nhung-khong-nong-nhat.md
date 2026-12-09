@@ -1,7 +1,7 @@
 ---
 title: "Sao Thủy: hành tinh gần Mặt Trời nhất nhưng không nóng nhất"
 description: Sao Thủy có ngày dài hơn năm, nhiệt độ dao động từ khoảng 430°C đến −180°C, và có băng trong các hố va chạm ở cực.
-date: 2026-12-07
+date: 2026-12-09
 category: vu-tru
 imageQuery: Mercury planet MESSENGER
 tags:

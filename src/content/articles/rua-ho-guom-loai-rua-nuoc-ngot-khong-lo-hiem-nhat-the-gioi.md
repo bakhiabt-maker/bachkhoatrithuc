@@ -1,7 +1,7 @@
 ---
 title: Rùa Hồ Gươm – loài rùa nước ngọt khổng lồ hiếm nhất thế giới
 description: Cụ Rùa Hồ Gươm thuộc loài giải Sin-hoe, loài rùa mai mềm khổng lồ có thể dài hơn 1 m. Sau khi cụ rùa mất năm 2016, cả thế giới chỉ còn rất ít cá thể được biết.
-date: 2026-12-07
+date: 2026-10-27
 category: sinh-hoc
 imageQuery: Yangtze giant softshell turtle
 tags:

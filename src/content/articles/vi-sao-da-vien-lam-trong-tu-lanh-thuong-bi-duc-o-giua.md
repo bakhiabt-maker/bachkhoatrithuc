@@ -1,7 +1,7 @@
 ---
 title: Vì sao đá viên làm trong tủ lạnh thường bị đục ở giữa?
 description: Đá viên ở nhà hay có lõi trắng đục, trong khi đá ở quán bar lại trong suốt như pha lê. Bí mật nằm ở bọt khí và cách nước đóng băng.
-date: 2026-12-09
+date: 2026-08-01
 category: kham-pha
 imageQuery: ice cubes
 tags:

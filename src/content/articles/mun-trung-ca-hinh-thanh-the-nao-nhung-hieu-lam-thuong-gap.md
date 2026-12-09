@@ -1,7 +1,7 @@
 ---
 title: Mụn trứng cá hình thành thế nào? Những hiểu lầm thường gặp
 description: Khoảng 85% người từ 12 đến 24 tuổi từng bị mụn trứng cá. Mụn không phải do "bẩn" hay "nóng gan", và nặn mụn sai cách có thể để lại sẹo suốt đời.
-date: 2026-12-08
+date: 2026-10-08
 category: suc-khoe
 imageQuery: acne vulgaris
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Nhận diện khuôn mặt trên điện thoại hoạt động ra sao?
 description: Một số điện thoại chiếu hàng chục nghìn chấm hồng ngoại để dựng bản đồ 3D khuôn mặt, nên không bị đánh lừa bởi một tấm ảnh.
-date: 2026-10-22
+date: 2026-08-19
 category: cong-nghe
 imageQuery: facial recognition system
 tags:

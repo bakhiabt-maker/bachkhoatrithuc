@@ -1,7 +1,7 @@
 ---
 title: Trứng gà vỏ nâu và vỏ trắng, loại nào bổ hơn?
 description: Nhiều người tin trứng vỏ nâu bổ hơn trứng vỏ trắng. Thực tế, màu vỏ chỉ phụ thuộc vào giống gà, còn dinh dưỡng gần như không khác biệt.
-date: 2026-12-09
+date: 2026-06-25
 category: kham-pha
 imageQuery: brown and white chicken eggs
 tags:

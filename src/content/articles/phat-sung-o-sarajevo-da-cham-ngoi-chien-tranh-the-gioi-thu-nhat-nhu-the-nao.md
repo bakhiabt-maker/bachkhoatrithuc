@@ -1,7 +1,7 @@
 ---
 title: Phát súng ở Sarajevo đã châm ngòi Chiến tranh Thế giới thứ nhất như thế nào?
 description: Ngày 28/6/1914, Thái tử Áo – Hung bị ám sát ở Sarajevo. Hệ thống liên minh chằng chịt đã biến một vụ ám sát thành cuộc chiến cướp đi hàng triệu sinh mạng.
-date: 2026-12-07
+date: 2026-08-18
 category: lich-su
 imageQuery: Sarajevo assassination 1914
 tags:

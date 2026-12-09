@@ -1,7 +1,7 @@
 ---
 title: Vì sao con tàu bằng thép nặng hàng nghìn tấn vẫn nổi?
 description: Một chiếc đinh sắt chìm ngay, nhưng con tàu thép khổng lồ lại nổi. Bí mật nằm ở nguyên lý Archimedes và hình dạng thân tàu.
-date: 2026-12-04
+date: 2026-11-15
 category: khoa-hoc
 imageQuery: container ship
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao chúng ta không thể tự cù lét chính mình?
 description: Não bộ dự đoán được cảm giác do chính tay mình tạo ra, nên "giảm âm lượng" cảm giác đó. Bất ngờ là yếu tố quan trọng của cù lét.
-date: 2026-11-30
+date: 2026-11-26
 category: kham-pha
 imageQuery: tickling laughter
 tags:

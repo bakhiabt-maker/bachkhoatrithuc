@@ -1,7 +1,7 @@
 ---
 title: Vì sao chạm vào kim loại thấy lạnh hơn gỗ dù cùng nhiệt độ?
 description: Một chiếc thìa kim loại và một chiếc thìa gỗ để trong cùng căn phòng có nhiệt độ như nhau. Nhưng da ta không đo nhiệt độ, mà đo tốc độ mất nhiệt.
-date: 2026-11-21
+date: 2026-10-19
 category: khoa-hoc
 imageQuery: metal and wooden spoons
 tags:

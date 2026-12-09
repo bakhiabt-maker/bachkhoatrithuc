@@ -1,7 +1,7 @@
 ---
 title: Bà Triệu – "muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ"
 description: Năm 248, người con gái đất Cửu Chân Triệu Thị Trinh dựng cờ khởi nghĩa chống quân Đông Ngô. Câu nói bất hủ của bà trở thành biểu tượng cho ý chí của phụ nữ Việt.
-date: 2026-12-09
+date: 2026-09-19
 category: lich-su
 imageQuery: Ba Trieu temple Thanh Hoa
 tags:

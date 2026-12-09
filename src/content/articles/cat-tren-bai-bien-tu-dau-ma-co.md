@@ -1,7 +1,7 @@
 ---
 title: Cát trên bãi biển từ đâu mà có?
 description: Mỗi hạt cát là một mảnh vụn của núi đá, vỏ sò hay san hô đã trải qua hành trình dài hàng nghìn năm. Màu cát kể lại câu chuyện về nguồn gốc của nó.
-date: 2026-12-08
+date: 2026-09-21
 category: trai-dat
 imageQuery: sand grains macro
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Bụi từ sa mạc Sahara bay qua Đại Tây Dương "bón phân" cho rừng Amazon
 description: Mỗi năm, hàng trăm triệu tấn bụi Sahara bị gió thổi bay qua Đại Tây Dương. Một phần rơi xuống rừng Amazon, mang theo phốt pho – loại dưỡng chất quý giá với khu rừng.
-date: 2026-12-08
+date: 2026-11-11
 category: trai-dat
 imageQuery: Saharan dust Atlantic satellite
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Bếp từ nấu nóng nồi mà mặt bếp không nóng đỏ – bí mật là gì?
 description: Bếp từ không tự nóng lên để truyền nhiệt như bếp gas. Nó dùng từ trường biến đổi để làm chính đáy nồi tự sinh nhiệt.
-date: 2026-12-09
+date: 2026-08-21
 category: cong-nghe
 imageQuery: induction cooktop
 tags:

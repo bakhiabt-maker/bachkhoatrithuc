@@ -1,7 +1,7 @@
 ---
 title: "Sức căng bề mặt: vì sao con gọng vó đi được trên mặt nước?"
 description: Kim khâu có thể nổi trên nước, giọt nước tròn như hạt ngọc, côn trùng chạy trên mặt ao. Tất cả nhờ một "lớp màng" vô hình gọi là sức căng bề mặt.
-date: 2026-12-09
+date: 2026-12-06
 category: khoa-hoc
 imageQuery: water strider insect
 tags:

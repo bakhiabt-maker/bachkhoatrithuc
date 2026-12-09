@@ -1,7 +1,7 @@
 ---
 title: Blockchain là gì? Giải thích dễ hiểu cho người mới
 description: Blockchain là một cuốn sổ cái được chép ra hàng nghìn bản và khóa bằng mật mã, khiến việc sửa đổi lịch sử gần như không thể.
-date: 2026-11-10
+date: 2026-09-30
 category: cong-nghe
 imageQuery: blockchain concept
 tags:

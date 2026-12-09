@@ -1,7 +1,7 @@
 ---
 title: Rãnh Mariana sâu đến mức nào?
 description: Điểm sâu nhất đại dương ở rãnh Mariana sâu gần 11 km. Nếu đặt đỉnh Everest xuống đó, đỉnh núi vẫn còn cách mặt nước hơn 2 km.
-date: 2026-12-02
+date: 2026-12-04
 category: kham-pha
 imageQuery: Mariana Trench Challenger Deep
 tags:

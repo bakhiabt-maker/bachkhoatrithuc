@@ -1,7 +1,7 @@
 ---
 title: Đèn giao thông ra đời thế nào và vì sao lại là đỏ, vàng, xanh?
 description: Chiếc đèn giao thông đầu tiên trên thế giới chạy bằng khí đốt và từng phát nổ. Từ đó đến nay, hệ thống ba màu đã thay đổi thế nào để điều khiển hàng triệu ngã tư?
-date: 2026-12-08
+date: 2026-09-04
 category: cong-nghe
 imageQuery: traffic light
 tags:

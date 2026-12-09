@@ -1,7 +1,7 @@
 ---
 title: Io – thế giới núi lửa dữ dội nhất Hệ Mặt Trời
 description: Mặt trăng Io của Sao Mộc có hơn 400 núi lửa đang hoạt động, phun dung nham và lưu huỳnh lên cao hàng trăm km. Nguồn năng lượng đến từ lực "nhào nặn" của Sao Mộc.
-date: 2026-12-08
+date: 2026-07-21
 category: vu-tru
 imageQuery: Io Jupiter moon volcano
 tags:

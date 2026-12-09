@@ -1,7 +1,7 @@
 ---
 title: Kim cương được hình thành như thế nào?
 description: Kim cương hình thành ở độ sâu khoảng 150–200 km dưới lòng đất, nơi carbon bị nén dưới áp suất và nhiệt độ cực lớn, rồi được núi lửa đưa lên.
-date: 2026-10-26
+date: 2026-09-13
 category: trai-dat
 imageQuery: rough diamond kimberlite
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Sao chổi là gì và vì sao có đuôi?
 description: Sao chổi là những "quả cầu tuyết bẩn" từ rìa Hệ Mặt Trời. Khi đến gần Mặt Trời, chúng bốc hơi và vươn những chiếc đuôi dài hàng triệu kilômét.
-date: 2026-09-21
+date: 2026-07-02
 category: vu-tru
 imageQuery: Comet Hale-Bopp
 tags:

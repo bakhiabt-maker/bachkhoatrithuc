@@ -1,7 +1,7 @@
 ---
 title: Vì sao chụp ảnh có đèn flash, mắt người lại bị đỏ?
 description: Hiện tượng "mắt đỏ" trong ảnh không phải lỗi máy ảnh. Đó là ánh sáng flash phản chiếu từ lớp mạch máu phía sau võng mạc.
-date: 2026-12-08
+date: 2026-10-04
 category: kham-pha
 imageQuery: red-eye effect
 tags:

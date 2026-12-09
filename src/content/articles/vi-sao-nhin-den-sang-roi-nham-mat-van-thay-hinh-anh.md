@@ -1,7 +1,7 @@
 ---
 title: Vì sao nhìn đèn sáng rồi nhắm mắt vẫn thấy hình ảnh?
 description: Hình ảnh "ma" còn lưu lại sau khi nhìn vật sáng gọi là dư ảnh. Nó xuất hiện vì các tế bào cảm nhận ánh sáng trong mắt bị "mỏi" tạm thời.
-date: 2026-12-09
+date: 2026-09-02
 category: kham-pha
 imageQuery: afterimage optical illusion
 tags:

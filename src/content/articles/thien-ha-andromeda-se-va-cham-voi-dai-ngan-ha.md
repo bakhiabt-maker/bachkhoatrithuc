@@ -1,7 +1,7 @@
 ---
 title: Thiên hà Andromeda sẽ va chạm với Dải Ngân Hà?
 description: Andromeda đang lao về phía chúng ta với tốc độ khoảng 110 km/s. Một cuộc "hợp nhất" thiên hà có thể xảy ra sau vài tỷ năm, nhưng các ngôi sao gần như không đụng nhau.
-date: 2026-12-08
+date: 2026-07-16
 category: vu-tru
 imageQuery: Andromeda Galaxy
 tags:

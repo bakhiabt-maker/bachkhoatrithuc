@@ -1,7 +1,7 @@
 ---
 title: Chuột chũi trụi lông – loài vật gần như không biết già
 description: Trông xấu xí với làn da nhăn nheo và hàm răng to, chuột chũi trụi lông lại sống lâu gấp nhiều lần các loài gặm nhấm khác và hiếm khi bị ung thư.
-date: 2026-12-07
+date: 2026-07-17
 category: sinh-hoc
 imageQuery: naked mole-rat
 tags:

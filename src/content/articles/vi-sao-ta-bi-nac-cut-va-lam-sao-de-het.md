@@ -1,7 +1,7 @@
 ---
 title: Vì sao ta bị nấc cụt và làm sao để hết?
 description: Nấc cụt là do cơ hoành co thắt đột ngột, rồi dây thanh đóng sập lại tạo tiếng "hức". Phần lớn tự hết sau vài phút.
-date: 2026-11-17
+date: 2026-11-01
 category: suc-khoe
 imageQuery: diaphragm anatomy
 tags:

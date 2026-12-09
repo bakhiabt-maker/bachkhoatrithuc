@@ -1,7 +1,7 @@
 ---
 title: Mực nước biển dâng nhanh đến mức nào và ảnh hưởng gì tới Việt Nam?
 description: Mực nước biển toàn cầu đã dâng khoảng 20 cm từ năm 1900 và đang tăng ngày càng nhanh. Đồng bằng sông Cửu Long là một trong những vùng dễ tổn thương nhất thế giới.
-date: 2026-12-08
+date: 2026-07-24
 category: trai-dat
 imageQuery: sea level rise coastal flooding
 tags:

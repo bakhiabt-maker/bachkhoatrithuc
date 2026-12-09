@@ -1,7 +1,7 @@
 ---
 title: Stonehenge được dựng lên để làm gì?
 description: Những khối đá nặng hàng chục tấn đứng giữa đồng cỏ nước Anh từ khoảng 5.000 năm trước. Chúng thẳng hàng với Mặt Trời ngày hạ chí và đông chí.
-date: 2026-12-07
+date: 2026-09-05
 category: lich-su
 imageQuery: Stonehenge sunset
 tags:

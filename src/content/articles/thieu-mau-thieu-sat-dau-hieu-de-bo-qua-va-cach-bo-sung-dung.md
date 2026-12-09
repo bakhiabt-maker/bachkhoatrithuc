@@ -1,7 +1,7 @@
 ---
 title: "Thiếu máu thiếu sắt: dấu hiệu dễ bỏ qua và cách bổ sung đúng"
 description: Mệt mỏi, da xanh, móng tay giòn, hay chóng mặt có thể là dấu hiệu thiếu máu do thiếu sắt, tình trạng rất phổ biến ở phụ nữ và trẻ em.
-date: 2026-12-09
+date: 2026-09-30
 category: suc-khoe
 imageQuery: iron deficiency anemia
 tags:

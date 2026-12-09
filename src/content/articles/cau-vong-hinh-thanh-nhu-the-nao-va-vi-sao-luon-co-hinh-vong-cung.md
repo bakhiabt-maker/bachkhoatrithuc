@@ -1,7 +1,7 @@
 ---
 title: Cầu vồng hình thành như thế nào và vì sao luôn có hình vòng cung?
 description: Cầu vồng là ánh sáng Mặt Trời bị khúc xạ, phản xạ và tán sắc qua hàng triệu giọt nước. Mỗi người nhìn thấy một cầu vồng của riêng mình.
-date: 2026-10-28
+date: 2026-09-09
 category: khoa-hoc
 imageQuery: double rainbow
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao Mặt Trăng luôn quay một mặt về phía Trái Đất?
 description: Dù tự quay quanh trục, Mặt Trăng luôn hướng cùng một mặt về phía chúng ta. Nguyên nhân là hiện tượng khóa thủy triều.
-date: 2026-10-31
+date: 2026-09-23
 category: vu-tru
 imageQuery: Moon near side full moon
 tags:

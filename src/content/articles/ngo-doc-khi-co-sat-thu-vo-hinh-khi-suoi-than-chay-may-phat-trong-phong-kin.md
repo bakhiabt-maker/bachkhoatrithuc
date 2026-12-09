@@ -1,7 +1,7 @@
 ---
 title: 'Ngộ độc khí CO: "sát thủ vô hình" khi sưởi than, chạy máy phát trong phòng kín'
 description: Khí CO không màu, không mùi, có thể gây tử vong cả gia đình trong lúc ngủ. Mỗi mùa đông, nhiều thảm kịch xảy ra chỉ vì một lò than sưởi ấm trong phòng đóng kín.
-date: 2026-12-07
+date: 2026-12-05
 category: suc-khoe
 imageQuery: carbon monoxide detector
 tags:

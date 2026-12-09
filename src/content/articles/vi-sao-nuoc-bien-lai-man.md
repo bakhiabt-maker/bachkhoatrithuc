@@ -1,7 +1,7 @@
 ---
 title: Vì sao nước biển lại mặn?
 description: Mỗi lít nước biển chứa khoảng 35 gam muối. Lượng muối khổng lồ ấy đến từ đá trên đất liền, từ miệng núi lửa dưới đáy biển và hàng trăm triệu năm tích tụ.
-date: 2026-10-10
+date: 2026-08-12
 category: trai-dat
 imageQuery: salt evaporation ponds
 tags:

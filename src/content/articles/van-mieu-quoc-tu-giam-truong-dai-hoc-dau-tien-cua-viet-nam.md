@@ -1,7 +1,7 @@
 ---
 title: "Văn Miếu – Quốc Tử Giám: trường đại học đầu tiên của Việt Nam"
 description: Văn Miếu được xây năm 1070, Quốc Tử Giám lập năm 1076. 82 tấm bia tiến sĩ ở đây đã được UNESCO ghi danh là Di sản tư liệu thế giới.
-date: 2026-10-27
+date: 2026-09-27
 category: lich-su
 imageQuery: Temple of Literature Hanoi
 tags:

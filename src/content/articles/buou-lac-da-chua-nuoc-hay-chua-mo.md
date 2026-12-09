@@ -1,7 +1,7 @@
 ---
 title: Bướu lạc đà chứa nước hay chứa mỡ?
 description: Nhiều người tin bướu lạc đà là bình chứa nước. Thực ra nó chứa mỡ, còn bí quyết sống sót trong sa mạc nằm ở máu, thận và cả lỗ mũi của chúng.
-date: 2026-12-08
+date: 2026-06-23
 category: sinh-hoc
 imageQuery: dromedary camel desert
 tags:

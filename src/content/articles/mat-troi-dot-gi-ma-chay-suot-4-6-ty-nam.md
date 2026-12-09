@@ -1,7 +1,7 @@
 ---
 title: Mặt Trời "đốt" gì mà cháy suốt 4,6 tỷ năm?
 description: Mặt Trời không cháy như ngọn lửa. Trong lõi, hydro được tổng hợp thành heli qua phản ứng nhiệt hạch, mỗi giây biến khoảng 4 triệu tấn vật chất thành năng lượng.
-date: 2026-09-24
+date: 2026-07-05
 category: vu-tru
 imageQuery: Sun SDO solar flare
 tags:

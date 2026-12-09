@@ -1,7 +1,7 @@
 ---
 title: Nồi áp suất nấu chín thức ăn nhanh hơn bằng cách nào?
 description: Trong nồi áp suất, nước sôi ở khoảng 120°C thay vì 100°C. Chỉ thêm 20 độ nhưng thời gian ninh hầm có thể rút ngắn còn một phần ba.
-date: 2026-12-09
+date: 2026-08-03
 category: khoa-hoc
 imageQuery: pressure cooker
 tags:

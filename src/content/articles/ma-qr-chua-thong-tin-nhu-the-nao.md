@@ -1,7 +1,7 @@
 ---
 title: Mã QR chứa thông tin như thế nào?
 description: Mã QR được một kỹ sư Nhật Bản tạo ra năm 1994 để theo dõi linh kiện ô tô. Các ô vuông đen trắng mã hóa dữ liệu kèm cơ chế tự sửa lỗi.
-date: 2026-12-07
+date: 2026-12-09
 category: cong-nghe
 imageQuery: QR code
 tags:

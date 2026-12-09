@@ -1,7 +1,7 @@
 ---
 title: Cá vàng chỉ nhớ được 3 giây? Sự thật bất ngờ
 description: Lời đồn cá vàng có trí nhớ 3 giây đã bị khoa học bác bỏ. Thí nghiệm cho thấy cá vàng có thể nhớ hàng tháng và học được cả mẹo nhỏ.
-date: 2026-12-09
+date: 2026-12-03
 category: sinh-hoc
 imageQuery: goldfish aquarium
 tags:

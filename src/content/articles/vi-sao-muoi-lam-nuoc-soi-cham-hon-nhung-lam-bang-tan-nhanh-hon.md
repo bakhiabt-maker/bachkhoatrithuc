@@ -1,7 +1,7 @@
 ---
 title: Vì sao muối làm nước sôi chậm hơn nhưng làm băng tan nhanh hơn?
 description: Hòa tan muối vào nước làm tăng nhiệt độ sôi và hạ nhiệt độ đông đặc. Đó là lý do người ta rải muối lên đường băng ở xứ lạnh.
-date: 2026-09-29
+date: 2026-07-15
 category: khoa-hoc
 imageQuery: rock salt road ice
 tags:

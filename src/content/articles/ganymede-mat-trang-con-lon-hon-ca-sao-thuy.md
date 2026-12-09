@@ -1,7 +1,7 @@
 ---
 title: Ganymede – mặt trăng còn lớn hơn cả Sao Thủy
 description: Ganymede của Sao Mộc là mặt trăng lớn nhất Hệ Mặt Trời và là mặt trăng duy nhất có từ trường riêng. Dưới lớp băng có thể là một đại dương nước mặn.
-date: 2026-12-09
+date: 2026-11-23
 category: vu-tru
 imageQuery: Ganymede Juno
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao Sao Hỏa có màu đỏ?
 description: Sao Hỏa được gọi là "hành tinh đỏ" từ thời cổ đại. Màu đỏ ấy đến từ lớp bụi chứa oxit sắt – nói nôm na là cả hành tinh bị "gỉ sét".
-date: 2026-12-08
+date: 2026-09-15
 category: vu-tru
 imageQuery: Mars true color
 tags:

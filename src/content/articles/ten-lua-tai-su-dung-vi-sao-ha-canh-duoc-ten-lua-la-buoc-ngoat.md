@@ -1,7 +1,7 @@
 ---
 title: "Tên lửa tái sử dụng: vì sao hạ cánh được tên lửa là bước ngoặt?"
 description: Từng tầng tên lửa chỉ dùng một lần rồi bỏ đi. Việc thu hồi và bay lại tầng đẩy đã làm chi phí đưa hàng lên quỹ đạo giảm mạnh.
-date: 2026-12-07
+date: 2026-07-08
 category: vu-tru
 imageQuery: Falcon 9 first stage landing
 tags:

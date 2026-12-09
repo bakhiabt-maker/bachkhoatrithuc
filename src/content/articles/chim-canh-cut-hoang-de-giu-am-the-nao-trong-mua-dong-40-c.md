@@ -1,7 +1,7 @@
 ---
 title: Chim cánh cụt hoàng đế giữ ấm thế nào trong mùa đông -40°C?
 description: Giữa mùa đông Nam Cực, chim cánh cụt hoàng đế bố đứng ấp trứng suốt hai tháng không ăn. Chúng sống sót nhờ bộ lông đặc biệt và chiến thuật "đứng chụm".
-date: 2026-12-08
+date: 2026-09-25
 category: sinh-hoc
 imageQuery: emperor penguin huddle
 tags:

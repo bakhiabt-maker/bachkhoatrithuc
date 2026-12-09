@@ -1,7 +1,7 @@
 ---
 title: Thời gian có thật sự trôi chậm hơn khi bạn di chuyển nhanh?
 description: Thuyết tương đối của Einstein nói rằng thời gian không giống nhau với mọi người. Điều nghe như khoa học viễn tưởng này được kiểm chứng mỗi ngày, kể cả trong GPS.
-date: 2026-12-08
+date: 2026-10-01
 category: khoa-hoc
 imageQuery: Albert Einstein 1921
 tags:

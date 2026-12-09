@@ -1,7 +1,7 @@
 ---
 title: Sao la – "kỳ lân châu Á" bí ẩn của Việt Nam
 description: Sao la được giới khoa học phát hiện năm 1992 ở Vũ Quang (Hà Tĩnh). Đến nay, chưa nhà khoa học nào nhìn thấy sao la trong tự nhiên.
-date: 2026-11-28
+date: 2026-11-22
 category: sinh-hoc
 imageQuery: saola Pseudoryx nghetinhensis
 tags:

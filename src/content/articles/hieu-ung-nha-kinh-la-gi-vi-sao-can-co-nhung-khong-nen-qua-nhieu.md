@@ -1,7 +1,7 @@
 ---
 title: Hiệu ứng nhà kính là gì? Vì sao cần có, nhưng không nên quá nhiều?
 description: Không có hiệu ứng nhà kính, Trái Đất sẽ lạnh khoảng −18°C. Nhưng khi khí nhà kính tăng quá mức, hành tinh nóng lên nhanh chóng.
-date: 2026-11-11
+date: 2026-10-23
 category: trai-dat
 imageQuery: greenhouse effect diagram
 tags:

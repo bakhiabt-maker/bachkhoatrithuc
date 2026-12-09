@@ -1,7 +1,7 @@
 ---
 title: Vì sao tháng Hai chỉ có 28 ngày và cứ 4 năm lại có ngày 29?
 description: Tháng Hai "thiệt thòi" nhất trong năm là do lịch sử lịch La Mã cổ, còn ngày 29/2 xuất hiện vì Trái Đất quay quanh Mặt Trời mất khoảng 365,2422 ngày chứ không tròn 365.
-date: 2026-12-09
+date: 2026-11-10
 category: kham-pha
 imageQuery: calendar February
 tags:

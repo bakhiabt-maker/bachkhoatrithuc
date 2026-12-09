@@ -1,7 +1,7 @@
 ---
 title: Vì sao tiếng móng tay cào bảng lại khiến ta "sởn gai ốc"?
 description: Tiếng móng tay cào trên bảng đen nằm trong nhóm âm thanh khó chịu nhất với tai người. Các nhà khoa học cho rằng ống tai của chúng ta đã khuếch đại chính dải tần số đó.
-date: 2026-12-08
+date: 2026-07-27
 category: kham-pha
 imageQuery: chalkboard blackboard
 tags:

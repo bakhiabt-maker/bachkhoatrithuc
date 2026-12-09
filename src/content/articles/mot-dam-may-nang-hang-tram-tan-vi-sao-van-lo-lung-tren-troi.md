@@ -1,7 +1,7 @@
 ---
 title: Một đám mây nặng hàng trăm tấn, vì sao vẫn lơ lửng trên trời?
 description: Một đám mây tích nhỏ có thể chứa hàng trăm tấn nước. Bí mật nằm ở những giọt nước siêu nhỏ và luồng khí nâng đỡ.
-date: 2026-10-25
+date: 2026-09-07
 category: khoa-hoc
 imageQuery: cumulus clouds
 tags:

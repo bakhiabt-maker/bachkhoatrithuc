@@ -1,7 +1,7 @@
 ---
 title: Thực tế ảo (VR) và thực tế tăng cường (AR) khác nhau thế nào?
 description: VR đưa bạn vào một thế giới hoàn toàn ảo, còn AR đặt các vật thể ảo lên thế giới thật. Cả hai đều phải đánh lừa bộ não bằng cách theo dõi chuyển động cực nhanh.
-date: 2026-12-07
+date: 2026-11-25
 category: cong-nghe
 imageQuery: virtual reality headset
 tags:

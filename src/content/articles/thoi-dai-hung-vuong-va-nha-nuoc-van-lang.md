@@ -1,7 +1,7 @@
 ---
 title: Thời đại Hùng Vương và nhà nước Văn Lang
 description: Nhà nước Văn Lang của các vua Hùng được coi là nhà nước đầu tiên của người Việt, gắn với văn hóa Đông Sơn rực rỡ và tín ngưỡng thờ cúng Hùng Vương.
-date: 2026-12-07
+date: 2026-10-02
 category: lich-su
 imageQuery: Dong Son bronze drum
 tags:

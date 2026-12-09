@@ -1,7 +1,7 @@
 ---
 title: Vì sao chim đậu trên dây điện mà không bị giật?
 description: Dòng điện chỉ chạy qua cơ thể khi có chênh lệch điện áp. Chim đậu trên một sợi dây thì hai chân có cùng điện thế nên không có dòng điện đi qua.
-date: 2026-09-29
+date: 2026-07-19
 category: kham-pha
 imageQuery: birds on power line
 tags:

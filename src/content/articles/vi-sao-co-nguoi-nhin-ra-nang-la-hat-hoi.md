@@ -1,7 +1,7 @@
 ---
 title: Vì sao có người nhìn ra nắng là hắt hơi?
 description: Khoảng 1/4 dân số hắt hơi khi đột ngột nhìn ra ánh sáng mạnh. Hiện tượng di truyền này có tên vui là "hội chứng ACHOO".
-date: 2026-10-29
+date: 2026-09-18
 category: kham-pha
 imageQuery: sneezing
 tags:

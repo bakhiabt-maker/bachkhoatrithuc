@@ -1,7 +1,7 @@
 ---
 title: Ngủ trưa bao lâu là tốt nhất?
 description: Một giấc ngủ trưa ngắn 10–20 phút giúp tỉnh táo và làm việc hiệu quả hơn. Ngủ quá lâu lại dễ khiến bạn uể oải, đau đầu khi thức dậy.
-date: 2026-12-08
+date: 2026-09-16
 category: suc-khoe
 imageQuery: afternoon nap
 tags:

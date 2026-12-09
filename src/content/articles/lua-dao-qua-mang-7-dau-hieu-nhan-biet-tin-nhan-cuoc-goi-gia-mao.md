@@ -1,7 +1,7 @@
 ---
 title: "Lừa đảo qua mạng: 7 dấu hiệu nhận biết tin nhắn, cuộc gọi giả mạo"
 description: Kẻ gian giả danh ngân hàng, công an, nhà mạng, người thân để chiếm đoạt tiền. Nhận ra những dấu hiệu chung giúp bạn tránh bẫy.
-date: 2026-12-08
+date: 2026-10-16
 category: cong-nghe
 imageQuery: phishing
 tags:

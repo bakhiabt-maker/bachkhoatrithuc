@@ -1,7 +1,7 @@
 ---
 title: Thú mỏ vịt – loài vật kỳ lạ đến mức từng bị nghi là hàng giả
 description: Mỏ như vịt, đuôi như hải ly, đẻ trứng nhưng nuôi con bằng sữa, con đực có cựa độc. Thú mỏ vịt khiến các nhà khoa học châu Âu từng tưởng là trò lừa bịp.
-date: 2026-12-08
+date: 2026-09-22
 category: sinh-hoc
 imageQuery: platypus
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Rắn hổ mang chúa – loài rắn độc dài nhất thế giới
 description: Rắn hổ mang chúa có thể dài hơn 5 m, ngẩng cao đầu ngang tầm mắt người và chuyên săn bắt các loài rắn khác. Đây cũng là loài rắn duy nhất xây tổ cho trứng.
-date: 2026-12-07
+date: 2026-10-21
 category: sinh-hoc
 imageQuery: king cobra
 tags:

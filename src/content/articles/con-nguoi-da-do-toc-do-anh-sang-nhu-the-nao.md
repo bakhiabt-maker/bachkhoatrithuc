@@ -1,7 +1,7 @@
 ---
 title: Con người đã đo tốc độ ánh sáng như thế nào?
 description: Ánh sáng đi gần 300.000 km mỗi giây – nhanh đến mức Galileo từng không đo nổi. Từ mặt trăng của Sao Mộc đến bánh răng quay và gương, đây là hành trình đo "giới hạn tốc độ của vũ trụ".
-date: 2026-12-09
+date: 2026-08-06
 category: khoa-hoc
 imageQuery: Fizeau speed of light apparatus
 tags:

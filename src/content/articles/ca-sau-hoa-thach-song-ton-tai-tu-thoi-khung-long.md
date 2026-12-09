@@ -1,7 +1,7 @@
 ---
 title: Cá sấu – "hóa thạch sống" tồn tại từ thời khủng long
 description: Họ hàng của cá sấu đã sống cùng khủng long và sống sót qua cuộc đại tuyệt chủng 66 triệu năm trước. Ở Việt Nam, cá sấu hoang dã gần như đã biến mất.
-date: 2026-12-07
+date: 2026-11-04
 category: sinh-hoc
 imageQuery: saltwater crocodile
 tags:

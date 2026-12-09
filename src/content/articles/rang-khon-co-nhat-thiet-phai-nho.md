@@ -1,7 +1,7 @@
 ---
 title: Răng khôn có nhất thiết phải nhổ?
 description: Không phải chiếc răng khôn nào cũng cần nhổ. Nhưng nếu mọc lệch, mọc ngầm hoặc gây viêm tái phát, nhổ sớm thường là lựa chọn tốt hơn.
-date: 2026-12-08
+date: 2026-10-26
 category: suc-khoe
 imageQuery: wisdom tooth x-ray
 tags:

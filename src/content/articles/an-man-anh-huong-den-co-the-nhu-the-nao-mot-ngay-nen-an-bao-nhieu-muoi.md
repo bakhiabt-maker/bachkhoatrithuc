@@ -1,7 +1,7 @@
 ---
 title: Ăn mặn ảnh hưởng đến cơ thể như thế nào? Một ngày nên ăn bao nhiêu muối?
 description: Người Việt ăn trung bình gần gấp đôi lượng muối khuyến nghị. Thói quen này âm thầm làm tăng huyết áp và nguy cơ đột quỵ.
-date: 2026-12-09
+date: 2026-11-22
 category: suc-khoe
 imageQuery: salt shaker table
 tags:

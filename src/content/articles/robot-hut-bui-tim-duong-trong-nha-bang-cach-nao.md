@@ -1,7 +1,7 @@
 ---
 title: Robot hút bụi tìm đường trong nhà bằng cách nào?
 description: Từ những chiếc robot va đâu quay đó đến loại vẽ được bản đồ cả căn nhà, robot hút bụi đã thông minh hơn nhiều nhờ cảm biến và thuật toán SLAM.
-date: 2026-12-07
+date: 2026-08-29
 category: cong-nghe
 imageQuery: robotic vacuum cleaner
 tags:

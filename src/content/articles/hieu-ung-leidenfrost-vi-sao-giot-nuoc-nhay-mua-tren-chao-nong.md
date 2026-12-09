@@ -1,7 +1,7 @@
 ---
 title: 'Hiệu ứng Leidenfrost: vì sao giọt nước "nhảy múa" trên chảo nóng?'
 description: Nhỏ nước lên chảo vừa ấm, nó sôi xèo xèo và bay hơi ngay. Nhưng trên chảo thật nóng, giọt nước lại lăn tròn và tồn tại lâu hơn nhiều. Lý do là một lớp hơi mỏng làm "đệm".
-date: 2026-12-09
+date: 2026-07-07
 category: khoa-hoc
 imageQuery: Leidenfrost effect water droplet
 tags:

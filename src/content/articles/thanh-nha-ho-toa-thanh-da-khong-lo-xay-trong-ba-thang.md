@@ -1,7 +1,7 @@
 ---
 title: Thành nhà Hồ – tòa thành đá khổng lồ xây trong ba tháng
 description: Năm 1397, Hồ Quý Ly cho xây thành đá ở Thanh Hóa với những khối đá nặng hàng chục tấn ghép khít không cần vữa. Thành được UNESCO công nhận năm 2011.
-date: 2026-12-03
+date: 2026-12-02
 category: lich-su
 imageQuery: Citadel of the Ho Dynasty
 tags:

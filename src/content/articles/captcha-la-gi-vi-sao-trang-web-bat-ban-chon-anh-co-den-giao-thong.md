@@ -1,7 +1,7 @@
 ---
 title: CAPTCHA là gì? Vì sao trang web bắt bạn chọn ảnh có đèn giao thông?
 description: '"Tôi không phải người máy" – ô vuông quen thuộc ấy là một bài kiểm tra Turing thu nhỏ giúp phân biệt người thật với phần mềm tự động.'
-date: 2026-12-07
+date: 2026-11-12
 category: cong-nghe
 imageQuery: CAPTCHA
 tags:

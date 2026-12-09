@@ -1,7 +1,7 @@
 ---
 title: Vi khuẩn có lợi trong sữa chua làm gì cho cơ thể?
 description: Sữa chua được tạo ra nhờ hàng tỷ vi khuẩn lactic biến đường sữa thành axit. Một số chủng vi khuẩn này có thể hỗ trợ tiêu hóa khi đến được ruột.
-date: 2026-12-08
+date: 2026-09-17
 category: sinh-hoc
 imageQuery: yogurt bacteria Lactobacillus
 tags:

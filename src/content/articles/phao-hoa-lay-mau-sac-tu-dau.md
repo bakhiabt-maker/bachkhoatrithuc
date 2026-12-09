@@ -1,7 +1,7 @@
 ---
 title: Pháo hoa lấy màu sắc từ đâu?
 description: "Mỗi màu pháo hoa đến từ một nguyên tố kim loại: stronti cho màu đỏ, bari cho màu xanh lục, đồng cho màu xanh lam."
-date: 2026-10-07
+date: 2026-08-16
 category: khoa-hoc
 imageQuery: fireworks colors
 tags:

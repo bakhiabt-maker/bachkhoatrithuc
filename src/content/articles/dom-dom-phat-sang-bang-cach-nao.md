@@ -1,7 +1,7 @@
 ---
 title: Đom đóm phát sáng bằng cách nào?
 description: Ánh sáng của đom đóm đến từ một phản ứng hóa học gần như không tỏa nhiệt, được dùng như "lời tỏ tình" giữa con đực và con cái.
-date: 2026-12-06
+date: 2026-12-08
 category: sinh-hoc
 imageQuery: firefly glowing
 tags:

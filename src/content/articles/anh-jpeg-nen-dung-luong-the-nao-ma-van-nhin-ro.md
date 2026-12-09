@@ -1,7 +1,7 @@
 ---
 title: Ảnh JPEG nén dung lượng thế nào mà vẫn nhìn rõ?
 description: Một bức ảnh chụp có thể giảm từ vài chục MB xuống còn vài MB mà mắt thường khó nhận ra khác biệt. JPEG làm được điều đó bằng cách "vứt bỏ" những chi tiết mắt người ít để ý.
-date: 2026-12-09
+date: 2026-10-19
 category: cong-nghe
 imageQuery: JPEG compression artifacts comparison
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao giữa mùa hè nóng bức lại có mưa đá?
 description: Mưa đá hình thành trong những đám mây giông cao hàng chục kilômét, nơi nhiệt độ dưới 0°C. Luồng khí mạnh tung hạt băng lên xuống nhiều lần cho tới khi đủ nặng để rơi.
-date: 2026-09-22
+date: 2026-07-06
 category: trai-dat
 imageQuery: hailstones
 tags:

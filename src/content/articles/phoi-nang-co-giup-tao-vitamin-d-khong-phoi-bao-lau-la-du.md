@@ -1,7 +1,7 @@
 ---
 title: Phơi nắng có giúp tạo vitamin D không? Phơi bao lâu là đủ?
 description: Da tạo ra vitamin D khi tiếp xúc với tia UVB trong ánh nắng. Nhưng phơi nắng quá nhiều lại làm tăng nguy cơ ung thư da.
-date: 2026-11-25
+date: 2026-11-11
 category: suc-khoe
 imageQuery: sunbathing beach
 tags:

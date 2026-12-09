@@ -1,7 +1,7 @@
 ---
 title: Mật khẩu thế nào là mạnh? Vì sao nên bật xác thực hai lớp
 description: Mật khẩu ngắn, quen thuộc có thể bị bẻ khóa trong vài giây. Mật khẩu dài kết hợp xác thực hai lớp giúp tài khoản an toàn hơn rất nhiều.
-date: 2026-11-29
+date: 2026-11-17
 category: cong-nghe
 imageQuery: password security lock
 tags:

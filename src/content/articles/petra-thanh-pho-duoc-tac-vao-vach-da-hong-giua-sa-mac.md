@@ -1,7 +1,7 @@
 ---
 title: Petra – thành phố được tạc vào vách đá hồng giữa sa mạc
 description: Người Nabataea đã tạc cả một thành phố vào vách núi đá sa thạch ở Jordan hơn 2.000 năm trước. Petra từng là trạm trung chuyển hương liệu giàu có bậc nhất vùng.
-date: 2026-12-07
+date: 2026-11-30
 category: lich-su
 imageQuery: Petra Treasury Jordan
 tags:

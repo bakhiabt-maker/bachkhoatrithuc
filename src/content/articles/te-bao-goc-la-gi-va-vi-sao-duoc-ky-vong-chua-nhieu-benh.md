@@ -1,7 +1,7 @@
 ---
 title: Tế bào gốc là gì và vì sao được kỳ vọng chữa nhiều bệnh?
 description: Tế bào gốc có khả năng tự làm mới và biến thành nhiều loại tế bào khác nhau. Ghép tủy xương đã cứu sống hàng triệu người, nhưng nhiều liệu pháp quảng cáo vẫn chưa được chứng minh.
-date: 2026-12-07
+date: 2026-08-10
 category: sinh-hoc
 imageQuery: stem cells microscope
 tags:

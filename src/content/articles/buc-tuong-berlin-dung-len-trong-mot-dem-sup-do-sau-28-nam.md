@@ -1,7 +1,7 @@
 ---
 title: "Bức tường Berlin: dựng lên trong một đêm, sụp đổ sau 28 năm"
 description: Năm 1961, Bức tường Berlin chia cắt thành phố làm hai. Đêm 9/11/1989, bức tường mở cửa, mở đường cho nước Đức thống nhất.
-date: 2026-11-20
+date: 2026-11-03
 category: lich-su
 imageQuery: Berlin Wall 1989 fall
 tags:

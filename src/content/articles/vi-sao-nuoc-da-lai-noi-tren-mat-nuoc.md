@@ -1,7 +1,7 @@
 ---
 title: Vì sao nước đá lại nổi trên mặt nước?
 description: Hầu hết chất rắn nặng hơn dạng lỏng của chính nó, nhưng nước đá thì ngược lại. Đặc điểm kỳ lạ này giúp sự sống dưới nước tồn tại qua mùa đông.
-date: 2026-11-13
+date: 2026-10-09
 category: khoa-hoc
 imageQuery: ice cubes in glass of water
 tags:

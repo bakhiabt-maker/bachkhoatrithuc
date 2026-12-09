@@ -1,7 +1,7 @@
 ---
 title: Thủy tinh là chất rắn hay chất lỏng chảy rất chậm?
 description: "Có lời đồn kính cửa sổ nhà thờ cổ dày ở đáy vì thủy tinh chảy xuống qua hàng trăm năm. Sự thật là thủy tinh là một chất rắn đặc biệt: chất rắn vô định hình."
-date: 2026-12-07
+date: 2026-06-29
 category: khoa-hoc
 imageQuery: glass window old church
 tags:

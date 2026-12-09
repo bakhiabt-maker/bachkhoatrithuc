@@ -1,7 +1,7 @@
 ---
 title: 'Hố xanh khổng lồ Great Blue Hole: vì sao giữa biển có một "con mắt" xanh thẫm?'
 description: Ngoài khơi Belize có một hố tròn xanh thẫm rộng hơn 300 m, sâu khoảng 125 m. Đó là một hang động đá vôi bị ngập nước khi băng tan sau kỷ băng hà.
-date: 2026-12-08
+date: 2026-09-29
 category: trai-dat
 imageQuery: Great Blue Hole Belize aerial
 tags:

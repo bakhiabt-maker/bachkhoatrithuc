@@ -1,7 +1,7 @@
 ---
 title: Vì sao ta không thể tự nín thở đến ngất được lâu?
 description: Dù cố gắng đến đâu, phần lớn người bình thường chỉ nín thở được 30–90 giây. Cơ thể có một "hệ thống báo động" rất mạnh, và nó không đo oxy mà đo CO₂.
-date: 2026-12-08
+date: 2026-07-21
 category: kham-pha
 imageQuery: freediving underwater
 tags:

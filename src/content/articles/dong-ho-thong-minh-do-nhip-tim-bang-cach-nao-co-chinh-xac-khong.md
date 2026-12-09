@@ -1,7 +1,7 @@
 ---
 title: Đồng hồ thông minh đo nhịp tim bằng cách nào? Có chính xác không?
 description: Đèn xanh lục nhấp nháy dưới mặt đồng hồ thông minh chính là "bí mật" đo nhịp tim. Công nghệ này khá chính xác khi nghỉ ngơi, nhưng không thể thay máy y tế.
-date: 2026-12-09
+date: 2026-10-24
 category: cong-nghe
 imageQuery: smartwatch
 tags:

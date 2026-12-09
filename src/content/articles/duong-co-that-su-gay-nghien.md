@@ -1,7 +1,7 @@
 ---
 title: Đường có thật sự gây nghiện?
 description: Đồ ngọt kích hoạt hệ thống khen thưởng của não, nhưng các nhà khoa học vẫn tranh luận có nên gọi đó là "nghiện". WHO khuyến nghị hạn chế đường tự do.
-date: 2026-11-15
+date: 2026-10-24
 category: suc-khoe
 imageQuery: sugar cubes white
 tags:

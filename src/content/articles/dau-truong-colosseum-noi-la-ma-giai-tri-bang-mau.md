@@ -1,7 +1,7 @@
 ---
 title: "Đấu trường Colosseum: nơi La Mã giải trí bằng máu"
 description: Colosseum có sức chứa khoảng 50.000 khán giả, hệ thống hầm ngầm và thang nâng thú dữ. Nơi đây phản ánh quyền lực và văn hóa giải trí của La Mã.
-date: 2026-11-17
+date: 2026-10-31
 category: lich-su
 imageQuery: Colosseum Rome
 tags:

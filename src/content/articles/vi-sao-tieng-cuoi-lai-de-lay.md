@@ -1,7 +1,7 @@
 ---
 title: Vì sao tiếng cười lại dễ lây?
 description: Não người có cơ chế "chuẩn bị" cười khi nghe người khác cười. Tiếng cười là một tín hiệu xã hội giúp gắn kết con người, xuất hiện trước cả ngôn ngữ.
-date: 2026-11-14
+date: 2026-10-25
 category: kham-pha
 imageQuery: people laughing together
 tags:

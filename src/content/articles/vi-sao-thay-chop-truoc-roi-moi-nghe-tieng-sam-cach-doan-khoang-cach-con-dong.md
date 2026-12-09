@@ -1,7 +1,7 @@
 ---
 title: Vì sao thấy chớp trước rồi mới nghe tiếng sấm? Cách đoán khoảng cách cơn dông
 description: Ánh sáng đi nhanh gần một triệu lần âm thanh. Đếm số giây giữa tia chớp và tiếng sấm, bạn có thể ước tính cơn dông đang cách mình bao xa.
-date: 2026-12-08
+date: 2026-07-10
 category: khoa-hoc
 imageQuery: lightning thunderstorm night
 tags:

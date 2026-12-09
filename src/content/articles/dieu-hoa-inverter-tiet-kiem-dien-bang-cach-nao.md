@@ -1,7 +1,7 @@
 ---
 title: Điều hòa inverter tiết kiệm điện bằng cách nào?
 description: Điều hòa thường bật tắt máy nén liên tục, còn điều hòa inverter điều chỉnh tốc độ máy nén một cách êm ái. Nhờ vậy nó tiết kiệm điện đáng kể khi chạy lâu.
-date: 2026-12-09
+date: 2026-09-20
 category: cong-nghe
 imageQuery: air conditioner outdoor unit
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Mặt Trời thật ra có màu gì? Không phải vàng như ta vẫn vẽ
 description: Trẻ em thường tô Mặt Trời màu vàng hoặc đỏ. Nhưng nhìn từ không gian, Mặt Trời có màu trắng. Bầu khí quyển mới là "họa sĩ" nhuộm vàng nó.
-date: 2026-12-07
+date: 2026-09-28
 category: vu-tru
 imageQuery: Sun photographed from space
 tags:

@@ -1,7 +1,7 @@
 ---
 title: "Viêm xoang: vì sao hay tái phát và chăm sóc thế nào cho đúng?"
 description: Nghẹt mũi, chảy dịch, đau nhức vùng mặt kéo dài là dấu hiệu viêm xoang. Phần lớn viêm xoang cấp do virus và tự khỏi, không cần kháng sinh.
-date: 2026-12-09
+date: 2026-09-06
 category: suc-khoe
 imageQuery: paranasal sinuses anatomy
 tags:

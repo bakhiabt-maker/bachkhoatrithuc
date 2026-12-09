@@ -1,7 +1,7 @@
 ---
 title: Vì sao lốp xe lại có màu đen?
 description: Cao su tự nhiên có màu trắng đục, nhưng lốp xe nào cũng đen. Bí mật nằm ở muội than – chất giúp lốp bền gấp nhiều lần và chống được tia nắng mặt trời.
-date: 2026-12-08
+date: 2026-10-09
 category: kham-pha
 imageQuery: car tire tread
 tags:

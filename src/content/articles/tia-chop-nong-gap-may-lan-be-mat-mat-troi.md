@@ -1,7 +1,7 @@
 ---
 title: Tia chớp nóng gấp mấy lần bề mặt Mặt Trời?
 description: Kênh tia chớp có thể đạt khoảng 30.000°C, nóng gấp khoảng 5 lần bề mặt Mặt Trời. Sấm là tiếng nổ của không khí giãn nở đột ngột.
-date: 2026-11-08
+date: 2026-10-03
 category: khoa-hoc
 imageQuery: lightning bolt thunderstorm
 tags:

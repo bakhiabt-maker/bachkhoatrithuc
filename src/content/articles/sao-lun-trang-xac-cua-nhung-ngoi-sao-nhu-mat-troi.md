@@ -1,7 +1,7 @@
 ---
 title: Sao lùn trắng – "xác" của những ngôi sao như Mặt Trời
 description: Một thìa vật chất sao lùn trắng nặng hàng tấn. Đây là số phận cuối cùng của hơn 97% ngôi sao trong Dải Ngân Hà, kể cả Mặt Trời của chúng ta.
-date: 2026-12-09
+date: 2026-12-04
 category: vu-tru
 imageQuery: Sirius B white dwarf Hubble
 tags:

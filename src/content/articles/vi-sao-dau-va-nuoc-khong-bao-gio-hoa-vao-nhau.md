@@ -1,7 +1,7 @@
 ---
 title: Vì sao dầu và nước không bao giờ hòa vào nhau?
 description: 'Lắc mạnh đến mấy, dầu và nước vẫn tách thành hai lớp. Bí mật nằm ở "tính cách" khác nhau của các phân tử: phân cực và không phân cực.'
-date: 2026-12-09
+date: 2026-11-02
 category: khoa-hoc
 imageQuery: oil and water
 tags:

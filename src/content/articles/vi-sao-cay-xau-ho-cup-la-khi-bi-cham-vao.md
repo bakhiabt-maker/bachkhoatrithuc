@@ -1,7 +1,7 @@
 ---
 title: Vì sao cây xấu hổ cụp lá khi bị chạm vào?
 description: Chỉ một cái chạm nhẹ, lá cây xấu hổ khép lại trong vài giây. Bí mật nằm ở những "chiếc gối nước" ở gốc lá có thể xả nước rất nhanh.
-date: 2026-12-08
+date: 2026-08-05
 category: sinh-hoc
 imageQuery: Mimosa pudica leaves
 tags:

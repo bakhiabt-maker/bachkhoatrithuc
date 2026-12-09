@@ -1,7 +1,7 @@
 ---
 title: Đá Rosetta – chìa khóa giải mã chữ tượng hình Ai Cập
 description: Một phiến đá được lính Pháp tìm thấy năm 1799 khắc cùng một nội dung bằng ba loại chữ. Nhờ nó, Champollion đã đọc được chữ tượng hình sau hơn 1.400 năm bị lãng quên.
-date: 2026-12-09
+date: 2026-11-08
 category: lich-su
 imageQuery: Rosetta Stone British Museum
 tags:

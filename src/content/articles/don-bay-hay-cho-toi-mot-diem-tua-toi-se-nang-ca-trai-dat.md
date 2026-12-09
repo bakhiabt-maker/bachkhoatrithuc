@@ -1,7 +1,7 @@
 ---
 title: 'Đòn bẩy: "Hãy cho tôi một điểm tựa, tôi sẽ nâng cả Trái Đất"'
 description: Câu nói nổi tiếng gắn với Archimedes tóm gọn nguyên lý của đòn bẩy – một trong những máy cơ đơn giản nhất mà ta dùng mỗi ngày, từ cái kéo đến cánh tay.
-date: 2026-12-08
+date: 2026-08-11
 category: khoa-hoc
 imageQuery: lever fulcrum
 tags:

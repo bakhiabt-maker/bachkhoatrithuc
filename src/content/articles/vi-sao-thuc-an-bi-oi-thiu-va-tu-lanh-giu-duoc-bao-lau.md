@@ -1,7 +1,7 @@
 ---
 title: Vì sao thức ăn bị ôi thiu và tủ lạnh giữ được bao lâu?
 description: Thức ăn hỏng chủ yếu do vi khuẩn, nấm mốc và phản ứng oxy hóa. Tủ lạnh làm chậm chúng lại, nhưng không ngăn chặn được hoàn toàn.
-date: 2026-12-08
+date: 2026-07-02
 category: khoa-hoc
 imageQuery: mold bread
 tags:

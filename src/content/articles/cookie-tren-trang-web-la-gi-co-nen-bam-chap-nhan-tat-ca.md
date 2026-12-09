@@ -1,7 +1,7 @@
 ---
 title: Cookie trên trang web là gì? Có nên bấm "Chấp nhận tất cả"?
 description: Cookie là những tệp nhỏ giúp trang web nhớ bạn. Có cookie cần thiết cho đăng nhập, nhưng cũng có cookie theo dõi bạn khắp Internet để hiện quảng cáo.
-date: 2026-12-08
+date: 2026-10-11
 category: cong-nghe
 imageQuery: HTTP cookie browser
 tags:

@@ -1,7 +1,7 @@
 ---
 title: "Ngộ độc rượu methanol: vì sao rượu giả có thể gây mù và tử vong?"
 description: Methanol trông và có mùi giống rượu thường, nhưng khi vào cơ thể biến thành chất độc tấn công thần kinh thị giác. Rượu không rõ nguồn gốc là nguy cơ lớn.
-date: 2026-12-07
+date: 2026-11-27
 category: suc-khoe
 imageQuery: methanol
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Sao chổi Halley – vị khách quay lại sau mỗi 76 năm
 description: Sao chổi Halley là sao chổi chu kỳ ngắn duy nhất thường thấy rõ bằng mắt thường, có thể nhìn thấy hai lần trong đời người. Lần tới nó trở lại là năm 2061.
-date: 2026-12-07
+date: 2026-11-26
 category: vu-tru
 imageQuery: Halley Comet 1986
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Phobos và Deimos – hai mặt trăng "củ khoai tây" của Sao Hỏa
 description: Sao Hỏa có hai mặt trăng nhỏ xíu, hình dạng méo mó như củ khoai tây. Phobos đang tiến gần Sao Hỏa và sẽ vỡ tan hoặc lao xuống trong vài chục triệu năm tới.
-date: 2026-12-07
+date: 2026-10-22
 category: vu-tru
 imageQuery: Phobos Mars moon
 tags:

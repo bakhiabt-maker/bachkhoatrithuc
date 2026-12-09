@@ -1,7 +1,7 @@
 ---
 title: Rừng Amazon có thật là "lá phổi của Trái Đất"?
 description: Amazon là rừng mưa nhiệt đới lớn nhất thế giới, nhưng phần lớn oxy chúng ta thở đến từ sinh vật phù du dưới đại dương. Vai trò thật sự của Amazon còn quan trọng hơn thế.
-date: 2026-12-03
+date: 2026-12-02
 category: trai-dat
 imageQuery: Amazon rainforest aerial
 tags:

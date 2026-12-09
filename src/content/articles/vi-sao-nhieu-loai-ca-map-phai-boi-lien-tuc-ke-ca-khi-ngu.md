@@ -1,7 +1,7 @@
 ---
 title: Vì sao nhiều loài cá mập phải bơi liên tục, kể cả khi ngủ?
 description: "Một số loài cá mập sẽ ngạt thở nếu ngừng bơi. Nhưng không phải tất cả: nhiều loài vẫn có thể nằm yên dưới đáy biển để nghỉ ngơi."
-date: 2026-12-07
+date: 2026-11-06
 category: sinh-hoc
 imageQuery: great white shark swimming
 tags:

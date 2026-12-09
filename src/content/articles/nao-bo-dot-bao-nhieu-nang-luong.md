@@ -1,7 +1,7 @@
 ---
 title: Não bộ chỉ nặng 2% cơ thể nhưng "ngốn" tới 20% năng lượng
 description: Bộ não người tiêu thụ năng lượng nhiều đến mức nào, và việc suy nghĩ căng thẳng có thực sự làm ta đói nhanh hơn?
-date: 2026-10-22
+date: 2026-09-08
 category: suc-khoe
 imageQuery: human brain MRI
 tags:

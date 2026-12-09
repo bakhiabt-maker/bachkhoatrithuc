@@ -1,7 +1,7 @@
 ---
 title: Nước ngầm ở đâu ra và vì sao khai thác quá mức làm đất lún?
 description: Dưới chân ta có một kho nước khổng lồ lẩn trong các khe đá và lớp cát sỏi. Nước ngầm cung cấp nước sinh hoạt cho hàng tỷ người, nhưng bơm hút quá nhiều có thể khiến cả thành phố lún xuống.
-date: 2026-12-08
+date: 2026-10-02
 category: trai-dat
 imageQuery: groundwater
 tags:

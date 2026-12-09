@@ -1,7 +1,7 @@
 ---
 title: Kiến làm gì khi trời mưa? Bí mật của những "siêu tổ chức"
 description: Một tổ kiến có thể có hàng triệu cá thể, phân công lao động chặt chẽ và giao tiếp bằng hóa chất. Một số loài kiến lửa còn kết bè vượt lũ.
-date: 2026-10-27
+date: 2026-09-09
 category: sinh-hoc
 imageQuery: ants nest colony workers
 tags:

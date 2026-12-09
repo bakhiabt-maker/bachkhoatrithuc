@@ -1,7 +1,7 @@
 ---
 title: Cây cối có "nói chuyện" với nhau qua mạng lưới nấm dưới lòng đất?
 description: Dưới chân mỗi khu rừng là mạng lưới nấm rễ chằng chịt nối các cây với nhau. Các nhà khoa học vẫn đang tranh luận cây "trao đổi" với nhau đến mức nào.
-date: 2026-12-09
+date: 2026-10-13
 category: sinh-hoc
 imageQuery: mycorrhizal fungi roots
 tags:

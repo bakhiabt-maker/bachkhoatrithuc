@@ -1,7 +1,7 @@
 ---
 title: Ruột – "bộ não thứ hai" của cơ thể
 description: Ruột có hàng trăm triệu tế bào thần kinh và hàng nghìn tỷ vi khuẩn sinh sống. Hệ vi sinh đường ruột ảnh hưởng tới tiêu hóa, miễn dịch và có thể cả tâm trạng.
-date: 2026-11-12
+date: 2026-10-13
 category: suc-khoe
 imageQuery: human intestine anatomy
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao vừa bước qua cửa đã quên mình định làm gì?
 description: Bạn đi vào bếp rồi đứng ngẩn ra không nhớ mình vào để lấy gì. Các nhà tâm lý học gọi đây là "hiệu ứng cánh cửa", và nó hoàn toàn bình thường.
-date: 2026-12-08
+date: 2026-11-21
 category: kham-pha
 imageQuery: open doorway room
 tags:

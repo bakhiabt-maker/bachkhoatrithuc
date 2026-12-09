@@ -1,7 +1,7 @@
 ---
 title: Vì sao giọng nói của mình khi ghi âm nghe rất lạ?
 description: Khi nói, ta nghe giọng mình qua cả không khí và xương sọ. Bản ghi âm chỉ có phần truyền qua không khí, nên nghe mỏng và cao hơn.
-date: 2026-10-15
+date: 2026-08-25
 category: kham-pha
 imageQuery: voice recording microphone
 tags:

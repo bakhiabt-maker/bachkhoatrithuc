@@ -1,7 +1,7 @@
 ---
 title: Tấm pin mặt trời biến ánh nắng thành điện như thế nào?
 description: Khi ánh sáng chiếu vào tấm silic, các photon "đánh bật" electron, tạo ra dòng điện. Đây là hiệu ứng quang điện mà Einstein từng giải thích.
-date: 2026-10-06
+date: 2026-07-20
 category: cong-nghe
 imageQuery: solar panels rooftop
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Thái Luân và phát minh ra giấy – một trong "Tứ đại phát minh" của Trung Hoa
 description: Năm 105, quan thái giám Thái Luân cải tiến kỹ thuật làm giấy từ vỏ cây, giẻ rách, lưới đánh cá. Giấy lan sang khắp thế giới, thay đổi cách nhân loại lưu giữ tri thức.
-date: 2026-12-07
+date: 2026-09-11
 category: lich-su
 imageQuery: Cai Lun
 tags:

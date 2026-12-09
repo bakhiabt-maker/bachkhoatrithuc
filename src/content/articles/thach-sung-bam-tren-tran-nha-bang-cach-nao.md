@@ -1,7 +1,7 @@
 ---
 title: Thạch sùng bám trên trần nhà bằng cách nào?
 description: Bàn chân thạch sùng, tắc kè có hàng triệu sợi lông siêu nhỏ, tạo lực hút giữa các phân tử đủ để giữ chúng dính chặt vào trần nhà.
-date: 2026-10-01
+date: 2026-07-23
 category: sinh-hoc
 imageQuery: gecko foot setae
 tags:

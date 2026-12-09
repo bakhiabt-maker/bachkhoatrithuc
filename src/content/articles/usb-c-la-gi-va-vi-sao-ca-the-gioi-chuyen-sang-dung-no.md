@@ -1,7 +1,7 @@
 ---
 title: USB-C là gì và vì sao cả thế giới chuyển sang dùng nó?
 description: USB-C là đầu cắm đối xứng cắm chiều nào cũng được, sạc nhanh, truyền dữ liệu và xuất hình ảnh. Từ cuối năm 2024, Liên minh châu Âu bắt buộc nhiều thiết bị phải dùng cổng này.
-date: 2026-12-08
+date: 2026-08-11
 category: cong-nghe
 imageQuery: USB-C cable connector
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Cỗ máy Antikythera – "máy tính" 2.000 năm tuổi
 description: Vớt lên từ một con tàu đắm ở Hy Lạp, khối đồng gỉ sét hóa ra là cỗ máy bánh răng tinh xảo dùng để tính chuyển động của Mặt Trời, Mặt Trăng và nhật thực.
-date: 2026-09-19
+date: 2026-06-23
 category: lich-su
 imageQuery: Antikythera mechanism
 tags:

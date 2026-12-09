@@ -1,7 +1,7 @@
 ---
 title: "Hẻm núi Grand Canyon: dòng sông đã khắc nên kỳ quan thế nào?"
 description: Sâu gần 1.800 m, dài 446 km, Grand Canyon là "cuốn sách địa chất" lộ thiên ghi lại gần 2 tỷ năm lịch sử Trái Đất. Tác giả chính là dòng sông Colorado.
-date: 2026-12-09
+date: 2026-10-10
 category: trai-dat
 imageQuery: Grand Canyon view from Mather Point
 tags:

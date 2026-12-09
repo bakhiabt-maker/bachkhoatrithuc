@@ -1,7 +1,7 @@
 ---
 title: Xương rồng sống sót giữa sa mạc khô cằn bằng cách nào?
 description: Lá biến thành gai, thân phình to chứa nước, quang hợp vào ban đêm... Xương rồng là bậc thầy tiết kiệm nước của giới thực vật.
-date: 2026-12-09
+date: 2026-07-12
 category: sinh-hoc
 imageQuery: saguaro cactus desert
 tags:

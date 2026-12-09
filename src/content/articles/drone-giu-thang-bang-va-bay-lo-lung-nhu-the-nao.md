@@ -1,7 +1,7 @@
 ---
 title: Drone giữ thăng bằng và bay lơ lửng như thế nào?
 description: Một chiếc drone bốn cánh không có bánh lái hay cánh đuôi. Nó điều khiển mọi chuyển động chỉ bằng cách thay đổi tốc độ của từng cánh quạt, hàng trăm lần mỗi giây.
-date: 2026-12-08
+date: 2026-08-16
 category: cong-nghe
 imageQuery: quadcopter drone flying
 tags:

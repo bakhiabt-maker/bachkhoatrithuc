@@ -1,7 +1,7 @@
 ---
 title: Ngáy ngủ có nguy hiểm không? Dấu hiệu của ngưng thở khi ngủ
 description: Ngáy thường không nguy hiểm, nhưng ngáy to kèm những quãng ngừng thở có thể là hội chứng ngưng thở khi ngủ, tăng nguy cơ tăng huyết áp, đột quỵ.
-date: 2026-12-08
+date: 2026-07-14
 category: suc-khoe
 imageQuery: CPAP sleep apnea mask
 tags:
