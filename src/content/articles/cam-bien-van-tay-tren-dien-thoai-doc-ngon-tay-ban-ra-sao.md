@@ -1,18 +1,33 @@
 ---
-title: "Cảm biến vân tay trên điện thoại \"đọc\" ngón tay bạn ra sao?"
-description: "Có ba công nghệ đọc vân tay phổ biến: điện dung, quang học và siêu âm. Mỗi loại \"nhìn\" các đường vân theo một cách khác nhau."
+title: Cảm biến vân tay trên điện thoại "đọc" ngón tay bạn ra sao?
+description: 'Có ba công nghệ đọc vân tay phổ biến: điện dung, quang học và siêu âm. Mỗi loại "nhìn" các đường vân theo một cách khác nhau.'
 date: 2026-12-09
 category: cong-nghe
-imageQuery: "fingerprint sensor smartphone"
+imageQuery: fingerprint sensor smartphone
 tags:
-  - "vân tay"
-  - "bảo mật"
-  - "điện thoại"
+  - vân tay
+  - bảo mật
+  - điện thoại
 sources:
-  - name: "Wikipedia (English) – Fingerprint scanner"
-    url: "https://en.wikipedia.org/wiki/Fingerprint_scanner"
-  - name: "Wikipedia (English) – Fingerprint"
-    url: "https://en.wikipedia.org/wiki/Fingerprint"
+  - name: Wikipedia (English) – Fingerprint scanner
+    url: https://en.wikipedia.org/wiki/Fingerprint_scanner
+  - name: Wikipedia (English) – Fingerprint
+    url: https://en.wikipedia.org/wiki/Fingerprint
+images:
+  - src: /images/cam-bien-van-tay-tren-dien-thoai-doc-ngon-tay-ban-ra-sao/1.jpg
+    alt: Lenovo K6_2017 Smartphone; Smartphone des Herstellers Lenovo (Metallgehäuse, Fingerprint-Sensor, Octacor-Prozessor)
+    author: Dr. Andreas Giessauf
+    license: CC BY-SA 3.0 de
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Lenovo_K6_2017.jpg
+  - src: /images/cam-bien-van-tay-tren-dien-thoai-doc-ngon-tay-ban-ra-sao/2.jpg
+    alt: ​一加手機3之USB Type-C連接埠以及USB線纜。手機左上方的是一只USB Micro B to Type-C轉換器（非官方附送，華為出品）。
+    author: Porsche 911GT2
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:OnePlus_3_USB_port_and_the_cable.jpg
 ---
 
 Chỉ cần chạm nhẹ ngón tay, điện thoại đã mở khóa trong chưa đầy một giây. Đằng sau thao tác đơn giản đó là một cảm biến chụp lại hàng trăm chi tiết nhỏ trên đầu ngón tay bạn.
@@ -20,6 +35,10 @@ Chỉ cần chạm nhẹ ngón tay, điện thoại đã mở khóa trong chưa 
 ## Vân tay là "mật khẩu" tự nhiên
 
 Đầu ngón tay có những **đường vân nổi** và **rãnh lõm** xen kẽ. Các điểm đặc biệt như chỗ đường vân rẽ nhánh, đứt đoạn hay kết thúc được gọi là **điểm đặc trưng**. Sự sắp xếp của chúng gần như không trùng lặp giữa hai người, kể cả anh em sinh đôi cùng trứng.
+
+<!-- auto-img -->
+<figure><img src="/images/cam-bien-van-tay-tren-dien-thoai-doc-ngon-tay-ban-ra-sao/2.jpg" alt="​一加手機3之USB Type-C連接埠以及USB線纜。手機左上方的是一只USB Micro B to Type-C轉換器（非官方附送，華為出品）。" loading="lazy" /><figcaption>​一加手機3之USB Type-C連接埠以及USB線纜。手機左上方的是一只USB Micro B to Type-C轉換器（非官方附送，華為出品）。. <span class="credit">Ảnh: Porsche 911GT2 / <a href="https://commons.wikimedia.org/wiki/File:OnePlus_3_USB_port_and_the_cable.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Ba cách đọc vân tay
 

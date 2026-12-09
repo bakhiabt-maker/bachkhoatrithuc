@@ -1,18 +1,26 @@
 ---
-title: "Đau nửa đầu (migraine) khác đau đầu thông thường thế nào?"
-description: "Migraine không chỉ là đau đầu. Đó là một bệnh lý thần kinh với cơn đau giật theo nhịp, kèm buồn nôn, sợ ánh sáng và có thể kéo dài nhiều giờ."
+title: Đau nửa đầu (migraine) khác đau đầu thông thường thế nào?
+description: Migraine không chỉ là đau đầu. Đó là một bệnh lý thần kinh với cơn đau giật theo nhịp, kèm buồn nôn, sợ ánh sáng và có thể kéo dài nhiều giờ.
 date: 2026-12-09
 category: suc-khoe
-imageQuery: "migraine headache woman"
+imageQuery: migraine headache woman
 tags:
-  - "đau nửa đầu"
-  - "migraine"
-  - "thần kinh"
+  - đau nửa đầu
+  - migraine
+  - thần kinh
 sources:
-  - name: "Wikipedia (English) – Migraine"
-    url: "https://en.wikipedia.org/wiki/Migraine"
-  - name: "WHO – Migraine and other headache disorders"
-    url: "https://www.who.int/news-room/fact-sheets/detail/headache-disorders"
+  - name: Wikipedia (English) – Migraine
+    url: https://en.wikipedia.org/wiki/Migraine
+  - name: WHO – Migraine and other headache disorders
+    url: https://www.who.int/news-room/fact-sheets/detail/headache-disorders
+images:
+  - src: /images/dau-nua-dau-migraine-khac-dau-dau-thong-thuong-the-nao/1.jpg
+    alt: I've had a migraine/headache for 6 days straight.
+    author: Sasha Wolff from Grand Rapids
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Migraine.jpg
 ---
 
 Ai cũng từng bị đau đầu. Nhưng với người bị **đau nửa đầu (migraine)**, cơn đau có thể dữ dội đến mức phải nằm trong phòng tối, không làm được việc gì. Theo WHO, migraine là một trong những nguyên nhân gây **mất khả năng lao động** hàng đầu thế giới.

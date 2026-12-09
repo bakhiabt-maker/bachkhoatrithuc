@@ -1,21 +1,42 @@
 ---
-title: "Sóng hấp dẫn – \"gợn sóng\" của không–thời gian"
-description: "Năm 2015, LIGO lần đầu ghi nhận sóng hấp dẫn từ hai lỗ đen va nhau cách 1,3 tỷ năm ánh sáng, xác nhận dự đoán của Einstein từ 100 năm trước."
+title: Sóng hấp dẫn – "gợn sóng" của không–thời gian
+description: Năm 2015, LIGO lần đầu ghi nhận sóng hấp dẫn từ hai lỗ đen va nhau cách 1,3 tỷ năm ánh sáng, xác nhận dự đoán của Einstein từ 100 năm trước.
 date: 2026-12-07
 category: vu-tru
-imageQuery: "LIGO gravitational wave observatory"
+imageQuery: LIGO gravitational wave observatory
 tags:
-  - "sóng hấp dẫn"
-  - "Einstein"
-  - "LIGO"
-  - "lỗ đen"
+  - sóng hấp dẫn
+  - Einstein
+  - LIGO
+  - lỗ đen
 sources:
-  - name: "Wikipedia (English) – Gravitational wave"
-    url: "https://en.wikipedia.org/wiki/Gravitational_wave"
-  - name: "Wikipedia (English) – LIGO"
-    url: "https://en.wikipedia.org/wiki/LIGO"
-  - name: "Wikipedia (English) – First observation of gravitational waves"
-    url: "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves"
+  - name: Wikipedia (English) – Gravitational wave
+    url: https://en.wikipedia.org/wiki/Gravitational_wave
+  - name: Wikipedia (English) – LIGO
+    url: https://en.wikipedia.org/wiki/LIGO
+  - name: Wikipedia (English) – First observation of gravitational waves
+    url: https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves
+images:
+  - src: /images/song-hap-dan-gon-song-cua-khong-thoi-gian/1.jpg
+    alt: My name is Nutsinee Kijbunchoo and I'm a physics PhD student based at the National Australian University, Canberra, Australia.
+    author: Nkij
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Baffled_LIGO_Scientists.jpg
+  - src: /images/song-hap-dan-gon-song-cua-khong-thoi-gian/2.jpg
+    alt: LISA will search for low-frequency gravitational waves that will never be detectable by any terrestrial detectors, existing or planned.
+    author: NASA
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:LIGO-LISA.jpg
+  - src: /images/song-hap-dan-gon-song-cua-khong-thoi-gian/3.jpg
+    alt: A fulldome of LIGO , the Laser Interferometer Gravitational-Wave Observatory.
+    author: NOIRLab/LIGO/NSF/AURA/T. Matsopoulos
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:LIGO_at_Hanford,_Washington_Fulldome_(LIGO-360-Laser_3-CC-FD).jpg
 ---
 
 Ném một hòn đá xuống mặt hồ, ta thấy những gợn sóng lan ra. Theo Einstein, khi những vật thể cực nặng chuyển động dữ dội, bản thân **không gian và thời gian** cũng gợn sóng như vậy. Đó là **sóng hấp dẫn**.
@@ -26,11 +47,19 @@ Trong thuyết tương đối rộng, Einstein mô tả lực hấp dẫn không
 
 Nhưng Einstein cũng nghi ngờ con người sẽ không bao giờ đo được chúng, vì sóng quá yếu. Khi tới Trái Đất, một sóng hấp dẫn chỉ làm khoảng cách thay đổi chưa tới **một phần nghìn kích thước hạt proton** trên quãng đường vài km.
 
+<!-- auto-img -->
+<figure><img src="/images/song-hap-dan-gon-song-cua-khong-thoi-gian/2.jpg" alt="LISA will search for low-frequency gravitational waves that will never be detectable by any terrestrial detectors, existing or planned." loading="lazy" /><figcaption>LISA will search for low-frequency gravitational waves that will never be detectable by any terrestrial detectors, existing or planned. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:LIGO-LISA.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## LIGO – chiếc thước đo nhạy nhất thế giới
 
 **LIGO** là hai đài quan sát ở Mỹ. Mỗi đài có hai đường ống dài **4 km** vuông góc nhau, hình chữ L. Tia laser được chia đôi, chạy dọc hai ống, phản xạ qua lại giữa các gương rồi gặp lại nhau.
 
 Bình thường, hai tia laser triệt tiêu nhau. Khi một sóng hấp dẫn đi qua, nó kéo dãn một ống và nén ống kia đi một chút cực nhỏ. Hai tia laser lệch nhau, tạo ra tín hiệu. Có hai đài ở hai nơi xa nhau giúp loại bỏ nhiễu từ xe cộ, động đất và chỉ ra hướng của nguồn sóng.
+
+<!-- auto-img -->
+<figure><img src="/images/song-hap-dan-gon-song-cua-khong-thoi-gian/3.jpg" alt="A fulldome of LIGO , the Laser Interferometer Gravitational-Wave Observatory." loading="lazy" /><figcaption>A fulldome of LIGO , the Laser Interferometer Gravitational-Wave Observatory. <span class="credit">Ảnh: NOIRLab/LIGO/NSF/AURA/T. Matsopoulos / <a href="https://commons.wikimedia.org/wiki/File:LIGO_at_Hanford,_Washington_Fulldome_(LIGO-360-Laser_3-CC-FD).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Ngày 14/9/2015
 

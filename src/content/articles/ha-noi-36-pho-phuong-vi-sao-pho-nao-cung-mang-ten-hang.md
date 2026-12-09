@@ -1,18 +1,40 @@
 ---
-title: "Hà Nội 36 phố phường: vì sao phố nào cũng mang tên \"Hàng\"?"
-description: "Hàng Bạc, Hàng Đường, Hàng Mã... Tên các con phố cổ Hà Nội là tấm bản đồ ghi lại những phường nghề và mặt hàng buôn bán từ hàng trăm năm trước."
+title: 'Hà Nội 36 phố phường: vì sao phố nào cũng mang tên "Hàng"?'
+description: Hàng Bạc, Hàng Đường, Hàng Mã... Tên các con phố cổ Hà Nội là tấm bản đồ ghi lại những phường nghề và mặt hàng buôn bán từ hàng trăm năm trước.
 date: 2026-12-07
 category: lich-su
-imageQuery: "Hanoi Old Quarter street"
+imageQuery: Hanoi Old Quarter street
 tags:
-  - "phố cổ Hà Nội"
-  - "Hà Nội"
-  - "văn hóa"
+  - phố cổ Hà Nội
+  - Hà Nội
+  - văn hóa
 sources:
-  - name: "Wikipedia (English) – Hanoi Old Quarter"
-    url: "https://en.wikipedia.org/wiki/Hanoi_Old_Quarter"
-  - name: "Wikipedia – Phố cổ Hà Nội"
-    url: "https://vi.wikipedia.org/wiki/Phố_cổ_Hà_Nội"
+  - name: Wikipedia (English) – Hanoi Old Quarter
+    url: https://en.wikipedia.org/wiki/Hanoi_Old_Quarter
+  - name: Wikipedia – Phố cổ Hà Nội
+    url: https://vi.wikipedia.org/wiki/Phố_cổ_Hà_Nội
+images:
+  - src: /images/ha-noi-36-pho-phuong-vi-sao-pho-nao-cung-mang-ten-hang/1.jpg
+    alt: Street seller of fingered citrons in Old Town of Hanoi
+    author: Jakub Hałun
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Street_seller_of_fingered_citrons_in_Old_Town_of_Hanoi,_20240204_1335_5772.jpg
+  - src: /images/ha-noi-36-pho-phuong-vi-sao-pho-nao-cung-mang-ten-hang/2.jpg
+    alt: Old Quarter street scene, Hanoi (1)
+    author: Richard Mortel from Riyadh, Saudi Arabia
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Old_Quarter_street_scene,_Hanoi_(1)_(38464672752).jpg
+  - src: /images/ha-noi-36-pho-phuong-vi-sao-pho-nao-cung-mang-ten-hang/3.jpg
+    alt: A typical street in the Hanoi old quarter
+    author: shankar s.
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:A_typical_street_in_the_Hanoi_old_quarter_(31308428282).jpg
 ---
 
 "Hà Nội ba mươi sáu phố phường" là câu nói quen thuộc. Đi giữa khu phố cổ, du khách sẽ gặp rất nhiều tên phố bắt đầu bằng chữ **"Hàng"**: Hàng Bạc, Hàng Đào, Hàng Mã, Hàng Thiếc... Mỗi cái tên là một mảnh ký ức về nghề nghiệp của người xưa.
@@ -22,6 +44,10 @@ sources:
 Từ thời Lý – Trần, phía đông kinh thành **Thăng Long** dần hình thành khu dân cư buôn bán sầm uất, gần sông Tô Lịch và sông Hồng thuận tiện cho thuyền bè.
 
 Thợ thủ công từ các làng nghề quanh vùng kéo về kinh đô làm ăn. Người cùng làng, cùng nghề thường **ở tập trung một chỗ**, lập đình thờ tổ nghề riêng. Dần dần, mỗi con phố gắn với một mặt hàng, và người dân gọi tên phố theo thứ được bán: "**hàng** bạc", "**hàng** đường"...
+
+<!-- auto-img -->
+<figure><img src="/images/ha-noi-36-pho-phuong-vi-sao-pho-nao-cung-mang-ten-hang/2.jpg" alt="Old Quarter street scene, Hanoi (1)" loading="lazy" /><figcaption>Old Quarter street scene, Hanoi (1). <span class="credit">Ảnh: Richard Mortel from Riyadh, Saudi Arabia / <a href="https://commons.wikimedia.org/wiki/File:Old_Quarter_street_scene,_Hanoi_(1)_(38464672752).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Tên phố kể chuyện nghề
 
@@ -33,6 +59,10 @@ Thợ thủ công từ các làng nghề quanh vùng kéo về kinh đô làm ă
 - **Hàng Buồm:** từng là nơi bán buồm cho thuyền bè trên sông.
 
 Ngày nay, nhiều phố đã đổi nghề. Hàng Đường không còn bán đường mà nổi tiếng với ô mai, mứt.
+
+<!-- auto-img -->
+<figure><img src="/images/ha-noi-36-pho-phuong-vi-sao-pho-nao-cung-mang-ten-hang/3.jpg" alt="A typical street in the Hanoi old quarter" loading="lazy" /><figcaption>A typical street in the Hanoi old quarter. <span class="credit">Ảnh: shankar s. / <a href="https://commons.wikimedia.org/wiki/File:A_typical_street_in_the_Hanoi_old_quarter_(31308428282).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## "36 phố phường" là con số chính xác?
 

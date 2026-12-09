@@ -1,20 +1,42 @@
 ---
-title: "Camera ảnh nhiệt nhìn thấy gì trong bóng tối?"
-description: "Mọi vật có nhiệt độ đều phát ra tia hồng ngoại. Camera ảnh nhiệt bắt lấy bức xạ này và biến nhiệt độ thành hình ảnh, ngay cả trong đêm tối hoàn toàn."
+title: Camera ảnh nhiệt nhìn thấy gì trong bóng tối?
+description: Mọi vật có nhiệt độ đều phát ra tia hồng ngoại. Camera ảnh nhiệt bắt lấy bức xạ này và biến nhiệt độ thành hình ảnh, ngay cả trong đêm tối hoàn toàn.
 date: 2026-12-07
 category: cong-nghe
-imageQuery: "thermal imaging camera infrared"
+imageQuery: thermal imaging camera infrared
 tags:
-  - "ảnh nhiệt"
-  - "hồng ngoại"
-  - "camera"
+  - ảnh nhiệt
+  - hồng ngoại
+  - camera
 sources:
-  - name: "Wikipedia (English) – Thermography"
-    url: "https://en.wikipedia.org/wiki/Thermography"
-  - name: "Wikipedia (English) – Infrared"
-    url: "https://en.wikipedia.org/wiki/Infrared"
-  - name: "Wikipedia (English) – William Herschel"
-    url: "https://en.wikipedia.org/wiki/William_Herschel"
+  - name: Wikipedia (English) – Thermography
+    url: https://en.wikipedia.org/wiki/Thermography
+  - name: Wikipedia (English) – Infrared
+    url: https://en.wikipedia.org/wiki/Infrared
+  - name: Wikipedia (English) – William Herschel
+    url: https://en.wikipedia.org/wiki/William_Herschel
+images:
+  - src: /images/camera-anh-nhiet-nhin-thay-gi-trong-bong-toi/1.jpg
+    alt: Thermographic camera / Thermal imaging camera (TIC or FLIR = Forward Looking Infrared), is a device that creates an image using infrared(IR)
+    author: Asurnipal
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Flir_E8-Thermal_imaging_camera-Thermographic_camera-03ASD.jpg
+  - src: /images/camera-anh-nhiet-nhin-thay-gi-trong-bong-toi/2.jpg
+    alt: Infrared Solutions digital infrared thermal camera
+    author: Moki8
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Infrared_Solutions_IR_SnapShot.jpg
+  - src: /images/camera-anh-nhiet-nhin-thay-gi-trong-bong-toi/3.jpg
+    alt: Infrared Camera
+    author: Minea Petratos
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Infrared_Camera.JPG
 ---
 
 Trong phim hành động, những người lính đeo kính nhìn thấy kẻ địch như những bóng người màu cam rực trong đêm. Đó là **camera ảnh nhiệt**, một công nghệ ngày nay đã phổ biến cả trong đời sống thường ngày.
@@ -25,6 +47,10 @@ Năm **1800**, nhà thiên văn **William Herschel** dùng lăng kính tách án
 
 Mọi vật có nhiệt độ trên độ không tuyệt đối đều phát ra tia hồng ngoại. Vật càng nóng thì phát càng mạnh. Cơ thể người ở khoảng 37°C phát ra rất nhiều tia hồng ngoại, dù mắt ta không nhìn thấy.
 
+<!-- auto-img -->
+<figure><img src="/images/camera-anh-nhiet-nhin-thay-gi-trong-bong-toi/2.jpg" alt="Infrared Solutions digital infrared thermal camera" loading="lazy" /><figcaption>Infrared Solutions digital infrared thermal camera. <span class="credit">Ảnh: Moki8 / <a href="https://commons.wikimedia.org/wiki/File:Infrared_Solutions_IR_SnapShot.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Camera ảnh nhiệt hoạt động thế nào?
 
 Thay vì cảm biến ánh sáng như camera thường, camera ảnh nhiệt có một tấm cảm biến gồm hàng nghìn **điểm đo nhiệt cực nhỏ**. Ống kính của nó thường làm bằng **germani** vì thủy tinh thường chặn tia hồng ngoại.
@@ -32,6 +58,10 @@ Thay vì cảm biến ánh sáng như camera thường, camera ảnh nhiệt có
 Máy đo mức bức xạ ở từng điểm, đổi thành nhiệt độ rồi tô màu: vùng nóng thường hiện màu **vàng, đỏ, trắng**, vùng lạnh hiện màu **xanh, tím, đen**.
 
 Vì không cần ánh sáng, camera ảnh nhiệt nhìn được **trong bóng tối hoàn toàn**, xuyên qua khói mỏng. Tuy nhiên, nó **không nhìn xuyên tường** hay cửa kính như phim ảnh đôi khi miêu tả.
+
+<!-- auto-img -->
+<figure><img src="/images/camera-anh-nhiet-nhin-thay-gi-trong-bong-toi/3.jpg" alt="Infrared Camera" loading="lazy" /><figcaption>Infrared Camera. <span class="credit">Ảnh: Minea Petratos / <a href="https://commons.wikimedia.org/wiki/File:Infrared_Camera.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Ứng dụng thực tế
 

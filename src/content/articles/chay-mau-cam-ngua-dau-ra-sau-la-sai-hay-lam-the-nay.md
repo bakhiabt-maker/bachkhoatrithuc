@@ -1,18 +1,26 @@
 ---
 title: "Chảy máu cam: ngửa đầu ra sau là sai, hãy làm thế này"
-description: "Phản xạ ngửa cổ khi chảy máu mũi khiến máu chảy xuống họng. Cách đúng là ngồi hơi cúi người về trước và bóp chặt cánh mũi trong 10–15 phút."
+description: Phản xạ ngửa cổ khi chảy máu mũi khiến máu chảy xuống họng. Cách đúng là ngồi hơi cúi người về trước và bóp chặt cánh mũi trong 10–15 phút.
 date: 2026-12-08
 category: suc-khoe
-imageQuery: "nosebleed first aid"
+imageQuery: nosebleed first aid
 tags:
-  - "chảy máu cam"
-  - "sơ cứu"
-  - "mũi"
+  - chảy máu cam
+  - sơ cứu
+  - mũi
 sources:
-  - name: "Wikipedia (English) – Nosebleed"
-    url: "https://en.wikipedia.org/wiki/Nosebleed"
-  - name: "NHS – Nosebleed"
-    url: "https://www.nhs.uk/conditions/nosebleed/"
+  - name: Wikipedia (English) – Nosebleed
+    url: https://en.wikipedia.org/wiki/Nosebleed
+  - name: NHS – Nosebleed
+    url: https://www.nhs.uk/conditions/nosebleed/
+images:
+  - src: /images/chay-mau-cam-ngua-dau-ra-sau-la-sai-hay-lam-the-nay/1.jpg
+    alt: Nosebleed aid
+    author: TenarAiuola
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:BleedingNose.jpg
 ---
 
 Chảy máu cam (chảy máu mũi) rất phổ biến, nhất là ở trẻ em và trong thời tiết khô hanh. Phần lớn trường hợp không nguy hiểm và có thể tự cầm máu tại nhà, nếu làm đúng cách.

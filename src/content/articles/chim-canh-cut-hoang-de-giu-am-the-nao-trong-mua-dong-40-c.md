@@ -1,16 +1,24 @@
 ---
-title: "Chim cánh cụt hoàng đế giữ ấm thế nào trong mùa đông -40°C?"
-description: "Giữa mùa đông Nam Cực, chim cánh cụt hoàng đế bố đứng ấp trứng suốt hai tháng không ăn. Chúng sống sót nhờ bộ lông đặc biệt và chiến thuật \"đứng chụm\"."
+title: Chim cánh cụt hoàng đế giữ ấm thế nào trong mùa đông -40°C?
+description: Giữa mùa đông Nam Cực, chim cánh cụt hoàng đế bố đứng ấp trứng suốt hai tháng không ăn. Chúng sống sót nhờ bộ lông đặc biệt và chiến thuật "đứng chụm".
 date: 2026-12-08
 category: sinh-hoc
-imageQuery: "emperor penguin huddle"
+imageQuery: emperor penguin huddle
 tags:
-  - "chim cánh cụt"
-  - "Nam Cực"
-  - "động vật"
+  - chim cánh cụt
+  - Nam Cực
+  - động vật
 sources:
-  - name: "Wikipedia (English) – Emperor penguin"
-    url: "https://en.wikipedia.org/wiki/Emperor_penguin"
+  - name: Wikipedia (English) – Emperor penguin
+    url: https://en.wikipedia.org/wiki/Emperor_penguin
+images:
+  - src: /images/chim-canh-cut-hoang-de-giu-am-the-nao-trong-mua-dong-40-c/1.png
+    alt: Four Emperor Penguin chicks huddle together in a quarantine area at SeaWorld .
+    author: Struthious Bandersnatch
+    license: CC BY-SA 3.0
+    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Emperor_penguin_chicks_at_Sea_World.png
 ---
 
 Chim cánh cụt hoàng đế là loài chim cánh cụt lớn nhất, cao khoảng **1,1 m** và nặng tới hơn 40 kg. Chúng cũng là loài duy nhất sinh sản giữa **mùa đông Nam Cực**, khi nhiệt độ xuống dưới -40°C và gió giật gần 150 km/h.

@@ -1,18 +1,25 @@
 ---
-title: "Phát minh nào giúp thang máy an toàn và tạo ra các tòa nhà chọc trời?"
-description: "Trước năm 1853, ít ai dám đi thang máy vì sợ đứt cáp. Chiếc phanh an toàn của Elisha Otis đã thay đổi điều đó và mở đường cho các tòa nhà cao tầng."
+title: Phát minh nào giúp thang máy an toàn và tạo ra các tòa nhà chọc trời?
+description: Trước năm 1853, ít ai dám đi thang máy vì sợ đứt cáp. Chiếc phanh an toàn của Elisha Otis đã thay đổi điều đó và mở đường cho các tòa nhà cao tầng.
 date: 2026-12-09
 category: cong-nghe
-imageQuery: "Elisha Otis elevator demonstration"
+imageQuery: Elisha Otis elevator demonstration
 tags:
-  - "thang máy"
-  - "phát minh"
-  - "kiến trúc"
+  - thang máy
+  - phát minh
+  - kiến trúc
 sources:
-  - name: "Wikipedia (English) – Elevator"
-    url: "https://en.wikipedia.org/wiki/Elevator"
-  - name: "Wikipedia (English) – Elisha Otis"
-    url: "https://en.wikipedia.org/wiki/Elisha_Otis"
+  - name: Wikipedia (English) – Elevator
+    url: https://en.wikipedia.org/wiki/Elevator
+  - name: Wikipedia (English) – Elisha Otis
+    url: https://en.wikipedia.org/wiki/Elisha_Otis
+images:
+  - src: /images/phat-minh-nao-giup-thang-may-an-toan-va-tao-ra-cac-toa-nha-choc-troi/1.jpg
+    alt: Elisha Otis demo of his free-fall prevention mechanism, New York Crystal Palace, 1854.
+    author: Unknown author Unknown author
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Elisha_OTIS_1854.jpg
 ---
 
 Thử tưởng tượng phải leo bộ lên tầng 50 mỗi ngày. Không có thang máy an toàn, những tòa nhà chọc trời gần như không thể tồn tại.

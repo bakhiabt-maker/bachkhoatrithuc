@@ -1,18 +1,26 @@
 ---
 title: "Chất lỏng phi Newton: vì sao hỗn hợp bột năng và nước vừa lỏng vừa rắn?"
-description: "Khuấy nhẹ thì nó chảy như nước, đấm mạnh thì nó cứng như đá. Hỗn hợp bột và nước là ví dụ dễ làm nhất về chất lỏng phi Newton."
+description: Khuấy nhẹ thì nó chảy như nước, đấm mạnh thì nó cứng như đá. Hỗn hợp bột và nước là ví dụ dễ làm nhất về chất lỏng phi Newton.
 date: 2026-12-07
 category: khoa-hoc
-imageQuery: "oobleck cornstarch non-Newtonian"
+imageQuery: oobleck cornstarch non-Newtonian
 tags:
-  - "chất lỏng phi Newton"
-  - "vật lý"
-  - "thí nghiệm"
+  - chất lỏng phi Newton
+  - vật lý
+  - thí nghiệm
 sources:
-  - name: "Wikipedia (English) – Non-Newtonian fluid"
-    url: "https://en.wikipedia.org/wiki/Non-Newtonian_fluid"
-  - name: "Wikipedia (English) – Oobleck"
-    url: "https://en.wikipedia.org/wiki/Oobleck"
+  - name: Wikipedia (English) – Non-Newtonian fluid
+    url: https://en.wikipedia.org/wiki/Non-Newtonian_fluid
+  - name: Wikipedia (English) – Oobleck
+    url: https://en.wikipedia.org/wiki/Oobleck
+images:
+  - src: /images/chat-long-phi-newton-vi-sao-hon-hop-bot-nang-va-nuoc-vua-long-vua-ran/1.jpg
+    alt: Cornstarch and water on a speaker
+    author: Daniel Christensen
+    license: CC BY 3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Corn_speaker.jpg
 ---
 
 Hãy trộn khoảng **2 phần bột năng (hoặc bột bắp) với 1 phần nước**. Bạn sẽ có một hỗn hợp kỳ lạ: thả ngón tay từ từ thì lún xuống như vào nước, nhưng đấm mạnh thì nó cứng lại như mặt đất. Đó là **chất lỏng phi Newton**.

@@ -1,18 +1,40 @@
 ---
 title: "Gan nhiễm mỡ: căn bệnh thầm lặng của dân văn phòng"
-description: "Cứ khoảng 3 người trưởng thành thì có 1 người bị gan nhiễm mỡ không do rượu. Tin tốt là bệnh có thể đảo ngược nếu phát hiện sớm và thay đổi lối sống."
+description: Cứ khoảng 3 người trưởng thành thì có 1 người bị gan nhiễm mỡ không do rượu. Tin tốt là bệnh có thể đảo ngược nếu phát hiện sớm và thay đổi lối sống.
 date: 2026-12-07
 category: suc-khoe
-imageQuery: "fatty liver ultrasound"
+imageQuery: fatty liver ultrasound
 tags:
-  - "gan nhiễm mỡ"
-  - "gan"
-  - "lối sống"
+  - gan nhiễm mỡ
+  - gan
+  - lối sống
 sources:
-  - name: "Wikipedia (English) – Non-alcoholic fatty liver disease"
-    url: "https://en.wikipedia.org/wiki/Non-alcoholic_fatty_liver_disease"
-  - name: "Wikipedia (English) – Liver"
-    url: "https://en.wikipedia.org/wiki/Liver"
+  - name: Wikipedia (English) – Non-alcoholic fatty liver disease
+    url: https://en.wikipedia.org/wiki/Non-alcoholic_fatty_liver_disease
+  - name: Wikipedia (English) – Liver
+    url: https://en.wikipedia.org/wiki/Liver
+images:
+  - src: /images/gan-nhiem-mo-can-benh-tham-lang-cua-dan-van-phong/1.jpg
+    alt: Ultrasound of upper right liver lobe showing fatty liver.
+    author: Cerevisae
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ultrasound_of_upper_right_liver_lobe_showing_fatty_liver.jpg
+  - src: /images/gan-nhiem-mo-can-benh-tham-lang-cua-dan-van-phong/2.jpg
+    alt: Ultrasound of grade 2 fatty right liver lobe.
+    author: Cerevisae
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ultrasound_of_grade_2_fatty_right_liver_lobe.jpg
+  - src: /images/gan-nhiem-mo-can-benh-tham-lang-cua-dan-van-phong/3.jpg
+    alt: Liver FibroScan (Transient Elastography) interface displaying a Liver Stiffness Measurement (LSM) of 32 kPa and a Controlled Attenuation Par
+    author: Goleisureintl
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Liver_Transient_Elastography_(FibroScan)_result_showing_Liver_Stiffness_Measurement_(LSM)_and_Controlled_Attenuation_Parameter_(CAP).jpg
 ---
 
 Nhiều người đi khám sức khỏe định kỳ, siêu âm và bất ngờ nhận kết luận "gan nhiễm mỡ", dù không hề uống rượu và chẳng thấy triệu chứng gì. Đây là bệnh gan phổ biến nhất hiện nay.
@@ -26,6 +48,10 @@ Gan bình thường có một ít mỡ. Khi lượng mỡ chiếm trên khoảng
 
 Theo các nghiên cứu, khoảng **30%** người trưởng thành trên thế giới mắc dạng không do rượu, và tỷ lệ này đang tăng nhanh ở châu Á.
 
+<!-- auto-img -->
+<figure><img src="/images/gan-nhiem-mo-can-benh-tham-lang-cua-dan-van-phong/2.jpg" alt="Ultrasound of grade 2 fatty right liver lobe." loading="lazy" /><figcaption>Ultrasound of grade 2 fatty right liver lobe. <span class="credit">Ảnh: Cerevisae / <a href="https://commons.wikimedia.org/wiki/File:Ultrasound_of_grade_2_fatty_right_liver_lobe.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vì sao đáng lo?
 
 Phần lớn trường hợp chỉ là mỡ tích tụ đơn thuần. Nhưng ở một số người, mỡ gây **viêm gan**, từ đó dẫn đến:
@@ -35,6 +61,10 @@ Phần lớn trường hợp chỉ là mỡ tích tụ đơn thuần. Nhưng ở
 3. **Ung thư gan**.
 
 Người gan nhiễm mỡ cũng có nguy cơ **bệnh tim mạch** cao hơn.
+
+<!-- auto-img -->
+<figure><img src="/images/gan-nhiem-mo-can-benh-tham-lang-cua-dan-van-phong/3.jpg" alt="Liver FibroScan (Transient Elastography) interface displaying a Liver Stiffness Measurement (LSM) of 32 kPa and a Controlled Attenuation Par" loading="lazy" /><figcaption>Liver FibroScan (Transient Elastography) interface displaying a Liver Stiffness Measurement (LSM) of 32 kPa and a Controlled Attenuation Par. <span class="credit">Ảnh: Goleisureintl / <a href="https://commons.wikimedia.org/wiki/File:Liver_Transient_Elastography_(FibroScan)_result_showing_Liver_Stiffness_Measurement_(LSM)_and_Controlled_Attenuation_Parameter_(CAP).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Triệu chứng
 

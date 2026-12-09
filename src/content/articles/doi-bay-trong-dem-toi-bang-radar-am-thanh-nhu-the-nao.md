@@ -1,18 +1,25 @@
 ---
-title: "Dơi bay trong đêm tối bằng \"radar âm thanh\" như thế nào?"
-description: "Dơi phát ra tiếng kêu siêu âm rồi lắng nghe tiếng vang để \"nhìn\" thế giới. Hệ thống này chính xác đến mức bắt được muỗi giữa không trung."
+title: Dơi bay trong đêm tối bằng "radar âm thanh" như thế nào?
+description: Dơi phát ra tiếng kêu siêu âm rồi lắng nghe tiếng vang để "nhìn" thế giới. Hệ thống này chính xác đến mức bắt được muỗi giữa không trung.
 date: 2026-12-09
 category: sinh-hoc
-imageQuery: "bat echolocation flying"
+imageQuery: bat echolocation flying
 tags:
-  - "dơi"
-  - "định vị bằng tiếng vang"
-  - "động vật"
+  - dơi
+  - định vị bằng tiếng vang
+  - động vật
 sources:
-  - name: "Wikipedia (English) – Bat"
-    url: "https://en.wikipedia.org/wiki/Bat"
-  - name: "Wikipedia (English) – Animal echolocation"
-    url: "https://en.wikipedia.org/wiki/Animal_echolocation"
+  - name: Wikipedia (English) – Bat
+    url: https://en.wikipedia.org/wiki/Bat
+  - name: Wikipedia (English) – Animal echolocation
+    url: https://en.wikipedia.org/wiki/Animal_echolocation
+images:
+  - src: /images/doi-bay-trong-dem-toi-bang-radar-am-thanh-nhu-the-nao/1.jpg
+    alt: The California Leaf-nosed Bat (Macrotus californicus) flying at night, Copper Mountains, Cabeza Prieta National Wildlife Refuge, Arizona.
+    author: mypubliclands
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:California_leaf-nosed_bat_is_flying_at_night_(31167324927).jpg
 ---
 
 Trong bóng đêm, dơi lượn vun vút, né cành cây và bắt côn trùng mà không va vào đâu. Bí mật của chúng là **định vị bằng tiếng vang**, một loại "radar sinh học".

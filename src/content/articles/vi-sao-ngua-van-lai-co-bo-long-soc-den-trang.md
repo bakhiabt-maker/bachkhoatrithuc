@@ -1,18 +1,40 @@
 ---
-title: "Vì sao ngựa vằn lại có bộ lông sọc đen trắng?"
+title: Vì sao ngựa vằn lại có bộ lông sọc đen trắng?
 description: "Các nhà khoa học tranh luận suốt hơn một thế kỷ về công dụng của sọc ngựa vằn. Bằng chứng mới nhất cho thấy câu trả lời bất ngờ: chống ruồi."
 date: 2026-12-09
 category: sinh-hoc
-imageQuery: "zebra herd savanna"
+imageQuery: zebra herd savanna
 tags:
-  - "ngựa vằn"
-  - "động vật"
-  - "tiến hóa"
+  - ngựa vằn
+  - động vật
+  - tiến hóa
 sources:
-  - name: "Wikipedia (English) – Zebra"
-    url: "https://en.wikipedia.org/wiki/Zebra"
-  - name: "Wikipedia (English) – Zebra stripes"
-    url: "https://en.wikipedia.org/wiki/Zebra_stripes"
+  - name: Wikipedia (English) – Zebra
+    url: https://en.wikipedia.org/wiki/Zebra
+  - name: Wikipedia (English) – Zebra stripes
+    url: https://en.wikipedia.org/wiki/Zebra_stripes
+images:
+  - src: /images/vi-sao-ngua-van-lai-co-bo-long-soc-den-trang/1.jpg
+    alt: Zebra Herd
+    author: Laika ac from USA
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Laika_ac_Zebra_Herd_(9689712748).jpg
+  - src: /images/vi-sao-ngua-van-lai-co-bo-long-soc-den-trang/2.jpg
+    alt: Per filename
+    author: Daniel Case
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Zebra_herd,_Maasai_Mara_National_Reserve,_Kenya.jpg
+  - src: /images/vi-sao-ngua-van-lai-co-bo-long-soc-den-trang/3.jpeg
+    alt: Savannah grassland illuminated by dawn sunlight, west of Olifants Camp in the central Kruger Park, Limpopo province, South Africa 500px prov
+    author: Javier Puig Ochoa
+    license: CC BY 3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Savanna_Grasslands_(199168845).jpeg
 ---
 
 Bộ lông sọc của ngựa vằn nổi bật giữa đồng cỏ châu Phi. Câu hỏi "sọc để làm gì?" từng khiến cả Charles Darwin và Alfred Russel Wallace tranh cãi. Đến nay, khoa học đã có những câu trả lời khá thuyết phục.
@@ -20,6 +42,10 @@ Bộ lông sọc của ngựa vằn nổi bật giữa đồng cỏ châu Phi. C
 ## Đen trên nền trắng hay trắng trên nền đen?
 
 Nghiên cứu phôi thai cho thấy da ngựa vằn có màu **đen**. Các sọc trắng là những vùng lông **không được tạo sắc tố**. Mỗi con có hoa văn sọc **riêng biệt**, giống như vân tay ở người.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-ngua-van-lai-co-bo-long-soc-den-trang/2.jpg" alt="Per filename" loading="lazy" /><figcaption>Per filename. <span class="credit">Ảnh: Daniel Case / <a href="https://commons.wikimedia.org/wiki/File:Zebra_herd,_Maasai_Mara_National_Reserve,_Kenya.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Các giả thuyết
 
@@ -30,6 +56,10 @@ Nghiên cứu phôi thai cho thấy da ngựa vằn có màu **đen**. Các sọ
 **3. Nhận diện nhau.** Hoa văn riêng giúp ngựa vằn con nhận ra mẹ.
 
 **4. Chống ruồi cắn.** Đây là giả thuyết có nhiều bằng chứng nhất.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-ngua-van-lai-co-bo-long-soc-den-trang/3.jpeg" alt="Savannah grassland illuminated by dawn sunlight, west of Olifants Camp in the central Kruger Park, Limpopo province, South Africa 500px prov" loading="lazy" /><figcaption>Savannah grassland illuminated by dawn sunlight, west of Olifants Camp in the central Kruger Park, Limpopo province, South Africa 500px prov. <span class="credit">Ảnh: Javier Puig Ochoa / <a href="https://commons.wikimedia.org/wiki/File:Savanna_Grasslands_(199168845).jpeg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Thí nghiệm "ngựa mặc áo sọc"
 

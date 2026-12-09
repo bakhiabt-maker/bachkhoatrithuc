@@ -1,18 +1,40 @@
 ---
-title: "Sông băng di chuyển như thế nào và vì sao đang biến mất?"
-description: "Sông băng trông như bất động nhưng thực ra vẫn trôi chậm như dòng sông. Hiện chúng đang tan với tốc độ chưa từng thấy, đe dọa nguồn nước của hàng tỷ người."
+title: Sông băng di chuyển như thế nào và vì sao đang biến mất?
+description: Sông băng trông như bất động nhưng thực ra vẫn trôi chậm như dòng sông. Hiện chúng đang tan với tốc độ chưa từng thấy, đe dọa nguồn nước của hàng tỷ người.
 date: 2026-12-07
 category: trai-dat
-imageQuery: "Aletsch Glacier"
+imageQuery: Aletsch Glacier
 tags:
-  - "sông băng"
-  - "biến đổi khí hậu"
-  - "băng"
+  - sông băng
+  - biến đổi khí hậu
+  - băng
 sources:
-  - name: "Wikipedia (English) – Glacier"
-    url: "https://en.wikipedia.org/wiki/Glacier"
-  - name: "Wikipedia (English) – Retreat of glaciers since 1850"
-    url: "https://en.wikipedia.org/wiki/Retreat_of_glaciers_since_1850"
+  - name: Wikipedia (English) – Glacier
+    url: https://en.wikipedia.org/wiki/Glacier
+  - name: Wikipedia (English) – Retreat of glaciers since 1850
+    url: https://en.wikipedia.org/wiki/Retreat_of_glaciers_since_1850
+images:
+  - src: /images/song-bang-di-chuyen-nhu-the-nao-va-vi-sao-dang-bien-mat/1.jpg
+    alt: "The largest and longest glacier of the Alps : the Aletsch Glacier seen from Eggishorn , Valais , Switzerland ."
+    author: Tobias Alt, Tobi 87
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Aletschgletscher-Eggishorn.jpg
+  - src: /images/song-bang-di-chuyen-nhu-the-nao-va-vi-sao-dang-bien-mat/2.jpg
+    alt: Grosser Aletschgletscher (Bernese Alps ), view from Eggishorn (2.927 m), in the background Jungfrau (4.158 m), Jungfraujoch (3.454 m), Mönch
+    author: Dirk Beyer
+    license: CC BY-SA 3.0
+    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Grosser_Aletschgletscher_3196.JPG
+  - src: /images/song-bang-di-chuyen-nhu-the-nao-va-vi-sao-dang-bien-mat/3.jpg
+    alt: The Aletsch Glacier .
+    author: Jo Simon on Flickr
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Aletschgletscher_mit_Pinus_cembra1.jpg
 ---
 
 Sông băng là những khối băng khổng lồ trên đất liền, hình thành từ tuyết tích tụ qua hàng trăm, hàng nghìn năm. Chúng chứa khoảng **69% lượng nước ngọt** trên Trái Đất.
@@ -20,6 +42,10 @@ Sông băng là những khối băng khổng lồ trên đất liền, hình th�
 ## Tuyết biến thành băng
 
 Ở những vùng tuyết rơi nhiều hơn lượng tan chảy mỗi năm, tuyết chồng chất thành nhiều lớp. Trọng lượng của lớp trên ép lớp dưới, đẩy không khí ra ngoài, biến tuyết thành **băng dày đặc**. Quá trình này có thể mất hàng chục đến hàng trăm năm.
+
+<!-- auto-img -->
+<figure><img src="/images/song-bang-di-chuyen-nhu-the-nao-va-vi-sao-dang-bien-mat/2.jpg" alt="Grosser Aletschgletscher (Bernese Alps ), view from Eggishorn (2.927 m), in the background Jungfrau (4.158 m), Jungfraujoch (3.454 m), Mönch" loading="lazy" /><figcaption>Grosser Aletschgletscher (Bernese Alps ), view from Eggishorn (2.927 m), in the background Jungfrau (4.158 m), Jungfraujoch (3.454 m), Mönch. <span class="credit">Ảnh: Dirk Beyer / <a href="https://commons.wikimedia.org/wiki/File:Grosser_Aletschgletscher_3196.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Băng cũng "chảy"
 
@@ -29,6 +55,10 @@ Khi khối băng đủ dày, thường trên khoảng 50 m, nó bắt đầu **d
 - **Biến dạng dẻo:** dưới áp lực lớn, các tinh thể băng biến dạng từ từ như kẹo dẻo.
 
 Phần lớn sông băng chỉ di chuyển vài centimet đến vài mét mỗi ngày. Nhưng sông băng **Jakobshavn** ở Greenland có lúc chảy tới hơn **40 m/ngày**, thuộc loại nhanh nhất thế giới.
+
+<!-- auto-img -->
+<figure><img src="/images/song-bang-di-chuyen-nhu-the-nao-va-vi-sao-dang-bien-mat/3.jpg" alt="The Aletsch Glacier ." loading="lazy" /><figcaption>The Aletsch Glacier. <span class="credit">Ảnh: Jo Simon on Flickr / <a href="https://commons.wikimedia.org/wiki/File:Aletschgletscher_mit_Pinus_cembra1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Những nhà điêu khắc vĩ đại
 

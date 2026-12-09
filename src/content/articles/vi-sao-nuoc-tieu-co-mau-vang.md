@@ -1,18 +1,33 @@
 ---
-title: "Vì sao nước tiểu có màu vàng?"
-description: "Màu vàng của nước tiểu đến từ quá trình cơ thể tái chế hồng cầu già. Quan sát màu nước tiểu là cách đơn giản để biết bạn đã uống đủ nước hay chưa."
+title: Vì sao nước tiểu có màu vàng?
+description: Màu vàng của nước tiểu đến từ quá trình cơ thể tái chế hồng cầu già. Quan sát màu nước tiểu là cách đơn giản để biết bạn đã uống đủ nước hay chưa.
 date: 2026-12-07
 category: kham-pha
-imageQuery: "urine color chart hydration"
+imageQuery: urine color chart hydration
 tags:
-  - "nước tiểu"
-  - "cơ thể người"
-  - "sức khỏe"
+  - nước tiểu
+  - cơ thể người
+  - sức khỏe
 sources:
-  - name: "Wikipedia (English) – Urine"
-    url: "https://en.wikipedia.org/wiki/Urine"
-  - name: "Wikipedia (English) – Urobilin"
-    url: "https://en.wikipedia.org/wiki/Urobilin"
+  - name: Wikipedia (English) – Urine
+    url: https://en.wikipedia.org/wiki/Urine
+  - name: Wikipedia (English) – Urobilin
+    url: https://en.wikipedia.org/wiki/Urobilin
+images:
+  - src: /images/vi-sao-nuoc-tieu-co-mau-vang/1.jpg
+    alt: Urine Hydration chart.
+    author: Petar Milošević
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Urine_Hydration_chart_SLO_(Stopnja_hidracije_po_barvi_urina).jpg
+  - src: /images/vi-sao-nuoc-tieu-co-mau-vang/2.jpg
+    alt: "Urine Hydration chart Color source: https://www.healthdirect.gov.au/urine-colour-chart"
+    author: Petar Milošević
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Urine_Hydration_chart.jpg
 ---
 
 Đây là câu hỏi nghe hơi "kỳ" nhưng lại rất thú vị. Màu vàng của nước tiểu thực ra là dấu vết của một quá trình tái chế diễn ra không ngừng trong cơ thể.
@@ -22,6 +37,10 @@ sources:
 Mỗi **hồng cầu** sống khoảng **120 ngày**. Mỗi giây, cơ thể phá hủy và thay thế khoảng **hai triệu hồng cầu** già.
 
 Khi hồng cầu bị phá vỡ, **hemoglobin**, chất màu đỏ chở oxy, được phân giải. Phần sắt được giữ lại để tái sử dụng, còn phần còn lại biến thành **bilirubin** màu vàng cam.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-nuoc-tieu-co-mau-vang/2.jpg" alt="Urine Hydration chart Color source: https://www.healthdirect.gov.au/urine-colour-chart" loading="lazy" /><figcaption>Urine Hydration chart Color source: https://www.healthdirect.gov.au/urine-colour-chart. <span class="credit">Ảnh: Petar Milošević / <a href="https://commons.wikimedia.org/wiki/File:Urine_Hydration_chart.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Hành trình của bilirubin
 

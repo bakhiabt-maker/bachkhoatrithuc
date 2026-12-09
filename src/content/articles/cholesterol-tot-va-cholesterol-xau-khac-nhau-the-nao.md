@@ -1,20 +1,27 @@
 ---
-title: "Cholesterol \"tốt\" và cholesterol \"xấu\" khác nhau thế nào?"
-description: "Cholesterol không hoàn toàn là kẻ xấu. Cơ thể cần nó để tạo hormone và màng tế bào. Vấn đề nằm ở tỷ lệ giữa hai loại \"xe chở\" LDL và HDL."
+title: Cholesterol "tốt" và cholesterol "xấu" khác nhau thế nào?
+description: Cholesterol không hoàn toàn là kẻ xấu. Cơ thể cần nó để tạo hormone và màng tế bào. Vấn đề nằm ở tỷ lệ giữa hai loại "xe chở" LDL và HDL.
 date: 2026-12-07
 category: suc-khoe
-imageQuery: "blood test tubes cholesterol"
+imageQuery: blood test tubes cholesterol
 tags:
-  - "cholesterol"
-  - "tim mạch"
-  - "mỡ máu"
+  - cholesterol
+  - tim mạch
+  - mỡ máu
 sources:
-  - name: "Wikipedia (English) – Cholesterol"
-    url: "https://en.wikipedia.org/wiki/Cholesterol"
-  - name: "Wikipedia (English) – Low-density lipoprotein"
-    url: "https://en.wikipedia.org/wiki/Low-density_lipoprotein"
-  - name: "Wikipedia (English) – High-density lipoprotein"
-    url: "https://en.wikipedia.org/wiki/High-density_lipoprotein"
+  - name: Wikipedia (English) – Cholesterol
+    url: https://en.wikipedia.org/wiki/Cholesterol
+  - name: Wikipedia (English) – Low-density lipoprotein
+    url: https://en.wikipedia.org/wiki/Low-density_lipoprotein
+  - name: Wikipedia (English) – High-density lipoprotein
+    url: https://en.wikipedia.org/wiki/High-density_lipoprotein
+images:
+  - src: /images/cholesterol-tot-va-cholesterol-xau-khac-nhau-the-nao/1.jpg
+    alt: Tech. Sgt. Benjamin McReynolds, 28th Medical Support Squadron laboratory operations noncommissioned officer-in-charge, transfers blood from
+    author: Airman 1st Class Kate Maurer
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ve_vont_your_blood_120727-F-YG608-028.jpg
 ---
 
 Khi nhận kết quả xét nghiệm "mỡ máu", nhiều người bối rối trước các chỉ số LDL, HDL, triglyceride. Hiểu đúng về chúng giúp bạn chăm sóc trái tim tốt hơn.
