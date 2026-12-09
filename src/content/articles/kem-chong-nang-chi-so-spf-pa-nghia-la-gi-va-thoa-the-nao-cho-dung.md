@@ -15,6 +15,27 @@ sources:
     url: https://en.wikipedia.org/wiki/Sun_protection_factor
   - name: Wikipedia (English) – Ultraviolet
     url: https://en.wikipedia.org/wiki/Ultraviolet
+images:
+  - src: /images/kem-chong-nang-chi-so-spf-pa-nghia-la-gi-va-thoa-the-nao-cho-dung/1.jpg
+    alt: ¿Qué cantidad de protector solar debo aplicar?
+    author: Gabriela Isabel Sánchez Luque
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Regla_de_los_dos_dedos.jpg
+  - src: /images/kem-chong-nang-chi-so-spf-pa-nghia-la-gi-va-thoa-the-nao-cho-dung/2.png
+    alt: Illustration usage of ZnO nanoparticles in sunscreen
+    author: ZuzanaBrabcova
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ilustrace_nano%C4%8D%C3%A1stice_ZnO_v_palovac%C3%AD_kr%C3%A9mech.png
+  - src: /images/kem-chong-nang-chi-so-spf-pa-nghia-la-gi-va-thoa-the-nao-cho-dung/3.png
+    alt: chemical structure of dioxybenzone
+    author: Edgar181
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Dioxybenzone.png
 ---
 
 Với khí hậu nhiệt đới và **chỉ số UV** thường ở mức cao đến rất cao, người Việt cần chống nắng gần như quanh năm. Nhưng nhìn vào hàng loạt con số SPF 30, SPF 50+, PA+++, nhiều người không biết nên chọn loại nào.
@@ -31,6 +52,10 @@ Với khí hậu nhiệt đới và **chỉ số UV** thường ở mức cao đ
 - Cũng góp phần gây ung thư da.
 - Có mặt suốt cả ngày, **xuyên qua cửa kính** và mây.
 
+<!-- auto-img -->
+<figure><img src="/images/kem-chong-nang-chi-so-spf-pa-nghia-la-gi-va-thoa-the-nao-cho-dung/2.png" alt="Illustration usage of ZnO nanoparticles in sunscreen" loading="lazy" /><figcaption>Illustration usage of ZnO nanoparticles in sunscreen. <span class="credit">Ảnh: ZuzanaBrabcova / <a href="https://commons.wikimedia.org/wiki/File:Ilustrace_nano%C4%8D%C3%A1stice_ZnO_v_palovac%C3%AD_kr%C3%A9mech.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## SPF là gì?
 
 **SPF** (chỉ số chống nắng) đo khả năng bảo vệ khỏi **tia UVB**.
@@ -40,6 +65,10 @@ Với khí hậu nhiệt đới và **chỉ số UV** thường ở mức cao đ
 - SPF 50 chặn khoảng **98%**.
 
 Như vậy, SPF cao hơn không có nghĩa là gấp đôi khả năng bảo vệ. Các chuyên gia da liễu thường khuyên dùng **SPF 30 trở lên** cho sinh hoạt hằng ngày, **SPF 50** khi hoạt động ngoài trời lâu.
+
+<!-- auto-img -->
+<figure><img src="/images/kem-chong-nang-chi-so-spf-pa-nghia-la-gi-va-thoa-the-nao-cho-dung/3.png" alt="chemical structure of dioxybenzone" loading="lazy" /><figcaption>chemical structure of dioxybenzone. <span class="credit">Ảnh: Edgar181 / <a href="https://commons.wikimedia.org/wiki/File:Dioxybenzone.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## PA là gì?
 

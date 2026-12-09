@@ -13,6 +13,27 @@ sources:
     url: https://en.wikipedia.org/wiki/Phishing
   - name: Wikipedia (English) – Social engineering (security)
     url: https://en.wikipedia.org/wiki/Social_engineering_(security)
+images:
+  - src: /images/lua-dao-qua-mang-7-dau-hieu-nhan-biet-tin-nhan-cuoc-goi-gia-mao/1.png
+    alt: A quick-reference guide for identifying and responding to vishing (voice phishing) attacks, designed for IT help desk staff and everyday ind
+    author: Chima Ozonwoye
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ozonwoye_Quick_Reference_Guide_to_Identify_Vishing.png
+  - src: /images/lua-dao-qua-mang-7-dau-hieu-nhan-biet-tin-nhan-cuoc-goi-gia-mao/2.png
+    alt: "Graph based on the following info: חודש ניסיונות דיוג אתרי דיוג ינואר 29,284 20,305 פברואר 30,716 36,002 מרץ 25,630 24,908 אפריל 24,924 20,4"
+    author: Yonidebest
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Phishing_info-he.png
+  - src: /images/lua-dao-qua-mang-7-dau-hieu-nhan-biet-tin-nhan-cuoc-goi-gia-mao/3.jpg
+    alt: Phish on December 30, 2009 at the American Airlines Arena in Miami Florida.
+    author: Dan Shinneman
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Phish_2009-12-30.jpg
 ---
 
 Mỗi năm, người dùng Internet ở Việt Nam mất hàng nghìn tỷ đồng vì lừa đảo trực tuyến. Thủ đoạn liên tục thay đổi, nhưng hầu hết đều có những **dấu hiệu chung**. Kỹ thuật lừa người dùng tự tay cung cấp thông tin được gọi là **phishing**, hay "câu cá".
@@ -40,9 +61,17 @@ Gọi điện xưng là công an, viện kiểm sát, yêu cầu "chuyển tiề
 **7. Yêu cầu cài ứng dụng ngoài kho chính thức**
 Đặc biệt là file đuôi **.apk** gửi qua tin nhắn. Những ứng dụng này có thể chiếm quyền điều khiển điện thoại và đọc trộm mã OTP.
 
+<!-- auto-img -->
+<figure><img src="/images/lua-dao-qua-mang-7-dau-hieu-nhan-biet-tin-nhan-cuoc-goi-gia-mao/2.png" alt="Graph based on the following info: חודש ניסיונות דיוג אתרי דיוג ינואר 29,284 20,305 פברואר 30,716 36,002 מרץ 25,630 24,908 אפריל 24,924 20,4" loading="lazy" /><figcaption>Graph based on the following info: חודש ניסיונות דיוג אתרי דיוג ינואר 29,284 20,305 פברואר 30,716 36,002 מרץ 25,630 24,908 אפריל 24,924 20,4. <span class="credit">Ảnh: Yonidebest / <a href="https://commons.wikimedia.org/wiki/File:Phishing_info-he.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Chiêu mới: deepfake
 
 Kẻ gian dùng trí tuệ nhân tạo **giả giọng nói, khuôn mặt** người quen trong cuộc gọi video ngắn, hình ảnh mờ, rồi viện cớ mạng yếu để cúp máy. Khi nhận yêu cầu chuyển tiền, hãy **gọi lại bằng số điện thoại quen thuộc** để xác minh.
+
+<!-- auto-img -->
+<figure><img src="/images/lua-dao-qua-mang-7-dau-hieu-nhan-biet-tin-nhan-cuoc-goi-gia-mao/3.jpg" alt="Phish on December 30, 2009 at the American Airlines Arena in Miami Florida." loading="lazy" /><figcaption>Phish on December 30, 2009 at the American Airlines Arena in Miami Florida. <span class="credit">Ảnh: Dan Shinneman / <a href="https://commons.wikimedia.org/wiki/File:Phish_2009-12-30.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Nếu lỡ bị lừa
 

@@ -15,6 +15,27 @@ sources:
     url: https://en.wikipedia.org/wiki/Stroboscopic_effect
   - name: Wikipedia (English) – Aliasing
     url: https://en.wikipedia.org/wiki/Aliasing
+images:
+  - src: /images/vi-sao-banh-xe-trong-video-doi-khi-nhu-dang-quay-nguoc/1.jpg
+    alt: This illusion only occurs when this rotating disc is recorded with a camera.
+    author: Pixelmaniac pictures ( Leave a reply )
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Wagon-wheel_effect.jpg
+  - src: /images/vi-sao-banh-xe-trong-video-doi-khi-nhu-dang-quay-nguoc/2.jpg
+    alt: A bouncing ball captured with a stroboscopic flash at 25 images per second.
+    author: MichaelMaggs Edit by Richard Bartz
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Bouncing_ball_strobe_edit.jpg
+  - src: /images/vi-sao-banh-xe-trong-video-doi-khi-nhu-dang-quay-nguoc/3.jpg
+    alt: Digital Clock Display reading 20250709 131211 with Rolling Shutter Effect
+    author: TheresNothingOutThere
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Digital_Clock_Display_reading_20250709_131211_with_Rolling_Shutter_Effect.jpg
 ---
 
 Trong những bộ phim cao bồi cũ, bánh xe ngựa đang lao nhanh lại có vẻ như **quay ngược chiều**. Bạn cũng có thể thấy hiện tượng này khi quay video bánh xe ô tô, cánh quạt hay cánh máy bay trực thăng. Nó được gọi là **hiệu ứng bánh xe ngựa**.
@@ -22,6 +43,10 @@ Trong những bộ phim cao bồi cũ, bánh xe ngựa đang lao nhanh lại có
 ## Video thực chất là chuỗi ảnh tĩnh
 
 Máy quay không ghi lại chuyển động liên tục. Nó chụp **nhiều bức ảnh tĩnh** mỗi giây, thường là **24, 30 hoặc 60 khung hình/giây**. Khi phát lại nhanh, não ta "nối" các ảnh lại và cảm nhận như chuyển động liền mạch.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-banh-xe-trong-video-doi-khi-nhu-dang-quay-nguoc/2.jpg" alt="A bouncing ball captured with a stroboscopic flash at 25 images per second." loading="lazy" /><figcaption>A bouncing ball captured with a stroboscopic flash at 25 images per second. <span class="credit">Ảnh: MichaelMaggs Edit by Richard Bartz / <a href="https://commons.wikimedia.org/wiki/File:Bouncing_ball_strobe_edit.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Bánh xe "đánh lừa" máy quay
 
@@ -34,6 +59,10 @@ Hãy tưởng tượng một bánh xe có **các nan** giống nhau, cách đề
 Não bộ luôn chọn cách giải thích **đơn giản nhất**: một nan di chuyển một quãng ngắn, chứ không phải nan nhảy gần một vòng.
 
 Trong kỹ thuật xử lý tín hiệu, hiện tượng này gọi là **răng cưa** (aliasing), xảy ra khi tần số lấy mẫu không đủ cao so với tốc độ của vật chuyển động.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-banh-xe-trong-video-doi-khi-nhu-dang-quay-nguoc/3.jpg" alt="Digital Clock Display reading 20250709 131211 with Rolling Shutter Effect" loading="lazy" /><figcaption>Digital Clock Display reading 20250709 131211 with Rolling Shutter Effect. <span class="credit">Ảnh: TheresNothingOutThere / <a href="https://commons.wikimedia.org/wiki/File:Digital_Clock_Display_reading_20250709_131211_with_Rolling_Shutter_Effect.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Cánh quạt máy bay "uốn cong"
 

@@ -13,6 +13,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Methanol_toxicity
   - name: Wikipedia (English) – Methanol
     url: https://en.wikipedia.org/wiki/Methanol
+images:
+  - src: /images/ngo-doc-ruou-methanol-vi-sao-ruou-gia-co-the-gay-mu-va-tu-vong/1.jpg
+    alt: Coloured flames of methanol solutions of different compounds, burning on cotton wool.
+    author: Hegelrast
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Coloured_flames_of_methanol_solutions_of_metal_salts_and_compounds.jpg
+  - src: /images/ngo-doc-ruou-methanol-vi-sao-ruou-gia-co-the-gay-mu-va-tu-vong/2.jpg
+    alt: Tank railway wagon with methanol of NavoiyAzot at Keles railway station, Tashkent Region, Uzbekistan.
+    author: Nikolai Bulykin
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B5%D0%BB%D0%B5%D1%81,_%D0%B2%D0%B0%D0%B3%D0%BE%D0%BD-%D1%86%D0%B8%D1%81%D1%82%D0%B5%D1%80%D0%BD%D0%B0_%D0%BD%D0%B0_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B8.jpg
+  - src: /images/ngo-doc-ruou-methanol-vi-sao-ruou-gia-co-the-gay-mu-va-tu-vong/3.png
+    alt: possible methanol oxidation routes, in Czech, transparent image; produced in BKChem
+    author: Astyermani
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Methanol_metabolism_cs_transparent.png
 ---
 
 Hằng năm, Việt Nam vẫn ghi nhận những vụ **ngộ độc rượu** khiến nhiều người tử vong hoặc mù vĩnh viễn. Thủ phạm chính thường là **methanol**, một loại cồn công nghiệp bị pha vào rượu giả.
@@ -26,6 +48,10 @@ Methanol **không màu**, có mùi và vị gần giống ethanol, nên người
 
 Ngoài ra, rượu tự nấu thủ công không đúng kỹ thuật cũng có thể chứa hàm lượng methanol cao.
 
+<!-- auto-img -->
+<figure><img src="/images/ngo-doc-ruou-methanol-vi-sao-ruou-gia-co-the-gay-mu-va-tu-vong/2.jpg" alt="Tank railway wagon with methanol of NavoiyAzot at Keles railway station, Tashkent Region, Uzbekistan." loading="lazy" /><figcaption>Tank railway wagon with methanol of NavoiyAzot at Keles railway station, Tashkent Region, Uzbekistan. <span class="credit">Ảnh: Nikolai Bulykin / <a href="https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B5%D0%BB%D0%B5%D1%81,_%D0%B2%D0%B0%D0%B3%D0%BE%D0%BD-%D1%86%D0%B8%D1%81%D1%82%D0%B5%D1%80%D0%BD%D0%B0_%D0%BD%D0%B0_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B8.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Methanol gây độc ra sao?
 
 Bản thân methanol không quá độc. Nhưng khi vào cơ thể, **gan** chuyển hóa nó thành **formaldehyde** rồi **axit formic**. Chính axit formic:
@@ -36,6 +62,10 @@ Bản thân methanol không quá độc. Nhưng khi vào cơ thể, **gan** chuy
 - Dẫn đến **hôn mê, tử vong**.
 
 Chỉ khoảng **10 ml** methanol nguyên chất đã có thể gây mù, và khoảng **30–100 ml** có thể gây tử vong.
+
+<!-- auto-img -->
+<figure><img src="/images/ngo-doc-ruou-methanol-vi-sao-ruou-gia-co-the-gay-mu-va-tu-vong/3.png" alt="possible methanol oxidation routes, in Czech, transparent image; produced in BKChem" loading="lazy" /><figcaption>possible methanol oxidation routes, in Czech, transparent image; produced in BKChem. <span class="credit">Ảnh: Astyermani / <a href="https://commons.wikimedia.org/wiki/File:Methanol_metabolism_cs_transparent.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Dấu hiệu ngộ độc
 

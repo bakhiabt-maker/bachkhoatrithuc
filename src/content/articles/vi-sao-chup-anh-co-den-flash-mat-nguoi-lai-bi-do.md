@@ -14,6 +14,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Red-eye_effect
   - name: Wikipedia (English) – Tapetum lucidum
     url: https://en.wikipedia.org/wiki/Tapetum_lucidum
+images:
+  - src: /images/vi-sao-chup-anh-co-den-flash-mat-nguoi-lai-bi-do/1.jpg
+    alt: Example showing the red-eye effect in a human subject caused by flash photography.
+    author: SuperBeast24
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Red_eye_effect_on_a_boy.jpg
+  - src: /images/vi-sao-chup-anh-co-den-flash-mat-nguoi-lai-bi-do/2.jpg
+    alt: Red-eye effect on white-tailed jackrabbit (Lepus townsendii).
+    author: Jeffery J. Nichols ( User:Arctic.gnome )
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Red-eye_effect_on_jackrabbit.JPG
+  - src: /images/vi-sao-chup-anh-co-den-flash-mat-nguoi-lai-bi-do/3.jpg
+    alt: Femelle Maine coon red smoke van aux yeux vairons.
+    author: Alixia Pain-Brun
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Parano%C3%AFa,_femelle_Maine_coon_yeux_vairons_-_Odd_eyed_-_Red_Eye_Effect.jpg
 ---
 
 Trong những bức ảnh chụp ban đêm bằng đèn flash, đôi khi mắt người hiện lên **hai đốm đỏ rực** khá đáng sợ. Còn mắt chó, mèo thì lại sáng **xanh lục hoặc vàng**. Vì sao vậy?
@@ -25,6 +47,10 @@ Trong bóng tối, **đồng tử** (con ngươi) mở rộng để đón nhiề
 Đáy mắt người có lớp **màng mạch** chứa rất nhiều mạch máu để nuôi võng mạc. Ánh sáng phản chiếu từ đây mang **màu đỏ của máu** – và đó chính là màu ta thấy trong ảnh.
 
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-chup-anh-co-den-flash-mat-nguoi-lai-bi-do/2.jpg" alt="Red-eye effect on white-tailed jackrabbit (Lepus townsendii)." loading="lazy" /><figcaption>Red-eye effect on white-tailed jackrabbit (Lepus townsendii). <span class="credit">Ảnh: Jeffery J. Nichols ( User:Arctic.gnome ) / <a href="https://commons.wikimedia.org/wiki/File:Red-eye_effect_on_jackrabbit.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vì sao điện thoại ngày nay ít bị?
 
 Mắt đỏ dễ xảy ra hơn khi:
@@ -35,6 +61,10 @@ Mắt đỏ dễ xảy ra hơn khi:
 
 Để giảm mắt đỏ, nhiều máy ảnh có chế độ **chớp đèn trước** vài lần cho đồng tử co lại. Ngày nay, phần mềm điện thoại cũng tự động nhận diện và **xóa mắt đỏ**, và nhiều người chụp đêm không dùng flash nhờ cảm biến tốt hơn.
 
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-chup-anh-co-den-flash-mat-nguoi-lai-bi-do/3.jpg" alt="Femelle Maine coon red smoke van aux yeux vairons." loading="lazy" /><figcaption>Femelle Maine coon red smoke van aux yeux vairons. <span class="credit">Ảnh: Alixia Pain-Brun / <a href="https://commons.wikimedia.org/wiki/File:Parano%C3%AFa,_femelle_Maine_coon_yeux_vairons_-_Odd_eyed_-_Red_Eye_Effect.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Mắt chó mèo phát sáng xanh
 

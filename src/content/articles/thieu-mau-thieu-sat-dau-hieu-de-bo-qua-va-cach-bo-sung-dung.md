@@ -13,6 +13,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Iron-deficiency_anemia
   - name: WHO – Anaemia
     url: https://www.who.int/news-room/fact-sheets/detail/anaemia
+images:
+  - src: /images/thieu-mau-thieu-sat-dau-hieu-de-bo-qua-va-cach-bo-sung-dung/1.jpg
+    alt: Human blood from a case of iron deficiency anemia (Giemsa stain)
+    author: Dr Graham Beards
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Iron_deficiency_anemia_blood_film.jpg
+  - src: /images/thieu-mau-thieu-sat-dau-hieu-de-bo-qua-va-cach-bo-sung-dung/2.jpg
+    alt: Spooning of the nails Picture by CHeitz
+    author: CHeitz
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Koilonychia_iron_deficiency_anemia.jpg
+  - src: /images/thieu-mau-thieu-sat-dau-hieu-de-bo-qua-va-cach-bo-sung-dung/3.jpg
+    alt: This is a trashy smear, but it does show an extremely advanced case of the microcytic/hypochromic anemia characteristic of iron deficiency.
+    author: Ed Uthman from Houston, TX, USA
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Iron-deficiency_Anemia,_Peripheral_Blood_Smear_(4422704616).jpg
 ---
 
 Theo Tổ chức Y tế Thế giới, **thiếu máu** ảnh hưởng tới khoảng **một phần tư dân số** toàn cầu, trong đó nguyên nhân phổ biến nhất là **thiếu sắt**. Phụ nữ tuổi sinh đẻ, phụ nữ mang thai và trẻ nhỏ là những nhóm dễ mắc nhất.
@@ -20,6 +42,10 @@ Theo Tổ chức Y tế Thế giới, **thiếu máu** ảnh hưởng tới kho�
 ## Vì sao cơ thể cần sắt?
 
 Sắt là thành phần chính của **hemoglobin**, protein trong hồng cầu có nhiệm vụ **chở oxy** từ phổi đến mọi tế bào. Thiếu sắt, cơ thể không tạo đủ hemoglobin, các mô thiếu oxy và hoạt động kém đi.
+
+<!-- auto-img -->
+<figure><img src="/images/thieu-mau-thieu-sat-dau-hieu-de-bo-qua-va-cach-bo-sung-dung/2.jpg" alt="Spooning of the nails Picture by CHeitz" loading="lazy" /><figcaption>Spooning of the nails Picture by CHeitz. <span class="credit">Ảnh: CHeitz / <a href="https://commons.wikimedia.org/wiki/File:Koilonychia_iron_deficiency_anemia.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Dấu hiệu nhận biết
 
@@ -33,6 +59,10 @@ Thiếu máu nhẹ thường diễn ra từ từ nên dễ bị bỏ qua:
 - **Rụng tóc**, lưỡi nhẵn, nứt khóe miệng.
 - Thèm ăn những thứ lạ như **đá lạnh**, đất, phấn.
 - Trẻ em có thể **chậm lớn**, học kém tập trung.
+
+<!-- auto-img -->
+<figure><img src="/images/thieu-mau-thieu-sat-dau-hieu-de-bo-qua-va-cach-bo-sung-dung/3.jpg" alt="This is a trashy smear, but it does show an extremely advanced case of the microcytic/hypochromic anemia characteristic of iron deficiency." loading="lazy" /><figcaption>This is a trashy smear, but it does show an extremely advanced case of the microcytic/hypochromic anemia characteristic of iron deficiency. <span class="credit">Ảnh: Ed Uthman from Houston, TX, USA / <a href="https://commons.wikimedia.org/wiki/File:Iron-deficiency_Anemia,_Peripheral_Blood_Smear_(4422704616).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Nguyên nhân thường gặp
 

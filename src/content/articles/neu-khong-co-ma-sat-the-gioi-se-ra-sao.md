@@ -13,6 +13,27 @@ sources:
     url: https://en.wikipedia.org/wiki/Friction
   - name: Wikipedia (English) – Leonardo da Vinci
     url: https://en.wikipedia.org/wiki/Leonardo_da_Vinci
+images:
+  - src: /images/neu-khong-co-ma-sat-the-gioi-se-ra-sao/1.jpg
+    alt: car tire
+    author: Jbobby
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Tire_tread_.jpg
+  - src: /images/neu-khong-co-ma-sat-the-gioi-se-ra-sao/2.jpg
+    alt: A case of "tire cord" and "tread surface" of all-season tires.
+    author: Ken T1381
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:All_Season_tire_tread_and_code.JPG
+  - src: /images/neu-khong-co-ma-sat-the-gioi-se-ra-sao/3.png
+    alt: number of ribs and groove spacing affect the way water is eliminated to avoid hydroplaning (refer to section 3.1).
+    author: Employee of the U.S. Department of Transportation
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Tread_pattern_design_--_NHTSA_The_Pneumatic_Tire.png
 ---
 
 Ma sát thường bị coi là "kẻ phá hoại": nó làm mòn lốp xe, đế giày, khiến máy móc nóng lên và tốn năng lượng. Nhưng hãy tưởng tượng một ngày ma sát biến mất, bạn sẽ thấy nó quan trọng đến mức nào.
@@ -23,6 +44,10 @@ Ma sát là **lực cản** xuất hiện khi hai bề mặt tiếp xúc và tr�
 
 Nhìn bằng mắt thường, một mặt bàn có vẻ phẳng lì. Nhưng dưới kính hiển vi, bề mặt nào cũng gồ ghề với vô số **"đồi núi" li ti**. Khi hai bề mặt áp vào nhau, những chỗ nhô ra va vào nhau, thậm chí dính vào nhau ở cấp độ phân tử.
 
+<!-- auto-img -->
+<figure><img src="/images/neu-khong-co-ma-sat-the-gioi-se-ra-sao/2.jpg" alt="A case of &quot;tire cord&quot; and &quot;tread surface&quot; of all-season tires." loading="lazy" /><figcaption>A case of &quot;tire cord&quot; and &quot;tread surface&quot; of all-season tires. <span class="credit">Ảnh: Ken T1381 / <a href="https://commons.wikimedia.org/wiki/File:All_Season_tire_tread_and_code.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Các loại ma sát
 
 - **Ma sát nghỉ:** giữ vật đứng yên khi bị đẩy nhẹ, như chiếc tủ nặng không nhúc nhích khi bạn mới đẩy.
@@ -30,6 +55,10 @@ Nhìn bằng mắt thường, một mặt bàn có vẻ phẳng lì. Nhưng dư�
 - **Ma sát lăn:** nhỏ hơn nhiều so với ma sát trượt. Đó là lý do bánh xe là một trong những phát minh vĩ đại nhất.
 
 **Leonardo da Vinci** là một trong những người đầu tiên nghiên cứu ma sát một cách khoa học từ cuối thế kỷ 15, nhưng ghi chép của ông bị lãng quên hàng trăm năm.
+
+<!-- auto-img -->
+<figure><img src="/images/neu-khong-co-ma-sat-the-gioi-se-ra-sao/3.png" alt="number of ribs and groove spacing affect the way water is eliminated to avoid hydroplaning (refer to section 3.1)." loading="lazy" /><figcaption>number of ribs and groove spacing affect the way water is eliminated to avoid hydroplaning (refer to section 3.1). <span class="credit">Ảnh: Employee of the U.S. Department of Transportation / <a href="https://commons.wikimedia.org/wiki/File:Tread_pattern_design_--_NHTSA_The_Pneumatic_Tire.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Một thế giới không ma sát
 

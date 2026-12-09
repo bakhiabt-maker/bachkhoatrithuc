@@ -16,6 +16,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Smartwatch
   - name: Wikipedia (English) – Pulse oximetry
     url: https://en.wikipedia.org/wiki/Pulse_oximetry
+images:
+  - src: /images/dong-ho-thong-minh-do-nhip-tim-bang-cach-nao-co-chinh-xac-khong/1.jpg
+    alt: A Huawei Smartwatch Fit 2
+    author: D Eaketts
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Huawei_Smartwatch_Fit_2.jpg
+  - src: /images/dong-ho-thong-minh-do-nhip-tim-bang-cach-nao-co-chinh-xac-khong/2.jpg
+    alt: A Huawei Smartwatch from 2019.
+    author: TheArchivistMan
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Huawei_Smartwatch_(Band_4).jpg
+  - src: /images/dong-ho-thong-minh-do-nhip-tim-bang-cach-nao-co-chinh-xac-khong/3.jpg
+    alt: Samsung Galaxy Gear in charging cradle
+    author: Kārlis Dambrāns
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Gear_in_cradle.jpg
 ---
 
 Lật mặt sau chiếc đồng hồ thông minh hay vòng đeo tay thể thao, bạn sẽ thấy vài **đèn LED xanh lục** nhấp nháy liên tục cùng những ô cảm biến nhỏ. Đó là bộ phận đo nhịp tim dựa trên công nghệ **PPG** (photoplethysmography – quang thể tích ký).
@@ -31,9 +53,17 @@ Nguyên lý khá đơn giản:
 
 Vì sao dùng **ánh sáng xanh lục**? Vì máu (màu đỏ) hấp thụ ánh sáng xanh lục rất tốt, giúp tín hiệu rõ ràng. Một số thiết bị dùng thêm ánh sáng **đỏ và hồng ngoại** để ước tính **nồng độ oxy trong máu (SpO₂)**, giống máy kẹp ngón tay ở bệnh viện.
 
+<!-- auto-img -->
+<figure><img src="/images/dong-ho-thong-minh-do-nhip-tim-bang-cach-nao-co-chinh-xac-khong/2.jpg" alt="A Huawei Smartwatch from 2019." loading="lazy" /><figcaption>A Huawei Smartwatch from 2019. <span class="credit">Ảnh: TheArchivistMan / <a href="https://commons.wikimedia.org/wiki/File:Huawei_Smartwatch_(Band_4).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Điện tâm đồ (ECG) trên đồng hồ
 
 Một số mẫu đồng hồ cao cấp có thêm tính năng **ECG một chuyến đạo**: bạn chạm ngón tay vào núm hoặc viền kim loại để tạo thành mạch điện qua cơ thể, đồng hồ đo tín hiệu điện của tim trong khoảng 30 giây. Tính năng này có thể giúp phát hiện dấu hiệu **rung nhĩ** – một dạng rối loạn nhịp tim.
+
+<!-- auto-img -->
+<figure><img src="/images/dong-ho-thong-minh-do-nhip-tim-bang-cach-nao-co-chinh-xac-khong/3.jpg" alt="Samsung Galaxy Gear in charging cradle" loading="lazy" /><figcaption>Samsung Galaxy Gear in charging cradle. <span class="credit">Ảnh: Kārlis Dambrāns / <a href="https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Gear_in_cradle.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Chính xác đến đâu?
 

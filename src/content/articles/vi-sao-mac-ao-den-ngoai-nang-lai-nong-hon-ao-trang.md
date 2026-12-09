@@ -16,6 +16,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Albedo
   - name: Wikipedia (English) – Black body
     url: https://en.wikipedia.org/wiki/Black_body
+images:
+  - src: /images/vi-sao-mac-ao-den-ngoai-nang-lai-nong-hon-ao-trang/1.jpg
+    alt: Black Bloc at April 12, 2003 anti-war demonstration in Washington DC , sponsored by ANSWER Coalition .
+    author: Ben Schumin
+    license: CC BY-SA 3.0
+    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Black_bloc.jpg
+  - src: /images/vi-sao-mac-ao-den-ngoai-nang-lai-nong-hon-ao-trang/2.jpg
+    alt: A black worn leather jacket made by Jofama AB in Malung, Sweden.
+    author: W.carter
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Black_worn_leather_jacket_detail_1.jpg
+  - src: /images/vi-sao-mac-ao-den-ngoai-nang-lai-nong-hon-ao-trang/3.jpg
+    alt: Black and white stripe clothing worn by Azul in Rodrigo Paredes' Studio in 2017
+    author: Rodrigo Paredes from Ciudad Autónoma de Buenos Aires, Argentina
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Clothing_with_black_and_white_stripes_worn_by_Azul,_clothing_model_(33396265845).jpg
 ---
 
 Đi ngoài trời nắng gắt mùa hè, nếu mặc áo màu đen, bạn sẽ thấy lưng nóng ran chỉ sau vài phút. Ô tô màu đen để ngoài nắng cũng nóng hơn ô tô màu trắng. Vì sao màu sắc lại ảnh hưởng tới nhiệt độ?
@@ -30,10 +52,18 @@ sources:
 Áo **trắng** phản xạ gần như mọi màu ánh sáng nhìn thấy, nên hấp thụ ít. Áo **đen** hấp thụ gần như toàn bộ ánh sáng nhìn thấy, nên năng lượng ấy biến thành nhiệt, làm áo nóng lên. Các màu khác nằm ở giữa: áo màu sẫm nóng hơn áo màu nhạt.
 
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-mac-ao-den-ngoai-nang-lai-nong-hon-ao-trang/2.jpg" alt="A black worn leather jacket made by Jofama AB in Malung, Sweden." loading="lazy" /><figcaption>A black worn leather jacket made by Jofama AB in Malung, Sweden. <span class="credit">Ảnh: W.carter / <a href="https://commons.wikimedia.org/wiki/File:Black_worn_leather_jacket_detail_1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Thí nghiệm đơn giản
 
 Đặt hai tờ giấy (một đen, một trắng) ra nắng, sau 10–15 phút sờ vào hoặc đo bằng nhiệt kế, tờ đen sẽ nóng hơn rõ rệt. Bạn cũng có thể đặt hai viên đá cùng cỡ lên hai tờ giấy – viên trên giấy đen sẽ tan nhanh hơn.
 
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-mac-ao-den-ngoai-nang-lai-nong-hon-ao-trang/3.jpg" alt="Black and white stripe clothing worn by Azul in Rodrigo Paredes' Studio in 2017" loading="lazy" /><figcaption>Black and white stripe clothing worn by Azul in Rodrigo Paredes' Studio in 2017. <span class="credit">Ảnh: Rodrigo Paredes from Ciudad Autónoma de Buenos Aires, Argentina / <a href="https://commons.wikimedia.org/wiki/File:Clothing_with_black_and_white_stripes_worn_by_Azul,_clothing_model_(33396265845).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Vậy tại sao người sa mạc mặc áo đen?
 

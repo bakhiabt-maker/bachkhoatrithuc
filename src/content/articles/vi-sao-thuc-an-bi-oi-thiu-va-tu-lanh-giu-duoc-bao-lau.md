@@ -13,6 +13,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Food_spoilage
   - name: Wikipedia (English) – Danger zone (food safety)
     url: https://en.wikipedia.org/wiki/Danger_zone_(food_safety)
+images:
+  - src: /images/vi-sao-thuc-an-bi-oi-thiu-va-tu-lanh-giu-duoc-bao-lau/1.jpg
+    alt: Mold on bread. SEM image.
+    author: Pavel.Somov
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Mold_on_bread_FoV_322um.jpg
+  - src: /images/vi-sao-thuc-an-bi-oi-thiu-va-tu-lanh-giu-duoc-bao-lau/2.jpg
+    alt: Bread mold title QS:P1476,en:"Bread mold " label QS:Len,"Bread mold " label QS:Lit,"Forma per il pane"
+    author: Không rõ
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Bread_mold,_baked_clay_-_Museo_Egizio,_Turin_S_13987_p01.jpg
+  - src: /images/vi-sao-thuc-an-bi-oi-thiu-va-tu-lanh-giu-duoc-bao-lau/3.jpg
+    alt: Bread mold in Dornbirn, Vorarlberg, Austria.
+    author: Asurnipal
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Dornbirn-Bread_mold-05ASD.jpg
 ---
 
 Nồi canh để qua đêm giữa mùa hè có mùi chua, ổ bánh mì sau vài ngày lốm đốm mốc xanh. Thức ăn hỏng không phải chuyện ngẫu nhiên, mà là kết quả của những "vị khách không mời" và các phản ứng hóa học.
@@ -30,9 +52,17 @@ Nấm mốc mọc thành những đốm xanh, trắng, đen trên bánh mì, tr�
 **3. Oxy hóa và enzyme**
 Táo cắt ra chuyển nâu, dầu mỡ để lâu có mùi khét, là do phản ứng với **oxy** và các enzyme có sẵn trong thực phẩm.
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-thuc-an-bi-oi-thiu-va-tu-lanh-giu-duoc-bao-lau/2.jpg" alt="Bread mold title QS:P1476,en:&quot;Bread mold &quot; label QS:Len,&quot;Bread mold &quot; label QS:Lit,&quot;Forma per il pane&quot;" loading="lazy" /><figcaption>Bread mold title QS:P1476,en:&quot;Bread mold &quot; label QS:Len,&quot;Bread mold &quot; label QS:Lit,&quot;Forma per il pane&quot;. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:Bread_mold,_baked_clay_-_Museo_Egizio,_Turin_S_13987_p01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## "Vùng nguy hiểm" 5–60°C
 
 Vi khuẩn phát triển mạnh nhất trong khoảng **5°C đến 60°C**. Với khí hậu nóng ẩm ở Việt Nam, thức ăn chín để ở nhiệt độ phòng **không nên quá 2 giờ**.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-thuc-an-bi-oi-thiu-va-tu-lanh-giu-duoc-bao-lau/3.jpg" alt="Bread mold in Dornbirn, Vorarlberg, Austria." loading="lazy" /><figcaption>Bread mold in Dornbirn, Vorarlberg, Austria. <span class="credit">Ảnh: Asurnipal / <a href="https://commons.wikimedia.org/wiki/File:Dornbirn-Bread_mold-05ASD.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Tủ lạnh hoạt động thế nào?
 

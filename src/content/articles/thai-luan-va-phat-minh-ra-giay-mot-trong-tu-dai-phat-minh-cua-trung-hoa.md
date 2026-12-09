@@ -15,6 +15,26 @@ sources:
     url: https://en.wikipedia.org/wiki/Cai_Lun
   - name: Wikipedia (English) – Four Great Inventions
     url: https://en.wikipedia.org/wiki/Four_Great_Inventions
+images:
+  - src: /images/thai-luan-va-phat-minh-ra-giay-mot-trong-tu-dai-phat-minh-cua-trung-hoa/1.jpg
+    alt: Moon crater Cai Lun and surroundings (north at top; detail of LRO - WAC north pole mosaic)
+    author: NASA / LRO_LROC_TEAM
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Cai_Lun_-_LROC_-_WAC.JPG
+  - src: /images/thai-luan-va-phat-minh-ra-giay-mot-trong-tu-dai-phat-minh-cua-trung-hoa/2.jpg
+    alt: ​蔡伦墓 ～全国重点文物保护单位～
+    author: K.Y.K.Z.K.
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Cai_Lun%27s_Tomb.jpg
+  - src: /images/thai-luan-va-phat-minh-ra-giay-mot-trong-tu-dai-phat-minh-cua-trung-hoa/3.jpg
+    alt: Cráteres lunares próximos al Polo Norte.
+    author: NASA
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:NorthPoleCraters.jpg
 ---
 
 Trước khi có giấy, con người viết lên **thẻ tre, lụa, đất sét, đá, da thú, giấy cói**... Những vật liệu này hoặc **nặng nề**, hoặc **đắt đỏ**. Phát minh ra giấy đã làm thay đổi hoàn toàn cách nhân loại lưu giữ và truyền bá tri thức.
@@ -26,6 +46,10 @@ Người **Ai Cập cổ đại** viết trên **giấy cói** (papyrus), làm t
 Ở **Trung Quốc**, người ta viết trên **thẻ tre** buộc lại thành cuộn, rất nặng và cồng kềnh, hoặc trên **lụa**, rất đắt đỏ.
 
 Các nhà khảo cổ đã tìm thấy những mảnh **giấy thô** từ sợi gai ở Trung Quốc có niên đại khoảng **thế kỷ 2 TCN**, nghĩa là giấy đã xuất hiện trước Thái Luân. Tuy nhiên, chất lượng còn kém, chủ yếu dùng để gói đồ.
+
+<!-- auto-img -->
+<figure><img src="/images/thai-luan-va-phat-minh-ra-giay-mot-trong-tu-dai-phat-minh-cua-trung-hoa/2.jpg" alt="​蔡伦墓 ～全国重点文物保护单位～" loading="lazy" /><figcaption>​蔡伦墓 ～全国重点文物保护单位～. <span class="credit">Ảnh: K.Y.K.Z.K. / <a href="https://commons.wikimedia.org/wiki/File:Cai_Lun%27s_Tomb.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Cải tiến của Thái Luân
 
@@ -43,6 +67,10 @@ Quy trình cơ bản:
 4. Ép bớt nước và **phơi khô**, được tờ giấy.
 
 Giấy của Thái Luân **mỏng, nhẹ, rẻ** và dễ sản xuất. Nó nhanh chóng được sử dụng rộng rãi, và Thái Luân được tôn vinh là ông tổ nghề giấy.
+
+<!-- auto-img -->
+<figure><img src="/images/thai-luan-va-phat-minh-ra-giay-mot-trong-tu-dai-phat-minh-cua-trung-hoa/3.jpg" alt="Cráteres lunares próximos al Polo Norte." loading="lazy" /><figcaption>Cráteres lunares próximos al Polo Norte. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:NorthPoleCraters.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Hành trình đi khắp thế giới
 

@@ -15,6 +15,13 @@ sources:
     url: https://en.wikipedia.org/wiki/Mona_Lisa
   - name: Wikipedia (English) – Vitruvian Man
     url: https://en.wikipedia.org/wiki/Vitruvian_Man
+images:
+  - src: /images/leonardo-da-vinci-thien-tai-di-truoc-thoi-dai-hang-tram-nam/1.jpg
+    alt: Detail of inscription on reverse of Lucan Portrait of Leonardo da Vinci.
+    author: Art by Leonardo da Vinci, Photo by Nico Barbatelli
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_LUCAN_self-portrait_PINXIT_MEA.JPG
 ---
 
 Nếu chọn một người đại diện cho khái niệm **"thiên tài toàn năng"**, nhiều người sẽ nghĩ ngay đến **Leonardo da Vinci** (1452–1519). Ông là họa sĩ, nhà điêu khắc, kiến trúc sư, kỹ sư, nhà giải phẫu học, nhà thực vật học, nhà phát minh...

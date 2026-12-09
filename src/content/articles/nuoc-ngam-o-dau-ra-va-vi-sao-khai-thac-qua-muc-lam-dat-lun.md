@@ -16,6 +16,28 @@ sources:
     url: https://vi.wikipedia.org/wiki/Nước_ngầm
   - name: Wikipedia (English) – Subsidence
     url: https://en.wikipedia.org/wiki/Subsidence
+images:
+  - src: /images/nuoc-ngam-o-dau-ra-va-vi-sao-khai-thac-qua-muc-lam-dat-lun/1.jpg
+    alt: A fountain or spring in the village of Dzyhivka (Дзи́гівка), Ukraine .
+    author: User:USchick
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Shipot.jpg
+  - src: /images/nuoc-ngam-o-dau-ra-va-vi-sao-khai-thac-qua-muc-lam-dat-lun/2.jpg
+    alt: General trends in groundwater (gw) chemistry along flow.
+    author: Microbialmatt
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Evolution_of_groundwater_chemistry.jpg
+  - src: /images/nuoc-ngam-o-dau-ra-va-vi-sao-khai-thac-qua-muc-lam-dat-lun/3.png
+    alt: 1. Aquifer 2. Aquitard 3.
+    author: Shigeru23
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Groundwater_(aquifer,_aquitard,_3_type_wells).PNG
 ---
 
 Khi đào giếng hay khoan giếng, ta lấy nước từ **nước ngầm** – nguồn nước nằm dưới mặt đất. Theo các ước tính, nước ngầm chiếm khoảng **30%** lượng **nước ngọt** trên Trái Đất (phần lớn còn lại nằm trong băng ở hai cực), nhiều gấp hàng chục lần nước trong sông hồ.
@@ -26,12 +48,20 @@ Nhiều người tưởng tượng dưới lòng đất có những dòng sông,
 
 Lớp đất đá chứa nhiều nước và cho nước chảy qua dễ dàng gọi là **tầng chứa nước**. Lớp sét chặt, ít thấm nước gọi là **tầng cách nước**.
 
+<!-- auto-img -->
+<figure><img src="/images/nuoc-ngam-o-dau-ra-va-vi-sao-khai-thac-qua-muc-lam-dat-lun/2.jpg" alt="General trends in groundwater (gw) chemistry along flow." loading="lazy" /><figcaption>General trends in groundwater (gw) chemistry along flow. <span class="credit">Ảnh: Microbialmatt / <a href="https://commons.wikimedia.org/wiki/File:Evolution_of_groundwater_chemistry.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Nước ngầm đến từ đâu?
 
 Nguồn chính là **nước mưa** và nước sông hồ **thấm xuống** đất. Nước di chuyển rất chậm, có khi chỉ vài mét mỗi năm. Vì vậy:
 
 - Nước ngầm ở tầng nông có thể được bổ sung trong vài năm.
 - Nước ở tầng sâu có thể đã nằm đó **hàng nghìn năm**, thậm chí lâu hơn, được bổ sung cực kỳ chậm.
+
+<!-- auto-img -->
+<figure><img src="/images/nuoc-ngam-o-dau-ra-va-vi-sao-khai-thac-qua-muc-lam-dat-lun/3.png" alt="1. Aquifer 2. Aquitard 3." loading="lazy" /><figcaption>1. Aquifer 2. Aquitard 3. <span class="credit">Ảnh: Shigeru23 / <a href="https://commons.wikimedia.org/wiki/File:Groundwater_(aquifer,_aquitard,_3_type_wells).PNG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Vì sao khai thác quá mức gây sụt lún?
 

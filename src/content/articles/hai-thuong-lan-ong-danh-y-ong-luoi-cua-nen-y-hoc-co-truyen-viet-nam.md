@@ -14,6 +14,28 @@ sources:
     url: https://vi.wikipedia.org/wiki/Hải_Thượng_Lãn_Ông
   - name: Wikipedia (English) – Lê Hữu Trác
     url: https://en.wikipedia.org/wiki/Lê_Hữu_Trác
+images:
+  - src: /images/hai-thuong-lan-ong-danh-y-ong-luoi-cua-nen-y-hoc-co-truyen-viet-nam/1.jpg
+    alt: Hai Thuong Lan Ong Blvd, Cholon, HCMC
+    author: Ken Marshall
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Hai_Thuong_Lan_Ong_Blvd,_Cholon,_HCMC.jpg
+  - src: /images/hai-thuong-lan-ong-danh-y-ong-luoi-cua-nen-y-hoc-co-truyen-viet-nam/2.jpg
+    alt: Hãi thượng lãng ông street-phường 10, Quận 5, Hồ Chí Minh, Việt Nam
+    author: trungydang
+    license: CC BY 3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:H%C3%A3i_th%C6%B0%E1%BB%A3ng_l%C3%A3ng_%C3%B4ng_street-ph%C6%B0%E1%BB%9Dng_10,_Qu%E1%BA%ADn_5,_TPHCM,_Vi%E1%BB%87t_Nam_-_panoramio.jpg
+  - src: /images/hai-thuong-lan-ong-danh-y-ong-luoi-cua-nen-y-hoc-co-truyen-viet-nam/3.jpg
+    alt: Hai thuong lang ong street- phường 10, Quận 5, Hồ Chí Minh, Việt Nam
+    author: trungydang
+    license: CC BY 3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Hai_thuong_lang_ong_street-_ph%C6%B0%E1%BB%9Dng_10,_Qu%E1%BA%ADn_5,_TPHCM,_Vi%E1%BB%87t_Nam_-_panoramio.jpg
 ---
 
 Nhắc tới y học cổ truyền Việt Nam, người ta nghĩ ngay tới hai danh y: **Tuệ Tĩnh** thời Trần và **Hải Thượng Lãn Ông Lê Hữu Trác** thời Lê trung hưng. Ngày nay, tên ông được đặt cho nhiều con đường, bệnh viện, và ông được tôn vinh là bậc thầy về **y đức**.
@@ -24,12 +46,20 @@ Nhắc tới y học cổ truyền Việt Nam, người ta nghĩ ngay tới hai 
 
 Khi người anh qua đời, ông xin về quê mẹ ở **Hương Sơn (Hà Tĩnh)** để phụng dưỡng mẹ già. Trong thời gian này, ông bị **ốm nặng**, được một lương y chữa khỏi. Từ đó, ông quyết chí **học thuốc**, từ bỏ con đường công danh.
 
+<!-- auto-img -->
+<figure><img src="/images/hai-thuong-lan-ong-danh-y-ong-luoi-cua-nen-y-hoc-co-truyen-viet-nam/2.jpg" alt="Hãi thượng lãng ông street-phường 10, Quận 5, Hồ Chí Minh, Việt Nam" loading="lazy" /><figcaption>Hãi thượng lãng ông street-phường 10, Quận 5, Hồ Chí Minh, Việt Nam. <span class="credit">Ảnh: trungydang / <a href="https://commons.wikimedia.org/wiki/File:H%C3%A3i_th%C6%B0%E1%BB%A3ng_l%C3%A3ng_%C3%B4ng_street-ph%C6%B0%E1%BB%9Dng_10,_Qu%E1%BA%ADn_5,_TPHCM,_Vi%E1%BB%87t_Nam_-_panoramio.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vì sao gọi là "Lãn Ông"?
 
 Ông tự đặt hiệu là **Hải Thượng Lãn Ông**:
 
 - **Hải Thượng**: ghép từ chữ đầu của trấn **Hải** Dương và phủ **Thượng** Hồng – quê nội của ông.
 - **Lãn Ông**: "**ông lười**" – ý nói lười với danh lợi, chốn quan trường, chứ không lười với nghề y.
+
+<!-- auto-img -->
+<figure><img src="/images/hai-thuong-lan-ong-danh-y-ong-luoi-cua-nen-y-hoc-co-truyen-viet-nam/3.jpg" alt="Hai thuong lang ong street- phường 10, Quận 5, Hồ Chí Minh, Việt Nam" loading="lazy" /><figcaption>Hai thuong lang ong street- phường 10, Quận 5, Hồ Chí Minh, Việt Nam. <span class="credit">Ảnh: trungydang / <a href="https://commons.wikimedia.org/wiki/File:Hai_thuong_lang_ong_street-_ph%C6%B0%E1%BB%9Dng_10,_Qu%E1%BA%ADn_5,_TPHCM,_Vi%E1%BB%87t_Nam_-_panoramio.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Bộ sách y học đồ sộ
 

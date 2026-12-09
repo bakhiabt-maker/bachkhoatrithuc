@@ -13,6 +13,27 @@ sources:
     url: https://en.wikipedia.org/wiki/Earwax
   - name: Wikipedia (English) – Cotton swab
     url: https://en.wikipedia.org/wiki/Cotton_swab
+images:
+  - src: /images/ray-tai-co-tac-dung-gi-va-co-nen-lay-ray-tai-thuong-xuyen/1.jpg
+    alt: This is cereum (earwax) pulled out of my ear with tweezers.
+    author: Fidodog14
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:S1040001.jpg
+  - src: /images/ray-tai-co-tac-dung-gi-va-co-nen-lay-ray-tai-thuong-xuyen/2.jpg
+    alt: Cerumen
+    author: Freak1972 aka Ulf Hundeiker
+    license: Attribution
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:OhrenSchmalzBrocken.jpg
+  - src: /images/ray-tai-co-tac-dung-gi-va-co-nen-lay-ray-tai-thuong-xuyen/3.jpg
+    alt: ​Cat's earwax
+    author: Carrotkit
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Cat%27s_earwax.jpg
 ---
 
 Nhiều người có thói quen lấy ráy tai hằng ngày bằng tăm bông, thậm chí ra tiệm để "ngoáy tai" cho sạch. Nhưng các bác sĩ tai mũi họng lại khuyên: **đừng làm vậy**.
@@ -25,12 +46,20 @@ Ráy tai (hay cứt ráy) được tạo thành ở **một phần ba ngoài c�
 - **Tế bào da chết** bong ra.
 - Lông tơ và bụi bẩn bị giữ lại.
 
+<!-- auto-img -->
+<figure><img src="/images/ray-tai-co-tac-dung-gi-va-co-nen-lay-ray-tai-thuong-xuyen/2.jpg" alt="Cerumen" loading="lazy" /><figcaption>Cerumen. <span class="credit">Ảnh: Freak1972 aka Ulf Hundeiker / <a href="https://commons.wikimedia.org/wiki/File:OhrenSchmalzBrocken.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Attribution</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Ráy tai có tác dụng gì?
 
 - **Bẫy bụi bẩn, vi khuẩn** và những vật nhỏ, ngăn chúng đi sâu vào trong tai.
 - **Chống côn trùng:** mùi và vị đắng của ráy tai khiến côn trùng tránh xa.
 - **Kháng khuẩn, kháng nấm:** ráy tai có tính axit nhẹ và chứa enzyme ức chế vi khuẩn.
 - **Giữ ẩm và bôi trơn:** ngăn da ống tai bị khô, ngứa, nứt nẻ.
+
+<!-- auto-img -->
+<figure><img src="/images/ray-tai-co-tac-dung-gi-va-co-nen-lay-ray-tai-thuong-xuyen/3.jpg" alt="​Cat's earwax" loading="lazy" /><figcaption>​Cat's earwax. <span class="credit">Ảnh: Carrotkit / <a href="https://commons.wikimedia.org/wiki/File:Cat%27s_earwax.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Tai có khả năng tự làm sạch
 

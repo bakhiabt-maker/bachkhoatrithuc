@@ -17,6 +17,27 @@ sources:
     url: https://vi.wikipedia.org/wiki/Sự_sụp_đổ_của_Constantinopolis
   - name: Wikipedia (English) – Mehmed II
     url: https://en.wikipedia.org/wiki/Mehmed_II
+images:
+  - src: /images/nam-1453-constantinople-that-thu-va-su-ket-thuc-cua-de-quoc-byzantine/1.png
+    alt: Topographical map of Constantinople during the Byzantine period.
+    author: Cplakidas
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Byzantine_Constantinople-en.png
+  - src: /images/nam-1453-constantinople-that-thu-va-su-ket-thuc-cua-de-quoc-byzantine/2.jpg
+    alt: Theodosian Walls of Constantinople, Istanbul
+    author: Carole Raddato from FRANKFURT, Germany
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Theodosian_Walls_of_Constantinople,_Istanbul_(24053561188).jpg
+  - src: /images/nam-1453-constantinople-that-thu-va-su-ket-thuc-cua-de-quoc-byzantine/3.jpg
+    alt: Walls of Constantinople 1
+    author: Không rõ
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Walls_of_Constantinople_1.jpg
 ---
 
 Sáng ngày **29 tháng 5 năm 1453**, quân đội **Ottoman** của Sultan **Mehmed II** tràn qua tường thành **Constantinople**. Đế quốc **Byzantine** – phần còn lại của Đế quốc La Mã ở phía đông – chính thức sụp đổ sau hơn **1.000 năm** tồn tại.
@@ -27,6 +48,10 @@ Constantinople (nay là **Istanbul**, Thổ Nhĩ Kỳ) do Hoàng đế La Mã **
 
 Thành được bảo vệ bởi **tường thành Theodosius** – hệ thống tường kép kèm hào nước, được xem là công trình phòng thủ kiên cố bậc nhất thời Trung cổ. Trong hơn một thiên niên kỷ, nó đã đẩy lùi rất nhiều cuộc vây hãm.
 
+<!-- auto-img -->
+<figure><img src="/images/nam-1453-constantinople-that-thu-va-su-ket-thuc-cua-de-quoc-byzantine/2.jpg" alt="Theodosian Walls of Constantinople, Istanbul" loading="lazy" /><figcaption>Theodosian Walls of Constantinople, Istanbul. <span class="credit">Ảnh: Carole Raddato from FRANKFURT, Germany / <a href="https://commons.wikimedia.org/wiki/File:Theodosian_Walls_of_Constantinople,_Istanbul_(24053561188).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Cuộc vây hãm năm 1453
 
 Đến thế kỷ 15, Byzantine đã suy yếu, chỉ còn lại thành Constantinople và vài vùng đất nhỏ. Sultan Mehmed II, khi ấy mới khoảng **21 tuổi**, quyết tâm chiếm thành:
@@ -36,6 +61,10 @@ Thành được bảo vệ bởi **tường thành Theodosius** – hệ thống
 - Khi Byzantine dùng **xích sắt** chặn lối vào vịnh **Sừng Vàng**, Mehmed cho kéo **hàng chục chiến thuyền qua đường bộ** trên những thanh gỗ bôi mỡ, vượt đồi để thả xuống vịnh – một kỳ tích quân sự.
 
 Sau khoảng **53 ngày** vây hãm, quân Ottoman tổng tấn công và phá được thành. Hoàng đế cuối cùng của Byzantine, **Constantine XI**, được cho là đã tử trận khi chiến đấu ở tường thành.
+
+<!-- auto-img -->
+<figure><img src="/images/nam-1453-constantinople-that-thu-va-su-ket-thuc-cua-de-quoc-byzantine/3.jpg" alt="Walls of Constantinople 1" loading="lazy" /><figcaption>Walls of Constantinople 1. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:Walls_of_Constantinople_1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Hệ quả thay đổi thế giới
 

@@ -13,6 +13,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Foehn_wind
   - name: Wikipedia – Gió phơn Tây Nam
     url: https://vi.wikipedia.org/wiki/Gió_phơn_Tây_Nam
+images:
+  - src: /images/gio-lao-gio-phon-kho-nong-cua-mien-trung/1.jpg
+    alt: Effet de foehn à Pau (Pyrénées-Atlantiques) le 15 février 2007
+    author: Mathieu BROSSAIS
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Effet_de_foehn_%C3%A0_Pau_en_f%C3%A9vrier_2007.jpg
+  - src: /images/gio-lao-gio-phon-kho-nong-cua-mien-trung/2.jpg
+    alt: Figure 4-28. Diagram showing conditions necessary for the formation of a foehn, or chinook, wind (illustration by Rudolph E.
+    author: Rudolph E. Fink
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Figure_4-28._Diagram_showing_conditions_necessary_for_the_formation_of_a_foehn,_or_chinook,_wind_(illustration_by_Rudolph_E._Fink,_1953).jpg
+  - src: /images/gio-lao-gio-phon-kho-nong-cua-mien-trung/3.jpg
+    alt: Rotor cloud revealing overturning and turbulence above the lee slopes of the Antarctic Peninsula during a westerly foehn event.
+    author: Depunity
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Foehn_rotor_cloud.jpg
 ---
 
 "Gió Lào cát trắng" là hình ảnh gắn liền với miền Trung, đặc biệt là các tỉnh từ **Thanh Hóa đến Quảng Trị**. Mỗi khi gió Lào thổi, trời nắng như đổ lửa, nhiệt độ có thể vượt **40°C**, độ ẩm xuống rất thấp, cây cối héo rũ.
@@ -26,6 +48,10 @@ Người dân gọi là "gió Lào" vì gió thổi từ phía **nước Lào** 
 
 
 
+<!-- auto-img -->
+<figure><img src="/images/gio-lao-gio-phon-kho-nong-cua-mien-trung/2.jpg" alt="Figure 4-28. Diagram showing conditions necessary for the formation of a foehn, or chinook, wind (illustration by Rudolph E." loading="lazy" /><figcaption>Figure 4-28. Diagram showing conditions necessary for the formation of a foehn, or chinook, wind (illustration by Rudolph E. <span class="credit">Ảnh: Rudolph E. Fink / <a href="https://commons.wikimedia.org/wiki/File:Figure_4-28._Diagram_showing_conditions_necessary_for_the_formation_of_a_foehn,_or_chinook,_wind_(illustration_by_Rudolph_E._Fink,_1953).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Gió nóng lên khi vượt núi như thế nào?
 
 Vào đầu mùa hè (khoảng **tháng 4 đến tháng 8**), gió mùa **tây nam** từ vịnh Bengal (Ấn Độ Dương) mang nhiều hơi ẩm thổi vào Đông Dương.
@@ -38,6 +64,10 @@ Kết quả là khi xuống tới đồng bằng, không khí **nóng hơn và k
 
 
 
+
+<!-- auto-img -->
+<figure><img src="/images/gio-lao-gio-phon-kho-nong-cua-mien-trung/3.jpg" alt="Rotor cloud revealing overturning and turbulence above the lee slopes of the Antarctic Peninsula during a westerly foehn event." loading="lazy" /><figcaption>Rotor cloud revealing overturning and turbulence above the lee slopes of the Antarctic Peninsula during a westerly foehn event. <span class="credit">Ảnh: Depunity / <a href="https://commons.wikimedia.org/wiki/File:Foehn_rotor_cloud.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Ảnh hưởng của gió Lào
 

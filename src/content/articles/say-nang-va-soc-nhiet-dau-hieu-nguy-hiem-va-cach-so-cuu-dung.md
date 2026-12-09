@@ -16,6 +16,26 @@ sources:
     url: https://en.wikipedia.org/wiki/Heat_exhaustion
   - name: Wikipedia – Sốc nhiệt
     url: https://vi.wikipedia.org/wiki/Sốc_nhiệt
+images:
+  - src: /images/say-nang-va-soc-nhiet-dau-hieu-nguy-hiem-va-cach-so-cuu-dung/1.jpg
+    alt: Warning is Heat Stroke at Hanazono Rugby Stadium 2024-07
+    author: Mr.ちゅらさん
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Warning_is_Heat_Stroke_at_Hanazono_Rugby_Stadium_2024-07.jpg
+  - src: /images/say-nang-va-soc-nhiet-dau-hieu-nguy-hiem-va-cach-so-cuu-dung/2.png
+    alt: Heat exhaustion versus heat stroke
+    author: National Weather Service, CDC, NIOSH
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Heat-symptoms-2022-final.png
+  - src: /images/say-nang-va-soc-nhiet-dau-hieu-nguy-hiem-va-cach-so-cuu-dung/3.jpg
+    alt: U.S. Navy Petty Officer 2nd Class Andrew Dodendorf acts as a heat casualty during a medical subject matter expert exchange during Balikatan
+    author: Lance Cpl. Abbey Perria
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Philippine_and_U.S._service_members_learn_to_identify_heat_stroke_during_a_Balikatan_2014_medical_subject_matter_expert_exchange_140511-M-UT901-002.jpg
 ---
 
 Mỗi mùa hè, các bệnh viện lại tiếp nhận nhiều ca **say nắng, sốc nhiệt**, có trường hợp tử vong. Người lao động ngoài trời, người cao tuổi, trẻ nhỏ và người vận động mạnh dưới nắng là những đối tượng dễ gặp nguy hiểm nhất.
@@ -29,6 +49,10 @@ Bình thường, cơ thể giữ nhiệt độ quanh **37°C** bằng cách:
 
 Khi trời quá nóng, **độ ẩm cao** (mồ hôi khó bay hơi) hoặc ta vận động quá sức, cơ chế này bị quá tải. Nhiệt độ cơ thể tăng dần.
 
+<!-- auto-img -->
+<figure><img src="/images/say-nang-va-soc-nhiet-dau-hieu-nguy-hiem-va-cach-so-cuu-dung/2.png" alt="Heat exhaustion versus heat stroke" loading="lazy" /><figcaption>Heat exhaustion versus heat stroke. <span class="credit">Ảnh: National Weather Service, CDC, NIOSH / <a href="https://commons.wikimedia.org/wiki/File:Heat-symptoms-2022-final.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Kiệt sức do nóng – giai đoạn cảnh báo
 
 Dấu hiệu:
@@ -38,6 +62,10 @@ Dấu hiệu:
 - Mạch nhanh, yếu.
 
 Lúc này, nếu được nghỉ ngơi ở nơi mát và bù nước kịp thời, người bệnh thường hồi phục.
+
+<!-- auto-img -->
+<figure><img src="/images/say-nang-va-soc-nhiet-dau-hieu-nguy-hiem-va-cach-so-cuu-dung/3.jpg" alt="U.S. Navy Petty Officer 2nd Class Andrew Dodendorf acts as a heat casualty during a medical subject matter expert exchange during Balikatan" loading="lazy" /><figcaption>U.S. Navy Petty Officer 2nd Class Andrew Dodendorf acts as a heat casualty during a medical subject matter expert exchange during Balikatan. <span class="credit">Ảnh: Lance Cpl. Abbey Perria / <a href="https://commons.wikimedia.org/wiki/File:Philippine_and_U.S._service_members_learn_to_identify_heat_stroke_during_a_Balikatan_2014_medical_subject_matter_expert_exchange_140511-M-UT901-002.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Sốc nhiệt – cấp cứu khẩn cấp
 

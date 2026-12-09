@@ -14,6 +14,27 @@ sources:
     url: https://en.wikipedia.org/wiki/Dishwasher
   - name: Wikipedia (English) – Josephine Cochrane
     url: https://en.wikipedia.org/wiki/Josephine_Cochrane
+images:
+  - src: /images/may-rua-bat-rua-sach-chen-dia-bang-cach-nao-co-ton-nuoc-khong/1.jpg
+    alt: This is a row of capacitive touch buttons on the control panel of a residential dishwasher, used to make waterproof controls.
+    author: Zeroping
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Capacitive_touch_buttons.jpg
+  - src: /images/may-rua-bat-rua-sach-chen-dia-bang-cach-nao-co-ton-nuoc-khong/2.jpg
+    alt: Photo by myself. w:Dishwasher
+    author: No machine-readable author provided. Piotrus assumed (based on copyright claims)
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Dishwasher_with_dishes.JPG
+  - src: /images/may-rua-bat-rua-sach-chen-dia-bang-cach-nao-co-ton-nuoc-khong/3.jpg
+    alt: A countertop dishwasher.
+    author: Myke2020
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Countertop_dishwasher_7882.JPG
 ---
 
 Máy rửa bát (máy rửa chén) ngày càng phổ biến trong các gia đình Việt. Nhưng bên trong cái hộp kín ấy, điều gì đã làm chén đĩa sạch bong?
@@ -21,6 +42,10 @@ Máy rửa bát (máy rửa chén) ngày càng phổ biến trong các gia đìn
 ## Người phát minh là một bà nội trợ
 
 Chiếc máy rửa bát thương mại đầu tiên được **Josephine Cochrane**, một phụ nữ Mỹ, cấp bằng sáng chế năm **1886**. Bà thường tổ chức tiệc và bực mình vì người giúp việc làm sứt mẻ bộ chén đĩa quý. Máy của bà dùng các **giá đỡ** giữ từng chiếc đĩa và một bánh xe quay để phun nước xà phòng nóng lên chúng – nguyên lý cơ bản đến nay vẫn được dùng.
+
+<!-- auto-img -->
+<figure><img src="/images/may-rua-bat-rua-sach-chen-dia-bang-cach-nao-co-ton-nuoc-khong/2.jpg" alt="Photo by myself. w:Dishwasher" loading="lazy" /><figcaption>Photo by myself. w:Dishwasher. <span class="credit">Ảnh: No machine-readable author provided. Piotrus assumed (based on copyright claims) / <a href="https://commons.wikimedia.org/wiki/File:Dishwasher_with_dishes.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Một chu trình rửa diễn ra thế nào?
 
@@ -30,6 +55,10 @@ Chiếc máy rửa bát thương mại đầu tiên được **Josephine Cochran
 4. **Chất tẩy rửa**: viên rửa bát chứa **enzyme** phân hủy tinh bột và protein (cơm khô, trứng), cùng chất tẩy dầu mỡ.
 5. **Xả và tráng**: nước bẩn đi qua bộ lọc rồi thoát ra; máy tráng bằng nước sạch, thường có thêm **nước làm bóng** giúp nước trôi đi, không để lại vết.
 6. **Sấy khô**: bằng nhiệt hoặc tận dụng hơi nóng của chén đĩa.
+
+<!-- auto-img -->
+<figure><img src="/images/may-rua-bat-rua-sach-chen-dia-bang-cach-nao-co-ton-nuoc-khong/3.jpg" alt="A countertop dishwasher." loading="lazy" /><figcaption>A countertop dishwasher. <span class="credit">Ảnh: Myke2020 / <a href="https://commons.wikimedia.org/wiki/File:Countertop_dishwasher_7882.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Có tốn nước không?
 

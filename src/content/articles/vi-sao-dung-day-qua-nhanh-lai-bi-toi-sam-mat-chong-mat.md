@@ -14,6 +14,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Orthostatic_hypotension
   - name: Wikipedia (English) – Baroreflex
     url: https://en.wikipedia.org/wiki/Baroreflex
+images:
+  - src: /images/vi-sao-dung-day-qua-nhanh-lai-bi-toi-sam-mat-chong-mat/1.jpg
+    alt: Cat in slow motion of quantum decoherence within the paradox of quantum superposition.
+    author: Vyacheslav Argenberg
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Sabang,_Cat_in_slow_motion,_Palawan,_Philippines.jpg
+  - src: /images/vi-sao-dung-day-qua-nhanh-lai-bi-toi-sam-mat-chong-mat/2.png
+    alt: Depiction of a person feeling dizzy.
+    author: https://www.myupchar.com/en
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Depiction_of_a_person_feeling_dizzy.png
+  - src: /images/vi-sao-dung-day-qua-nhanh-lai-bi-toi-sam-mat-chong-mat/3.jpg
+    alt: Pinback button for Dizzy Gillespie for President
+    author: Jean Gleason
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Dizzy_for_President.jpg
 ---
 
 Ai cũng từng gặp cảm giác này: đang ngồi lâu hoặc ngồi xổm, bất ngờ đứng phắt dậy, mắt bỗng **tối sầm** hoặc thấy **đom đóm**, đầu choáng váng, có khi phải vịn tay vào tường vài giây. Hiện tượng này có tên y học là **hạ huyết áp tư thế đứng**.
@@ -25,6 +47,10 @@ Khi ta nằm hoặc ngồi, máu phân bố tương đối đều. Khi đứng d
 Não là cơ quan rất nhạy với việc thiếu máu. Chỉ cần lưu lượng máu lên não giảm trong vài giây, ta sẽ thấy choáng, mờ mắt. Mắt – nơi tiêu thụ nhiều oxy – thường là cơ quan "báo động" đầu tiên, nên ta thấy tối sầm.
 
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-dung-day-qua-nhanh-lai-bi-toi-sam-mat-chong-mat/2.png" alt="Depiction of a person feeling dizzy." loading="lazy" /><figcaption>Depiction of a person feeling dizzy. <span class="credit">Ảnh: https://www.myupchar.com/en / <a href="https://commons.wikimedia.org/wiki/File:Depiction_of_a_person_feeling_dizzy.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Cơ thể sửa lỗi rất nhanh
 
 May mắn là cơ thể có hệ thống "tự cân bằng" gọi là **phản xạ áp cảm thụ**:
@@ -33,6 +59,10 @@ May mắn là cơ thể có hệ thống "tự cân bằng" gọi là **phản x
 - Não lập tức ra lệnh cho **tim đập nhanh hơn** và **co mạch máu** ở chân, đẩy máu về tim.
 
 Toàn bộ quá trình diễn ra trong vài giây, nên cảm giác choáng thường qua nhanh.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-dung-day-qua-nhanh-lai-bi-toi-sam-mat-chong-mat/3.jpg" alt="Pinback button for Dizzy Gillespie for President" loading="lazy" /><figcaption>Pinback button for Dizzy Gillespie for President. <span class="credit">Ảnh: Jean Gleason / <a href="https://commons.wikimedia.org/wiki/File:Dizzy_for_President.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Khi nào dễ bị hơn?
 
