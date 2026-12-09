@@ -1,0 +1,30 @@
+// Xuất toàn bộ bài ra JSON để nhập vào WordPress qua REST API (chạy script nhập trong trang quản trị).
+// Cách chạy: node scripts/export-wp-json.mjs public/wxr/posts.json
+import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import YAML from 'yaml';
+import { marked } from 'marked';
+import { CATEGORIES } from './categories.mjs';
+
+const BASE = (process.env.IMAGE_BASE || 'https://bakhiabt-maker.github.io/bachkhoatrithuc').replace(/\/$/, '');
+const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const abs = (src) => (src.startsWith('http') ? src : BASE + src);
+const credit = (img) => `Ảnh: ${esc(img.author)} / <a href="${esc(img.sourceUrl)}" rel="nofollow noopener" target="_blank">${esc(img.source)}</a>, `
+  + (img.licenseUrl ? `<a href="${esc(img.licenseUrl)}" rel="nofollow noopener" target="_blank">${esc(img.license)}</a>` : esc(img.license));
+
+const posts = readdirSync('src/content/articles').filter((f) => f.endsWith('.md')).map((f) => {
+  const raw = readFileSync(join('src/content/articles', f), 'utf8');
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
+  const fm = YAML.parse(m[1]);
+  if (fm.draft) return null;
+  const images = (fm.images ?? []).map((img) => ({ url: abs(img.src), alt: img.alt, caption: `${esc(img.alt)}. ${credit(img)}` }));
+  let html = marked.parse(m[2].replace(/src="(\/images\/[^"]+)"/g, (_, s) => `src="${abs(s)}"`));
+  if (fm.images?.[0]) html += `\n<p class="anh-bia-nguon"><em>Ảnh đầu bài: ${esc(fm.images[0].alt)}. ${credit(fm.images[0])}</em></p>`;
+  if (fm.sources?.length) html += `\n<h2>Nguồn tham khảo</h2>\n<ul class="nguon-tham-khao">\n${fm.sources.map((s) => `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.name)}</a></li>`).join('\n')}\n</ul>`;
+  const d = new Date(fm.date);
+  const date = `${d.toISOString().slice(0, 10)}T08:${String((f.length * 7) % 60).padStart(2, '0')}:00`;
+  return { slug: f.replace(/\.md$/, ''), title: fm.title, date, excerpt: fm.description, category: fm.category, tags: fm.tags ?? [], sticky: !!fm.featured, html, images };
+}).filter(Boolean).sort((a, b) => a.date.localeCompare(b.date));
+
+writeFileSync(process.argv[2] || 'posts.json', JSON.stringify({ categories: CATEGORIES, posts }));
+console.log(posts.length, 'bài,', posts.reduce((s, p) => s + p.images.length, 0), 'ảnh');
