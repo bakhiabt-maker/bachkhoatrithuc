@@ -15,14 +15,14 @@ header=html(f'''<header class="site-header">
 <div class="topbar container"><span class="today"></span><span class="social"><a href="{FB}" rel="noopener" target="_blank">Facebook</a><a href="{YT}" rel="noopener" target="_blank">YouTube</a></span></div>
 <div class="brand container"><a href="/" class="logo" aria-label="Bách Khoa Tri Thức – Trang chủ">{LOGO}<span class="wordmark"><strong>BÁCH KHOA</strong><small>TRI THỨC · MỖI NGÀY</small></span></a>
 <form action="/" class="search" role="search"><input name="s" type="search" placeholder="Tìm kiến thức..." aria-label="Tìm kiếm"></form></div>
-<nav class="catnav"><div class="container"><a href="/">Trang chủ</a>{''.join(f'<a href="/category/{s}/">{n}</a>' for s,n,i,c,_ in CATS)}</div></nav>
+<nav class="catnav"><div class="container"><a href="/">Trang chủ</a>{''.join(f'<a href="/chuyen-muc/{s}/">{n}</a>' for s,n,i,c,_ in CATS)}</div></nav>
 </header>
 <script>(function(){{var d=new Date().toLocaleDateString('vi-VN',{{weekday:'long',day:'2-digit',month:'2-digit',year:'numeric'}});document.querySelectorAll('.today').forEach(function(e){{e.textContent=d}});var p=location.pathname;document.querySelectorAll('.catnav a').forEach(function(a){{var h=a.getAttribute('href');if(h==='/'?p==='/':p.indexOf(h)===0)a.classList.add('active')}});var cats=document.body.className.match(/category-([a-z-]+)/);}})();</script>''')
 footer=html(f'''<footer class="site-footer"><div class="container footer-grid"><div>
 <p class="footer-logo">{LOGO.replace('width="44" height="44"','width="40" height="40"')}<span class="wordmark"><strong>BÁCH KHOA</strong><small>TRI THỨC · MỖI NGÀY</small></span></p>
 <p>Kiến thức khoa học mỗi ngày: vũ trụ, sinh vật, lịch sử, công nghệ và những câu hỏi "vì sao" thú vị, viết dễ hiểu cho mọi người.</p>
 <p><a href="/feed/">RSS</a> · <a href="{FB}">Facebook</a> · <a href="{YT}">YouTube</a></p></div>
-<div><h3>Chuyên mục</h3><ul class="footer-cats">{''.join(f'<li><a href="/category/{s}/">{i} {n}</a></li>' for s,n,i,c,_ in CATS)}</ul></div></div>
+<div><h3>Chuyên mục</h3><ul class="footer-cats">{''.join(f'<li><a href="/chuyen-muc/{s}/">{i} {n}</a></li>' for s,n,i,c,_ in CATS)}</ul></div></div>
 <p class="container copy">© 2026 Bách Khoa Tri Thức. Nội dung chỉ mang tính tham khảo. Ảnh minh họa thuộc về tác giả, ghi nguồn và giấy phép dưới mỗi ảnh.</p></footer>''')
 def card(variant='default'):
     img='' if variant=='compact' else '<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/9","className":"cover"} /-->\n'
@@ -41,9 +41,9 @@ def st(t, c=None, more=None):
     m=f'<a class="more" href="{more}">Xem tất cả →</a>' if more else ''
     return html(f'<h2 class="section-title"{style}>{t}{m}</h2>')
 home=page(
-  group('hero-grid', query(1,1,0,'hero','hero-list') + group('side-list', st('Mới cập nhật')+query(2,4,1,'compact','compact-list'))) +
-  group('sec', st('Kiến thức mỗi ngày')+query(3,12,5,'default','grid')) +
-  ''.join(group('cat-block', st(f'<a href="/category/{s}/">{i} {n}</a>', c, f'/category/{s}/')+query(10+k,3,0,'default','grid',cid)) for k,(s,n,i,c,cid) in enumerate(CATS)))
+  group('hero-grid', query(1,1,0,'hero','hero-list',sticky='only') + group('side-list', st('Mới cập nhật')+query(2,4,0,'compact','compact-list',sticky='exclude'))) +
+  group('sec', st('Kiến thức mỗi ngày')+query(3,12,4,'default','grid',sticky='exclude')) +
+  ''.join(group('cat-block', st(f'<a href="/chuyen-muc/{s}/">{i} {n}</a>', c, f'/chuyen-muc/{s}/')+query(10+k,3,0,'default','grid',cid)) for k,(s,n,i,c,cid) in enumerate(CATS)))
 archive=page(group('page-head','<!-- wp:query-title {"type":"archive","showPrefix":false} /-->\n<!-- wp:term-description /-->')+query(1,12,0,'default','grid',inherit=True,pager=True))
 search=page(group('page-head','<!-- wp:query-title {"type":"search"} /-->')+query(1,12,0,'default','grid',inherit=True,pager=True))
 single=page(group('article-layout',
@@ -60,7 +60,7 @@ single=page(group('article-layout',
   group('article-side', st('Mới nhất')+query(2,6,0,'compact','compact-list')), ))
 page404=page(group('page-head', html('<h1>Không tìm thấy trang</h1><p>Trang bạn tìm không tồn tại. <a href="/">Về trang chủ</a></p>')))
 css=open(ROOT+'/src/styles/global.css').read()
-css+='\n'+''.join(f'.cat-label a[href*="/category/{s}/"],.crumbs .wp-block-post-terms a[href*="/category/{s}/"]{{color:{c}}}' for s,n,i,c,_ in CATS)
+css+='\n'+''.join(f'.cat-label a[href*="/chuyen-muc/{s}/"],.crumbs .wp-block-post-terms a[href*="/chuyen-muc/{s}/"]{{color:{c}}}' for s,n,i,c,_ in CATS)
 css+=open(os.path.dirname(os.path.abspath(__file__))+'/wp.css').read()
 json.dump({"css":css,"templates":{"home":home,"index":home,"archive":archive,"search":search,"single":single,"404":page404},"parts":{"header":header,"footer":footer}},open(ROOT+'/public/wxr/theme.json','w'),ensure_ascii=False)
 print(len(css), len(home))
