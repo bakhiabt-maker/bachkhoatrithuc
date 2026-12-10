@@ -3,7 +3,7 @@ title: "ENIAC: chiếc máy tính nặng 27 tấn mở ra thời đại số"
 description: "Năm 1946, ENIAC ra mắt với gần 18.000 bóng đèn chân không, chiếm cả một căn phòng. Câu chuyện về máy tính điện tử đa năng đầu tiên và sáu nữ lập trình viên."
 date: 2026-12-17
 category: cong-nghe
-imageQuery: "ENIAC Penn"
+imageQuery: "ENIAC computer"
 tags:
   - "phát minh"
   - "kỷ lục"
