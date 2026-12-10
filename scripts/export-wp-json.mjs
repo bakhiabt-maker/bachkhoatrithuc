@@ -26,9 +26,9 @@ const posts = readdirSync('src/content/articles').filter((f) => f.endsWith('.md'
   const d = new Date(fm.date);
   const day = d.toISOString().slice(0, 10);
   // Bài từ 10/12/2026 trở đi: giờ đăng cố định 7h, 12h, 19h (giờ VN) theo thứ tự tên tệp trong ngày; bài cũ giữ 8h như trước.
-  // Từ 14/12/2026: mỗi ngày 8 bài, mỗi chuyên mục 1 bài, giờ đăng cố định theo chuyên mục (bài thứ 2 cùng chuyên mục +30 phút).
+  // Tuần thử 14–20/12/2026: mỗi ngày 8 bài, mỗi chuyên mục 1 bài, giờ đăng cố định theo chuyên mục (bài thứ 2 cùng chuyên mục +30 phút).
   const k = `${day}|${fm.category}`; const nth = (SLOT[k] = (SLOT[k] ?? -1) + 1);
-  const date = day >= '2026-12-14'
+  const date = day >= '2026-12-14' && day <= '2026-12-20'
     ? `${day}T${String(CAT_HOUR[fm.category] ?? 22).padStart(2, '0')}:${String(5 + 30 * Math.min(nth, 1)).padStart(2, '0')}:00`
     : day >= '2026-12-10'
     ? `${day}T${['07:05', '12:05', '19:05', '21:05'][Math.min(3, (SLOT[day] = (SLOT[day] ?? -1) + 1))]}:00`
