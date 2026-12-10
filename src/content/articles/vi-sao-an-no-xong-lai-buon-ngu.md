@@ -16,25 +16,12 @@ sources:
   - name: Wikipedia (English) – Nap
     url: https://en.wikipedia.org/wiki/Nap
 images:
-  - src: /images/vi-sao-an-no-xong-lai-buon-ngu/1.jpg
-    alt: Afternoon nap at Lac Cai (Bonaire)
-    author: Paul Arps from The Netherlands
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Afternoon_nap_at_Lac_Cai_(Bonaire_2014)_(15545031938).jpg
   - src: /images/vi-sao-an-no-xong-lai-buon-ngu/2.jpg
-    alt: Afternoon Nap title QS:P1476,en:"Afternoon Nap " label QS:Len,"Afternoon Nap " label QS:Lavk,"Kielafa modera (trutca ke Munch)" label QS:Lnb
+    alt: Bức tranh "Giấc ngủ trưa"
     author: Edvard Munch
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Afternoon_Nap_-_MM.M.01055_-_Munch_Museum.jpg
-  - src: /images/vi-sao-an-no-xong-lai-buon-ngu/3.jpg
-    alt: Niels Gaihede's afternoon nap
-    author: Christian Krohg
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Christian_Krohg_-_Niels_Gaihede%27s_afternoon_nap_-_Google_Art_Project.jpg
 ---
 
 Ăn trưa xong, ngồi vào bàn làm việc là bắt đầu ngáp, mí mắt nặng trĩu. Hiện tượng này có tên khoa học là **buồn ngủ sau bữa ăn** (postprandial somnolence). Nó rất phổ biến và phần lớn là **bình thường**. Vậy điều gì đang diễn ra trong cơ thể?
@@ -45,9 +32,6 @@ Một phần lớn nguyên nhân **không liên quan đến bữa ăn**. Cơ th�
 
 Các thí nghiệm cho thấy ngay cả người **không ăn trưa** cũng thấy buồn ngủ hơn vào khung giờ này. Đó cũng là lý do nhiều nền văn hóa có thói quen **ngủ trưa**, như "siesta" ở Tây Ban Nha.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-an-no-xong-lai-buon-ngu/2.jpg" alt="Afternoon Nap title QS:P1476,en:&quot;Afternoon Nap &quot; label QS:Len,&quot;Afternoon Nap &quot; label QS:Lavk,&quot;Kielafa modera (trutca ke Munch)&quot; label QS:Lnb" loading="lazy" /><figcaption>Afternoon Nap title QS:P1476,en:&quot;Afternoon Nap &quot; label QS:Len,&quot;Afternoon Nap &quot; label QS:Lavk,&quot;Kielafa modera (trutca ke Munch)&quot; label QS:Lnb. <span class="credit">Ảnh: Edvard Munch / <a href="https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Afternoon_Nap_-_MM.M.01055_-_Munch_Museum.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Bữa ăn làm cơn buồn ngủ nặng thêm
 
@@ -60,9 +44,6 @@ Bữa ăn khiến cảm giác buồn ngủ rõ rệt hơn, đặc biệt là b�
 
 Còn quan niệm "máu dồn hết xuống dạ dày nên não thiếu máu" thì **không chính xác**: cơ thể luôn ưu tiên giữ lượng máu lên não ổn định.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-an-no-xong-lai-buon-ngu/3.jpg" alt="Niels Gaihede's afternoon nap" loading="lazy" /><figcaption>Niels Gaihede's afternoon nap. <span class="credit">Ảnh: Christian Krohg / <a href="https://commons.wikimedia.org/wiki/File:Christian_Krohg_-_Niels_Gaihede%27s_afternoon_nap_-_Google_Art_Project.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Làm sao để bớt buồn ngủ sau bữa trưa?
 

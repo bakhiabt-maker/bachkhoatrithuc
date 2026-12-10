@@ -16,21 +16,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Seven_Wonders_of_the_Ancient_World
 images:
   - src: /images/vuon-treo-babylon-ky-quan-co-dai-duy-nhat-chua-tim-thay-dau-vet/1.jpg
-    alt: Hanging Gardens of Babylon
+    alt: Tranh vẽ tưởng tượng Vườn treo Babylon
     author: DestinationFearFan
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Hanging_Gardens_of_Babylon_model.jpg
   - src: /images/vuon-treo-babylon-ky-quan-co-dai-duy-nhat-chua-tim-thay-dau-vet/2.jpg
-    alt: The famous Hanging Gardens of Babylon, one of the wonders of the ancient world, may have been here in this area of what is now Iraq.
+    alt: Khu vực tàn tích Babylon ở Iraq ngày nay, nơi Vườn treo có thể từng tọa lạc
     author: David Stanley from Nanaimo, Canada
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Hanging_Gardens_of_Babylon_(30309171040).jpg
   - src: /images/vuon-treo-babylon-ky-quan-co-dai-duy-nhat-chua-tim-thay-dau-vet/3.jpg
-    alt: depiction of the the Hanging Gardens of Babylon , according to Athanasius Kircher's book Turris Babel
+    alt: Vườn treo Babylon theo hình dung trong sách Turris Babel (1679) của Athanasius Kircher
     author: Athanasius Kircher
     license: Public domain
     source: Wikimedia Commons
@@ -45,16 +45,18 @@ Theo truyền thuyết phổ biến nhất, vườn treo được xây dựng b�
 
 Các tác giả Hy Lạp và La Mã mô tả vườn được dựng trên những **tầng sân thượng** bằng gạch, mỗi tầng cao dần như một quả đồi nhân tạo. Cây cối mọc trên đỉnh khiến từ xa trông như vườn "**treo**" lơ lửng trên không.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vuon-treo-babylon-ky-quan-co-dai-duy-nhat-chua-tim-thay-dau-vet/2.jpg" alt="The famous Hanging Gardens of Babylon, one of the wonders of the ancient world, may have been here in this area of what is now Iraq." loading="lazy" /><figcaption>The famous Hanging Gardens of Babylon, one of the wonders of the ancient world, may have been here in this area of what is now Iraq. <span class="credit">Ảnh: David Stanley from Nanaimo, Canada / <a href="https://commons.wikimedia.org/wiki/File:Hanging_Gardens_of_Babylon_(30309171040).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/vuon-treo-babylon-ky-quan-co-dai-duy-nhat-chua-tim-thay-dau-vet/2.jpg" alt="Khu vực tàn tích Babylon ở Iraq ngày nay, nơi Vườn treo có thể từng tọa lạc" loading="lazy" /><figcaption>Khu vực tàn tích Babylon ở Iraq ngày nay, nơi Vườn treo có thể từng tọa lạc. <span class="credit">Ảnh: David Stanley from Nanaimo, Canada / <a href="https://commons.wikimedia.org/wiki/File:Hanging_Gardens_of_Babylon_(30309171040).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Làm sao tưới nước giữa sa mạc?
 
 Thách thức lớn nhất là **đưa nước lên cao**. Một số tác giả cổ mô tả hệ thống máy móc liên tục kéo nước từ **sông Euphrates** lên các tầng vườn, có thể là **guồng xích gàu** hoặc thiết bị dạng **vít xoắn**. Các tầng vườn phải được **chống thấm** bằng nhựa đường, chì hoặc lau sậy để nước không làm hỏng nền gạch.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vuon-treo-babylon-ky-quan-co-dai-duy-nhat-chua-tim-thay-dau-vet/3.jpg" alt="depiction of the the Hanging Gardens of Babylon , according to Athanasius Kircher's book Turris Babel" loading="lazy" /><figcaption>depiction of the the Hanging Gardens of Babylon , according to Athanasius Kircher's book Turris Babel. <span class="credit">Ảnh: Athanasius Kircher / <a href="https://commons.wikimedia.org/wiki/File:Athanasius_Kircher_-_Turris_Babel_-_Hanging_gardens_of_Babylon.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/vuon-treo-babylon-ky-quan-co-dai-duy-nhat-chua-tim-thay-dau-vet/3.jpg" alt="Vườn treo Babylon theo hình dung trong sách Turris Babel (1679) của Athanasius Kircher" loading="lazy" /><figcaption>Vườn treo Babylon theo hình dung trong sách Turris Babel (1679) của Athanasius Kircher. <span class="credit">Ảnh: Athanasius Kircher / <a href="https://commons.wikimedia.org/wiki/File:Athanasius_Kircher_-_Turris_Babel_-_Hanging_gardens_of_Babylon.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những dấu hỏi lớn

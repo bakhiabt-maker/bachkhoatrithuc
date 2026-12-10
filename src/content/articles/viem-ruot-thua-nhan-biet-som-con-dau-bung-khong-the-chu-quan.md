@@ -17,25 +17,12 @@ sources:
     url: https://en.wikipedia.org/wiki/McBurney%27s_point
 images:
   - src: /images/viem-ruot-thua-nhan-biet-som-con-dau-bung-khong-the-chu-quan/1.jpg
-    alt: Appendix pain, Gastroenterology
+    alt: Viêm ruột thừa thường gây đau vùng hố chậu phải (bụng dưới bên phải)
     author: Robystarm07
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Appendix_pain.jpg
-  - src: /images/viem-ruot-thua-nhan-biet-som-con-dau-bung-khong-the-chu-quan/2.jpg
-    alt: vermiform appendix
-    author: Hic et nunc
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Vermiform_appendix.jpg
-  - src: /images/viem-ruot-thua-nhan-biet-som-con-dau-bung-khong-the-chu-quan/3.jpg
-    alt: Appendix of Africa Vol 4
-    author: Élisée Reclus
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:AFR_V4_D579_Appendix_of_Africa_Vol_4_by_%C3%89lis%C3%A9e_Reclus.jpg
 ---
 
 **Viêm ruột thừa** là một trong những nguyên nhân phổ biến nhất gây **đau bụng cấp** phải mổ cấp cứu. Ước tính khoảng **7–8% số người** sẽ bị viêm ruột thừa ít nhất một lần trong đời, hay gặp nhất ở tuổi **10–30**. Nếu phát hiện muộn, ruột thừa có thể **vỡ**, gây viêm phúc mạc nguy hiểm tới tính mạng.
@@ -44,9 +31,6 @@ images:
 
 Ruột thừa là một đoạn ống nhỏ, **dài khoảng 5–10 cm**, nối với manh tràng – đoạn đầu của ruột già, nằm ở **bụng dưới bên phải**. Từ lâu, ruột thừa bị coi là bộ phận "thừa". Ngày nay, các nhà khoa học cho rằng nó có thể là nơi **dự trữ vi khuẩn có lợi** cho đường ruột và chứa nhiều **mô bạch huyết** tham gia miễn dịch. Dù vậy, người đã cắt ruột thừa vẫn sống hoàn toàn bình thường.
 
-<!-- auto-img -->
-<figure><img src="/images/viem-ruot-thua-nhan-biet-som-con-dau-bung-khong-the-chu-quan/2.jpg" alt="vermiform appendix" loading="lazy" /><figcaption>vermiform appendix. <span class="credit">Ảnh: Hic et nunc / <a href="https://commons.wikimedia.org/wiki/File:Vermiform_appendix.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao ruột thừa bị viêm?
 
@@ -58,9 +42,6 @@ Nguyên nhân thường gặp là **lòng ruột thừa bị tắc**, do:
 
 Khi bị tắc, dịch nhầy ứ lại, áp lực tăng, vi khuẩn sinh sôi, máu nuôi kém đi và thành ruột thừa bị viêm, hoại tử. Nếu không được xử lý, ruột thừa có thể **vỡ sau khoảng 48–72 giờ** kể từ khi bắt đầu đau, đôi khi sớm hơn.
 
-<!-- auto-img -->
-<figure><img src="/images/viem-ruot-thua-nhan-biet-som-con-dau-bung-khong-the-chu-quan/3.jpg" alt="Appendix of Africa Vol 4" loading="lazy" /><figcaption>Appendix of Africa Vol 4. <span class="credit">Ảnh: Élisée Reclus / <a href="https://commons.wikimedia.org/wiki/File:AFR_V4_D579_Appendix_of_Africa_Vol_4_by_%C3%89lis%C3%A9e_Reclus.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Dấu hiệu điển hình
 
