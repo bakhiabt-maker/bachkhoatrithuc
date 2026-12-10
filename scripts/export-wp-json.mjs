@@ -13,6 +13,7 @@ const credit = (img) => `Ảnh: ${esc(img.author)} / <a href="${esc(img.sourceUr
   + (img.licenseUrl ? `<a href="${esc(img.licenseUrl)}" rel="nofollow noopener" target="_blank">${esc(img.license)}</a>` : esc(img.license));
 
 const SLOT = {};
+const CAT_HOUR = { 'vu-tru': 6, 'khoa-hoc': 8, 'cong-nghe': 10, 'sinh-hoc': 12, 'suc-khoe': 14, 'lich-su': 17, 'trai-dat': 19, 'kham-pha': 21 };
 const posts = readdirSync('src/content/articles').filter((f) => f.endsWith('.md')).sort().map((f) => {
   const raw = readFileSync(join('src/content/articles', f), 'utf8');
   const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
@@ -25,7 +26,11 @@ const posts = readdirSync('src/content/articles').filter((f) => f.endsWith('.md'
   const d = new Date(fm.date);
   const day = d.toISOString().slice(0, 10);
   // Bài từ 10/12/2026 trở đi: giờ đăng cố định 7h, 12h, 19h (giờ VN) theo thứ tự tên tệp trong ngày; bài cũ giữ 8h như trước.
-  const date = day >= '2026-12-10'
+  // Từ 14/12/2026: mỗi ngày 8 bài, mỗi chuyên mục 1 bài, giờ đăng cố định theo chuyên mục (bài thứ 2 cùng chuyên mục +30 phút).
+  const k = `${day}|${fm.category}`; const nth = (SLOT[k] = (SLOT[k] ?? -1) + 1);
+  const date = day >= '2026-12-14'
+    ? `${day}T${String(CAT_HOUR[fm.category] ?? 22).padStart(2, '0')}:${String(5 + 30 * Math.min(nth, 1)).padStart(2, '0')}:00`
+    : day >= '2026-12-10'
     ? `${day}T${['07:05', '12:05', '19:05', '21:05'][Math.min(3, (SLOT[day] = (SLOT[day] ?? -1) + 1))]}:00`
     : `${day}T08:${String((f.length * 7) % 60).padStart(2, '0')}:00`;
   return { slug: f.replace(/\.md$/, ''), title: fm.title, date, excerpt: fm.description, category: fm.category, tags: fm.tags ?? [], sticky: !!fm.featured, html, images };
