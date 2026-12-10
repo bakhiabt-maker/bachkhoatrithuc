@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Unicorn_horn
 images:
   - src: /images/ky-lan-bien-chiec-sung-dai-3-met-thuc-ra-la-mot-chiec-rang/1.jpg
-    alt: Нарвал у островов Карла-Александра и Джексона (северная часть архипелага Земля Франца-Иосифа), июнь 2019
+    alt: Kỳ lân biển ngoi lên mặt nước ở quần đảo Franz Josef Land (Nga), tháng 6/2019
     author: пресс-служба ПАО "Газпром нефть"
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg
   - src: /images/ky-lan-bien-chiec-sung-dai-3-met-thuc-ra-la-mot-chiec-rang/2.jpg
-    alt: Narwhal tail above water
+    alt: Đuôi kỳ lân biển nhô lên khỏi mặt nước
     author: Gazprom neft
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Narwhal_tail_above_surface.jpg
   - src: /images/ky-lan-bien-chiec-sung-dai-3-met-thuc-ra-la-mot-chiec-rang/3.jpg
-    alt: A taxidermy specimen of a narwhal (Monodon monoceros), featuring its characteristic long spiral tusk, hanging from the ceiling structure ins
+    alt: Mẫu kỳ lân biển với chiếc ngà xoắn dài trưng bày ở Bảo tàng Tự nhiên Canada
     author: Salwa Farwaneh Dameh
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -51,8 +51,9 @@ Chiếc "sừng" của kỳ lân biển thực chất là một **chiếc răng 
 
 Kỳ lân biển có thân dài khoảng **4–5,5 m** (chưa kể ngà), con đực nặng tới hơn 1,5 tấn. Chúng không có vây lưng, giúp dễ dàng bơi dưới lớp băng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ky-lan-bien-chiec-sung-dai-3-met-thuc-ra-la-mot-chiec-rang/2.jpg" alt="Narwhal tail above water" loading="lazy" /><figcaption>Narwhal tail above water. <span class="credit">Ảnh: Gazprom neft / <a href="https://commons.wikimedia.org/wiki/File:Narwhal_tail_above_surface.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/ky-lan-bien-chiec-sung-dai-3-met-thuc-ra-la-mot-chiec-rang/2.jpg" alt="Đuôi kỳ lân biển nhô lên khỏi mặt nước" loading="lazy" /><figcaption>Đuôi kỳ lân biển nhô lên khỏi mặt nước. <span class="credit">Ảnh: Gazprom neft / <a href="https://commons.wikimedia.org/wiki/File:Narwhal_tail_above_surface.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chiếc ngà dùng để làm gì?
@@ -67,8 +68,9 @@ Kỳ lân biển có thân dài khoảng **4–5,5 m** (chưa kể ngà), con đ
 
 Có thể chiếc ngà phục vụ cả nhiều mục đích cùng lúc.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ky-lan-bien-chiec-sung-dai-3-met-thuc-ra-la-mot-chiec-rang/3.jpg" alt="A taxidermy specimen of a narwhal (Monodon monoceros), featuring its characteristic long spiral tusk, hanging from the ceiling structure ins" loading="lazy" /><figcaption>A taxidermy specimen of a narwhal (Monodon monoceros), featuring its characteristic long spiral tusk, hanging from the ceiling structure ins. <span class="credit">Ảnh: Salwa Farwaneh Dameh / <a href="https://commons.wikimedia.org/wiki/File:Narwhal_specimen_displayed_at_the_Canadian_Museum_of_Nature_(2010).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/ky-lan-bien-chiec-sung-dai-3-met-thuc-ra-la-mot-chiec-rang/3.jpg" alt="Mẫu kỳ lân biển với chiếc ngà xoắn dài trưng bày ở Bảo tàng Tự nhiên Canada" loading="lazy" /><figcaption>Mẫu kỳ lân biển với chiếc ngà xoắn dài trưng bày ở Bảo tàng Tự nhiên Canada. <span class="credit">Ảnh: Salwa Farwaneh Dameh / <a href="https://commons.wikimedia.org/wiki/File:Narwhal_specimen_displayed_at_the_Canadian_Museum_of_Nature_(2010).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Từ "sừng kỳ lân" thời Trung cổ

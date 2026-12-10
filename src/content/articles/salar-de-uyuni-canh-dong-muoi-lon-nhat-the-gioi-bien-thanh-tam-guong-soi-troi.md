@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Lithium_triangle
 images:
   - src: /images/salar-de-uyuni-canh-dong-muoi-lon-nhat-the-gioi-bien-thanh-tam-guong-soi-troi/1.jpg
-    alt: Salt mounds in Salar de Uyuni , Bolivia .
+    alt: Những ụ muối được cào lên phơi khô trên cánh đồng muối Uyuni, Bolivia
     author: Luca Galuzzi ( Lucag ), edit by Trialsanderrors
     license: CC BY-SA 2.5
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.5
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg
   - src: /images/salar-de-uyuni-canh-dong-muoi-lon-nhat-the-gioi-bien-thanh-tam-guong-soi-troi/2.jpg
-    alt: Toyota Land Cruiser at the Salar de Uyuni , Bolivia .
+    alt: Mặt muối phủ nước phản chiếu như gương ở Salar de Uyuni
     author: Christopher Crouzet
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Reflection_on_the_Salar_de_Uyuni,_bolivia.jpg
   - src: /images/salar-de-uyuni-canh-dong-muoi-lon-nhat-the-gioi-bien-thanh-tam-guong-soi-troi/3.jpg
-    alt: View of the Salar de Uyuni , the surrounding mountains and giant cactuses ( Echinopsis atacamensis ) in Incahuasi island , Daniel Campos Pro
+    alt: Xương rồng khổng lồ trên một đảo đá giữa cánh đồng muối Uyuni
     author: Diego Delso
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -51,8 +51,9 @@ Salar de Uyuni nằm trên cao nguyên **Altiplano** của dãy Andes, ở độ
 
 Vì phẳng và rộng như vậy, Uyuni từng được dùng để **hiệu chỉnh thiết bị đo độ cao trên vệ tinh**, như vệ tinh ICESat của NASA.
 
+
 <!-- auto-img -->
-<figure><img src="/images/salar-de-uyuni-canh-dong-muoi-lon-nhat-the-gioi-bien-thanh-tam-guong-soi-troi/2.jpg" alt="Toyota Land Cruiser at the Salar de Uyuni , Bolivia ." loading="lazy" /><figcaption>Toyota Land Cruiser at the Salar de Uyuni , Bolivia. <span class="credit">Ảnh: Christopher Crouzet / <a href="https://commons.wikimedia.org/wiki/File:Reflection_on_the_Salar_de_Uyuni,_bolivia.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/salar-de-uyuni-canh-dong-muoi-lon-nhat-the-gioi-bien-thanh-tam-guong-soi-troi/2.jpg" alt="Mặt muối phủ nước phản chiếu như gương ở Salar de Uyuni" loading="lazy" /><figcaption>Mặt muối phủ nước phản chiếu như gương ở Salar de Uyuni. <span class="credit">Ảnh: Christopher Crouzet / <a href="https://commons.wikimedia.org/wiki/File:Reflection_on_the_Salar_de_Uyuni,_bolivia.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hồ cổ bốc hơi thành muối
@@ -61,8 +62,9 @@ Hàng chục nghìn năm trước, vùng này là một phần của những **h
 
 Ngày nay, vào **mùa mưa** (khoảng tháng 12 tới tháng 4), nước mưa và nước từ các hồ lân cận tràn vào, phủ lên mặt muối một lớp nước mỏng vài centimet. Vì mặt đất quá phẳng và gió nhẹ, lớp nước này phẳng lặng như gương. Vào **mùa khô**, nước bốc hơi hết, mặt muối nứt thành những ô **hình lục giác** đều đặn trải dài vô tận.
 
+
 <!-- auto-img -->
-<figure><img src="/images/salar-de-uyuni-canh-dong-muoi-lon-nhat-the-gioi-bien-thanh-tam-guong-soi-troi/3.jpg" alt="View of the Salar de Uyuni , the surrounding mountains and giant cactuses ( Echinopsis atacamensis ) in Incahuasi island , Daniel Campos Pro" loading="lazy" /><figcaption>View of the Salar de Uyuni , the surrounding mountains and giant cactuses ( Echinopsis atacamensis ) in Incahuasi island , Daniel Campos Pro. <span class="credit">Ảnh: Diego Delso / <a href="https://commons.wikimedia.org/wiki/File:Isla_del_Pescado,_Salar_de_Uyuni,_Bolivia,_2016-02-04,_DD_42.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/salar-de-uyuni-canh-dong-muoi-lon-nhat-the-gioi-bien-thanh-tam-guong-soi-troi/3.jpg" alt="Xương rồng khổng lồ trên một đảo đá giữa cánh đồng muối Uyuni" loading="lazy" /><figcaption>Xương rồng khổng lồ trên một đảo đá giữa cánh đồng muối Uyuni. <span class="credit">Ảnh: Diego Delso / <a href="https://commons.wikimedia.org/wiki/File:Isla_del_Pescado,_Salar_de_Uyuni,_Bolivia,_2016-02-04,_DD_42.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Kho lithium của thế giới

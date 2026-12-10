@@ -18,26 +18,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Rhabdomyolysis
 images:
   - src: /images/vi-sao-hom-sau-tap-the-duc-moi-dau-nhuc-co-va-co-phai-do-axit-lactic/1.jpg
-    alt: Two weight training benches in a fitness center in Nürnberg, Germany
+    alt: Ghế tập tạ trong một phòng tập thể hình
     author: Wolfgang1018
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Two_weight_training_benches.jpg
   - src: /images/vi-sao-hom-sau-tap-the-duc-moi-dau-nhuc-co-va-co-phai-do-axit-lactic/2.jpg
-    alt: A barbell pad commonly used for high bar back squats and hip thrusts.
+    alt: Đệm lót đòn tạ thường dùng khi tập squat
     author: RickyBennison
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Barbell_pad_(cropped).jpg
-  - src: /images/vi-sao-hom-sau-tap-the-duc-moi-dau-nhuc-co-va-co-phai-do-axit-lactic/3.jpg
-    alt: The inscription reads an athlete called Bybon threw the stone over his head with one hand.
-    author: RickyBennison
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Bybon%27s_stone_inscription_(cropped).jpg
 ---
 
 Bạn vừa bắt đầu chạy bộ, leo núi hay tập gym sau một thời gian dài nghỉ ngơi. Buổi tập hôm đó vẫn ổn, nhưng sáng hôm sau, bắp chân, đùi hay cánh tay **đau ê ẩm**, đi cầu thang cũng khó khăn. Sang ngày thứ hai, cơn đau còn nặng hơn. Hiện tượng này có tên khoa học là **đau nhức cơ khởi phát muộn**, thường được viết tắt là **DOMS**.
@@ -52,8 +45,9 @@ DOMS có quy luật khá rõ ràng:
 
 Cảm giác thường là đau âm ỉ, cứng cơ, đau hơn khi chạm vào hoặc khi co duỗi cơ. Đây là phản ứng **bình thường** khi cơ phải làm việc nặng hơn hoặc theo kiểu mới mà nó chưa quen.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-hom-sau-tap-the-duc-moi-dau-nhuc-co-va-co-phai-do-axit-lactic/2.jpg" alt="A barbell pad commonly used for high bar back squats and hip thrusts." loading="lazy" /><figcaption>A barbell pad commonly used for high bar back squats and hip thrusts. <span class="credit">Ảnh: RickyBennison / <a href="https://commons.wikimedia.org/wiki/File:Barbell_pad_(cropped).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-hom-sau-tap-the-duc-moi-dau-nhuc-co-va-co-phai-do-axit-lactic/2.jpg" alt="Đệm lót đòn tạ thường dùng khi tập squat" loading="lazy" /><figcaption>Đệm lót đòn tạ thường dùng khi tập squat. <span class="credit">Ảnh: RickyBennison / <a href="https://commons.wikimedia.org/wiki/File:Barbell_pad_(cropped).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Không phải tại axit lactic
@@ -62,9 +56,6 @@ Rất nhiều người tin rằng đau nhức là do **axit lactic** "đọng l�
 
 Cảm giác **nóng rát trong cơ ngay lúc đang tập** thì lại là chuyện khác, liên quan tới sự tích tụ ion và thay đổi độ axit tạm thời trong cơ, và biến mất ngay khi nghỉ.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-hom-sau-tap-the-duc-moi-dau-nhuc-co-va-co-phai-do-axit-lactic/3.jpg" alt="The inscription reads an athlete called Bybon threw the stone over his head with one hand." loading="lazy" /><figcaption>The inscription reads an athlete called Bybon threw the stone over his head with one hand. <span class="credit">Ảnh: RickyBennison / <a href="https://commons.wikimedia.org/wiki/File:Bybon%27s_stone_inscription_(cropped).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Thủ phạm thật sự: những tổn thương siêu nhỏ
 

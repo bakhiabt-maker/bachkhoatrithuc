@@ -17,19 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Inca_road_system
 images:
   - src: /images/quipu-nguoi-inca-quan-ly-ca-mot-de-che-bang-nhung-soi-day-that-nut/1.jpg
-    alt: Figure 45 from "The Ancient Quipu, A Peruvian Knot Cord" by Leslie Leland Locke, 1912.
+    alt: Một quipu của người Inca trong sách của Leland Locke năm 1912
     author: Leslie Leland Locke
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:The_Ancient_Quipu_Figure_45.jpg
   - src: /images/quipu-nguoi-inca-quan-ly-ca-mot-de-che-bang-nhung-soi-day-that-nut/2.jpg
-    alt: Plate XXI from "The Ancient Quipu, A Peruvian Knot Record" by Leslie Leland Locke, 1912.
+    alt: Quipu với nhiều sợi dây phụ thắt nút, minh họa trong sách của Leland Locke (1912)
     author: Leslie Leland Locke
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:The_Ancient_Quipu_Plate_XXI.jpg
   - src: /images/quipu-nguoi-inca-quan-ly-ca-mot-de-che-bang-nhung-soi-day-that-nut/3.png
-    alt: Plate XXIII from "The Ancient Quipu, A Peruvian Knot Record" by Leslie Leland Locke, 1912.
+    alt: Chi tiết các nút thắt trên quipu, sách của Leland Locke (1912)
     author: Leslie Leland Locke
     license: Public domain
     source: Wikimedia Commons
@@ -50,8 +50,9 @@ Thông tin được ghi lại bằng:
 - **Màu sắc** của sợi dây.
 - Cách sợi dây được **xoắn** và gắn vào dây chính.
 
+
 <!-- auto-img -->
-<figure><img src="/images/quipu-nguoi-inca-quan-ly-ca-mot-de-che-bang-nhung-soi-day-that-nut/2.jpg" alt="Plate XXI from &quot;The Ancient Quipu, A Peruvian Knot Record&quot; by Leslie Leland Locke, 1912." loading="lazy" /><figcaption>Plate XXI from &quot;The Ancient Quipu, A Peruvian Knot Record&quot; by Leslie Leland Locke, 1912. <span class="credit">Ảnh: Leslie Leland Locke / <a href="https://commons.wikimedia.org/wiki/File:The_Ancient_Quipu_Plate_XXI.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/quipu-nguoi-inca-quan-ly-ca-mot-de-che-bang-nhung-soi-day-that-nut/2.jpg" alt="Quipu với nhiều sợi dây phụ thắt nút, minh họa trong sách của Leland Locke (1912)" loading="lazy" /><figcaption>Quipu với nhiều sợi dây phụ thắt nút, minh họa trong sách của Leland Locke (1912). <span class="credit">Ảnh: Leslie Leland Locke / <a href="https://commons.wikimedia.org/wiki/File:The_Ancient_Quipu_Plate_XXI.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hệ thập phân bằng nút thắt
@@ -65,8 +66,9 @@ Năm **1912**, nhà nghiên cứu người Mỹ **Leland Locke** chứng minh r�
 
 Nhờ vậy, chỉ cần nhìn và sờ, người đọc có thể biết một sợi dây ghi số 3.462 hay 405. Đặc biệt, nhiều quipu có các sợi dây ghi **tổng** của những sợi khác, giống như một bảng tính.
 
+
 <!-- auto-img -->
-<figure><img src="/images/quipu-nguoi-inca-quan-ly-ca-mot-de-che-bang-nhung-soi-day-that-nut/3.png" alt="Plate XXIII from &quot;The Ancient Quipu, A Peruvian Knot Record&quot; by Leslie Leland Locke, 1912." loading="lazy" /><figcaption>Plate XXIII from &quot;The Ancient Quipu, A Peruvian Knot Record&quot; by Leslie Leland Locke, 1912. <span class="credit">Ảnh: Leslie Leland Locke / <a href="https://commons.wikimedia.org/wiki/File:The_Ancient_Quipu_Plate_XXIII.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/quipu-nguoi-inca-quan-ly-ca-mot-de-che-bang-nhung-soi-day-that-nut/3.png" alt="Chi tiết các nút thắt trên quipu, sách của Leland Locke (1912)" loading="lazy" /><figcaption>Chi tiết các nút thắt trên quipu, sách của Leland Locke (1912). <span class="credit">Ảnh: Leslie Leland Locke / <a href="https://commons.wikimedia.org/wiki/File:The_Ancient_Quipu_Plate_XXIII.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những "người giữ nút"

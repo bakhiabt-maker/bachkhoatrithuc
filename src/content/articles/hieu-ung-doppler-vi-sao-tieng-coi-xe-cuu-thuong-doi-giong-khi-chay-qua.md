@@ -17,22 +17,15 @@ sources:
   - name: Wikipedia (English) – Redshift
     url: https://en.wikipedia.org/wiki/Redshift
 images:
-  - src: /images/hieu-ung-doppler-vi-sao-tieng-coi-xe-cuu-thuong-doi-giong-khi-chay-qua/1.jpg
-    alt: A simulation of the black hole Gargantua from the movie Interstellar, with dimensionless spin parameter 0.6.
-    author: Oliver James, Eugénie von Tunzelmann, Paul Franklin and Kip S Thorne
-    license: CC BY 3.0
-    licenseUrl: https://creativecommons.org/licenses/by/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Interstellar_movie_black_hole_with_Doppler_shift,_gravitational_shift,_and_adjusted_brightness.jpg
   - src: /images/hieu-ung-doppler-vi-sao-tieng-coi-xe-cuu-thuong-doi-giong-khi-chay-qua/2.jpg
-    alt: Doppler effect
+    alt: Mô hình trình diễn hiệu ứng Doppler tại Bảo tàng Đức (Deutsches Museum), Munich
     author: brewbooks from near Seattle, USA
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Doppler_effect_Deutsches_Museum_(176068975).jpg
   - src: /images/hieu-ung-doppler-vi-sao-tieng-coi-xe-cuu-thuong-doi-giong-khi-chay-qua/3.jpg
-    alt: This is the 8th wall formula in the Netherlands (the first 7 are in Leiden) and was painted by the Dutch artist collective De Strakke Hand.
+    alt: Công thức vật lý vẽ trên tường ở thành phố Utrecht (Hà Lan), quê hương của Buys Ballot
     author: Sense Jan van der Molen
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -57,8 +50,9 @@ Ví dụ, một chiếc còi phát âm **700 Hz** trên xe chạy **108 km/h** (
 
 Chênh lệch này đủ lớn để tai người nhận ra rõ ràng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hieu-ung-doppler-vi-sao-tieng-coi-xe-cuu-thuong-doi-giong-khi-chay-qua/2.jpg" alt="Doppler effect" loading="lazy" /><figcaption>Doppler effect. <span class="credit">Ảnh: brewbooks from near Seattle, USA / <a href="https://commons.wikimedia.org/wiki/File:Doppler_effect_Deutsches_Museum_(176068975).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/hieu-ung-doppler-vi-sao-tieng-coi-xe-cuu-thuong-doi-giong-khi-chay-qua/3.jpg" alt="Công thức vật lý vẽ trên tường ở thành phố Utrecht (Hà Lan), quê hương của Buys Ballot" loading="lazy" /><figcaption>Công thức vật lý vẽ trên tường ở thành phố Utrecht (Hà Lan), quê hương của Buys Ballot. <span class="credit">Ảnh: Sense Jan van der Molen / <a href="https://commons.wikimedia.org/wiki/File:Picture_of_the_first_%27wall_formula%27_in_the_city_of_Utrecht_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thí nghiệm với những người thổi kèn trên tàu hỏa
@@ -67,9 +61,6 @@ Hiệu ứng mang tên nhà vật lý người Áo **Christian Doppler**, ngư�
 
 Năm **1845**, nhà khoa học Hà Lan **Buys Ballot** kiểm chứng ý tưởng này bằng một thí nghiệm rất vui: ông cho các nhạc công thổi một nốt nhạc cố định trên một toa tàu hỏa đang chạy, còn những người có tai nhạc tốt đứng bên đường ray ghi lại nốt nghe được. Kết quả khớp với dự đoán của Doppler.
 
-<!-- auto-img -->
-<figure><img src="/images/hieu-ung-doppler-vi-sao-tieng-coi-xe-cuu-thuong-doi-giong-khi-chay-qua/3.jpg" alt="This is the 8th wall formula in the Netherlands (the first 7 are in Leiden) and was painted by the Dutch artist collective De Strakke Hand." loading="lazy" /><figcaption>This is the 8th wall formula in the Netherlands (the first 7 are in Leiden) and was painted by the Dutch artist collective De Strakke Hand. <span class="credit">Ảnh: Sense Jan van der Molen / <a href="https://commons.wikimedia.org/wiki/File:Picture_of_the_first_%27wall_formula%27_in_the_city_of_Utrecht_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Từ bắn tốc độ tới siêu âm tim
 

@@ -20,21 +20,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Millennium_Bridge,_London
 images:
   - src: /images/cong-huong-vi-sao-giong-hat-co-the-lam-vo-ly-va-linh-phai-buoc-lech-nhip-khi-qua/1.png
-    alt: Photo of the Tacoma Narrows Bridge collapsing, 7 November 1940, filmed by Barney Elliot.
+    alt: Cầu Tacoma Narrows đổ sập ngày 7/11/1940, ảnh cắt từ phim của Barney Elliott
     author: Barney Elliot
     license: Public Domain
     licenseUrl: https://web.archive.org/web/20230926203737/https://creativecommons.org/licenses/publicdomain/
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Tacoma_Narrows_still.png
   - src: /images/cong-huong-vi-sao-giong-hat-co-the-lam-vo-ly-va-linh-phai-buoc-lech-nhip-khi-qua/2.jpg
-    alt: Mount Rainier and the westbound Tacoma Narrows Bridge, shot from the Kitsap side with a CPF.
+    alt: Cầu Tacoma Narrows mới và núi Rainier phía xa
     author: Jonathan Miske from United States
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Mount_Rainier_at_the_Tacoma_Narrows_Bridge_(18402622459).jpg
   - src: /images/cong-huong-vi-sao-giong-hat-co-the-lam-vo-ly-va-linh-phai-buoc-lech-nhip-khi-qua/3.jpg
-    alt: First there was "Galloping Gertie," the Tacoma Narrows bridge that famously collapsed in a high wind in the 40's.
+    alt: Cầu Tacoma Narrows cũ, biệt danh "Galloping Gertie", uốn lượn trong gió năm 1940
     author: William Ward
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -52,16 +52,18 @@ Hầu như mọi vật – sợi dây đàn, chiếc ly, cây cầu, tòa nhà �
 
 Khi một lực tác động **lặp đi lặp lại đúng bằng tần số riêng**, năng lượng của mỗi lần đẩy cộng dồn vào nhau, khiến dao động **ngày càng lớn**. Đó là cộng hưởng.
 
+
 <!-- auto-img -->
-<figure><img src="/images/cong-huong-vi-sao-giong-hat-co-the-lam-vo-ly-va-linh-phai-buoc-lech-nhip-khi-qua/2.jpg" alt="Mount Rainier and the westbound Tacoma Narrows Bridge, shot from the Kitsap side with a CPF." loading="lazy" /><figcaption>Mount Rainier and the westbound Tacoma Narrows Bridge, shot from the Kitsap side with a CPF. <span class="credit">Ảnh: Jonathan Miske from United States / <a href="https://commons.wikimedia.org/wiki/File:Mount_Rainier_at_the_Tacoma_Narrows_Bridge_(18402622459).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/cong-huong-vi-sao-giong-hat-co-the-lam-vo-ly-va-linh-phai-buoc-lech-nhip-khi-qua/2.jpg" alt="Cầu Tacoma Narrows mới và núi Rainier phía xa" loading="lazy" /><figcaption>Cầu Tacoma Narrows mới và núi Rainier phía xa. <span class="credit">Ảnh: Jonathan Miske from United States / <a href="https://commons.wikimedia.org/wiki/File:Mount_Rainier_at_the_Tacoma_Narrows_Bridge_(18402622459).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Giọng hát làm vỡ ly: có thật không?
 
 Có, nhưng không dễ như trong phim. Người hát phải phát ra âm có **đúng tần số riêng** của chiếc ly, đủ **to** (thường trên 100 decibel, ngang tiếng máy khoan) và giữ trong vài giây. Thành ly rung mỗi lúc một mạnh, tới khi vượt quá sức chịu đựng thì nứt vỡ. Ly pha lê mỏng, ít khuyết tật dễ "hát" hơn ly dày. Đã có những ca sĩ thực hiện thành công màn này trước máy quay, kể cả trong chương trình truyền hình khoa học MythBusters năm 2005.
 
+
 <!-- auto-img -->
-<figure><img src="/images/cong-huong-vi-sao-giong-hat-co-the-lam-vo-ly-va-linh-phai-buoc-lech-nhip-khi-qua/3.jpg" alt="First there was &quot;Galloping Gertie,&quot; the Tacoma Narrows bridge that famously collapsed in a high wind in the 40's." loading="lazy" /><figcaption>First there was &quot;Galloping Gertie,&quot; the Tacoma Narrows bridge that famously collapsed in a high wind in the 40's. <span class="credit">Ảnh: William Ward / <a href="https://commons.wikimedia.org/wiki/File:Tacoma_Narrows_3_0.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/cong-huong-vi-sao-giong-hat-co-the-lam-vo-ly-va-linh-phai-buoc-lech-nhip-khi-qua/3.jpg" alt="Cầu Tacoma Narrows cũ, biệt danh &quot;Galloping Gertie&quot;, uốn lượn trong gió năm 1940" loading="lazy" /><figcaption>Cầu Tacoma Narrows cũ, biệt danh &quot;Galloping Gertie&quot;, uốn lượn trong gió năm 1940. <span class="credit">Ảnh: William Ward / <a href="https://commons.wikimedia.org/wiki/File:Tacoma_Narrows_3_0.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao lính phải bước lệch nhịp khi qua cầu?

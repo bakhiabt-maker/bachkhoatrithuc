@@ -18,20 +18,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Mariner_9
 images:
   - src: /images/olympus-mons-ngon-nui-lua-cao-gap-hai-lan-ruoi-everest-tren-sao-hoa/1.jpg
-    alt: A composite Viking orbiter image of Olympus Mons on Mars , the tallest known volcano and mountain in the Solar System .
+    alt: Núi lửa Olympus Mons trên Sao Hỏa, ảnh ghép từ tàu quỹ đạo Viking
     author: Image by NASA , modifications by Seddon
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Olympus_Mons_alt.jpg
   - src: /images/olympus-mons-ngon-nui-lua-cao-gap-hai-lan-ruoi-everest-tren-sao-hoa/2.jpg
-    alt: The huge Martian volcano Olympus Mons is shown, along with a close-up view of its complex caldera.
+    alt: Olympus Mons và cận cảnh miệng núi lửa nhiều tầng trên đỉnh
     author: Lunar and Planetary Institute from Houston, TX, USA
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Olympus_Mons_and_Caldera_(4080575519).jpg
   - src: /images/olympus-mons-ngon-nui-lua-cao-gap-hai-lan-ruoi-everest-tren-sao-hoa/3.jpg
-    alt: Olympus Mons is compared with the State of Arizona at the same scale.
+    alt: So sánh kích thước Olympus Mons với bang Arizona (Mỹ) cùng tỉ lệ
     author: Lunar and Planetary Institute from Houston, TX, USA
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -52,8 +52,9 @@ Olympus Mons là một **núi lửa hình khiên**, cùng kiểu với các núi
 
 Vì núi quá rộng và bề mặt hành tinh lại cong, một người đứng trên đỉnh sẽ **không nhìn thấy chân núi**: sườn núi kéo dài vượt quá đường chân trời.
 
+
 <!-- auto-img -->
-<figure><img src="/images/olympus-mons-ngon-nui-lua-cao-gap-hai-lan-ruoi-everest-tren-sao-hoa/2.jpg" alt="The huge Martian volcano Olympus Mons is shown, along with a close-up view of its complex caldera." loading="lazy" /><figcaption>The huge Martian volcano Olympus Mons is shown, along with a close-up view of its complex caldera. <span class="credit">Ảnh: Lunar and Planetary Institute from Houston, TX, USA / <a href="https://commons.wikimedia.org/wiki/File:Olympus_Mons_and_Caldera_(4080575519).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/olympus-mons-ngon-nui-lua-cao-gap-hai-lan-ruoi-everest-tren-sao-hoa/2.jpg" alt="Olympus Mons và cận cảnh miệng núi lửa nhiều tầng trên đỉnh" loading="lazy" /><figcaption>Olympus Mons và cận cảnh miệng núi lửa nhiều tầng trên đỉnh. <span class="credit">Ảnh: Lunar and Planetary Institute from Houston, TX, USA / <a href="https://commons.wikimedia.org/wiki/File:Olympus_Mons_and_Caldera_(4080575519).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao Sao Hỏa có núi lửa khổng lồ?
@@ -64,8 +65,9 @@ Các nhà khoa học cho rằng có hai lý do chính.
 
 **Thứ hai, trọng lực yếu.** Trọng lực trên Sao Hỏa chỉ bằng khoảng **38%** Trái Đất. Ngọn núi càng cao thì càng nặng và dễ lún xuống; trọng lực yếu giúp Olympus Mons "đứng vững" ở độ cao mà một ngọn núi trên Trái Đất khó duy trì được.
 
+
 <!-- auto-img -->
-<figure><img src="/images/olympus-mons-ngon-nui-lua-cao-gap-hai-lan-ruoi-everest-tren-sao-hoa/3.jpg" alt="Olympus Mons is compared with the State of Arizona at the same scale." loading="lazy" /><figcaption>Olympus Mons is compared with the State of Arizona at the same scale. <span class="credit">Ảnh: Lunar and Planetary Institute from Houston, TX, USA / <a href="https://commons.wikimedia.org/wiki/File:Olympus_Mons_and_Arizona_-1_(4081335746).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/olympus-mons-ngon-nui-lua-cao-gap-hai-lan-ruoi-everest-tren-sao-hoa/3.jpg" alt="So sánh kích thước Olympus Mons với bang Arizona (Mỹ) cùng tỉ lệ" loading="lazy" /><figcaption>So sánh kích thước Olympus Mons với bang Arizona (Mỹ) cùng tỉ lệ. <span class="credit">Ảnh: Lunar and Planetary Institute from Houston, TX, USA / <a href="https://commons.wikimedia.org/wiki/File:Olympus_Mons_and_Arizona_-1_(4081335746).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Một phần của vùng Tharsis

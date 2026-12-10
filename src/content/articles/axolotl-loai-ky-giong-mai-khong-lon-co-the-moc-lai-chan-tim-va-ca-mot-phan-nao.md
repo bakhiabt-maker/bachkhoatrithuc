@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Neoteny
 images:
   - src: /images/axolotl-loai-ky-giong-mai-khong-lon-co-the-moc-lai-chan-tim-va-ca-mot-phan-nao/1.jpg
-    alt: Photo of Ambystoma mexicanum (axolotl) at the Steinhart Aquarium in San Francisco
+    alt: Axolotl (Ambystoma mexicanum) trong thủy cung Steinhart, San Francisco (Mỹ)
     author: Stan Shebs
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ambystoma_mexicanum_1.jpg
   - src: /images/axolotl-loai-ky-giong-mai-khong-lon-co-the-moc-lai-chan-tim-va-ca-mot-phan-nao/2.jpg
-    alt: Axolotl im Aquarium Zoo Berlin, 2007
+    alt: Axolotl trong bể nuôi ở Vườn thú Berlin (Đức)
     author: Kristof Magnusson
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Axolotl_Ambystoma_mexicanum_Aquarium_Zoo_Berlin,_2007.jpg
   - src: /images/axolotl-loai-ky-giong-mai-khong-lon-co-the-moc-lai-chan-tim-va-ca-mot-phan-nao/3.jpg
-    alt: Chromatophores of a brown axolotl larva (Ambystoma mexicanum).
+    alt: Tế bào sắc tố trên da ấu trùng axolotl màu nâu nhìn qua kính hiển vi
     author: Brandon Antonio Segura Torres & Priscilla Vieto Bonilla
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -50,8 +50,9 @@ Axolotl thì không. Chúng giữ nguyên hình dạng ấu trùng **suốt đ�
 
 Thú vị là nếu được tiêm hoặc ngâm trong hormone tuyến giáp, axolotl có thể bị "ép" biến thái thành dạng kỳ giông trên cạn – điều hiếm khi xảy ra ngoài tự nhiên.
 
+
 <!-- auto-img -->
-<figure><img src="/images/axolotl-loai-ky-giong-mai-khong-lon-co-the-moc-lai-chan-tim-va-ca-mot-phan-nao/2.jpg" alt="Axolotl im Aquarium Zoo Berlin, 2007" loading="lazy" /><figcaption>Axolotl im Aquarium Zoo Berlin, 2007. <span class="credit">Ảnh: Kristof Magnusson / <a href="https://commons.wikimedia.org/wiki/File:Axolotl_Ambystoma_mexicanum_Aquarium_Zoo_Berlin,_2007.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/axolotl-loai-ky-giong-mai-khong-lon-co-the-moc-lai-chan-tim-va-ca-mot-phan-nao/2.jpg" alt="Axolotl trong bể nuôi ở Vườn thú Berlin (Đức)" loading="lazy" /><figcaption>Axolotl trong bể nuôi ở Vườn thú Berlin (Đức). <span class="credit">Ảnh: Kristof Magnusson / <a href="https://commons.wikimedia.org/wiki/File:Axolotl_Ambystoma_mexicanum_Aquarium_Zoo_Berlin,_2007.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Siêu năng lực tái sinh
@@ -64,8 +65,9 @@ Nếu một con axolotl bị cắn mất chân, chỉ sau vài tuần, một chi
 
 Bí quyết nằm ở một khối tế bào gọi là **blastema** hình thành ở vết thương. Các tế bào ở đây "quay ngược thời gian", trở lại trạng thái giống tế bào phôi, rồi phân chia và biệt hóa để dựng lại đúng cấu trúc đã mất. Ở người, vết thương lớn thường lành bằng mô sẹo, và khả năng này gần như không có.
 
+
 <!-- auto-img -->
-<figure><img src="/images/axolotl-loai-ky-giong-mai-khong-lon-co-the-moc-lai-chan-tim-va-ca-mot-phan-nao/3.jpg" alt="Chromatophores of a brown axolotl larva (Ambystoma mexicanum)." loading="lazy" /><figcaption>Chromatophores of a brown axolotl larva (Ambystoma mexicanum). <span class="credit">Ảnh: Brandon Antonio Segura Torres &amp; Priscilla Vieto Bonilla / <a href="https://commons.wikimedia.org/wiki/File:Cromat%C3%B3foros_de_larva_de_axolote_pardo_(Ambystoma_mexicanum).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/axolotl-loai-ky-giong-mai-khong-lon-co-the-moc-lai-chan-tim-va-ca-mot-phan-nao/3.jpg" alt="Tế bào sắc tố trên da ấu trùng axolotl màu nâu nhìn qua kính hiển vi" loading="lazy" /><figcaption>Tế bào sắc tố trên da ấu trùng axolotl màu nâu nhìn qua kính hiển vi. <span class="credit">Ảnh: Brandon Antonio Segura Torres &amp; Priscilla Vieto Bonilla / <a href="https://commons.wikimedia.org/wiki/File:Cromat%C3%B3foros_de_larva_de_axolote_pardo_(Ambystoma_mexicanum).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bộ gen khổng lồ

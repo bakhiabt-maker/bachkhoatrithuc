@@ -20,21 +20,21 @@ sources:
     url: https://vi.wikipedia.org/wiki/Gành_Đá_Đĩa
 images:
   - src: /images/con-duong-nguoi-khong-lo-40-000-cot-da-luc-giac-do-dung-nham-tao-ra/1.jpg
-    alt: Giant’s Causeway , Northern Ireland.
+    alt: Những cột đá bazan lục giác ở Con đường Người Khổng Lồ, Bắc Ireland
     author: Chmee2
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_(14).JPG
   - src: /images/con-duong-nguoi-khong-lo-40-000-cot-da-luc-giac-do-dung-nham-tao-ra/2.jpg
-    alt: Giant's Causeway
+    alt: Bãi cột đá Giant's Causeway trải dài ra biển
     author: Lindy Buckley from Nanjing, China
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_(36834542085).jpg
   - src: /images/con-duong-nguoi-khong-lo-40-000-cot-da-luc-giac-do-dung-nham-tao-ra/3.jpg
-    alt: A keen photographer, Giant's Causeway
+    alt: Du khách chụp ảnh giữa những cột đá ở Giant's Causeway
     author: Kenneth Allen
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
@@ -50,8 +50,9 @@ Theo truyền thuyết Ireland, người khổng lồ **Finn McCool** (Fionn mac
 
 Khi thấy Benandonner to lớn hơn mình rất nhiều, Finn hoảng sợ chạy về nhà. Người vợ thông minh liền quấn Finn trong tã, giả làm em bé. Benandonner kéo sang, thấy "đứa bé" to như vậy thì kinh hãi nghĩ rằng ông bố còn to lớn đến mức nào, bèn bỏ chạy về Scotland và phá hủy con đường phía sau. Thú vị là ở đảo **Staffa** (Scotland) bên kia biển cũng có những cột đá y hệt, nổi tiếng với **hang Fingal**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/con-duong-nguoi-khong-lo-40-000-cot-da-luc-giac-do-dung-nham-tao-ra/2.jpg" alt="Giant's Causeway" loading="lazy" /><figcaption>Giant's Causeway. <span class="credit">Ảnh: Lindy Buckley from Nanjing, China / <a href="https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_(36834542085).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/con-duong-nguoi-khong-lo-40-000-cot-da-luc-giac-do-dung-nham-tao-ra/2.jpg" alt="Bãi cột đá Giant's Causeway trải dài ra biển" loading="lazy" /><figcaption>Bãi cột đá Giant's Causeway trải dài ra biển. <span class="credit">Ảnh: Lindy Buckley from Nanjing, China / <a href="https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_(36834542085).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Lời giải của khoa học
@@ -62,8 +63,9 @@ Khi một lớp dung nham dày nguội đi, nó **co lại**. Giống như lớp
 
 Vết nứt bắt đầu từ bề mặt nguội nhanh (mặt trên và mặt dưới của lớp dung nham) rồi lan dần vào bên trong, tạo thành những **cột đá** dài, thẳng đứng. Các nhà địa chất gọi hiện tượng này là **nứt khe dạng cột** (columnar jointing).
 
+
 <!-- auto-img -->
-<figure><img src="/images/con-duong-nguoi-khong-lo-40-000-cot-da-luc-giac-do-dung-nham-tao-ra/3.jpg" alt="A keen photographer, Giant's Causeway" loading="lazy" /><figcaption>A keen photographer, Giant's Causeway. <span class="credit">Ảnh: Kenneth Allen / <a href="https://commons.wikimedia.org/wiki/File:A_keen_photographer,_Giant%27s_Causeway_-_geograph.org.uk_-_3791384.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/con-duong-nguoi-khong-lo-40-000-cot-da-luc-giac-do-dung-nham-tao-ra/3.jpg" alt="Du khách chụp ảnh giữa những cột đá ở Giant's Causeway" loading="lazy" /><figcaption>Du khách chụp ảnh giữa những cột đá ở Giant's Causeway. <span class="credit">Ảnh: Kenneth Allen / <a href="https://commons.wikimedia.org/wiki/File:A_keen_photographer,_Giant%27s_Causeway_-_geograph.org.uk_-_3791384.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao không phải lục giác hoàn hảo?

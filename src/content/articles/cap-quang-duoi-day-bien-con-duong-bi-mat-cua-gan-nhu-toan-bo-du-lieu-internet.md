@@ -20,26 +20,19 @@ sources:
     url: https://en.wikipedia.org/wiki/MAREA
 images:
   - src: /images/cap-quang-duoi-day-bien-con-duong-bi-mat-cua-gan-nhu-toan-bo-du-lieu-internet/1.jpg
-    alt: "This image shows a momentous event in Australian history: the landing of the submarine telegraph cable from London (via Java) at Port Darwin"
+    alt: Kéo cáp điện báo dưới biển từ London (qua Java) lên bờ ở Port Darwin, Úc, năm 1871
     author: State Government Photographer
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Landing_of_the_submarine_cable,_Port_Darwin,_7_November_1871(GN01968).jpg
   - src: /images/cap-quang-duoi-day-bien-con-duong-bi-mat-cua-gan-nhu-toan-bo-du-lieu-internet/2.png
-    alt: Submarine telegraph cable in the early 1900s with double layers of armour wires (shore end type) as seen in the Taiping Telegraph museum
+    alt: Đoạn cáp điện báo dưới biển đầu thế kỷ 20 với hai lớp dây thép bọc ngoài, loại dùng gần bờ
     author: Cerevisae
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Submarine_telegraph_cable_in_the_early_1900s_(3).png
-  - src: /images/cap-quang-duoi-day-bien-con-duong-bi-mat-cua-gan-nhu-toan-bo-du-lieu-internet/3.png
-    alt: Lebanon acquires most of its internet bandwidth through three submarine cables that connect it to the rest of the world
-    author: Submarine Cable Map
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Lebanon_submarine_telecommunications_cables.png
 ---
 
 Khi bạn xem một video được lưu trên máy chủ ở Mỹ hay châu Âu, dữ liệu không bay qua vệ tinh như nhiều người nghĩ. Phần lớn chúng đã đi qua những sợi **cáp quang nằm dưới đáy đại dương**. Theo các thống kê của ngành viễn thông, hơn **95%** lưu lượng dữ liệu quốc tế được truyền theo con đường này.
@@ -50,8 +43,9 @@ Hiện thế giới có hơn **500 tuyến cáp biển** đang hoạt động ho
 
 Điều bất ngờ là ở vùng biển sâu, sợi cáp chỉ **to cỡ một chiếc vòi tưới cây**. Gần bờ, nơi dễ bị tàu thuyền và mỏ neo va chạm, cáp được bọc thêm nhiều lớp **dây thép** và chôn vùi dưới đáy biển nên to và nặng hơn nhiều.
 
+
 <!-- auto-img -->
-<figure><img src="/images/cap-quang-duoi-day-bien-con-duong-bi-mat-cua-gan-nhu-toan-bo-du-lieu-internet/2.png" alt="Submarine telegraph cable in the early 1900s with double layers of armour wires (shore end type) as seen in the Taiping Telegraph museum" loading="lazy" /><figcaption>Submarine telegraph cable in the early 1900s with double layers of armour wires (shore end type) as seen in the Taiping Telegraph museum. <span class="credit">Ảnh: Cerevisae / <a href="https://commons.wikimedia.org/wiki/File:Submarine_telegraph_cable_in_the_early_1900s_(3).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/cap-quang-duoi-day-bien-con-duong-bi-mat-cua-gan-nhu-toan-bo-du-lieu-internet/2.png" alt="Đoạn cáp điện báo dưới biển đầu thế kỷ 20 với hai lớp dây thép bọc ngoài, loại dùng gần bờ" loading="lazy" /><figcaption>Đoạn cáp điện báo dưới biển đầu thế kỷ 20 với hai lớp dây thép bọc ngoài, loại dùng gần bờ. <span class="credit">Ảnh: Cerevisae / <a href="https://commons.wikimedia.org/wiki/File:Submarine_telegraph_cable_in_the_early_1900s_(3).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ánh sáng chạy trong sợi thủy tinh
@@ -62,9 +56,6 @@ Dù thủy tinh rất trong, ánh sáng vẫn yếu dần theo quãng đường.
 
 Một tuyến cáp hiện đại như **MAREA** nối Mỹ và Tây Ban Nha (dài khoảng 6.600 km, hoạt động từ 2017) có dung lượng hàng trăm terabit mỗi giây, đủ để truyền hàng triệu video độ phân giải cao cùng lúc.
 
-<!-- auto-img -->
-<figure><img src="/images/cap-quang-duoi-day-bien-con-duong-bi-mat-cua-gan-nhu-toan-bo-du-lieu-internet/3.png" alt="Lebanon acquires most of its internet bandwidth through three submarine cables that connect it to the rest of the world" loading="lazy" /><figcaption>Lebanon acquires most of its internet bandwidth through three submarine cables that connect it to the rest of the world. <span class="credit">Ảnh: Submarine Cable Map / <a href="https://commons.wikimedia.org/wiki/File:Lebanon_submarine_telecommunications_cables.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Từ điện báo đến cáp quang
 

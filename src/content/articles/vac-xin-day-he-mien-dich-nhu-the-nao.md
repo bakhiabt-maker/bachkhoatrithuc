@@ -19,20 +19,14 @@ sources:
   - name: Wikipedia (English) – MRNA vaccine
     url: https://en.wikipedia.org/wiki/MRNA_vaccine
 images:
-  - src: /images/vac-xin-day-he-mien-dich-nhu-the-nao/1.jpg
-    alt: Anti-vaccination league postcards
-    author: Unknown author Unknown author
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Anti_vaccination_league_postcards.jpg
   - src: /images/vac-xin-day-he-mien-dich-nhu-the-nao/2.jpg
-    alt: The Cow-Pock—or—the Wonderful Effects of the New Inoculation!— vide.
+    alt: Tranh biếm họa năm 1802 về nỗi sợ tiêm chủng đậu bò thời Edward Jenner
     author: James Gillray
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:The_cow_pock.jpg
   - src: /images/vac-xin-day-he-mien-dich-nhu-the-nao/3.jpg
-    alt: 'This is an image with the theme " Health and Wellness in Africa " from:'
+    alt: Tiêm vắc xin sốt vàng da ở châu Phi
     author: Ugochukwu2007
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -50,8 +44,9 @@ Sau khi khỏi bệnh, cơ thể giữ lại một số **tế bào nhớ**. N�
 
 **Vắc xin** tận dụng chính cơ chế này: nó cho hệ miễn dịch "gặp" một phiên bản **vô hại** của mầm bệnh, hoặc chỉ một mảnh đặc trưng của nó (gọi là **kháng nguyên**), để cơ thể tạo trí nhớ miễn dịch mà không phải trải qua bệnh thật.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vac-xin-day-he-mien-dich-nhu-the-nao/2.jpg" alt="The Cow-Pock—or—the Wonderful Effects of the New Inoculation!— vide." loading="lazy" /><figcaption>The Cow-Pock—or—the Wonderful Effects of the New Inoculation!— vide. <span class="credit">Ảnh: James Gillray / <a href="https://commons.wikimedia.org/wiki/File:The_cow_pock.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/vac-xin-day-he-mien-dich-nhu-the-nao/3.jpg" alt="Tiêm vắc xin sốt vàng da ở châu Phi" loading="lazy" /><figcaption>Tiêm vắc xin sốt vàng da ở châu Phi. <span class="credit">Ảnh: Ugochukwu2007 / <a href="https://commons.wikimedia.org/wiki/File:Yellow_fever_vaccination_03.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Các loại vắc xin
@@ -64,9 +59,6 @@ Có nhiều cách để tạo "bản tập dượt" cho hệ miễn dịch:
 - **Vắc xin giải độc tố**: chứa độc tố đã được làm mất độc tính, như vắc xin uốn ván, bạch hầu.
 - **Vắc xin mRNA**: đưa vào cơ thể "bản hướng dẫn" để tế bào tự làm ra một protein của virus, như nhiều vắc xin COVID-19. Hai nhà khoa học Katalin Karikó và Drew Weissman được trao giải Nobel Y học năm **2023** cho những khám phá đặt nền móng cho công nghệ này.
 
-<!-- auto-img -->
-<figure><img src="/images/vac-xin-day-he-mien-dich-nhu-the-nao/3.jpg" alt="This is an image with the theme &quot; Health and Wellness in Africa &quot; from:" loading="lazy" /><figcaption>This is an image with the theme &quot; Health and Wellness in Africa &quot; from:. <span class="credit">Ảnh: Ugochukwu2007 / <a href="https://commons.wikimedia.org/wiki/File:Yellow_fever_vaccination_03.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Từ bò sữa đến xóa sổ đậu mùa
 

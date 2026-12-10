@@ -18,20 +18,14 @@ sources:
   - name: Wikipedia (English) – Ahuna Mons
     url: https://en.wikipedia.org/wiki/Ahuna_Mons
 images:
-  - src: /images/ceres-tu-hanh-tinh-moi-nam-1801-toi-hanh-tinh-lun-co-nhung-dom-sang-bi-an/1.jpg
-    alt: Dawn Flight Configuration 2
-    author: Không rõ
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Dawn_Flight_Configuration_2.jpg
   - src: /images/ceres-tu-hanh-tinh-moi-nam-1801-toi-hanh-tinh-lun-co-nhung-dom-sang-bi-an/2.jpg
-    alt: This artist's rendering shows NASA's Dawn spacecraft maneuvering above Ceres with its ion propulsion system.
+    alt: Hình minh họa tàu Dawn của NASA dùng động cơ ion bay quanh Ceres
     author: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Artist_concept_of_Dawn_arriving_at_Ceres_(PIA20919).jpg
   - src: /images/ceres-tu-hanh-tinh-moi-nam-1801-toi-hanh-tinh-lun-co-nhung-dom-sang-bi-an/3.jpg
-    alt: NASA’s Dawn spacecraft took this image of Ceres’ south polar region on May 17, 2017.
+    alt: Vùng cực nam của Ceres do tàu Dawn chụp ngày 17/5/2017
     author: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA
     license: Public domain
     source: Wikimedia Commons
@@ -50,8 +44,9 @@ Nhưng chỉ vài năm sau, người ta phát hiện thêm Pallas, Juno, Vesta..
 
 Một chi tiết thú vị: Ceres từng bị "lạc" ngay sau khi phát hiện vì nó lẩn vào vùng chói của Mặt Trời. Nhà toán học trẻ **Carl Friedrich Gauss** đã phát triển phương pháp mới để tính quỹ đạo từ rất ít dữ liệu, giúp các nhà thiên văn tìm lại Ceres vào cuối năm 1801.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ceres-tu-hanh-tinh-moi-nam-1801-toi-hanh-tinh-lun-co-nhung-dom-sang-bi-an/2.jpg" alt="This artist's rendering shows NASA's Dawn spacecraft maneuvering above Ceres with its ion propulsion system." loading="lazy" /><figcaption>This artist's rendering shows NASA's Dawn spacecraft maneuvering above Ceres with its ion propulsion system. <span class="credit">Ảnh: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA / <a href="https://commons.wikimedia.org/wiki/File:Artist_concept_of_Dawn_arriving_at_Ceres_(PIA20919).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/ceres-tu-hanh-tinh-moi-nam-1801-toi-hanh-tinh-lun-co-nhung-dom-sang-bi-an/3.jpg" alt="Vùng cực nam của Ceres do tàu Dawn chụp ngày 17/5/2017" loading="lazy" /><figcaption>Vùng cực nam của Ceres do tàu Dawn chụp ngày 17/5/2017. <span class="credit">Ảnh: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA / <a href="https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Dawn_spacecraft_took_this_image_of_Ceres%E2%80%99_south_polar_region_on_May_17,_2017_(nasas-dawn-sees-crescent-ceres).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Gã khổng lồ của vành đai tiểu hành tinh
@@ -60,9 +55,6 @@ Ceres có đường kính khoảng **940 km**, nhỏ hơn Mặt Trăng của ch�
 
 Một năm trên Ceres dài khoảng **4,6 năm** Trái Đất, còn một ngày chỉ khoảng **9 giờ**.
 
-<!-- auto-img -->
-<figure><img src="/images/ceres-tu-hanh-tinh-moi-nam-1801-toi-hanh-tinh-lun-co-nhung-dom-sang-bi-an/3.jpg" alt="NASA’s Dawn spacecraft took this image of Ceres’ south polar region on May 17, 2017." loading="lazy" /><figcaption>NASA’s Dawn spacecraft took this image of Ceres’ south polar region on May 17, 2017. <span class="credit">Ảnh: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA / <a href="https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Dawn_spacecraft_took_this_image_of_Ceres%E2%80%99_south_polar_region_on_May_17,_2017_(nasas-dawn-sees-crescent-ceres).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Tàu Dawn và những đốm sáng
 
