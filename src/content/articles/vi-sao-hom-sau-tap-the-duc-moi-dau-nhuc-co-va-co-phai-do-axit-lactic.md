@@ -1,21 +1,43 @@
 ---
-title: "Vì sao hôm sau tập thể dục mới đau nhức cơ, và có phải do axit lactic?"
-description: "Đau nhức cơ thường đến sau buổi tập 1–2 ngày rồi tự hết. Nguyên nhân không phải axit lactic như nhiều người nghĩ. Đâu là cách giảm đau hợp lý?"
+title: Vì sao hôm sau tập thể dục mới đau nhức cơ, và có phải do axit lactic?
+description: Đau nhức cơ thường đến sau buổi tập 1–2 ngày rồi tự hết. Nguyên nhân không phải axit lactic như nhiều người nghĩ. Đâu là cách giảm đau hợp lý?
 date: 2026-12-19
 category: suc-khoe
-imageQuery: "weight training"
+imageQuery: weight training
 tags:
-  - "cơ thể người"
-  - "sức khỏe"
-  - "hỏi đáp vì sao"
-  - "thể thao"
+  - cơ thể người
+  - sức khỏe
+  - hỏi đáp vì sao
+  - thể thao
 sources:
-  - name: "Wikipedia (English) – Delayed onset muscle soreness"
-    url: "https://en.wikipedia.org/wiki/Delayed_onset_muscle_soreness"
-  - name: "Wikipedia (English) – Lactic acid"
-    url: "https://en.wikipedia.org/wiki/Lactic_acid"
-  - name: "Wikipedia (English) – Rhabdomyolysis"
-    url: "https://en.wikipedia.org/wiki/Rhabdomyolysis"
+  - name: Wikipedia (English) – Delayed onset muscle soreness
+    url: https://en.wikipedia.org/wiki/Delayed_onset_muscle_soreness
+  - name: Wikipedia (English) – Lactic acid
+    url: https://en.wikipedia.org/wiki/Lactic_acid
+  - name: Wikipedia (English) – Rhabdomyolysis
+    url: https://en.wikipedia.org/wiki/Rhabdomyolysis
+images:
+  - src: /images/vi-sao-hom-sau-tap-the-duc-moi-dau-nhuc-co-va-co-phai-do-axit-lactic/1.jpg
+    alt: Two weight training benches in a fitness center in Nürnberg, Germany
+    author: Wolfgang1018
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Two_weight_training_benches.jpg
+  - src: /images/vi-sao-hom-sau-tap-the-duc-moi-dau-nhuc-co-va-co-phai-do-axit-lactic/2.jpg
+    alt: A barbell pad commonly used for high bar back squats and hip thrusts.
+    author: RickyBennison
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Barbell_pad_(cropped).jpg
+  - src: /images/vi-sao-hom-sau-tap-the-duc-moi-dau-nhuc-co-va-co-phai-do-axit-lactic/3.jpg
+    alt: The inscription reads an athlete called Bybon threw the stone over his head with one hand.
+    author: RickyBennison
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Bybon%27s_stone_inscription_(cropped).jpg
 ---
 
 Bạn vừa bắt đầu chạy bộ, leo núi hay tập gym sau một thời gian dài nghỉ ngơi. Buổi tập hôm đó vẫn ổn, nhưng sáng hôm sau, bắp chân, đùi hay cánh tay **đau ê ẩm**, đi cầu thang cũng khó khăn. Sang ngày thứ hai, cơn đau còn nặng hơn. Hiện tượng này có tên khoa học là **đau nhức cơ khởi phát muộn**, thường được viết tắt là **DOMS**.
@@ -30,11 +52,19 @@ DOMS có quy luật khá rõ ràng:
 
 Cảm giác thường là đau âm ỉ, cứng cơ, đau hơn khi chạm vào hoặc khi co duỗi cơ. Đây là phản ứng **bình thường** khi cơ phải làm việc nặng hơn hoặc theo kiểu mới mà nó chưa quen.
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-hom-sau-tap-the-duc-moi-dau-nhuc-co-va-co-phai-do-axit-lactic/2.jpg" alt="A barbell pad commonly used for high bar back squats and hip thrusts." loading="lazy" /><figcaption>A barbell pad commonly used for high bar back squats and hip thrusts. <span class="credit">Ảnh: RickyBennison / <a href="https://commons.wikimedia.org/wiki/File:Barbell_pad_(cropped).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Không phải tại axit lactic
 
 Rất nhiều người tin rằng đau nhức là do **axit lactic** "đọng lại" trong cơ. Thực tế, khi vận động mạnh, cơ thể tạo ra **lactate**, nhưng chất này được đào thải hoặc tái sử dụng làm nhiên liệu khá nhanh, thường chỉ trong khoảng **một giờ** sau khi tập. Vì vậy, nó không thể là thủ phạm của cơn đau xuất hiện vào ngày hôm sau.
 
 Cảm giác **nóng rát trong cơ ngay lúc đang tập** thì lại là chuyện khác, liên quan tới sự tích tụ ion và thay đổi độ axit tạm thời trong cơ, và biến mất ngay khi nghỉ.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-hom-sau-tap-the-duc-moi-dau-nhuc-co-va-co-phai-do-axit-lactic/3.jpg" alt="The inscription reads an athlete called Bybon threw the stone over his head with one hand." loading="lazy" /><figcaption>The inscription reads an athlete called Bybon threw the stone over his head with one hand. <span class="credit">Ảnh: RickyBennison / <a href="https://commons.wikimedia.org/wiki/File:Bybon%27s_stone_inscription_(cropped).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Thủ phạm thật sự: những tổn thương siêu nhỏ
 

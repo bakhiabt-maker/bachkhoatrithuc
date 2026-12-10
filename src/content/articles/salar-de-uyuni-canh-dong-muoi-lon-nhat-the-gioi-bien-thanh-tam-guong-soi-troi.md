@@ -1,20 +1,42 @@
 ---
 title: "Salar de Uyuni: cánh đồng muối lớn nhất thế giới biến thành tấm gương soi trời"
-description: "Rộng hơn 10.000 km² và phẳng tới mức chênh lệch chưa đầy 1 m, cánh đồng muối Uyuni ở Bolivia biến thành tấm gương khổng lồ mỗi mùa mưa."
+description: Rộng hơn 10.000 km² và phẳng tới mức chênh lệch chưa đầy 1 m, cánh đồng muối Uyuni ở Bolivia biến thành tấm gương khổng lồ mỗi mùa mưa.
 date: 2026-12-18
 category: kham-pha
-imageQuery: "Salar de Uyuni"
+imageQuery: Salar de Uyuni
 tags:
-  - "kỷ lục"
-  - "địa chất"
-  - "hỏi đáp vì sao"
+  - kỷ lục
+  - địa chất
+  - hỏi đáp vì sao
 sources:
-  - name: "Wikipedia (English) – Salar de Uyuni"
-    url: "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
-  - name: "Wikipedia (English) – Lake Minchin"
-    url: "https://en.wikipedia.org/wiki/Lake_Minchin"
-  - name: "Wikipedia (English) – Lithium triangle"
-    url: "https://en.wikipedia.org/wiki/Lithium_triangle"
+  - name: Wikipedia (English) – Salar de Uyuni
+    url: https://en.wikipedia.org/wiki/Salar_de_Uyuni
+  - name: Wikipedia (English) – Lake Minchin
+    url: https://en.wikipedia.org/wiki/Lake_Minchin
+  - name: Wikipedia (English) – Lithium triangle
+    url: https://en.wikipedia.org/wiki/Lithium_triangle
+images:
+  - src: /images/salar-de-uyuni-canh-dong-muoi-lon-nhat-the-gioi-bien-thanh-tam-guong-soi-troi/1.jpg
+    alt: Salt mounds in Salar de Uyuni , Bolivia .
+    author: Luca Galuzzi ( Lucag ), edit by Trialsanderrors
+    license: CC BY-SA 2.5
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.5
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg
+  - src: /images/salar-de-uyuni-canh-dong-muoi-lon-nhat-the-gioi-bien-thanh-tam-guong-soi-troi/2.jpg
+    alt: Toyota Land Cruiser at the Salar de Uyuni , Bolivia .
+    author: Christopher Crouzet
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Reflection_on_the_Salar_de_Uyuni,_bolivia.jpg
+  - src: /images/salar-de-uyuni-canh-dong-muoi-lon-nhat-the-gioi-bien-thanh-tam-guong-soi-troi/3.jpg
+    alt: View of the Salar de Uyuni , the surrounding mountains and giant cactuses ( Echinopsis atacamensis ) in Incahuasi island , Daniel Campos Pro
+    author: Diego Delso
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Isla_del_Pescado,_Salar_de_Uyuni,_Bolivia,_2016-02-04,_DD_42.JPG
 ---
 
 Hãy tưởng tượng bạn đứng giữa một vùng đất trắng xóa trải dài tới tận chân trời, phẳng như mặt bàn. Sau một cơn mưa, mặt đất phủ một lớp nước mỏng và bỗng hóa thành **tấm gương khổng lồ**: mây trời in xuống dưới chân, khiến bạn có cảm giác như đang bước đi giữa bầu trời. Đó là **Salar de Uyuni** ở Bolivia, **cánh đồng muối lớn nhất thế giới**.
@@ -29,11 +51,19 @@ Salar de Uyuni nằm trên cao nguyên **Altiplano** của dãy Andes, ở độ
 
 Vì phẳng và rộng như vậy, Uyuni từng được dùng để **hiệu chỉnh thiết bị đo độ cao trên vệ tinh**, như vệ tinh ICESat của NASA.
 
+<!-- auto-img -->
+<figure><img src="/images/salar-de-uyuni-canh-dong-muoi-lon-nhat-the-gioi-bien-thanh-tam-guong-soi-troi/2.jpg" alt="Toyota Land Cruiser at the Salar de Uyuni , Bolivia ." loading="lazy" /><figcaption>Toyota Land Cruiser at the Salar de Uyuni , Bolivia. <span class="credit">Ảnh: Christopher Crouzet / <a href="https://commons.wikimedia.org/wiki/File:Reflection_on_the_Salar_de_Uyuni,_bolivia.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Hồ cổ bốc hơi thành muối
 
 Hàng chục nghìn năm trước, vùng này là một phần của những **hồ nước mặn khổng lồ** thời tiền sử (các nhà địa chất gọi là hồ Minchin và hồ Tauca). Cao nguyên Altiplano là một lòng chảo kín, nước không chảy ra biển được. Khi khí hậu khô dần, nước hồ bốc hơi, để lại muối và khoáng chất đọng thành lớp vỏ dày.
 
 Ngày nay, vào **mùa mưa** (khoảng tháng 12 tới tháng 4), nước mưa và nước từ các hồ lân cận tràn vào, phủ lên mặt muối một lớp nước mỏng vài centimet. Vì mặt đất quá phẳng và gió nhẹ, lớp nước này phẳng lặng như gương. Vào **mùa khô**, nước bốc hơi hết, mặt muối nứt thành những ô **hình lục giác** đều đặn trải dài vô tận.
+
+<!-- auto-img -->
+<figure><img src="/images/salar-de-uyuni-canh-dong-muoi-lon-nhat-the-gioi-bien-thanh-tam-guong-soi-troi/3.jpg" alt="View of the Salar de Uyuni , the surrounding mountains and giant cactuses ( Echinopsis atacamensis ) in Incahuasi island , Daniel Campos Pro" loading="lazy" /><figcaption>View of the Salar de Uyuni , the surrounding mountains and giant cactuses ( Echinopsis atacamensis ) in Incahuasi island , Daniel Campos Pro. <span class="credit">Ảnh: Diego Delso / <a href="https://commons.wikimedia.org/wiki/File:Isla_del_Pescado,_Salar_de_Uyuni,_Bolivia,_2016-02-04,_DD_42.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Kho lithium của thế giới
 

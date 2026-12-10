@@ -1,22 +1,41 @@
 ---
-title: "Ceres: từ \"hành tinh mới\" năm 1801 tới hành tinh lùn có những đốm sáng bí ẩn"
-description: "Ceres từng được coi là hành tinh, rồi bị gọi là tiểu hành tinh, nay là hành tinh lùn. Tàu Dawn đã phát hiện những đốm muối sáng lấp lánh trên bề mặt nó."
+title: 'Ceres: từ "hành tinh mới" năm 1801 tới hành tinh lùn có những đốm sáng bí ẩn'
+description: Ceres từng được coi là hành tinh, rồi bị gọi là tiểu hành tinh, nay là hành tinh lùn. Tàu Dawn đã phát hiện những đốm muối sáng lấp lánh trên bề mặt nó.
 date: 2026-12-19
 category: vu-tru
-imageQuery: "Ceres Dawn"
+imageQuery: Ceres Dawn
 tags:
-  - "Hệ Mặt Trời"
-  - "thiên văn"
-  - "kỷ lục"
+  - Hệ Mặt Trời
+  - thiên văn
+  - kỷ lục
 sources:
-  - name: "Wikipedia (English) – Ceres (dwarf planet)"
-    url: "https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)"
-  - name: "Wikipedia (English) – Dawn (spacecraft)"
-    url: "https://en.wikipedia.org/wiki/Dawn_(spacecraft)"
-  - name: "Wikipedia (English) – Occator (crater)"
-    url: "https://en.wikipedia.org/wiki/Occator_(crater)"
-  - name: "Wikipedia (English) – Ahuna Mons"
-    url: "https://en.wikipedia.org/wiki/Ahuna_Mons"
+  - name: Wikipedia (English) – Ceres (dwarf planet)
+    url: https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)
+  - name: Wikipedia (English) – Dawn (spacecraft)
+    url: https://en.wikipedia.org/wiki/Dawn_(spacecraft)
+  - name: Wikipedia (English) – Occator (crater)
+    url: https://en.wikipedia.org/wiki/Occator_(crater)
+  - name: Wikipedia (English) – Ahuna Mons
+    url: https://en.wikipedia.org/wiki/Ahuna_Mons
+images:
+  - src: /images/ceres-tu-hanh-tinh-moi-nam-1801-toi-hanh-tinh-lun-co-nhung-dom-sang-bi-an/1.jpg
+    alt: Dawn Flight Configuration 2
+    author: Không rõ
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Dawn_Flight_Configuration_2.jpg
+  - src: /images/ceres-tu-hanh-tinh-moi-nam-1801-toi-hanh-tinh-lun-co-nhung-dom-sang-bi-an/2.jpg
+    alt: This artist's rendering shows NASA's Dawn spacecraft maneuvering above Ceres with its ion propulsion system.
+    author: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Artist_concept_of_Dawn_arriving_at_Ceres_(PIA20919).jpg
+  - src: /images/ceres-tu-hanh-tinh-moi-nam-1801-toi-hanh-tinh-lun-co-nhung-dom-sang-bi-an/3.jpg
+    alt: NASA’s Dawn spacecraft took this image of Ceres’ south polar region on May 17, 2017.
+    author: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Dawn_spacecraft_took_this_image_of_Ceres%E2%80%99_south_polar_region_on_May_17,_2017_(nasas-dawn-sees-crescent-ceres).jpg
 ---
 
 Đêm giao thừa năm **1801**, tức ngày **1/1/1801**, nhà thiên văn người Ý **Giuseppe Piazzi** ở đài thiên văn Palermo (đảo Sicily) phát hiện một chấm sáng nhỏ di chuyển giữa các vì sao. Ông đặt tên cho nó là **Ceres**, theo tên nữ thần nông nghiệp của La Mã – cũng là gốc của từ "cereal" (ngũ cốc) trong tiếng Anh.
@@ -31,11 +50,19 @@ Nhưng chỉ vài năm sau, người ta phát hiện thêm Pallas, Juno, Vesta..
 
 Một chi tiết thú vị: Ceres từng bị "lạc" ngay sau khi phát hiện vì nó lẩn vào vùng chói của Mặt Trời. Nhà toán học trẻ **Carl Friedrich Gauss** đã phát triển phương pháp mới để tính quỹ đạo từ rất ít dữ liệu, giúp các nhà thiên văn tìm lại Ceres vào cuối năm 1801.
 
+<!-- auto-img -->
+<figure><img src="/images/ceres-tu-hanh-tinh-moi-nam-1801-toi-hanh-tinh-lun-co-nhung-dom-sang-bi-an/2.jpg" alt="This artist's rendering shows NASA's Dawn spacecraft maneuvering above Ceres with its ion propulsion system." loading="lazy" /><figcaption>This artist's rendering shows NASA's Dawn spacecraft maneuvering above Ceres with its ion propulsion system. <span class="credit">Ảnh: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA / <a href="https://commons.wikimedia.org/wiki/File:Artist_concept_of_Dawn_arriving_at_Ceres_(PIA20919).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Gã khổng lồ của vành đai tiểu hành tinh
 
 Ceres có đường kính khoảng **940 km**, nhỏ hơn Mặt Trăng của chúng ta gần bốn lần. Nhưng trong vành đai tiểu hành tinh, nó là thiên thể **lớn nhất**, chiếm khoảng **một phần tư tới một phần ba** tổng khối lượng của cả vành đai. Nó đủ nặng để lực hấp dẫn tự kéo mình thành **hình gần cầu**.
 
 Một năm trên Ceres dài khoảng **4,6 năm** Trái Đất, còn một ngày chỉ khoảng **9 giờ**.
+
+<!-- auto-img -->
+<figure><img src="/images/ceres-tu-hanh-tinh-moi-nam-1801-toi-hanh-tinh-lun-co-nhung-dom-sang-bi-an/3.jpg" alt="NASA’s Dawn spacecraft took this image of Ceres’ south polar region on May 17, 2017." loading="lazy" /><figcaption>NASA’s Dawn spacecraft took this image of Ceres’ south polar region on May 17, 2017. <span class="credit">Ảnh: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA / <a href="https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Dawn_spacecraft_took_this_image_of_Ceres%E2%80%99_south_polar_region_on_May_17,_2017_(nasas-dawn-sees-crescent-ceres).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Tàu Dawn và những đốm sáng
 

@@ -1,21 +1,43 @@
 ---
-title: "Axolotl: loài kỳ giông \"mãi không lớn\" có thể mọc lại chân, tim và cả một phần não"
-description: "Mất một chân, axolotl mọc lại chân mới hoàn chỉnh trong vài tuần. Loài kỳ giông mặt cười này đang giúp các nhà khoa học tìm bí mật của sự tái sinh."
+title: 'Axolotl: loài kỳ giông "mãi không lớn" có thể mọc lại chân, tim và cả một phần não'
+description: Mất một chân, axolotl mọc lại chân mới hoàn chỉnh trong vài tuần. Loài kỳ giông mặt cười này đang giúp các nhà khoa học tìm bí mật của sự tái sinh.
 date: 2026-12-18
 category: sinh-hoc
-imageQuery: "axolotl"
+imageQuery: axolotl
 tags:
-  - "động vật"
-  - "tiến hóa"
-  - "bảo tồn"
-  - "kỷ lục"
+  - động vật
+  - tiến hóa
+  - bảo tồn
+  - kỷ lục
 sources:
-  - name: "Wikipedia (English) – Axolotl"
-    url: "https://en.wikipedia.org/wiki/Axolotl"
-  - name: "Wikipedia (English) – Regeneration (biology)"
-    url: "https://en.wikipedia.org/wiki/Regeneration_(biology)"
-  - name: "Wikipedia (English) – Neoteny"
-    url: "https://en.wikipedia.org/wiki/Neoteny"
+  - name: Wikipedia (English) – Axolotl
+    url: https://en.wikipedia.org/wiki/Axolotl
+  - name: Wikipedia (English) – Regeneration (biology)
+    url: https://en.wikipedia.org/wiki/Regeneration_(biology)
+  - name: Wikipedia (English) – Neoteny
+    url: https://en.wikipedia.org/wiki/Neoteny
+images:
+  - src: /images/axolotl-loai-ky-giong-mai-khong-lon-co-the-moc-lai-chan-tim-va-ca-mot-phan-nao/1.jpg
+    alt: Photo of Ambystoma mexicanum (axolotl) at the Steinhart Aquarium in San Francisco
+    author: Stan Shebs
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ambystoma_mexicanum_1.jpg
+  - src: /images/axolotl-loai-ky-giong-mai-khong-lon-co-the-moc-lai-chan-tim-va-ca-mot-phan-nao/2.jpg
+    alt: Axolotl im Aquarium Zoo Berlin, 2007
+    author: Kristof Magnusson
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Axolotl_Ambystoma_mexicanum_Aquarium_Zoo_Berlin,_2007.jpg
+  - src: /images/axolotl-loai-ky-giong-mai-khong-lon-co-the-moc-lai-chan-tim-va-ca-mot-phan-nao/3.jpg
+    alt: Chromatophores of a brown axolotl larva (Ambystoma mexicanum).
+    author: Brandon Antonio Segura Torres & Priscilla Vieto Bonilla
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Cromat%C3%B3foros_de_larva_de_axolote_pardo_(Ambystoma_mexicanum).jpg
 ---
 
 Với khuôn mặt như đang mỉm cười và bộ mang hồng xòe như vương miện hai bên đầu, **axolotl** (đọc là "ắc-xô-lốt-tồ") trông như một nhân vật hoạt hình. Nhưng loài kỳ giông nhỏ bé này lại sở hữu một trong những khả năng phi thường nhất của giới động vật: **mọc lại gần như mọi bộ phận bị mất**.
@@ -28,6 +50,10 @@ Axolotl thì không. Chúng giữ nguyên hình dạng ấu trùng **suốt đ�
 
 Thú vị là nếu được tiêm hoặc ngâm trong hormone tuyến giáp, axolotl có thể bị "ép" biến thái thành dạng kỳ giông trên cạn – điều hiếm khi xảy ra ngoài tự nhiên.
 
+<!-- auto-img -->
+<figure><img src="/images/axolotl-loai-ky-giong-mai-khong-lon-co-the-moc-lai-chan-tim-va-ca-mot-phan-nao/2.jpg" alt="Axolotl im Aquarium Zoo Berlin, 2007" loading="lazy" /><figcaption>Axolotl im Aquarium Zoo Berlin, 2007. <span class="credit">Ảnh: Kristof Magnusson / <a href="https://commons.wikimedia.org/wiki/File:Axolotl_Ambystoma_mexicanum_Aquarium_Zoo_Berlin,_2007.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Siêu năng lực tái sinh
 
 Nếu một con axolotl bị cắn mất chân, chỉ sau vài tuần, một chiếc chân **hoàn chỉnh** với xương, cơ, dây thần kinh và mạch máu sẽ mọc lại đúng chỗ – không để lại sẹo. Chúng còn có thể tái tạo:
@@ -37,6 +63,10 @@ Nếu một con axolotl bị cắn mất chân, chỉ sau vài tuần, một chi
 - Một phần **mắt** và thậm chí một phần **não**.
 
 Bí quyết nằm ở một khối tế bào gọi là **blastema** hình thành ở vết thương. Các tế bào ở đây "quay ngược thời gian", trở lại trạng thái giống tế bào phôi, rồi phân chia và biệt hóa để dựng lại đúng cấu trúc đã mất. Ở người, vết thương lớn thường lành bằng mô sẹo, và khả năng này gần như không có.
+
+<!-- auto-img -->
+<figure><img src="/images/axolotl-loai-ky-giong-mai-khong-lon-co-the-moc-lai-chan-tim-va-ca-mot-phan-nao/3.jpg" alt="Chromatophores of a brown axolotl larva (Ambystoma mexicanum)." loading="lazy" /><figcaption>Chromatophores of a brown axolotl larva (Ambystoma mexicanum). <span class="credit">Ảnh: Brandon Antonio Segura Torres &amp; Priscilla Vieto Bonilla / <a href="https://commons.wikimedia.org/wiki/File:Cromat%C3%B3foros_de_larva_de_axolote_pardo_(Ambystoma_mexicanum).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Bộ gen khổng lồ
 

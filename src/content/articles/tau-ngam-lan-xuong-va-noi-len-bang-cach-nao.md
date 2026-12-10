@@ -1,23 +1,44 @@
 ---
-title: "Tàu ngầm lặn xuống và nổi lên bằng cách nào?"
-description: "Một con tàu thép nặng hàng nghìn tấn có thể chìm xuống hàng trăm mét rồi nổi lên theo ý muốn. Bí quyết là những két nước dằn và định luật Archimedes."
+title: Tàu ngầm lặn xuống và nổi lên bằng cách nào?
+description: Một con tàu thép nặng hàng nghìn tấn có thể chìm xuống hàng trăm mét rồi nổi lên theo ý muốn. Bí quyết là những két nước dằn và định luật Archimedes.
 date: 2026-12-19
 category: cong-nghe
-imageQuery: "submarine"
+imageQuery: submarine
 tags:
-  - "phát minh"
-  - "vật lý"
-  - "đại dương"
-  - "hỏi đáp vì sao"
+  - phát minh
+  - vật lý
+  - đại dương
+  - hỏi đáp vì sao
 sources:
-  - name: "Wikipedia (English) – Submarine"
-    url: "https://en.wikipedia.org/wiki/Submarine"
-  - name: "Wikipedia (English) – Ballast tank"
-    url: "https://en.wikipedia.org/wiki/Ballast_tank"
-  - name: "Wikipedia (English) – USS Nautilus (SSN-571)"
-    url: "https://en.wikipedia.org/wiki/USS_Nautilus_(SSN-571)"
-  - name: "Wikipedia (English) – Archimedes' principle"
-    url: "https://en.wikipedia.org/wiki/Archimedes%27_principle"
+  - name: Wikipedia (English) – Submarine
+    url: https://en.wikipedia.org/wiki/Submarine
+  - name: Wikipedia (English) – Ballast tank
+    url: https://en.wikipedia.org/wiki/Ballast_tank
+  - name: Wikipedia (English) – USS Nautilus (SSN-571)
+    url: https://en.wikipedia.org/wiki/USS_Nautilus_(SSN-571)
+  - name: Wikipedia (English) – Archimedes' principle
+    url: https://en.wikipedia.org/wiki/Archimedes%27_principle
+images:
+  - src: /images/tau-ngam-lan-xuong-va-noi-len-bang-cach-nao/1.jpg
+    alt: Soviet submarine M-296 of Quebec-class as a memorial in Odessa under name M-305.
+    author: George Chernilevsky
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Submarine_M-296_2016_G2.jpg
+  - src: /images/tau-ngam-lan-xuong-va-noi-len-bang-cach-nao/2.jpg
+    alt: Spherical panorama of the interior of the museum ship U-434, the former Soviet submarine B-515
+    author: Tim Rademacher
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:2020-09-16_165855_Soviet_submarine_B-515.jpg
+  - src: /images/tau-ngam-lan-xuong-va-noi-len-bang-cach-nao/3.jpg
+    alt: Sous-marin à San Diego.
+    author: zmortero
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Submarine-912249_1280.jpg
 ---
 
 Một chiếc tàu ngầm hiện đại có thể nặng từ vài nghìn tới hơn 20.000 tấn, vậy mà vẫn lặn xuống sâu hàng trăm mét, lơ lửng giữa lòng biển rồi lại nổi lên mặt nước. Bí quyết không nằm ở động cơ, mà ở một nguyên lý vật lý hơn 2.000 năm tuổi.
@@ -32,6 +53,10 @@ Theo **định luật Archimedes**, một vật nhúng trong nước bị đẩy
 
 Tàu ngầm không thể thay đổi thể tích của mình, nhưng nó có thể thay đổi **trọng lượng** bằng cách hút nước vào hoặc đẩy nước ra.
 
+<!-- auto-img -->
+<figure><img src="/images/tau-ngam-lan-xuong-va-noi-len-bang-cach-nao/2.jpg" alt="Spherical panorama of the interior of the museum ship U-434, the former Soviet submarine B-515" loading="lazy" /><figcaption>Spherical panorama of the interior of the museum ship U-434, the former Soviet submarine B-515. <span class="credit">Ảnh: Tim Rademacher / <a href="https://commons.wikimedia.org/wiki/File:2020-09-16_165855_Soviet_submarine_B-515.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Két dằn: "lá phổi" của tàu ngầm
 
 Tàu ngầm có hai lớp vỏ. Giữa lớp vỏ ngoài và thân tàu chịu áp lực bên trong là các **két dằn** (ballast tank).
@@ -41,6 +66,10 @@ Tàu ngầm có hai lớp vỏ. Giữa lớp vỏ ngoài và thân tàu chịu �
 - **Muốn giữ độ sâu**: tàu dùng các **két cân bằng** nhỏ hơn để điều chỉnh từng chút trọng lượng, sao cho lực đẩy và trọng lượng gần như cân bằng.
 
 Ngoài ra, tàu còn có các **bánh lái độ sâu** – những "vây" nằm ngang ở thân và đuôi. Khi tàu chạy, chúng hoạt động như cánh máy bay ngược, giúp tàu chúi xuống hay ngóc lên nhanh chóng.
+
+<!-- auto-img -->
+<figure><img src="/images/tau-ngam-lan-xuong-va-noi-len-bang-cach-nao/3.jpg" alt="Sous-marin à San Diego." loading="lazy" /><figcaption>Sous-marin à San Diego. <span class="credit">Ảnh: zmortero / <a href="https://commons.wikimedia.org/wiki/File:Submarine-912249_1280.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Chống lại sức ép khổng lồ
 

@@ -1,21 +1,34 @@
 ---
 title: "Vua Hàm Nghi và chiếu Cần Vương: ông vua 13 tuổi rời kinh thành kêu gọi chống Pháp"
-description: "Năm 1885, vua Hàm Nghi rời kinh thành Huế, ban chiếu Cần Vương kêu gọi cả nước đứng lên chống Pháp. Cuộc đời ông kết thúc nơi xứ người, trong vai một họa sĩ."
+description: Năm 1885, vua Hàm Nghi rời kinh thành Huế, ban chiếu Cần Vương kêu gọi cả nước đứng lên chống Pháp. Cuộc đời ông kết thúc nơi xứ người, trong vai một họa sĩ.
 date: 2026-12-19
 category: lich-su
-imageQuery: "Hàm Nghi"
+imageQuery: Hàm Nghi
 tags:
-  - "lịch sử Việt Nam"
-  - "Việt Nam"
+  - lịch sử Việt Nam
+  - Việt Nam
 sources:
-  - name: "Wikipedia – Hàm Nghi"
-    url: "https://vi.wikipedia.org/wiki/Hàm_Nghi"
-  - name: "Wikipedia – Phong trào Cần Vương"
-    url: "https://vi.wikipedia.org/wiki/Phong_trào_Cần_Vương"
-  - name: "Wikipedia (English) – Hàm Nghi"
-    url: "https://en.wikipedia.org/wiki/Hàm_Nghi"
-  - name: "Wikipedia (English) – Cần Vương"
-    url: "https://en.wikipedia.org/wiki/Cần_Vương"
+  - name: Wikipedia – Hàm Nghi
+    url: https://vi.wikipedia.org/wiki/Hàm_Nghi
+  - name: Wikipedia – Phong trào Cần Vương
+    url: https://vi.wikipedia.org/wiki/Phong_trào_Cần_Vương
+  - name: Wikipedia (English) – Hàm Nghi
+    url: https://en.wikipedia.org/wiki/Hàm_Nghi
+  - name: Wikipedia (English) – Cần Vương
+    url: https://en.wikipedia.org/wiki/Cần_Vương
+images:
+  - src: /images/vua-ham-nghi-va-chieu-can-vuong-ong-vua-13-tuoi-roi-kinh-thanh-keu-goi-chong-pha/1.jpg
+    alt: Hình vua Hàm Nghi trong Những trận đổ máu (hồi người Pháp mới sang ta) , cuốn 1 của Ngô Tất Tố, Nhật Nam thư quán xuất bản ở Hà Nội năm 1935
+    author: Unknown Unknown
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Portrait_of_Ham_Nghi.jpg
+  - src: /images/vua-ham-nghi-va-chieu-can-vuong-ong-vua-13-tuoi-roi-kinh-thanh-keu-goi-chong-pha/3.png
+    alt: A document issued during the Nguyễn Dynasty period of Vietnamese history which was displayed at the website VănHóa Online-California from th
+    author: The imperial government of the Nguyễn Dynasty.
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:H%C3%A0m_Nghi_period_documents_-_V%C4%83nH%C3%B3a_Online-California.png
 ---
 
 Trong lịch sử Việt Nam, hiếm có vị vua nào lên ngôi khi còn nhỏ tuổi mà để lại dấu ấn sâu đậm như **vua Hàm Nghi**. Ở tuổi thiếu niên, ông đã rời bỏ ngai vàng ở kinh thành Huế, lên vùng núi rừng và ban **chiếu Cần Vương**, châm ngòi cho một phong trào kháng chiến chống Pháp kéo dài hơn mười năm.
@@ -27,6 +40,10 @@ Hàm Nghi tên thật là **Nguyễn Phúc Ưng Lịch**, sinh năm **1871**. Sa
 Tháng 8 năm **1884**, Ưng Lịch được phe chủ chiến do quan phụ chính **Tôn Thất Thuyết** đứng đầu đưa lên ngôi, lấy niên hiệu Hàm Nghi. Khi ấy ông mới khoảng **13 tuổi** (theo cách tính tuổi ta).
 
 Lúc này, theo Hòa ước Giáp Thân 1884, Pháp đã đặt ách bảo hộ lên toàn bộ Việt Nam. Tôn Thất Thuyết bí mật chuẩn bị lực lượng, xây căn cứ ở vùng núi, chờ thời cơ.
+
+<!-- auto-img -->
+<figure><img src="/images/vua-ham-nghi-va-chieu-can-vuong-ong-vua-13-tuoi-roi-kinh-thanh-keu-goi-chong-pha/3.png" alt="A document issued during the Nguyễn Dynasty period of Vietnamese history which was displayed at the website VănHóa Online-California from th" loading="lazy" /><figcaption>A document issued during the Nguyễn Dynasty period of Vietnamese history which was displayed at the website VănHóa Online-California from th. <span class="credit">Ảnh: The imperial government of the Nguyễn Dynasty. / <a href="https://commons.wikimedia.org/wiki/File:H%C3%A0m_Nghi_period_documents_-_V%C4%83nH%C3%B3a_Online-California.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Đêm kinh thành thất thủ
 

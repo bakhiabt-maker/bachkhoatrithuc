@@ -1,21 +1,43 @@
 ---
 title: "Đường vẽ Nazca: những hình khổng lồ trên sa mạc Peru chỉ nhìn rõ từ trên cao"
-description: "Hình chim ruồi, con khỉ, con nhện dài hàng trăm mét được khắc trên sa mạc Peru từ 2.000 năm trước. Người Nazca vẽ chúng bằng cách nào, và để làm gì?"
+description: Hình chim ruồi, con khỉ, con nhện dài hàng trăm mét được khắc trên sa mạc Peru từ 2.000 năm trước. Người Nazca vẽ chúng bằng cách nào, và để làm gì?
 date: 2026-12-19
 category: kham-pha
-imageQuery: "Nazca lines"
+imageQuery: Nazca lines
 tags:
-  - "khảo cổ"
-  - "lịch sử thế giới"
-  - "di sản unesco"
-  - "trí tuệ nhân tạo"
+  - khảo cổ
+  - lịch sử thế giới
+  - di sản unesco
+  - trí tuệ nhân tạo
 sources:
-  - name: "Wikipedia (English) – Nazca lines"
-    url: "https://en.wikipedia.org/wiki/Nazca_lines"
-  - name: "Wikipedia (English) – Nazca culture"
-    url: "https://en.wikipedia.org/wiki/Nazca_culture"
-  - name: "Wikipedia (English) – Maria Reiche"
-    url: "https://en.wikipedia.org/wiki/Maria_Reiche"
+  - name: Wikipedia (English) – Nazca lines
+    url: https://en.wikipedia.org/wiki/Nazca_lines
+  - name: Wikipedia (English) – Nazca culture
+    url: https://en.wikipedia.org/wiki/Nazca_culture
+  - name: Wikipedia (English) – Maria Reiche
+    url: https://en.wikipedia.org/wiki/Maria_Reiche
+images:
+  - src: /images/duong-ve-nazca-nhung-hinh-khong-lo-tren-sa-mac-peru-chi-nhin-ro-tu-tren-cao/1.jpg
+    alt: Aerial view of the "Spider", one of the most popular geoglyphs of the Nazca Lines , which are located in the Nazca Desert in southern Peru .
+    author: Diego Delso
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca,_Nazca,_Per%C3%BA,_2015-07-29,_DD_54.JPG
+  - src: /images/duong-ve-nazca-nhung-hinh-khong-lo-tren-sa-mac-peru-chi-nhin-ro-tu-tren-cao/2.jpg
+    alt: Aerial view of "The Hummingbird", one of the most popular geoglyphs of the Nazca Lines , which are located in the Nazca Desert in southern P
+    author: Diego Delso
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca,_Nazca,_Per%C3%BA,_2015-07-29,_DD_52.JPG
+  - src: /images/duong-ve-nazca-nhung-hinh-khong-lo-tren-sa-mac-peru-chi-nhin-ro-tu-tren-cao/3.jpg
+    alt: Nazca Lines, Nazca, Peru
+    author: Diego Delso
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca,_Nazca,_Per%C3%BA,_2015-07-29,_DD_58.JPG
 ---
 
 Trên vùng sa mạc khô cằn ở miền nam **Peru**, có hàng trăm hình vẽ khổng lồ: một con **chim ruồi** dài gần trăm mét, một con **khỉ** với chiếc đuôi cuộn tròn, một con **nhện**, những đường thẳng tắp kéo dài hàng kilomet và vô số hình tam giác, hình thang. Đứng dưới đất, bạn chỉ thấy những rãnh nông trên mặt cát đá. Nhưng nhìn từ trên cao, chúng hiện ra rõ ràng như những bức tranh khắc vào mặt đất. Đó là **đường vẽ Nazca**.
@@ -28,9 +50,17 @@ Kỹ thuật của họ đơn giản đến bất ngờ. Mặt sa mạc Nazca ph
 
 Để vẽ những hình lớn mà vẫn đúng tỉ lệ, các nhà nghiên cứu cho rằng người Nazca có thể dùng **cọc gỗ và dây** để phóng to từ một bản vẽ nhỏ. Các thử nghiệm hiện đại cho thấy một nhóm người với công cụ đơn giản hoàn toàn có thể làm được trong vài ngày.
 
+<!-- auto-img -->
+<figure><img src="/images/duong-ve-nazca-nhung-hinh-khong-lo-tren-sa-mac-peru-chi-nhin-ro-tu-tren-cao/2.jpg" alt="Aerial view of &quot;The Hummingbird&quot;, one of the most popular geoglyphs of the Nazca Lines , which are located in the Nazca Desert in southern P" loading="lazy" /><figcaption>Aerial view of &quot;The Hummingbird&quot;, one of the most popular geoglyphs of the Nazca Lines , which are located in the Nazca Desert in southern P. <span class="credit">Ảnh: Diego Delso / <a href="https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca,_Nazca,_Per%C3%BA,_2015-07-29,_DD_52.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vì sao tồn tại được 2.000 năm?
 
 Nazca là một trong những nơi **khô hạn nhất** trên Trái Đất: gần như không có mưa, gió thổi yếu ở sát mặt đất, và nhiệt độ khá ổn định. Lớp đá cuội còn hấp thụ nhiệt, tạo một lớp không khí ấm sát mặt đất giúp hạn chế gió cuốn. Nhờ vậy, những rãnh nông được giữ gần như nguyên vẹn suốt hai thiên niên kỷ.
+
+<!-- auto-img -->
+<figure><img src="/images/duong-ve-nazca-nhung-hinh-khong-lo-tren-sa-mac-peru-chi-nhin-ro-tu-tren-cao/3.jpg" alt="Nazca Lines, Nazca, Peru" loading="lazy" /><figcaption>Nazca Lines, Nazca, Peru. <span class="credit">Ảnh: Diego Delso / <a href="https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca,_Nazca,_Per%C3%BA,_2015-07-29,_DD_58.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Hơn một nghìn hình vẽ
 

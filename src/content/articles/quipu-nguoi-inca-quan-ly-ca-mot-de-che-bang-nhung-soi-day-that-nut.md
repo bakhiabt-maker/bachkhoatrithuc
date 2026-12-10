@@ -1,20 +1,39 @@
 ---
 title: "Quipu: người Inca quản lý cả một đế chế bằng những sợi dây thắt nút"
-description: "Đế chế Inca rộng lớn nhất châu Mỹ thời tiền Colombo không có chữ viết theo kiểu quen thuộc. Họ ghi dân số, thuế và lịch bằng những bó dây thắt nút gọi là quipu."
+description: Đế chế Inca rộng lớn nhất châu Mỹ thời tiền Colombo không có chữ viết theo kiểu quen thuộc. Họ ghi dân số, thuế và lịch bằng những bó dây thắt nút gọi là quipu.
 date: 2026-12-18
 category: lich-su
-imageQuery: "quipu"
+imageQuery: quipu
 tags:
-  - "lịch sử thế giới"
-  - "khảo cổ"
-  - "hỏi đáp vì sao"
+  - lịch sử thế giới
+  - khảo cổ
+  - hỏi đáp vì sao
 sources:
-  - name: "Wikipedia (English) – Quipu"
-    url: "https://en.wikipedia.org/wiki/Quipu"
-  - name: "Wikipedia (English) – Inca Empire"
-    url: "https://en.wikipedia.org/wiki/Inca_Empire"
-  - name: "Wikipedia (English) – Inca road system"
-    url: "https://en.wikipedia.org/wiki/Inca_road_system"
+  - name: Wikipedia (English) – Quipu
+    url: https://en.wikipedia.org/wiki/Quipu
+  - name: Wikipedia (English) – Inca Empire
+    url: https://en.wikipedia.org/wiki/Inca_Empire
+  - name: Wikipedia (English) – Inca road system
+    url: https://en.wikipedia.org/wiki/Inca_road_system
+images:
+  - src: /images/quipu-nguoi-inca-quan-ly-ca-mot-de-che-bang-nhung-soi-day-that-nut/1.jpg
+    alt: Figure 45 from "The Ancient Quipu, A Peruvian Knot Cord" by Leslie Leland Locke, 1912.
+    author: Leslie Leland Locke
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:The_Ancient_Quipu_Figure_45.jpg
+  - src: /images/quipu-nguoi-inca-quan-ly-ca-mot-de-che-bang-nhung-soi-day-that-nut/2.jpg
+    alt: Plate XXI from "The Ancient Quipu, A Peruvian Knot Record" by Leslie Leland Locke, 1912.
+    author: Leslie Leland Locke
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:The_Ancient_Quipu_Plate_XXI.jpg
+  - src: /images/quipu-nguoi-inca-quan-ly-ca-mot-de-che-bang-nhung-soi-day-that-nut/3.png
+    alt: Plate XXIII from "The Ancient Quipu, A Peruvian Knot Record" by Leslie Leland Locke, 1912.
+    author: Leslie Leland Locke
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:The_Ancient_Quipu_Plate_XXIII.png
 ---
 
 Vào đầu thế kỷ 16, **đế chế Inca** trải dài khoảng **4.000 km** dọc dãy Andes ở Nam Mỹ, từ Ecuador tới Chile ngày nay, cai quản khoảng **10 triệu người**. Đây là đế chế lớn nhất châu Mỹ trước khi người châu Âu tới. Họ có đường sá, kho lương, hệ thống thuế và lao động công ích được tổ chức chặt chẽ.
@@ -31,6 +50,10 @@ Thông tin được ghi lại bằng:
 - **Màu sắc** của sợi dây.
 - Cách sợi dây được **xoắn** và gắn vào dây chính.
 
+<!-- auto-img -->
+<figure><img src="/images/quipu-nguoi-inca-quan-ly-ca-mot-de-che-bang-nhung-soi-day-that-nut/2.jpg" alt="Plate XXI from &quot;The Ancient Quipu, A Peruvian Knot Record&quot; by Leslie Leland Locke, 1912." loading="lazy" /><figcaption>Plate XXI from &quot;The Ancient Quipu, A Peruvian Knot Record&quot; by Leslie Leland Locke, 1912. <span class="credit">Ảnh: Leslie Leland Locke / <a href="https://commons.wikimedia.org/wiki/File:The_Ancient_Quipu_Plate_XXI.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Hệ thập phân bằng nút thắt
 
 Năm **1912**, nhà nghiên cứu người Mỹ **Leland Locke** chứng minh rằng phần lớn quipu ghi **con số** theo **hệ thập phân**, giống cách chúng ta viết số ngày nay.
@@ -41,6 +64,10 @@ Năm **1912**, nhà nghiên cứu người Mỹ **Leland Locke** chứng minh r�
 - Một khoảng trống không có nút nghĩa là **số 0**.
 
 Nhờ vậy, chỉ cần nhìn và sờ, người đọc có thể biết một sợi dây ghi số 3.462 hay 405. Đặc biệt, nhiều quipu có các sợi dây ghi **tổng** của những sợi khác, giống như một bảng tính.
+
+<!-- auto-img -->
+<figure><img src="/images/quipu-nguoi-inca-quan-ly-ca-mot-de-che-bang-nhung-soi-day-that-nut/3.png" alt="Plate XXIII from &quot;The Ancient Quipu, A Peruvian Knot Record&quot; by Leslie Leland Locke, 1912." loading="lazy" /><figcaption>Plate XXIII from &quot;The Ancient Quipu, A Peruvian Knot Record&quot; by Leslie Leland Locke, 1912. <span class="credit">Ảnh: Leslie Leland Locke / <a href="https://commons.wikimedia.org/wiki/File:The_Ancient_Quipu_Plate_XXIII.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Những "người giữ nút"
 
