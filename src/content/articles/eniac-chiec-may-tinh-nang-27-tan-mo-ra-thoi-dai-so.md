@@ -1,20 +1,41 @@
 ---
 title: "ENIAC: chiếc máy tính nặng 27 tấn mở ra thời đại số"
-description: "Năm 1946, ENIAC ra mắt với gần 18.000 bóng đèn chân không, chiếm cả một căn phòng. Câu chuyện về máy tính điện tử đa năng đầu tiên và sáu nữ lập trình viên."
+description: Năm 1946, ENIAC ra mắt với gần 18.000 bóng đèn chân không, chiếm cả một căn phòng. Câu chuyện về máy tính điện tử đa năng đầu tiên và sáu nữ lập trình viên.
 date: 2026-12-17
 category: cong-nghe
-imageQuery: "ENIAC computer"
+imageQuery: ENIAC computer
 tags:
-  - "phát minh"
-  - "kỷ lục"
-  - "lịch sử thế giới"
+  - phát minh
+  - kỷ lục
+  - lịch sử thế giới
 sources:
-  - name: "Wikipedia (English) – ENIAC"
-    url: "https://en.wikipedia.org/wiki/ENIAC"
-  - name: "Wikipedia (English) – Vacuum tube"
-    url: "https://en.wikipedia.org/wiki/Vacuum_tube"
-  - name: "Wikipedia (English) – Jean Bartik"
-    url: "https://en.wikipedia.org/wiki/Jean_Bartik"
+  - name: Wikipedia (English) – ENIAC
+    url: https://en.wikipedia.org/wiki/ENIAC
+  - name: Wikipedia (English) – Vacuum tube
+    url: https://en.wikipedia.org/wiki/Vacuum_tube
+  - name: Wikipedia (English) – Jean Bartik
+    url: https://en.wikipedia.org/wiki/Jean_Bartik
+images:
+  - src: /images/eniac-chiec-may-tinh-nang-27-tan-mo-ra-thoi-dai-so/1.jpg
+    alt: Two pieces of ENIAC currently on display in the Moore School of Engineering and Applied Science, in room 100 of the Moore building.
+    author: The original uploader was TexasDex at English Wikipedia .
+    license: CC BY-SA 3.0
+    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:ENIAC_Penn1.jpg
+  - src: /images/eniac-chiec-may-tinh-nang-27-tan-mo-ra-thoi-dai-so/2.jpg
+    alt: ENIAC Capacitors/Kondensatoren
+    author: own picture
+    license: CC BY-SA 3.0
+    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:ENIAC_capacitors.jpg
+  - src: /images/eniac-chiec-may-tinh-nang-27-tan-mo-ra-thoi-dai-so/3.jpg
+    alt: '"U.S. Army Photo", from M.'
+    author: M. Weik
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:ENIAC-changing_a_tube.jpg
 ---
 
 Chiếc điện thoại trong túi bạn mạnh hơn hàng triệu lần so với **ENIAC** – nhưng không có ENIAC, có lẽ sẽ không có thế giới số như ngày nay. Ra mắt công chúng vào tháng **2/1946** tại Mỹ, ENIAC được xem là **máy tính điện tử đa năng đầu tiên** có thể lập trình lại để giải nhiều loại bài toán khác nhau.
@@ -24,6 +45,10 @@ Chiếc điện thoại trong túi bạn mạnh hơn hàng triệu lần so vớ
 Trong Thế chiến II, quân đội Mỹ cần tính các **bảng bắn pháo binh** – cho biết phải nâng nòng pháo bao nhiêu độ để bắn trúng mục tiêu ở từng khoảng cách, với từng loại đạn, gió và nhiệt độ. Mỗi bảng cần hàng nghìn phép tính, do đội ngũ "**máy tính người**" (thường là phụ nữ giỏi toán) làm bằng tay và máy tính cơ khí, mất rất nhiều thời gian.
 
 Năm **1943**, hai nhà khoa học **John Mauchly** và **J. Presper Eckert** ở Đại học Pennsylvania được giao chế tạo một cỗ máy điện tử để tăng tốc công việc này. ENIAC – viết tắt của *Electronic Numerical Integrator and Computer* – hoàn thành cuối năm **1945**, khi chiến tranh vừa kết thúc.
+
+<!-- auto-img -->
+<figure><img src="/images/eniac-chiec-may-tinh-nang-27-tan-mo-ra-thoi-dai-so/2.jpg" alt="ENIAC Capacitors/Kondensatoren" loading="lazy" /><figcaption>ENIAC Capacitors/Kondensatoren. <span class="credit">Ảnh: own picture / <a href="https://commons.wikimedia.org/wiki/File:ENIAC_capacitors.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Một "quái vật" chiếm cả căn phòng
 
@@ -35,6 +60,10 @@ Những con số về ENIAC thật ấn tượng:
 - Tiêu thụ khoảng **150 kW** điện.
 
 Đổi lại, ENIAC thực hiện được khoảng **5.000 phép cộng mỗi giây** – nhanh hơn hàng nghìn lần so với máy tính cơ khí thời đó. Một quỹ đạo đạn pháo mà con người phải tính mất hàng giờ, ENIAC giải trong khoảng **30 giây**.
+
+<!-- auto-img -->
+<figure><img src="/images/eniac-chiec-may-tinh-nang-27-tan-mo-ra-thoi-dai-so/3.jpg" alt="&quot;U.S. Army Photo&quot;, from M." loading="lazy" /><figcaption>&quot;U.S. Army Photo&quot;, from M. <span class="credit">Ảnh: M. Weik / <a href="https://commons.wikimedia.org/wiki/File:ENIAC-changing_a_tube.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Bóng đèn hỏng là chuyện thường ngày
 
