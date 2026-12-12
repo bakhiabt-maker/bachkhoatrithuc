@@ -2,13 +2,17 @@ import sys, json, subprocess, math, wave
 import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps
 sys.path.insert(0, "/tmp/work")
-from scripts import IMG, REEL_TITLE, LONG_TITLE
-
-MODE = sys.argv[1]            # reel | long
+from videos import BY_ID
+V = BY_ID[sys.argv[1]]
+VID = V["id"]
+MODE = V["kind"]
 OUT = sys.argv[2]
+IMG = V["images"]
+REEL_TITLE = V.get("hook", "")
+LONG_TITLE = V.get("title", "")
 FPS = 25
 W, H = (1080, 1920) if MODE == "reel" else (1920, 1080)
-items = json.load(open(f"/tmp/work/{MODE}.json"))
+items = json.load(open(f"/tmp/work/v/{VID}.json"))
 
 COBALT = (29, 63, 176); INK = (14, 27, 77); VERM = (240, 80, 47); SOFT = (220, 228, 255)
 F = lambda w, s: ImageFont.truetype(f"/tmp/fonts/BVP{w}.ttf", s)
@@ -105,11 +109,11 @@ def card(kind, text):
     bg = Image.new("RGB", (BW, BH), INK)
     g = Image.linear_gradient("L").resize((BW, BH)).rotate(0)
     bg = Image.composite(Image.new("RGB", (BW, BH), COBALT), bg, g.point(lambda v: 255 - v))
-    mars = Image.open(IMG["mars1"][0]).convert("RGB")
+    mars = Image.open(IMG[V.get("cover") or list(IMG)[0]][0]).convert("RGB")
     d = ImageDraw.Draw(bg)
     if MODE == "long":
         if kind in ("INTRO", "CH"):
-            m = mars.resize((int(BH * 0.95),) * 2, Image.LANCZOS)
+            m = ImageOps.fit(mars, (int(BH * 0.95),) * 2, Image.LANCZOS)
             mask = Image.new("L", m.size, 0); ImageDraw.Draw(mask).ellipse((0, 0) + m.size, fill=150 if kind == "INTRO" else 90)
             bg.paste(m, (BW - int(m.size[0] * 0.78), (BH - m.size[1]) // 2), mask)
         lg = logo(90 if kind != "OUTRO" else 150)
@@ -261,7 +265,7 @@ def shot_frame(si, t):
 XF = 0.6
 si = 0
 pipe = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", f"/tmp/work/{MODE}_video.mp4"], stdin=subprocess.PIPE)
+                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", f"/tmp/work/v/{VID}_video.mp4"], stdin=subprocess.PIPE)
 nf = int(TOTAL * FPS)
 for n in range(nf):
     t = n / FPS
@@ -288,24 +292,24 @@ for n in range(nf):
                     pass
                 fr.alpha_composite(im, (0, int(y)))
                 break
-    # fade in/out
-    if t < 0.5 or t > TOTAL - 0.8:
-        k = min(1, t / 0.5, (TOTAL - t) / 0.8)
+    # fade out only: first frame must be the title card (no black cover on FB/YouTube)
+    if t > TOTAL - 0.8:
+        k = min(1, (TOTAL - t) / 0.8)
         fr = Image.blend(Image.new("RGBA", (W, H), (0, 0, 0, 255)), fr, max(0, k))
     pipe.stdin.write(fr.convert("RGB").tobytes())
     if n % 250 == 0: print(f"{n}/{nf}", flush=True)
 pipe.stdin.close(); pipe.wait()
 
 # ---------- audio ----------
-SR = 22050
+SR = sf.info(items[0]["wav"]).samplerate
 voice = np.zeros(int((TOTAL + 1) * SR), dtype=np.float32)
 for it in items:
     a, sr = sf.read(it["wav"], dtype="float32"); assert sr == SR
     i = int(it["vstart"] * SR); voice[i:i + len(a)] += a
-sf.write(f"/tmp/work/{MODE}_voice.wav", voice[:int(TOTAL * SR)], SR)
-subprocess.run(["python3", "/tmp/work/music.py", str(TOTAL), MODE, f"/tmp/work/{MODE}_music.wav"], check=True)
+sf.write(f"/tmp/work/v/{VID}_voice.wav", voice[:int(TOTAL * SR)], SR)
+subprocess.run(["python3", "/tmp/work/music.py", str(TOTAL), MODE, f"/tmp/work/v/{VID}_music.wav", str(sum(map(ord, VID)))], check=True)
 mv = "0.55" if MODE == "reel" else "0.45"
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"/tmp/work/{MODE}_video.mp4", "-i", f"/tmp/work/{MODE}_voice.wav", "-i", f"/tmp/work/{MODE}_music.wav",
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"/tmp/work/v/{VID}_video.mp4", "-i", f"/tmp/work/v/{VID}_voice.wav", "-i", f"/tmp/work/v/{VID}_music.wav",
     "-filter_complex",
     f"[1:a]aresample=44100,aformat=channel_layouts=stereo,highpass=f=70,acompressor=threshold=0.1:ratio=3,asplit[v1][v2];"
     f"[2:a]aecho=0.8:0.6:70|140:0.25|0.15,volume={mv}[m];"
