@@ -17,6 +17,26 @@ sources:
     url: https://en.wikipedia.org/wiki/Robert_Hooke
   - name: Wikipedia (English) – Microscope
     url: https://en.wikipedia.org/wiki/Microscope
+images:
+  - src: /images/antonie-van-leeuwenhoek-nguoi-ban-vai-dau-tien-nhin-thay-vi-khuan/1.jpg
+    alt: Henry Baker published this drawing of a Leeuwenhoek in 1753.
+    author: en:Henry_Baker_(naturalist)
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Leeuwenhoek_microscope_drawn_by_Baker,_1753.jpg
+  - src: /images/antonie-van-leeuwenhoek-nguoi-ban-vai-dau-tien-nhin-thay-vi-khuan/2.jpg
+    alt: "Facsimile of the Leeuwenhoek microscope in Utrecht University Wellcome Images Keywords: Anthony van Leeuwenhoek; Microscopy"
+    author: Không rõ
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Facsimile_of_the_Leeuwenhoek_microscope_in_Utrecht_University_Wellcome_M0005632.jpg
+  - src: /images/antonie-van-leeuwenhoek-nguoi-ban-vai-dau-tien-nhin-thay-vi-khuan/3.png
+    alt: Leeuwenhoek microscope and capillary circulation
+    author: Unknown author Unknown author
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:PSM_V58_D588_Leeuwenhoek_microscope_and_capillary_circulation.png
 ---
 
 Thế kỷ 17, chẳng ai biết rằng trong một giọt nước ao, trên răng mỗi người hay trong một miếng thịt có hàng triệu sinh vật sống. Người đầu tiên tận mắt nhìn thấy chúng không phải giáo sư đại học, mà là một **thương nhân bán vải** ở thành phố Delft, Hà Lan: **Antonie van Leeuwenhoek** (1632–1723).
@@ -27,11 +47,19 @@ Thời đó, người buôn vải dùng **kính lúp** để đếm sợi chỉ 
 
 Khoảng năm 1665, nhà khoa học Anh **Robert Hooke** xuất bản cuốn sách **Micrographia** với những hình vẽ con bọ chét, mắt ruồi, và lát **bần (vỏ cây sồi)** dưới kính hiển vi. Hooke gọi các ô nhỏ trong bần là **"cell"**, từ đó có khái niệm **tế bào**. Nhiều nhà sử học cho rằng cuốn sách này đã truyền cảm hứng cho Leeuwenhoek.
 
+<!-- auto-img -->
+<figure><img src="/images/antonie-van-leeuwenhoek-nguoi-ban-vai-dau-tien-nhin-thay-vi-khuan/2.jpg" alt="Facsimile of the Leeuwenhoek microscope in Utrecht University Wellcome Images Keywords: Anthony van Leeuwenhoek; Microscopy" loading="lazy" /><figcaption>Facsimile of the Leeuwenhoek microscope in Utrecht University Wellcome Images Keywords: Anthony van Leeuwenhoek; Microscopy. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:Facsimile_of_the_Leeuwenhoek_microscope_in_Utrecht_University_Wellcome_M0005632.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Thấu kính nhỏ như hạt đậu
 
 Kính hiển vi của Hooke có nhiều thấu kính ghép lại, nhưng chất lượng kính thời đó kém khiến ảnh bị nhòe. Leeuwenhoek làm ngược lại: ông chế tạo kính hiển vi **chỉ có một thấu kính** duy nhất, nhỏ như **hạt đậu**, gắn giữa hai tấm kim loại nhỏ bằng lòng bàn tay. Mẫu vật được đặt trên một cây kim ngay trước thấu kính, người xem phải đưa sát mắt vào để nhìn.
 
 Nghe thì đơn giản, nhưng các thấu kính của ông phóng đại tới **khoảng 270 lần**, tốt hơn mọi kính hiển vi đương thời. Ông đã làm **hàng trăm** chiếc kính như vậy, và giữ kín bí quyết mài kính cho tới cuối đời.
+
+<!-- auto-img -->
+<figure><img src="/images/antonie-van-leeuwenhoek-nguoi-ban-vai-dau-tien-nhin-thay-vi-khuan/3.png" alt="Leeuwenhoek microscope and capillary circulation" loading="lazy" /><figcaption>Leeuwenhoek microscope and capillary circulation. <span class="credit">Ảnh: Unknown author Unknown author / <a href="https://commons.wikimedia.org/wiki/File:PSM_V58_D588_Leeuwenhoek_microscope_and_capillary_circulation.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## "Những con vật nhỏ" trong giọt nước
 

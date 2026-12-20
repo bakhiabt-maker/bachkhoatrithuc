@@ -17,6 +17,26 @@ sources:
     url: https://en.wikipedia.org/wiki/Period-luminosity_relation
   - name: Wikipedia (English) – Cosmic distance ladder
     url: https://en.wikipedia.org/wiki/Cosmic_distance_ladder
+images:
+  - src: /images/henrietta-leavitt-va-sao-cepheid-cay-thuoc-do-khoang-cach-toi-cac-thien-ha/1.jpg
+    alt: Photograph of the Harvard Computers , a group of women who worked under Edward Charles Pickering at the Harvard College Observatory.
+    author: Unknown author Unknown author
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Edward_Charles_Pickering%27s_Harem_13_May_1913.jpg
+  - src: /images/henrietta-leavitt-va-sao-cepheid-cay-thuoc-do-khoang-cach-toi-cac-thien-ha/2.jpg
+    alt: The group of Women Astronomical Computers at the Harvard College Observatory, who worked for the astronomer Edward Charles Pickering.
+    author: Harvard College Observatory
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Astronomer_Edward_Charles_Pickering%27s_Harvard_computers.jpg
+  - src: /images/henrietta-leavitt-va-sao-cepheid-cay-thuoc-do-khoang-cach-toi-cac-thien-ha/3.jpg
+    alt: A cross-generational group photo of the women who worked at Harvard.
+    author: Harvard University Archives
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Observatory_Women_photographic_group_portrait,_1925.jpg
 ---
 
 Nhìn lên bầu trời, ta thấy sao sáng và sao mờ. Nhưng một ngôi sao mờ có thể là sao yếu ở gần, cũng có thể là sao cực sáng ở rất xa. Suốt nhiều thế kỷ, các nhà thiên văn không có cách nào phân biệt hai trường hợp đó. Lời giải đến từ một người phụ nữ làm công việc đếm sao với mức lương khiêm tốn: **Henrietta Swan Leavitt**.
@@ -27,11 +47,19 @@ Cuối thế kỷ 19, Đài thiên văn Đại học Harvard thu được hàng 
 
 Leavitt (1868–1921) vào làm ở đây từ năm 1895. Bà được giao nghiên cứu các **sao biến quang**, những ngôi sao có độ sáng thay đổi theo thời gian, trong **Đám mây Magellan Nhỏ**, một thiên hà lùn nhìn thấy từ Nam bán cầu. Năm **1908**, bà công bố danh sách **1.777 sao biến quang** ở đó.
 
+<!-- auto-img -->
+<figure><img src="/images/henrietta-leavitt-va-sao-cepheid-cay-thuoc-do-khoang-cach-toi-cac-thien-ha/2.jpg" alt="The group of Women Astronomical Computers at the Harvard College Observatory, who worked for the astronomer Edward Charles Pickering." loading="lazy" /><figcaption>The group of Women Astronomical Computers at the Harvard College Observatory, who worked for the astronomer Edward Charles Pickering. <span class="credit">Ảnh: Harvard College Observatory / <a href="https://commons.wikimedia.org/wiki/File:Astronomer_Edward_Charles_Pickering%27s_Harvard_computers.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Phát hiện năm 1912
 
 Leavitt để ý một nhóm sao đặc biệt: **sao Cepheid**, được đặt theo tên ngôi sao **Delta Cephei** trong chòm Tiên Vương. Loại sao này phồng lên rồi co lại đều đặn như nhịp thở, khiến độ sáng tăng giảm theo một chu kỳ từ vài ngày tới vài tháng. Delta Cephei có chu kỳ khoảng **5,4 ngày**.
 
 Vì mọi sao trong Đám mây Magellan Nhỏ ở cách Trái Đất **gần như cùng một khoảng**, sự khác biệt về độ sáng biểu kiến giữa chúng phản ánh đúng sự khác biệt về độ sáng thật. Năm **1912**, khi phân tích 25 sao Cepheid, Leavitt nhận ra một quy luật đơn giản đến bất ngờ: **sao càng sáng thì chu kỳ nhấp nháy càng dài**. Quy luật này nay gọi là **quan hệ chu kỳ – độ sáng**, hay "định luật Leavitt".
+
+<!-- auto-img -->
+<figure><img src="/images/henrietta-leavitt-va-sao-cepheid-cay-thuoc-do-khoang-cach-toi-cac-thien-ha/3.jpg" alt="A cross-generational group photo of the women who worked at Harvard." loading="lazy" /><figcaption>A cross-generational group photo of the women who worked at Harvard. <span class="credit">Ảnh: Harvard University Archives / <a href="https://commons.wikimedia.org/wiki/File:Observatory_Women_photographic_group_portrait,_1925.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Từ quy luật thành cây thước
 
