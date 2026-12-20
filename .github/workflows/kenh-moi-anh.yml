@@ -1,0 +1,22 @@
+name: Ảnh thật cho video kênh mới
+on:
+  push:
+    branches: ['claude/**']
+    paths: ['data/kenh-moi/img-queries.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kenh-moi-anh
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/kenh-moi/fetch_images.py
+      - run: |
+          git config user.name "bktt-bot"; git config user.email "bot@bachkhoatrithuc.com"
+          git add media/kenh-moi/img
+          git commit -m "Ảnh thật cho video kênh mới" || exit 0
+          git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"
