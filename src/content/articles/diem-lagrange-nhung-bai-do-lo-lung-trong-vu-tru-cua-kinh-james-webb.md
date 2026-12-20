@@ -1,23 +1,45 @@
 ---
-title: "Điểm Lagrange: những \"bãi đỗ\" lơ lửng trong vũ trụ của kính James Webb"
-description: "Có 5 vị trí trong không gian nơi tàu vũ trụ có thể \"đứng yên\" tương đối so với Trái Đất và Mặt Trời. Đó là các điểm Lagrange."
+title: 'Điểm Lagrange: những "bãi đỗ" lơ lửng trong vũ trụ của kính James Webb'
+description: Có 5 vị trí trong không gian nơi tàu vũ trụ có thể "đứng yên" tương đối so với Trái Đất và Mặt Trời. Đó là các điểm Lagrange.
 date: 2026-12-23
 category: vu-tru
-imageQuery: "Lagrange points"
+imageQuery: Lagrange points
 tags:
-  - "thiên văn"
-  - "vật lý"
-  - "Hệ Mặt Trời"
-  - "vệ tinh"
+  - thiên văn
+  - vật lý
+  - Hệ Mặt Trời
+  - vệ tinh
 sources:
-  - name: "Wikipedia (English) – Lagrange point"
-    url: "https://en.wikipedia.org/wiki/Lagrange_point"
-  - name: "Wikipedia (English) – Joseph-Louis Lagrange"
-    url: "https://en.wikipedia.org/wiki/Joseph-Louis_Lagrange"
-  - name: "Wikipedia (English) – Jupiter trojan"
-    url: "https://en.wikipedia.org/wiki/Jupiter_trojan"
-  - name: "Wikipedia (English) – James Webb Space Telescope"
-    url: "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+  - name: Wikipedia (English) – Lagrange point
+    url: https://en.wikipedia.org/wiki/Lagrange_point
+  - name: Wikipedia (English) – Joseph-Louis Lagrange
+    url: https://en.wikipedia.org/wiki/Joseph-Louis_Lagrange
+  - name: Wikipedia (English) – Jupiter trojan
+    url: https://en.wikipedia.org/wiki/Jupiter_trojan
+  - name: Wikipedia (English) – James Webb Space Telescope
+    url: https://en.wikipedia.org/wiki/James_Webb_Space_Telescope
+images:
+  - src: /images/diem-lagrange-nhung-bai-do-lo-lung-trong-vu-tru-cua-kinh-james-webb/1.png
+    alt: Lagrange Points
+    author: European Space Agency
+    license: CC BY-SA 3.0 igo
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Lagrange_Points_ESA25064460.png
+  - src: /images/diem-lagrange-nhung-bai-do-lo-lung-trong-vu-tru-cua-kinh-james-webb/2.jpg
+    alt: Lagrange points are places in space where the gravitational forces of two massive bodies, such as the Sun and a planet, balance out, making
+    author: "NOIRLab/NSF/AURA/J. da Silva Acknowledgment: M. Zamani (NSF’s NOIRLab)"
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Earth-Sun_Lagrange_Points_(noirlab2205b).jpg
+  - src: /images/diem-lagrange-nhung-bai-do-lo-lung-trong-vu-tru-cua-kinh-james-webb/3.jpg
+    alt: Gaia is placed at L2.
+    author: Space Travel Blog / Rute Marta Jansone / Marie-Liis Aru
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Sun-Earth_Lagrange_points.jpg
 ---
 
 Kính viễn vọng không gian **James Webb** không bay quanh Trái Đất như Hubble. Nó được đưa tới một vị trí cách chúng ta khoảng **1,5 triệu km**, gấp khoảng bốn lần khoảng cách tới Mặt Trăng, và "neo" ở đó nhiều năm. Vị trí ấy là **điểm Lagrange L2**, một trong năm "bãi đỗ" đặc biệt mà lực hấp dẫn tạo ra trong không gian.
@@ -28,12 +50,20 @@ Hãy tưởng tượng hệ Mặt Trời – Trái Đất. Một vật nhỏ, nh
 
 Nhà toán học **Leonhard Euler** tìm ra ba điểm đầu tiên vào giữa thế kỷ 18. Năm **1772**, nhà toán học **Joseph-Louis Lagrange** tìm ra hai điểm còn lại. Năm điểm này mang tên ông: **L1, L2, L3, L4, L5**.
 
+<!-- auto-img -->
+<figure><img src="/images/diem-lagrange-nhung-bai-do-lo-lung-trong-vu-tru-cua-kinh-james-webb/2.jpg" alt="Lagrange points are places in space where the gravitational forces of two massive bodies, such as the Sun and a planet, balance out, making" loading="lazy" /><figcaption>Lagrange points are places in space where the gravitational forces of two massive bodies, such as the Sun and a planet, balance out, making. <span class="credit">Ảnh: NOIRLab/NSF/AURA/J. da Silva Acknowledgment: M. Zamani (NSF’s NOIRLab) / <a href="https://commons.wikimedia.org/wiki/File:Earth-Sun_Lagrange_Points_(noirlab2205b).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Năm điểm, năm vị trí
 
 - **L1**: nằm giữa Trái Đất và Mặt Trời, cách Trái Đất khoảng **1,5 triệu km**. Đây là nơi lý tưởng để quan sát Mặt Trời liên tục.
 - **L2**: nằm ở phía sau Trái Đất, ngược hướng Mặt Trời, cũng cách khoảng **1,5 triệu km**. Từ đây, Mặt Trời, Trái Đất và Mặt Trăng luôn ở cùng một phía.
 - **L3**: nằm ở **phía bên kia Mặt Trời**, đối diện Trái Đất, nơi ta không bao giờ nhìn thấy trực tiếp.
 - **L4 và L5**: nằm trên quỹ đạo Trái Đất, đi trước và đi sau Trái Đất **60 độ**, tạo với Mặt Trời và Trái Đất thành hai **tam giác đều**.
+
+<!-- auto-img -->
+<figure><img src="/images/diem-lagrange-nhung-bai-do-lo-lung-trong-vu-tru-cua-kinh-james-webb/3.jpg" alt="Gaia is placed at L2." loading="lazy" /><figcaption>Gaia is placed at L2. <span class="credit">Ảnh: Space Travel Blog / Rute Marta Jansone / Marie-Liis Aru / <a href="https://commons.wikimedia.org/wiki/File:Sun-Earth_Lagrange_points.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Vì sao kính James Webb chọn L2?
 

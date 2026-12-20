@@ -1,22 +1,43 @@
 ---
-title: "Que phát sáng hoạt động thế nào? Ánh sáng lạnh từ phản ứng hóa học"
-description: "Bẻ cong que, lắc nhẹ, que phát sáng rực rỡ mà không hề nóng. Bí mật nằm ở phát quang hóa học, họ hàng của ánh sáng đom đóm."
+title: Que phát sáng hoạt động thế nào? Ánh sáng lạnh từ phản ứng hóa học
+description: Bẻ cong que, lắc nhẹ, que phát sáng rực rỡ mà không hề nóng. Bí mật nằm ở phát quang hóa học, họ hàng của ánh sáng đom đóm.
 date: 2026-12-24
 category: khoa-hoc
-imageQuery: "Glow sticks"
+imageQuery: Glow sticks
 tags:
-  - "hóa học"
-  - "hỏi đáp vì sao"
-  - "ánh sáng"
+  - hóa học
+  - hỏi đáp vì sao
+  - ánh sáng
 sources:
-  - name: "Wikipedia (English) – Glow stick"
-    url: "https://en.wikipedia.org/wiki/Glow_stick"
-  - name: "Wikipedia (English) – Chemiluminescence"
-    url: "https://en.wikipedia.org/wiki/Chemiluminescence"
-  - name: "Wikipedia (English) – Peroxyoxalate"
-    url: "https://en.wikipedia.org/wiki/Peroxyoxalate"
-  - name: "Wikipedia (English) – Luminol"
-    url: "https://en.wikipedia.org/wiki/Luminol"
+  - name: Wikipedia (English) – Glow stick
+    url: https://en.wikipedia.org/wiki/Glow_stick
+  - name: Wikipedia (English) – Chemiluminescence
+    url: https://en.wikipedia.org/wiki/Chemiluminescence
+  - name: Wikipedia (English) – Peroxyoxalate
+    url: https://en.wikipedia.org/wiki/Peroxyoxalate
+  - name: Wikipedia (English) – Luminol
+    url: https://en.wikipedia.org/wiki/Luminol
+images:
+  - src: /images/que-phat-sang-hoat-dong-the-nao-anh-sang-lanh-tu-phan-ung-hoa-hoc/1.jpg
+    alt: Glow sticks on Baga beach at night
+    author: Slyronit
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Glow_sticks_on_Baga_beach_at_night.jpg
+  - src: /images/que-phat-sang-hoat-dong-the-nao-anh-sang-lanh-tu-phan-ung-hoa-hoc/2.jpg
+    alt: Chemical lights
+    author: Snow64 ( talk )
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Chemical-light01.jpg
+  - src: /images/que-phat-sang-hoat-dong-the-nao-anh-sang-lanh-tu-phan-ung-hoa-hoc/3.jpg
+    alt: Glow sticks
+    author: mark6mauno
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Glow_sticks_(7476630664).jpg
 ---
 
 Trong các buổi hòa nhạc, lễ hội hay đêm Trung thu, những chiếc **que phát sáng** xanh, hồng, vàng rực lên trong bóng tối. Chỉ cần **bẻ cong** và lắc nhẹ, que sáng suốt nhiều giờ mà không cần pin, không cần điện, và cầm trên tay cũng **không thấy nóng**. Đó là nhờ một hiện tượng gọi là **phát quang hóa học**.
@@ -30,6 +51,10 @@ Một que phát sáng gồm hai phần tách biệt:
 
 Khi ta bẻ cong que, ống thủy tinh bên trong vỡ ra. Hai dung dịch trộn vào nhau và phản ứng bắt đầu. Lớp nhựa dẻo bên ngoài giữ các mảnh thủy tinh không văng ra ngoài.
 
+<!-- auto-img -->
+<figure><img src="/images/que-phat-sang-hoat-dong-the-nao-anh-sang-lanh-tu-phan-ung-hoa-hoc/2.jpg" alt="Chemical lights" loading="lazy" /><figcaption>Chemical lights. <span class="credit">Ảnh: Snow64 ( talk ) / <a href="https://commons.wikimedia.org/wiki/File:Chemical-light01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Từ năng lượng hóa học tới ánh sáng
 
 Phản ứng diễn ra qua vài bước:
@@ -40,6 +65,10 @@ Phản ứng diễn ra qua vài bước:
 4. Khi electron rơi trở lại mức cũ, nó phát ra năng lượng dưới dạng **một hạt ánh sáng**.
 
 Điểm hay là **màu sắc phụ thuộc vào chất nhuộm**, không phụ thuộc vào phản ứng. Đổi chất nhuộm là có que màu xanh lá, đỏ, vàng hay xanh dương.
+
+<!-- auto-img -->
+<figure><img src="/images/que-phat-sang-hoat-dong-the-nao-anh-sang-lanh-tu-phan-ung-hoa-hoc/3.jpg" alt="Glow sticks" loading="lazy" /><figcaption>Glow sticks. <span class="credit">Ảnh: mark6mauno / <a href="https://commons.wikimedia.org/wiki/File:Glow_sticks_(7476630664).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## "Ánh sáng lạnh"
 

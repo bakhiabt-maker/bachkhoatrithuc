@@ -1,22 +1,43 @@
 ---
 title: "Chim sẻ Darwin: tiến hóa xảy ra ngay trước mắt các nhà khoa học"
-description: "Trên quần đảo Galápagos, hai nhà khoa học theo dõi chim sẻ suốt 40 năm và chứng kiến mỏ chim thay đổi chỉ sau một mùa hạn hán."
+description: Trên quần đảo Galápagos, hai nhà khoa học theo dõi chim sẻ suốt 40 năm và chứng kiến mỏ chim thay đổi chỉ sau một mùa hạn hán.
 date: 2026-12-24
 category: sinh-hoc
-imageQuery: "Darwin finches"
+imageQuery: Darwin finches
 tags:
-  - "động vật"
-  - "tiến hóa"
-  - "kỷ lục"
+  - động vật
+  - tiến hóa
+  - kỷ lục
 sources:
-  - name: "Wikipedia (English) – Darwin's finches"
-    url: "https://en.wikipedia.org/wiki/Darwin%27s_finches"
-  - name: "Wikipedia (English) – Peter and Rosemary Grant"
-    url: "https://en.wikipedia.org/wiki/Peter_and_Rosemary_Grant"
-  - name: "Wikipedia (English) – Medium ground finch"
-    url: "https://en.wikipedia.org/wiki/Medium_ground_finch"
-  - name: "Wikipedia (English) – Galápagos Islands"
-    url: "https://en.wikipedia.org/wiki/Galápagos_Islands"
+  - name: Wikipedia (English) – Darwin's finches
+    url: https://en.wikipedia.org/wiki/Darwin%27s_finches
+  - name: Wikipedia (English) – Peter and Rosemary Grant
+    url: https://en.wikipedia.org/wiki/Peter_and_Rosemary_Grant
+  - name: Wikipedia (English) – Medium ground finch
+    url: https://en.wikipedia.org/wiki/Medium_ground_finch
+  - name: Wikipedia (English) – Galápagos Islands
+    url: https://en.wikipedia.org/wiki/Galápagos_Islands
+images:
+  - src: /images/chim-se-darwin-tien-hoa-xay-ra-ngay-truoc-mat-cac-nha-khoa-hoc/1.jpg
+    alt: Darwin's finches in the Darwin museum in Moscow
+    author: Ctac
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Darwin%27s_finches_in_the_Darwin_museum_in_Moscow.jpg
+  - src: /images/chim-se-darwin-tien-hoa-xay-ra-ngay-truoc-mat-cac-nha-khoa-hoc/2.jpg
+    alt: Darwin's finches or Galapagos finches.
+    author: John Gould (14.Sep.1804 - 3.Feb.1881)
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Darwin%27s_finches_by_Gould.jpg
+  - src: /images/chim-se-darwin-tien-hoa-xay-ra-ngay-truoc-mat-cac-nha-khoa-hoc/3.jpg
+    alt: Darwin's Finches display, located in a Third-Level Wildlife Hall at the Denver Museum of Nature and Science
+    author: Avrand6
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Darwin%27s_Finches,_Denver_Museum_of_Nature_and_Science.jpg
 ---
 
 Nhắc đến tiến hóa, nhiều người nghĩ đó là quá trình kéo dài hàng triệu năm, không ai có thể tận mắt nhìn thấy. Nhưng trên một hòn đảo núi lửa nhỏ ở **quần đảo Galápagos**, hai nhà sinh học đã chứng kiến **chọn lọc tự nhiên** thay đổi một loài chim chỉ trong vài năm. Nhân vật chính là **chim sẻ Darwin**.
@@ -27,6 +48,10 @@ Quần đảo Galápagos nằm giữa Thái Bình Dương, cách bờ biển **E
 
 Về Anh, nhà điểu học **John Gould** chỉ ra rằng những con chim này thuộc **hơn chục loài khác nhau**, có họ hàng gần, khác biệt chủ yếu ở **hình dạng chiếc mỏ**. Phát hiện này góp phần giúp Darwin hình thành thuyết tiến hóa.
 
+<!-- auto-img -->
+<figure><img src="/images/chim-se-darwin-tien-hoa-xay-ra-ngay-truoc-mat-cac-nha-khoa-hoc/2.jpg" alt="Darwin's finches or Galapagos finches." loading="lazy" /><figcaption>Darwin's finches or Galapagos finches. <span class="credit">Ảnh: John Gould (14.Sep.1804 - 3.Feb.1881) / <a href="https://commons.wikimedia.org/wiki/File:Darwin%27s_finches_by_Gould.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Mỗi chiếc mỏ một nghề
 
 Ngày nay, các nhà khoa học công nhận khoảng **18 loài** chim sẻ Darwin. Thật ra chúng không phải chim sẻ thật mà thuộc họ chim tanager. Tất cả có lẽ tiến hóa từ **một nhóm tổ tiên** từ lục địa bay tới khoảng 2 triệu năm trước, rồi tỏa ra thích nghi với nhiều kiểu thức ăn:
@@ -35,6 +60,10 @@ Ngày nay, các nhà khoa học công nhận khoảng **18 loài** chim sẻ Dar
 - **Mỏ nhọn, mảnh** để bắt côn trùng.
 - Một loài dùng **cành cây hoặc gai xương rồng** như công cụ để khều sâu trong thân cây.
 - Một loài ở đảo xa còn được gọi là **chim sẻ ma cà rồng**, mổ vào da chim biển để uống máu.
+
+<!-- auto-img -->
+<figure><img src="/images/chim-se-darwin-tien-hoa-xay-ra-ngay-truoc-mat-cac-nha-khoa-hoc/3.jpg" alt="Darwin's Finches display, located in a Third-Level Wildlife Hall at the Denver Museum of Nature and Science" loading="lazy" /><figcaption>Darwin's Finches display, located in a Third-Level Wildlife Hall at the Denver Museum of Nature and Science. <span class="credit">Ảnh: Avrand6 / <a href="https://commons.wikimedia.org/wiki/File:Darwin%27s_Finches,_Denver_Museum_of_Nature_and_Science.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## 40 năm trên đảo Daphne Major
 

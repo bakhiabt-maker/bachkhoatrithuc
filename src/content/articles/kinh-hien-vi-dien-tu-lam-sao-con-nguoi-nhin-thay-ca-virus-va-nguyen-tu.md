@@ -1,22 +1,44 @@
 ---
 title: "Kính hiển vi điện tử: làm sao con người nhìn thấy cả virus và nguyên tử?"
-description: "Kính hiển vi thường bất lực trước những vật nhỏ hơn 0,2 micromet. Thay ánh sáng bằng chùm electron, các nhà khoa học đã nhìn tới cấp nguyên tử."
+description: Kính hiển vi thường bất lực trước những vật nhỏ hơn 0,2 micromet. Thay ánh sáng bằng chùm electron, các nhà khoa học đã nhìn tới cấp nguyên tử.
 date: 2026-12-21
 category: cong-nghe
-imageQuery: "Scanning electron microscope"
+imageQuery: Scanning electron microscope
 tags:
-  - "phát minh"
-  - "vật lý"
-  - "ánh sáng"
+  - phát minh
+  - vật lý
+  - ánh sáng
 sources:
-  - name: "Wikipedia (English) – Electron microscope"
-    url: "https://en.wikipedia.org/wiki/Electron_microscope"
-  - name: "Wikipedia (English) – Transmission electron microscopy"
-    url: "https://en.wikipedia.org/wiki/Transmission_electron_microscopy"
-  - name: "Wikipedia (English) – Scanning electron microscope"
-    url: "https://en.wikipedia.org/wiki/Scanning_electron_microscope"
-  - name: "Wikipedia (English) – Cryogenic electron microscopy"
-    url: "https://en.wikipedia.org/wiki/Cryogenic_electron_microscopy"
+  - name: Wikipedia (English) – Electron microscope
+    url: https://en.wikipedia.org/wiki/Electron_microscope
+  - name: Wikipedia (English) – Transmission electron microscopy
+    url: https://en.wikipedia.org/wiki/Transmission_electron_microscopy
+  - name: Wikipedia (English) – Scanning electron microscope
+    url: https://en.wikipedia.org/wiki/Scanning_electron_microscope
+  - name: Wikipedia (English) – Cryogenic electron microscopy
+    url: https://en.wikipedia.org/wiki/Cryogenic_electron_microscopy
+images:
+  - src: /images/kinh-hien-vi-dien-tu-lam-sao-con-nguoi-nhin-thay-ca-virus-va-nguyen-tu/1.jpg
+    alt: Novel Coronavirus SARS-CoV-2 ; This scanning electron microscope image shows SARS-CoV-2 (round gold objects) emerging from the surface of ce
+    author: National Institute of Allergy and Infectious Diseases (NIAID)
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:SARS-CoV-2_scanning_electron_microscope_image.jpg
+  - src: /images/kinh-hien-vi-dien-tu-lam-sao-con-nguoi-nhin-thay-ca-virus-va-nguyen-tu/2.jpg
+    alt: Laboratory of electron microscopy (scanning electrone microscope) at J.
+    author: Tadeáš Bednarz
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Scanning_electron_microscope_-_UFCH_JH_(2020)_01.jpg
+  - src: /images/kinh-hien-vi-dien-tu-lam-sao-con-nguoi-nhin-thay-ca-virus-va-nguyen-tu/3.jpg
+    alt: Perfectly tileable picture of the soft blue hexagonal compound eyes of Antarctic krill ommatidia, taken with an electron microscope.
+    author: Yitzilitt
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Large_tileable_plane_of_compound_eyes_under_electron_microscope.jpg
 ---
 
 Một con virus cúm có đường kính chỉ khoảng **0,1 micromet**, nhỏ hơn sợi tóc người cả nghìn lần. Dù dùng kính hiển vi quang học tốt nhất, ta cũng không thể nhìn rõ hình dạng của nó. Những bức ảnh virus, tinh thể hay con chip mà ta thấy trên báo đều đến từ một loại máy khác: **kính hiển vi điện tử**.
@@ -27,6 +49,10 @@ Kính hiển vi thường dùng ánh sáng nhìn thấy và thấu kính thủy 
 
 Muốn nhìn rõ hơn, cần một loại "ánh sáng" có bước sóng ngắn hơn nhiều.
 
+<!-- auto-img -->
+<figure><img src="/images/kinh-hien-vi-dien-tu-lam-sao-con-nguoi-nhin-thay-ca-virus-va-nguyen-tu/2.jpg" alt="Laboratory of electron microscopy (scanning electrone microscope) at J." loading="lazy" /><figcaption>Laboratory of electron microscopy (scanning electrone microscope) at J. <span class="credit">Ảnh: Tadeáš Bednarz / <a href="https://commons.wikimedia.org/wiki/File:Scanning_electron_microscope_-_UFCH_JH_(2020)_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Electron cũng là sóng
 
 Năm 1924, nhà vật lý **Louis de Broglie** đưa ra ý tưởng rằng hạt như **electron** cũng có tính chất sóng. Electron được tăng tốc càng mạnh thì bước sóng càng ngắn. Với điện áp 100.000 vôn, bước sóng của electron chỉ khoảng **0,004 nanomet**, ngắn hơn ánh sáng nhìn thấy khoảng **100.000 lần**.
@@ -34,6 +60,10 @@ Năm 1924, nhà vật lý **Louis de Broglie** đưa ra ý tưởng rằng hạt
 Electron mang điện, nên không cần thấu kính thủy tinh mà dùng **thấu kính từ**: những cuộn dây tạo từ trường để bẻ cong và hội tụ chùm electron.
 
 Năm **1931**, hai kỹ sư Đức **Ernst Ruska** và **Max Knoll** chế tạo nguyên mẫu kính hiển vi điện tử đầu tiên. Vài năm sau, máy của Ruska đã vượt qua độ phân giải của kính hiển vi quang học. Năm 1939, hãng Siemens bán ra chiếc máy thương mại đầu tiên. Ruska được trao **giải Nobel Vật lý năm 1986**, hơn nửa thế kỷ sau phát minh.
+
+<!-- auto-img -->
+<figure><img src="/images/kinh-hien-vi-dien-tu-lam-sao-con-nguoi-nhin-thay-ca-virus-va-nguyen-tu/3.jpg" alt="Perfectly tileable picture of the soft blue hexagonal compound eyes of Antarctic krill ommatidia, taken with an electron microscope." loading="lazy" /><figcaption>Perfectly tileable picture of the soft blue hexagonal compound eyes of Antarctic krill ommatidia, taken with an electron microscope. <span class="credit">Ảnh: Yitzilitt / <a href="https://commons.wikimedia.org/wiki/File:Large_tileable_plane_of_compound_eyes_under_electron_microscope.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Hai kiểu "nhìn" chính
 
