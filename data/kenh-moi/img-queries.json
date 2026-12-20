@@ -260,5 +260,73 @@
  "b-banknotes": [
   "Vietnamese dong banknotes",
   "banknotes money cash"
+ ],
+ "pacioli": [
+  "Luca Pacioli portrait",
+  "Luca Pacioli"
+ ],
+ "coins-stack": [
+  "stacked coins",
+  "coins stack growth"
+ ],
+ "supermarket": [
+  "supermarket shelves prices",
+  "price tags supermarket"
+ ],
+ "bank": [
+  "bank building Vietnam",
+  "bank interior counter"
+ ],
+ "sale-sign": [
+  "sale sign shop window",
+  "discount sign store"
+ ],
+ "mall": [
+  "shopping mall interior",
+  "shopping centre atrium"
+ ],
+ "popcorn": [
+  "popcorn cinema",
+  "popcorn bucket"
+ ],
+ "cinema": [
+  "cinema seats audience",
+  "movie theater interior"
+ ],
+ "buffet": [
+  "buffet food restaurant",
+  "buffet table"
+ ],
+ "credit-card": [
+  "credit card payment terminal",
+  "credit cards"
+ ],
+ "cash": [
+  "paying with cash hand banknotes",
+  "cash payment"
+ ],
+ "red-envelope": [
+  "red envelope lunar new year",
+  "hongbao red packet"
+ ],
+ "kahneman": [
+  "Daniel Kahneman"
+ ],
+ "thaler": [
+  "Richard Thaler economist"
+ ],
+ "ariely": [
+  "Dan Ariely"
+ ],
+ "cart": [
+  "shopping cart supermarket",
+  "shopping trolley"
+ ],
+ "newsstand": [
+  "newsstand magazines",
+  "magazine stand"
+ ],
+ "hourglass": [
+  "hourglass sand timer"
  ]
 }
