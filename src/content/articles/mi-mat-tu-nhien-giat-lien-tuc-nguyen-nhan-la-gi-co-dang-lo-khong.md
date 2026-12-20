@@ -3,7 +3,7 @@ title: "Mí mắt tự nhiên giật liên tục: nguyên nhân là gì, có đ�
 description: Mí mắt giật vài giây rồi lại giật, kéo dài cả tuần. Đa số là lành tính do căng thẳng, thiếu ngủ, cà phê. Khi nào cần gặp bác sĩ?
 date: 2026-12-25
 category: suc-khoe
-imageQuery: Eyelid
+imageQuery: Person rubbing eyes computer
 tags:
   - cơ thể người
   - sức khỏe
@@ -18,28 +18,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Hemifacial_spasm
   - name: Wikipedia (English) – Orbicularis oculi muscle
     url: https://en.wikipedia.org/wiki/Orbicularis_oculi_muscle
-images:
-  - src: /images/mi-mat-tu-nhien-giat-lien-tuc-nguyen-nhan-la-gi-co-dang-lo-khong/1.jpg
-    alt: Greater rhea head with eyes closed; Zoo African Safari (Plaisance-du-Touch)
-    author: Vincent Lamy
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Greater_rhea_eyelid.jpg
-  - src: /images/mi-mat-tu-nhien-giat-lien-tuc-nguyen-nhan-la-gi-co-dang-lo-khong/2.jpg
-    alt: Anterior view of an Asian male human eye, with eyelid pulled open showing eyelashes and meibomian glands.
-    author: Rapidreflex
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Human_eye_with_eyelid_pulled_open,_anterior_view.jpg
-  - src: /images/mi-mat-tu-nhien-giat-lien-tuc-nguyen-nhan-la-gi-co-dang-lo-khong/3.jpg
-    alt: Plastic surgery for teens, advertisement in Tokyo urban train.
-    author: Syced
-    license: CC0
-    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Plastic_surgery_for_teens,_advertisement_in_Tokyo_urban_train.jpg
 ---
 
 Đang làm việc, bỗng **mí mắt dưới** (hoặc mí trên) **giật giật** liên hồi. Người khác nhìn vào thường chẳng thấy gì, nhưng ta cảm nhận rõ từng nhịp rung. Dân gian có câu "giật mắt trái" hay "giật mắt phải" để đoán điềm lành dữ. Thực ra, khoa học có lời giải thích đơn giản hơn nhiều.
@@ -55,9 +33,6 @@ Quanh mắt có một cơ hình vòng gọi là **cơ vòng mi**, giúp ta nhắ
 - Có thể kéo dài **vài ngày tới vài tuần**, rồi **tự hết**.
 - Không đau, không ảnh hưởng thị lực.
 
-<!-- auto-img -->
-<figure><img src="/images/mi-mat-tu-nhien-giat-lien-tuc-nguyen-nhan-la-gi-co-dang-lo-khong/2.jpg" alt="Anterior view of an Asian male human eye, with eyelid pulled open showing eyelashes and meibomian glands." loading="lazy" /><figcaption>Anterior view of an Asian male human eye, with eyelid pulled open showing eyelashes and meibomian glands. <span class="credit">Ảnh: Rapidreflex / <a href="https://commons.wikimedia.org/wiki/File:Human_eye_with_eyelid_pulled_open,_anterior_view.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Những "thủ phạm" quen thuộc
 
@@ -69,9 +44,6 @@ Nguyên nhân chính xác chưa được hiểu rõ, nhưng giật mí mắt th�
 - **Mỏi mắt** do nhìn màn hình máy tính, điện thoại quá lâu.
 - **Khô mắt**, kích ứng mắt, dị ứng.
 
-<!-- auto-img -->
-<figure><img src="/images/mi-mat-tu-nhien-giat-lien-tuc-nguyen-nhan-la-gi-co-dang-lo-khong/3.jpg" alt="Plastic surgery for teens, advertisement in Tokyo urban train." loading="lazy" /><figcaption>Plastic surgery for teens, advertisement in Tokyo urban train. <span class="credit">Ảnh: Syced / <a href="https://commons.wikimedia.org/wiki/File:Plastic_surgery_for_teens,_advertisement_in_Tokyo_urban_train.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Làm sao cho đỡ?
 

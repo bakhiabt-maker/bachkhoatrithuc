@@ -20,20 +20,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Rayleigh_scattering
 images:
   - src: /images/hieu-ung-tyndall-vi-sao-ta-nhin-thay-cot-sang-xuyen-qua-suong-mu-va-khoi-bui/1.jpg
-    alt: Sunbeams trough the fog and the tree gives nice rainboweffects
+    alt: "Những tia nắng xuyên qua tán cây trong sương: các giọt nước li ti tán xạ ánh sáng làm hiện rõ đường đi của tia sáng"
     author: Henk Monster
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Sunbeams_trough_the_fog_and_the_tree_gives_nice_rainboweffects_-_panoramio.jpg
   - src: /images/hieu-ung-tyndall-vi-sao-ta-nhin-thay-cot-sang-xuyen-qua-suong-mu-va-khoi-bui/2.jpg
-    alt: "NPS / Emily Hassell Alt text: A sunbeam illuminates a field of Joshua trees against a gray misty sky with Queen Mountain in the background."
+    alt: Một cột nắng chiếu xuống cánh đồng trong không khí mờ sương
     author: Joshua Tree National Park
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Mist_and_sunbeams_over_Queen_Valley_(51053338042).jpg
   - src: /images/hieu-ung-tyndall-vi-sao-ta-nhin-thay-cot-sang-xuyen-qua-suong-mu-va-khoi-bui/3.jpeg
-    alt: "500px provided description: I took this picture under a bridge at Amsterdam on a foggy but dry day."
+    alt: Ánh đèn hiện thành từng luồng trong ngày sương mù dưới gầm cầu
     author: Nicolas Fischer
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0
@@ -49,8 +49,9 @@ Ta chỉ thấy một vật khi ánh sáng từ vật đó **đi vào mắt**. M
 
 Nhà vật lý người Ireland **John Tyndall** đã nghiên cứu kỹ hiện tượng này vào những năm **1860**, khi chiếu ánh sáng qua các hỗn hợp có hạt lơ lửng. Hiện tượng được đặt theo tên ông.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hieu-ung-tyndall-vi-sao-ta-nhin-thay-cot-sang-xuyen-qua-suong-mu-va-khoi-bui/2.jpg" alt="NPS / Emily Hassell Alt text: A sunbeam illuminates a field of Joshua trees against a gray misty sky with Queen Mountain in the background." loading="lazy" /><figcaption>NPS / Emily Hassell Alt text: A sunbeam illuminates a field of Joshua trees against a gray misty sky with Queen Mountain in the background. <span class="credit">Ảnh: Joshua Tree National Park / <a href="https://commons.wikimedia.org/wiki/File:Mist_and_sunbeams_over_Queen_Valley_(51053338042).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/hieu-ung-tyndall-vi-sao-ta-nhin-thay-cot-sang-xuyen-qua-suong-mu-va-khoi-bui/2.jpg" alt="Một cột nắng chiếu xuống cánh đồng trong không khí mờ sương" loading="lazy" /><figcaption>Một cột nắng chiếu xuống cánh đồng trong không khí mờ sương. <span class="credit">Ảnh: Joshua Tree National Park / <a href="https://commons.wikimedia.org/wiki/File:Mist_and_sunbeams_over_Queen_Valley_(51053338042).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Dung dịch thật và chất keo
@@ -62,8 +63,9 @@ Hiệu ứng Tyndall là cách đơn giản để phân biệt hai loại hỗn 
 
 Đây là thí nghiệm quen thuộc trong giờ hóa học: chiếu đèn pin hay bút laser qua hai cốc nước trông giống hệt nhau, cốc nào hiện vệt sáng thì đó là hệ keo.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hieu-ung-tyndall-vi-sao-ta-nhin-thay-cot-sang-xuyen-qua-suong-mu-va-khoi-bui/3.jpeg" alt="500px provided description: I took this picture under a bridge at Amsterdam on a foggy but dry day." loading="lazy" /><figcaption>500px provided description: I took this picture under a bridge at Amsterdam on a foggy but dry day. <span class="credit">Ảnh: Nicolas Fischer / <a href="https://commons.wikimedia.org/wiki/File:Sunbeams_Under_The_Bridge_(144210863).jpeg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<figure><img src="/images/hieu-ung-tyndall-vi-sao-ta-nhin-thay-cot-sang-xuyen-qua-suong-mu-va-khoi-bui/3.jpeg" alt="Ánh đèn hiện thành từng luồng trong ngày sương mù dưới gầm cầu" loading="lazy" /><figcaption>Ánh đèn hiện thành từng luồng trong ngày sương mù dưới gầm cầu. <span class="credit">Ảnh: Nicolas Fischer / <a href="https://commons.wikimedia.org/wiki/File:Sunbeams_Under_The_Bridge_(144210863).jpeg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao nước pha chút sữa lại ánh xanh?
