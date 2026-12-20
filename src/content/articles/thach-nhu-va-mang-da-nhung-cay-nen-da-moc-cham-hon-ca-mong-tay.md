@@ -17,6 +17,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Speleothem
   - name: Wikipedia (English) – Karst
     url: https://en.wikipedia.org/wiki/Karst
+images:
+  - src: /images/thach-nhu-va-mang-da-nhung-cay-nen-da-moc-cham-hon-ca-mong-tay/1.jpg
+    alt: Stalagtites in the Teufelshoehle near Pottenstein/Germany
+    author: Magnus Gertkemper
+    license: CC BY-SA 2.0 de
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0/de/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Teufelshoehle2.jpg
+  - src: /images/thach-nhu-va-mang-da-nhung-cay-nen-da-moc-cham-hon-ca-mong-tay/2.jpg
+    alt: Description of stalactite and stalagmite formation in the Fairy cave chamber
+    author: Cerevisae
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Description_of_stalactite_and_stalagmite_formation_in_the_Fairy_cave_chamber.jpg
+  - src: /images/thach-nhu-va-mang-da-nhung-cay-nen-da-moc-cham-hon-ca-mong-tay/3.jpg
+    alt: Quackenschloß cave near Engelhardsberg in Franconian Switzerland
+    author: Ermell
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Quackenschloss_mit_Eiszapfen_2140120_HDR-2.jpg
 ---
 
 Bước vào những hang động như **Phong Nha**, **Thiên Đường** hay các hang ở **vịnh Hạ Long**, ta thấy những khối đá rủ xuống từ trần như rèm, những cột đá mọc từ nền như cây nến khổng lồ. Chúng được gọi chung là **thạch nhũ**. Mỗi khối đá ấy được tạo nên từ những giọt nước nhỏ, qua hàng nghìn, thậm chí hàng chục nghìn năm.
@@ -27,11 +49,19 @@ Nước mưa khi rơi qua không khí và thấm qua lớp đất mùn sẽ hòa
 
 Đây cũng là quá trình đục khoét nên chính các hang động và địa hình **karst** với núi đá vôi lởm chởm.
 
+<!-- auto-img -->
+<figure><img src="/images/thach-nhu-va-mang-da-nhung-cay-nen-da-moc-cham-hon-ca-mong-tay/2.jpg" alt="Description of stalactite and stalagmite formation in the Fairy cave chamber" loading="lazy" /><figcaption>Description of stalactite and stalagmite formation in the Fairy cave chamber. <span class="credit">Ảnh: Cerevisae / <a href="https://commons.wikimedia.org/wiki/File:Description_of_stalactite_and_stalagmite_formation_in_the_Fairy_cave_chamber.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Giọt nước "để lại" khoáng chất
 
 Khi giọt nước thấm qua khe nứt và chảy ra trần hang, nó gặp không khí trong hang có **ít CO₂ hơn** trong đất. Khí CO₂ thoát ra khỏi giọt nước, giống như khi mở chai nước có ga. Mất CO₂, nước không giữ nổi canxi nữa, và một lớp **canxit** (một dạng tinh thể của canxi cacbonat) mỏng như sợi tóc kết tủa lại.
 
 Phản ứng có thể tóm gọn: Ca(HCO₃)₂ → CaCO₃ + H₂O + CO₂.
+
+<!-- auto-img -->
+<figure><img src="/images/thach-nhu-va-mang-da-nhung-cay-nen-da-moc-cham-hon-ca-mong-tay/3.jpg" alt="Quackenschloß cave near Engelhardsberg in Franconian Switzerland" loading="lazy" /><figcaption>Quackenschloß cave near Engelhardsberg in Franconian Switzerland. <span class="credit">Ảnh: Ermell / <a href="https://commons.wikimedia.org/wiki/File:Quackenschloss_mit_Eiszapfen_2140120_HDR-2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Nhũ đá, măng đá và cột đá
 
