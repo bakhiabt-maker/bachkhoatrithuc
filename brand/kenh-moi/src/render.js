@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');const pages=require('/tmp/brand4/pages.json');
+(async()=>{const b=await chromium.launch();for(const k in pages)for(const [p,w,h] of pages[k]){const pg=await b.newPage({viewport:{width:w,height:h}});await pg.goto('file:///tmp/brand4/out/'+k+'/'+p+'.html');await pg.evaluate(()=>document.fonts.ready);await pg.waitForTimeout(300);await pg.screenshot({path:'/tmp/brand4/out/'+k+'/'+p+'.png',omitBackground:p==='watermark'});await pg.close();}await b.close();})();

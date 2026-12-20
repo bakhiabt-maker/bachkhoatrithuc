@@ -1,0 +1,42 @@
+{
+ "hieu-doi": {
+  "name": "Hiểu Đời",
+  "tag": "HIỂU THÊM · SỐNG KHÉO HƠN",
+  "topics": "Kỹ năng sống · Bài học xã hội · Kiến thức thực tế",
+  "bg1": "#14684F",
+  "bg2": "#0A2E24",
+  "acc": "#F4B63F",
+  "soft": "#FFE3A3",
+  "base": "#0F4C3A"
+ },
+ "doi-co-gi-hay": {
+  "name": "Đời Có Gì Hay",
+  "tag": "KHÁM PHÁ · ĐỜI SỐNG QUANH TA",
+  "topics": "Chuyện lạ · Phong tục · Ẩm thực · Thế giới quanh ta",
+  "bg1": "#4A1F5C",
+  "bg2": "#1E0F2B",
+  "acc": "#FF5A36",
+  "soft": "#FFD23F",
+  "base": "#2B1640"
+ },
+ "mot-chut-tri-thuc": {
+  "name": "Một Chút Tri Thức",
+  "tag": "MỖI NGÀY · MỘT CHÚT HIỂU BIẾT",
+  "topics": "Khoa học · Lịch sử · Địa lý · Hỏi đáp phổ thông",
+  "bg1": "#5B2EDB",
+  "bg2": "#1A1240",
+  "acc": "#3EE0B5",
+  "soft": "#B9F5E4",
+  "base": "#5B2EDB"
+ },
+ "mo-mang": {
+  "name": "Mở Mang",
+  "tag": "MỖI TẬP · MỘT CHÂN TRỜI",
+  "topics": "Chuyên đề · Phân tích · Bình luận có tư liệu",
+  "bg1": "#0B7A75",
+  "bg2": "#062F3A",
+  "acc": "#FFB020",
+  "soft": "#FFE2A6",
+  "base": "#0B5D66"
+ }
+}
