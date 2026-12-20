@@ -19,9 +19,14 @@ for key, queries in Q.items():
     for q in queries:
         p = {"action": "query", "generator": "search", "gsrsearch": f"filetype:bitmap {q}", "gsrnamespace": 6, "gsrlimit": 12,
              "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1600, "format": "json"}
-        raw = get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p))
-        if not raw: continue
-        pages = sorted(json.loads(raw).get("query", {}).get("pages", {}).values(), key=lambda x: x.get("index", 99))
+        js = {}
+        for t in range(3):
+            raw = get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p))
+            js = json.loads(raw) if raw else {}
+            if "query" in js or ("error" not in js and raw): break
+            print("api-retry", key, q, (raw or b"")[:150]); time.sleep(15 * (t + 1))
+        pages = sorted(js.get("query", {}).get("pages", {}).values(), key=lambda x: x.get("index", 99))
+        print("search", key, q, len(pages))
         for pg in pages:
             ii = pg["imageinfo"][0]; m = ii.get("extmetadata", {})
             lic = strip(m.get("LicenseShortName", {}).get("value", ""))

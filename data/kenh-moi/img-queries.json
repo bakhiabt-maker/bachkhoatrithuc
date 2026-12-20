@@ -271,7 +271,8 @@
  ],
  "supermarket": [
   "supermarket",
-  "grocery store"
+  "grocery store",
+  "supermarket aisle"
  ],
  "bank": [
   "bank building Vietnam",
@@ -279,18 +280,21 @@
  ],
  "sale-sign": [
   "sale",
-  "clearance sale"
+  "clearance sale",
+  "sale sign"
  ],
  "mall": [
   "shopping mall interior",
   "shopping centre atrium"
  ],
  "popcorn": [
-  "popcorn"
+  "popcorn",
+  "popcorn bowl"
  ],
  "cinema": [
   "cinema",
-  "movie theater"
+  "movie theater",
+  "cinema hall"
  ],
  "buffet": [
   "buffet food restaurant",
@@ -298,7 +302,8 @@
  ],
  "credit-card": [
   "credit card",
-  "payment terminal"
+  "payment terminal",
+  "credit cards"
  ],
  "cash": [
   "paying with cash hand banknotes",
@@ -306,7 +311,8 @@
  ],
  "red-envelope": [
   "hongbao",
-  "red envelope"
+  "red envelope",
+  "lì xì"
  ],
  "kahneman": [
   "Kahneman"
@@ -315,17 +321,20 @@
   "Richard Thaler"
  ],
  "ariely": [
-  "Ariely"
+  "Ariely",
+  "Dan Ariely"
  ],
  "cart": [
   "shopping cart",
-  "trolley supermarket"
+  "trolley supermarket",
+  "shopping trolley"
  ],
  "newsstand": [
   "newsstand magazines",
   "magazine stand"
  ],
  "hourglass": [
-  "hourglass"
+  "hourglass",
+  "sand timer"
  ]
 }
