@@ -1,6 +1,6 @@
 import sys, json, subprocess, os, math
 sys.path.insert(0, "/tmp/nk")
-from scripts import BY_ID, CH
+from scripts import BY_ID, CH, IMGS
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import numpy as np, soundfile as sf
 B = json.load(open("/home/user/bachkhoatrithuc/brand/kenh-moi/src/brand.json"))
@@ -11,6 +11,26 @@ hx = lambda h: tuple(int(h[i:i+2], 16) for i in (1, 3, 5))
 BG1, BG2, ACC, SOFT = hx(c["bg1"]), hx(c["bg2"]), hx(c["acc"]), hx(c["soft"])
 MARK = Image.open(f"/home/user/bachkhoatrithuc/brand/kenh-moi/{V['ch']}/watermark.png").convert("RGBA")
 items = json.load(open(f"/tmp/nk/a/{vid}.json"))
+from PIL import ImageOps
+IMGD = "/home/user/bachkhoatrithuc/media/kenh-moi/img"; CRED = json.load(open(IMGD + "/credits.json"))
+KEYS = IMGS[vid]
+def photo(i):
+    k = KEYS[i]; im = Image.open(f"{IMGD}/{k}.jpg").convert("RGB"); c_ = CRED[k]
+    return im, f"Ảnh: {c_['artist']} / Wikimedia Commons, {c_['license']}"
+def rounded(im, r):
+    m = Image.new("L", im.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, im.size[0]-1, im.size[1]-1), r, fill=255)
+    im = im.convert("RGBA"); im.putalpha(m); return im
+def credit_text(d, xy, txt, anchor="la", size=22):
+    f = F("Medium", size)
+    while f.getlength(txt) > (W - 120) and len(txt) > 20: txt = txt[:-4] + "…"
+    d.text(xy, txt, font=f, fill=(255, 255, 255, 190), anchor=anchor)
+def photo_bg(i, dark=0.55):
+    im, cr = photo(i); bg = ImageOps.fit(im, (W, H), Image.LANCZOS).convert("RGBA")
+    shade = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(shade)
+    for y in range(H):
+        a = int(255 * (dark * 0.6 + dark * 0.8 * (y / H)))
+        sd.line([(0, y), (W, y)], fill=(*BG2, min(a, 235)))
+    return Image.alpha_composite(bg, shade), cr
 def background():
     y, x = np.mgrid[0:H, 0:W]; t = ((x / W) + (y / H)) / 2
     img = (np.array(BG1)[None, None] * (1 - t[..., None]) + np.array(BG2)[None, None] * t[..., None])
@@ -47,7 +67,8 @@ def footer(im, k, n):
     d.rounded_rectangle((x0, y - 4, x1, y + 4), 4, fill=(255, 255, 255, 50))
     d.rounded_rectangle((x0, y - 4, x0 + (x1 - x0) * k / n, y + 4), 4, fill=ACC)
 def title_card():
-    im = BG.copy(); header(im); d = ImageDraw.Draw(im)
+    im, cr = photo_bg(0, 0.85); header(im); d = ImageDraw.Draw(im)
+    credit_text(d, (60, H - 50), cr)
     maxw = W - 140 if not LONG else 1500; paras = V["hook"].upper().split("\n"); f = F("ExtraBold", 112)
     lines = []; acc_from = 0
     for pi, p in enumerate(paras):
@@ -56,14 +77,25 @@ def title_card():
     lh = f.size * 1.3
     top = H / 2 - len(lines) * lh / 2 - (40 if not LONG else 20)
     for i, l in enumerate(lines):
-        d.text((W / 2, top + i * lh), l, font=f, fill="white" if i < acc_from else ACC, anchor="mt")
+        d.text((W / 2, top + i * lh), l, font=f, fill="white" if i < acc_from else ACC, anchor="mt", stroke_width=6, stroke_fill=BG2)
     y = top + len(lines) * lh + 40
     d.rounded_rectangle((W / 2 - 80, y, W / 2 + 80, y + 12), 6, fill=ACC)
-    m = MARK.resize((220, 220), Image.LANCZOS) if not LONG else None
-    if m: im.alpha_composite(m, (W // 2 - 110, int(top) - 290))
     return im
 def slide(it, k, n, end=False):
-    im = BG.copy(); header(im); d = ImageDraw.Draw(im)
+    if end:
+        im, cr = photo_bg(k, 0.7)
+    else:
+        im = BG.copy(); ph, cr = photo(k)
+        if LONG:
+            pw = 860; p = ImageOps.fit(ph, (pw, H), Image.LANCZOS).convert("RGBA")
+            fade = Image.new("L", (pw, H), 255); fd = ImageDraw.Draw(fade)
+            for x in range(pw - 220, pw): fd.line([(x, 0), (x, H)], fill=int(255 * (pw - x) / 220))
+            p.putalpha(fade); im.alpha_composite(p, (0, 0))
+        else:
+            p = rounded(ImageOps.fit(ph, (960, 640), Image.LANCZOS), 36); im.alpha_composite(p, (60, 210))
+    header(im); d = ImageDraw.Draw(im)
+    if LONG: credit_text(d, (30, H - 70), cr, size=20)
+    else: credit_text(d, (W // 2, 870), cr, anchor="mt", size=24)
     if end:
         m = MARK.resize((300, 300) if not LONG else (240, 240), Image.LANCZOS)
         im.alpha_composite(m, (W // 2 - m.size[0] // 2, H // 2 - m.size[1] - 40))
@@ -73,17 +105,17 @@ def slide(it, k, n, end=False):
     big = it["big"]; f = F("Bold", 62 if not LONG else 56)
     if LONG:
         fb = F("ExtraBold", 150 if len(big) <= 6 else 104)
-        while fb.getlength(big) > 640 and fb.size > 60: fb = F("ExtraBold", fb.size - 6)
-        ls = wrap(it["text"], f, 1020); lh = f.size * 1.38; th = len(ls) * lh
-        d.text((380, H / 2), big, font=fb, fill=ACC, anchor="mm")
-        d.line([(730, H / 2 - th / 2 - 10), (730, H / 2 + th / 2 + 10)], fill=(255, 255, 255, 80), width=4)
-        for i, l in enumerate(ls): d.text((790, H / 2 - th / 2 + i * lh), l, font=f, fill="white")
+        while fb.getlength(big) > 900 and fb.size > 60: fb = F("ExtraBold", fb.size - 6)
+        ls = wrap(it["text"], f, 900); lh = f.size * 1.38; th = len(ls) * lh
+        top = H / 2 - (th + fb.size + 40) / 2
+        d.text((900, top), big, font=fb, fill=ACC, anchor="lt")
+        for i, l in enumerate(ls): d.text((900, top + fb.size + 50 + i * lh), l, font=f, fill="white")
     else:
         fb = F("ExtraBold", 170)
         while fb.getlength(big) > W - 160 and fb.size > 60: fb = F("ExtraBold", fb.size - 8)
         ls = wrap(it["text"], f, W - 220); lh = f.size * 1.36; th = len(ls) * lh
-        y0 = 760; d.text((W / 2, y0), big, font=fb, fill=ACC, anchor="mm")
-        cy = y0 + 150; card = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cd = ImageDraw.Draw(card)
+        y0 = 1010; d.text((W / 2, y0), big, font=fb, fill=ACC, anchor="mm")
+        cy = y0 + 130; card = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cd = ImageDraw.Draw(card)
         cd.rounded_rectangle((70, cy, W - 70, cy + th + 90), 36, fill=(0, 0, 0, 70)); im.alpha_composite(card); d = ImageDraw.Draw(im)
         for i, l in enumerate(ls): d.text((W / 2, cy + 45 + i * lh), l, font=f, fill="white", anchor="mt")
     footer(im, k, n); return im

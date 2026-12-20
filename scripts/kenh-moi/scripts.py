@@ -65,3 +65,11 @@ add(id="hd-l1221", ch="hieu-doi", kind="long", date="2026-12-21", time="20:00", 
  ("TÓM LẠI", "Tiền bạc, lắng nghe, thời gian, sơ cứu, phản biện, chăm sóc bản thân và đàm phán. Bạn thấy mình cần rèn kỹ năng nào nhất? Hãy để lại bình luận nhé.", None),
  ])
 BY_ID = {v["id"]: v for v in V}
+# Ảnh thật cho từng cảnh (khóa ảnh trong media/kenh-moi/img, "_1" = ảnh chọn); phần tử đầu = thẻ tiêu đề
+IMGS = {
+ "hd-s1221": ["stopwatch_1", "stopwatch_1", "todo_1", "dishes_3", "shoes2_2", "reading2_2", "jogging_2", "shoes2_2"],
+ "hd-s1222": ["wallet_1", "wallet_1", "vendor2_2", "coffee2_1", "piggybank_1", "warren_2", "calc2_1", "piggybank_1"],
+ "hd-l1221": ["classroom_3", "classroom_3", "wallet_1", "notebook_3", "piggybank_1", "listening_2", "listening_3", "handshake_1",
+              "clock_1", "eisenhower_1", "jogging_2", "firstaid2_1", "ambulance2_2", "cpr_2", "heimlich_3", "newspapers_1", "smartphone_1",
+              "thinking_2", "cooking_3", "cooking_2", "sleep2_2", "meeting2_3", "handshake_1", "vendor2_1", "sunrise_1", "sunrise_1"],
+}
