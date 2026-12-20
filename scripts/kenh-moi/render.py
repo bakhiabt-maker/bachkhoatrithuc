@@ -55,7 +55,7 @@ def wrap(text, font, maxw):
 def header(im):
     d = ImageDraw.Draw(im); s = 84 if not LONG else 72; x0, y0 = (60, 80) if not LONG else (60, 44)
     im.alpha_composite(MARK.resize((s, s), Image.LANCZOS), (x0, y0))
-    d.text((x0 + s + 22, y0 + s // 2), chn["name"], font=F("ExtraBold", 44 if not LONG else 38), fill="white", anchor="lm")
+    d.text((x0 + s + 22, y0 + s // 2), chn["name"], font=F("ExtraBold", 44 if not LONG else 38), fill="white", anchor="lm", stroke_width=4, stroke_fill=(0, 0, 0))
 def footer(im, k, n):
     d = ImageDraw.Draw(im)
     if LONG:
