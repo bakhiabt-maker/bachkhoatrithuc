@@ -200,5 +200,65 @@
   "office desk",
   "desk with papers",
   "home office desk"
+ ],
+ "b-streetfood": [
+  "Vietnamese street food vendor",
+  "pho bowl Vietnam"
+ ],
+ "b-lantern": [
+  "Hoi An lanterns night",
+  "colorful lanterns market"
+ ],
+ "b-festival": [
+  "festival crowd colorful",
+  "Tet festival Vietnam"
+ ],
+ "b-travel": [
+  "Ha Long Bay boats",
+  "rice terraces Vietnam"
+ ],
+ "b-microscope": [
+  "microscope laboratory",
+  "scientist microscope"
+ ],
+ "b-globe": [
+  "terrestrial globe",
+  "world globe desk"
+ ],
+ "b-books": [
+  "stack of books library",
+  "bookshelf library reading room"
+ ],
+ "b-galaxy": [
+  "Milky Way night sky",
+  "Andromeda galaxy"
+ ],
+ "b-telescope": [
+  "telescope observatory",
+  "amateur telescope night"
+ ],
+ "b-museum": [
+  "museum exhibition hall",
+  "natural history museum skeleton"
+ ],
+ "b-map": [
+  "old world map",
+  "antique map atlas"
+ ],
+ "b-family": [
+  "family dinner table",
+  "family meal together"
+ ],
+ "b-friends": [
+  "friends laughing together",
+  "young people talking cafe"
+ ],
+ "b-work": [
+  "office team working laptop",
+  "coworkers office meeting"
+ ],
+ "b-banknotes": [
+  "Vietnamese dong banknotes",
+  "banknotes money cash"
  ]
 }
