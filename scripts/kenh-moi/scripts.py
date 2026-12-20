@@ -73,3 +73,11 @@ IMGS = {
               "clock_1", "eisenhower_1", "jogging_2", "firstaid2_1", "ambulance2_2", "cpr_2", "heimlich_3", "newspapers_1", "smartphone_1",
               "thinking_2", "cooking_3", "cooking_2", "sleep2_2", "meeting2_3", "handshake_1", "vendor2_1", "sunrise_1", "sunrise_1"],
 }
+
+# Ảnh bìa (thumbnail) + khung hình đầu: ảnh thật sáng, chữ to, giật tít vừa phải
+THUMB = {
+    "hd-s1221": dict(lines=["QUY TẮC", "2 PHÚT", "HẾT TRÌ HOÃN"], hl=2, photos=["stopwatch_1", "todo_1"], sticker="MẸO\nHAY"),
+    "hd-s1222": dict(lines=["LƯƠNG VỀ", "LÀ HẾT?", "THỬ 50/30/20"], hl=2, photos=["banknotes_1", "wallet_1"], sticker="ĐỦ\nTIÊU"),
+    "hd-l1221": dict(big="7", side=["KỸ NĂNG", "SỐNG"], lines=["TRƯỜNG KHÔNG DẠY"], hl=0,
+                     vlines=["7 KỸ NĂNG SỐNG", "TRƯỜNG KHÔNG DẠY"], photos=["piggybank_1", "cpr_2", "handshake_1", "stopwatch_1"], sticker="AI CŨNG\nCẦN"),
+}

@@ -7,7 +7,11 @@
   "bg2": "#0A2E24",
   "acc": "#F4B63F",
   "soft": "#FFE3A3",
-  "base": "#0F4C3A"
+  "base": "#0F4C3A",
+  "main": "#18B26B",
+  "deep": "#0B7A47",
+  "hi": "#FFD43B",
+  "pop": "#FF4D5E"
  },
  "doi-co-gi-hay": {
   "name": "Đời Có Gì Hay",
@@ -17,7 +21,11 @@
   "bg2": "#1E0F2B",
   "acc": "#FF5A36",
   "soft": "#FFD23F",
-  "base": "#2B1640"
+  "base": "#2B1640",
+  "main": "#FF6A3D",
+  "deep": "#D93A1A",
+  "hi": "#FFE14D",
+  "pop": "#22B8F0"
  },
  "mot-chut-tri-thuc": {
   "name": "Một Chút Tri Thức",
@@ -27,7 +35,11 @@
   "bg2": "#1A1240",
   "acc": "#3EE0B5",
   "soft": "#B9F5E4",
-  "base": "#5B2EDB"
+  "base": "#5B2EDB",
+  "main": "#7B4DFF",
+  "deep": "#4E26D9",
+  "hi": "#4DF0C4",
+  "pop": "#FFD43B"
  },
  "mo-mang": {
   "name": "Mở Mang",
@@ -37,6 +49,10 @@
   "bg2": "#062F3A",
   "acc": "#FFB020",
   "soft": "#FFE2A6",
-  "base": "#0B5D66"
+  "base": "#0B5D66",
+  "main": "#14B3A9",
+  "deep": "#08847B",
+  "hi": "#FFB020",
+  "pop": "#FF4F8B"
  }
 }

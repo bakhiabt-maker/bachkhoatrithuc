@@ -1,6 +1,7 @@
 import sys, json, subprocess, os, math
 sys.path.insert(0, "/tmp/nk")
-from scripts import BY_ID, CH, IMGS
+from scripts import BY_ID, CH, IMGS, THUMB
+sys.path.insert(0, '/home/user/bachkhoatrithuc/scripts/kenh-moi'); import thumb as TH
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import numpy as np, soundfile as sf
 B = json.load(open("/home/user/bachkhoatrithuc/brand/kenh-moi/src/brand.json"))
@@ -8,7 +9,7 @@ vid = sys.argv[1]; V = BY_ID[vid]; c = B[V["ch"]]; chn = CH[V["ch"]]
 LONG = V["kind"] == "long"; W, H = (1920, 1080) if LONG else (1080, 1920)
 F = lambda w, s: ImageFont.truetype(f"/tmp/fonts/BVP-{w}.ttf", s)
 hx = lambda h: tuple(int(h[i:i+2], 16) for i in (1, 3, 5))
-BG1, BG2, ACC, SOFT = hx(c["bg1"]), hx(c["bg2"]), hx(c["acc"]), hx(c["soft"])
+BG1, BG2, ACC, SOFT = hx(c["main"]), hx(c["deep"]), hx(c["hi"]), (255, 255, 255)
 MARK = Image.open(f"/home/user/bachkhoatrithuc/brand/kenh-moi/{V['ch']}/watermark.png").convert("RGBA")
 items = json.load(open(f"/tmp/nk/a/{vid}.json"))
 from PIL import ImageOps
@@ -67,20 +68,7 @@ def footer(im, k, n):
     d.rounded_rectangle((x0, y - 4, x1, y + 4), 4, fill=(255, 255, 255, 50))
     d.rounded_rectangle((x0, y - 4, x0 + (x1 - x0) * k / n, y + 4), 4, fill=ACC)
 def title_card():
-    im, cr = photo_bg(0, 0.85); header(im); d = ImageDraw.Draw(im)
-    credit_text(d, (60, H - 50), cr)
-    maxw = W - 140 if not LONG else 1500; paras = V["hook"].upper().split("\n"); f = F("ExtraBold", 112)
-    lines = []; acc_from = 0
-    for pi, p in enumerate(paras):
-        if pi == len(paras) - 1: acc_from = len(lines)
-        lines += wrap(p, f, maxw)
-    lh = f.size * 1.3
-    top = H / 2 - len(lines) * lh / 2 - (40 if not LONG else 20)
-    for i, l in enumerate(lines):
-        d.text((W / 2, top + i * lh), l, font=f, fill="white" if i < acc_from else ACC, anchor="mt", stroke_width=6, stroke_fill=BG2)
-    y = top + len(lines) * lh + 40
-    d.rounded_rectangle((W / 2 - 80, y, W / 2 + 80, y + 12), 6, fill=ACC)
-    return im
+    return TH.make(THUMB[vid], V['ch'], W, H)
 def slide(it, k, n, end=False):
     if end:
         im, cr = photo_bg(k, 0.7)
@@ -92,10 +80,11 @@ def slide(it, k, n, end=False):
             for x in range(pw - 220, pw): fd.line([(x, 0), (x, H)], fill=int(255 * (pw - x) / 220))
             p.putalpha(fade); im.alpha_composite(p, (0, 0))
         else:
-            p = rounded(ImageOps.fit(ph, (960, 640), Image.LANCZOS), 36); im.alpha_composite(p, (60, 210))
+            p = rounded(ImageOps.fit(ph, (960, 820), Image.LANCZOS), 36); im.alpha_composite(p, (60, 200))
     header(im); d = ImageDraw.Draw(im)
     if LONG: credit_text(d, (30, H - 70), cr, size=20)
-    else: credit_text(d, (W // 2, 870), cr, anchor="mt", size=24)
+    elif end: credit_text(d, (W // 2, H - 60), cr, anchor="mt", size=24)
+    else: credit_text(d, (W // 2, 1032), cr, anchor="mt", size=24)
     if end:
         m = MARK.resize((300, 300) if not LONG else (240, 240), Image.LANCZOS)
         im.alpha_composite(m, (W // 2 - m.size[0] // 2, H // 2 - m.size[1] - 40))
@@ -108,15 +97,15 @@ def slide(it, k, n, end=False):
         while fb.getlength(big) > 900 and fb.size > 60: fb = F("ExtraBold", fb.size - 6)
         ls = wrap(it["text"], f, 900); lh = f.size * 1.38; th = len(ls) * lh
         top = H / 2 - (th + fb.size + 40) / 2
-        d.text((900, top), big, font=fb, fill=ACC, anchor="lt")
+        d.text((900, top), big, font=fb, fill=ACC, anchor="lt", stroke_width=8, stroke_fill=(20, 24, 32))
         for i, l in enumerate(ls): d.text((900, top + fb.size + 50 + i * lh), l, font=f, fill="white")
     else:
         fb = F("ExtraBold", 170)
         while fb.getlength(big) > W - 160 and fb.size > 60: fb = F("ExtraBold", fb.size - 8)
         ls = wrap(it["text"], f, W - 220); lh = f.size * 1.36; th = len(ls) * lh
-        y0 = 1010; d.text((W / 2, y0), big, font=fb, fill=ACC, anchor="mm")
-        cy = y0 + 130; card = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cd = ImageDraw.Draw(card)
-        cd.rounded_rectangle((70, cy, W - 70, cy + th + 90), 36, fill=(0, 0, 0, 70)); im.alpha_composite(card); d = ImageDraw.Draw(im)
+        y0 = 1150; d.text((W / 2, y0), big, font=fb, fill=ACC, anchor="mm", stroke_width=9, stroke_fill=(20, 24, 32))
+        cy = y0 + 120; card = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cd = ImageDraw.Draw(card)
+        cd.rounded_rectangle((70, cy, W - 70, cy + th + 90), 36, fill=(*hx(c['deep']), 200)); im.alpha_composite(card); d = ImageDraw.Draw(im)
         for i, l in enumerate(ls): d.text((W / 2, cy + 45 + i * lh), l, font=f, fill="white", anchor="mt")
     footer(im, k, n); return im
 os.makedirs(f"/tmp/nk/r/{vid}", exist_ok=True); R = f"/tmp/nk/r/{vid}"
