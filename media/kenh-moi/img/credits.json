@@ -1181,5 +1181,173 @@
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Different_cash_banknotes_and_coins_20180208.jpg",
   "q": "banknotes money cash"
+ },
+ "ambulance_1": {
+  "title": "File:Bedford J1 Ambulance 1966.jpg",
+  "artist": "DeFacto",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bedford_J1_Ambulance_1966.jpg",
+  "q": "ambulance"
+ },
+ "ambulance_2": {
+  "title": "File:Austin 18 Six Cylinder Ambulance 1938.jpg",
+  "artist": "DeFacto",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Austin_18_Six_Cylinder_Ambulance_1938.jpg",
+  "q": "ambulance"
+ },
+ "ambulance_3": {
+  "title": "File:Krankentransportwagen in Passau.JPG",
+  "artist": "High Contrast",
+  "license": "CC BY 3.0 de",
+  "page": "https://commons.wikimedia.org/wiki/File:Krankentransportwagen_in_Passau.JPG",
+  "q": "ambulance"
+ },
+ "b-telescope_1": {
+  "title": "File:William Herschel Telescope and Comet Tsuchinshan–ATLAS.jpg",
+  "artist": "Whyistheskyblue1",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:William_Herschel_Telescope_and_Comet_Tsuchinshan%E2%80%93ATLAS.jpg",
+  "q": "telescope observatory"
+ },
+ "b-telescope_2": {
+  "title": "File:Kitt Peak National Observatory Beneath Star Trails (noirlab2512ae).jpg",
+  "artist": "DESI Collaboration/DOE/KPNO/NOIRLab/NSF/AURA/L. Tyas",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kitt_Peak_National_Observatory_Beneath_Star_Trails_(noirlab2512ae).jpg",
+  "q": "telescope observatory"
+ },
+ "b-telescope_3": {
+  "title": "File:Hale Telescope, Palomar Observatory 041.jpg",
+  "artist": "Sebastian Wallroth",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hale_Telescope,_Palomar_Observatory_041.jpg",
+  "q": "telescope observatory"
+ },
+ "b-work_1": {
+  "title": "File:Katrina Leslie at Swipejobs office.jpg",
+  "artist": "Swipejobs",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Katrina_Leslie_at_Swipejobs_office.jpg",
+  "q": "office team working laptop"
+ },
+ "b-work_2": {
+  "title": "File:Lights, Projector, Action DVIDS287981.jpg",
+  "artist": "Spc. Cody Black",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Lights,_Projector,_Action_DVIDS287981.jpg",
+  "q": "office team working laptop"
+ },
+ "pacioli_1": {
+  "title": "File:Jacopo de' Barbari (attributed to) Portrait of Luca Pacioli (1445 1517) with a student (Guidobaldo da Montefeltro) (2).jpg",
+  "artist": "Jacopo de' Barbari",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Jacopo_de%27_Barbari_(attributed_to)_Portrait_of_Luca_Pacioli_(1445_1517)_with_a_student_(Guidobaldo_da_Montefeltro)_(2).jpg",
+  "q": "Luca Pacioli portrait"
+ },
+ "pacioli_2": {
+  "title": "File:Jacopo de Barbari (attributed) - Portrait of Fra Luca Pacioli.png",
+  "artist": "Jacopo de' Barbari",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Jacopo_de_Barbari_(attributed)_-_Portrait_of_Fra_Luca_Pacioli.png",
+  "q": "Luca Pacioli portrait"
+ },
+ "pacioli_3": {
+  "title": "File:183 Galleria Nazionale delle Marche (Urbino), Luca Pacioli i alumne, de Jacopo de' Barbari.jpg",
+  "artist": "Enric",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:183_Galleria_Nazionale_delle_Marche_(Urbino),_Luca_Pacioli_i_alumne,_de_Jacopo_de%27_Barbari.jpg",
+  "q": "Luca Pacioli portrait"
+ },
+ "bank_1": {
+  "title": "File:LienViet PostBank bank building in Long Biên (2017).jpg",
+  "artist": "Donald Trung",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:LienViet_PostBank_bank_building_in_Long_Bi%C3%AAn_(2017).jpg",
+  "q": "bank building Vietnam"
+ },
+ "bank_2": {
+  "title": "File:State Bank of Vietnam - Ho Chi Minh City Branch.jpg",
+  "artist": "Simon_sees",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:State_Bank_of_Vietnam_-_Ho_Chi_Minh_City_Branch.jpg",
+  "q": "bank building Vietnam"
+ },
+ "bank_3": {
+  "title": "File:Colonial bank buildings in Saigon (10342280694).jpg",
+  "artist": "damien_farrell",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Colonial_bank_buildings_in_Saigon_(10342280694).jpg",
+  "q": "bank building Vietnam"
+ },
+ "mall_1": {
+  "title": "File:Escalators in atrium of the Toowong Village Shopping Centre, 07.jpg",
+  "artist": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Escalators_in_atrium_of_the_Toowong_Village_Shopping_Centre,_07.jpg",
+  "q": "shopping centre atrium"
+ },
+ "mall_2": {
+  "title": "File:Escalators in atrium of the Toowong Village Shopping Centre, 06.jpg",
+  "artist": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Escalators_in_atrium_of_the_Toowong_Village_Shopping_Centre,_06.jpg",
+  "q": "shopping centre atrium"
+ },
+ "mall_3": {
+  "title": "File:Escalators in atrium of the Toowong Village Shopping Centre, 05.jpg",
+  "artist": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Escalators_in_atrium_of_the_Toowong_Village_Shopping_Centre,_05.jpg",
+  "q": "shopping centre atrium"
+ },
+ "buffet_1": {
+  "title": "File:Man at chain buffet restaurant.jpg",
+  "artist": "MultiEditor03",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Man_at_chain_buffet_restaurant.jpg",
+  "q": "buffet food restaurant"
+ },
+ "buffet_2": {
+  "title": "File:Buffet dishes at Khua Din Restaurant.jpg",
+  "artist": "Mx. Granger",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Buffet_dishes_at_Khua_Din_Restaurant.jpg",
+  "q": "buffet food restaurant"
+ },
+ "buffet_3": {
+  "title": "File:JP Okinawa Hewitt Resort Naha Okinawa Hotel breakfast buffet food restaurant February 2026 N13P 05.jpg",
+  "artist": "NORTLAUKAU 26088 JP",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:JP_Okinawa_Hewitt_Resort_Naha_Okinawa_Hotel_breakfast_buffet_food_restaurant_February_2026_N13P_05.jpg",
+  "q": "buffet food restaurant"
+ },
+ "cash_1": {
+  "title": "File:Exchange Money Conversion to Foreign Currency.jpg",
+  "artist": "epSos.de",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Exchange_Money_Conversion_to_Foreign_Currency.jpg",
+  "q": "paying with cash hand banknotes"
+ },
+ "newsstand_1": {
+  "title": "File:Google Play Newsstand Availablity (2012-2018).png",
+  "artist": "Naskox",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Google_Play_Newsstand_Availablity_(2012-2018).png",
+  "q": "newsstand magazines"
+ },
+ "newsstand_2": {
+  "title": "File:CASA Magazines 3.jpg",
+  "artist": "Elvert Barnes",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CASA_Magazines_3.jpg",
+  "q": "newsstand magazines"
+ },
+ "newsstand_3": {
+  "title": "File:MAGAZINE STAND IS LOCATED ONLY A FEW STEPS AWAY FROM A PLATFORM ON THE LEXINGTON AVENUE LINE OF THE SUBWAY. IN 1970... - NARA - 556675.jpg",
+  "artist": "Jim Pickerell",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:MAGAZINE_STAND_IS_LOCATED_ONLY_A_FEW_STEPS_AWAY_FROM_A_PLATFORM_ON_THE_LEXINGTON_AVENUE_LINE_OF_THE_SUBWAY._IN_1970..._-_NARA_-_556675.jpg",
+  "q": "newsstand magazines"
  }
 }
