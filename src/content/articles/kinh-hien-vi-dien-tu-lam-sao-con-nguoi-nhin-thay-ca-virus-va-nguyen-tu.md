@@ -19,21 +19,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Cryogenic_electron_microscopy
 images:
   - src: /images/kinh-hien-vi-dien-tu-lam-sao-con-nguoi-nhin-thay-ca-virus-va-nguyen-tu/1.jpg
-    alt: Novel Coronavirus SARS-CoV-2 ; This scanning electron microscope image shows SARS-CoV-2 (round gold objects) emerging from the surface of ce
+    alt: "Ảnh kính hiển vi điện tử quét (đã tô màu): các hạt virus SARS-CoV-2 màu vàng thoát ra từ tế bào"
     author: National Institute of Allergy and Infectious Diseases (NIAID)
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:SARS-CoV-2_scanning_electron_microscope_image.jpg
   - src: /images/kinh-hien-vi-dien-tu-lam-sao-con-nguoi-nhin-thay-ca-virus-va-nguyen-tu/2.jpg
-    alt: Laboratory of electron microscopy (scanning electrone microscope) at J.
+    alt: Một phòng thí nghiệm có kính hiển vi điện tử quét
     author: Tadeáš Bednarz
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Scanning_electron_microscope_-_UFCH_JH_(2020)_01.jpg
   - src: /images/kinh-hien-vi-dien-tu-lam-sao-con-nguoi-nhin-thay-ca-virus-va-nguyen-tu/3.jpg
-    alt: Perfectly tileable picture of the soft blue hexagonal compound eyes of Antarctic krill ommatidia, taken with an electron microscope.
+    alt: Mắt kép của loài nhuyễn thể Nam Cực chụp bằng kính hiển vi điện tử (đã tô màu)
     author: Yitzilitt
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -49,8 +49,9 @@ Kính hiển vi thường dùng ánh sáng nhìn thấy và thấu kính thủy 
 
 Muốn nhìn rõ hơn, cần một loại "ánh sáng" có bước sóng ngắn hơn nhiều.
 
+
 <!-- auto-img -->
-<figure><img src="/images/kinh-hien-vi-dien-tu-lam-sao-con-nguoi-nhin-thay-ca-virus-va-nguyen-tu/2.jpg" alt="Laboratory of electron microscopy (scanning electrone microscope) at J." loading="lazy" /><figcaption>Laboratory of electron microscopy (scanning electrone microscope) at J. <span class="credit">Ảnh: Tadeáš Bednarz / <a href="https://commons.wikimedia.org/wiki/File:Scanning_electron_microscope_-_UFCH_JH_(2020)_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/kinh-hien-vi-dien-tu-lam-sao-con-nguoi-nhin-thay-ca-virus-va-nguyen-tu/2.jpg" alt="Một phòng thí nghiệm có kính hiển vi điện tử quét" loading="lazy" /><figcaption>Một phòng thí nghiệm có kính hiển vi điện tử quét. <span class="credit">Ảnh: Tadeáš Bednarz / <a href="https://commons.wikimedia.org/wiki/File:Scanning_electron_microscope_-_UFCH_JH_(2020)_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Electron cũng là sóng
@@ -61,8 +62,9 @@ Electron mang điện, nên không cần thấu kính thủy tinh mà dùng **th
 
 Năm **1931**, hai kỹ sư Đức **Ernst Ruska** và **Max Knoll** chế tạo nguyên mẫu kính hiển vi điện tử đầu tiên. Vài năm sau, máy của Ruska đã vượt qua độ phân giải của kính hiển vi quang học. Năm 1939, hãng Siemens bán ra chiếc máy thương mại đầu tiên. Ruska được trao **giải Nobel Vật lý năm 1986**, hơn nửa thế kỷ sau phát minh.
 
+
 <!-- auto-img -->
-<figure><img src="/images/kinh-hien-vi-dien-tu-lam-sao-con-nguoi-nhin-thay-ca-virus-va-nguyen-tu/3.jpg" alt="Perfectly tileable picture of the soft blue hexagonal compound eyes of Antarctic krill ommatidia, taken with an electron microscope." loading="lazy" /><figcaption>Perfectly tileable picture of the soft blue hexagonal compound eyes of Antarctic krill ommatidia, taken with an electron microscope. <span class="credit">Ảnh: Yitzilitt / <a href="https://commons.wikimedia.org/wiki/File:Large_tileable_plane_of_compound_eyes_under_electron_microscope.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/kinh-hien-vi-dien-tu-lam-sao-con-nguoi-nhin-thay-ca-virus-va-nguyen-tu/3.jpg" alt="Mắt kép của loài nhuyễn thể Nam Cực chụp bằng kính hiển vi điện tử (đã tô màu)" loading="lazy" /><figcaption>Mắt kép của loài nhuyễn thể Nam Cực chụp bằng kính hiển vi điện tử (đã tô màu). <span class="credit">Ảnh: Yitzilitt / <a href="https://commons.wikimedia.org/wiki/File:Large_tileable_plane_of_compound_eyes_under_electron_microscope.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hai kiểu "nhìn" chính

@@ -1,22 +1,22 @@
 ---
 title: "Lòng chảo Danakil: nơi nóng bậc nhất Trái Đất với hồ axit màu vàng xanh"
-description: "Thấp hơn mực nước biển hơn 100 m, nóng hầm hập quanh năm, mặt đất phủ muối và hồ axit sặc sỡ. Danakil ở Ethiopia như một hành tinh khác."
+description: Thấp hơn mực nước biển hơn 100 m, nóng hầm hập quanh năm, mặt đất phủ muối và hồ axit sặc sỡ. Danakil ở Ethiopia như một hành tinh khác.
 date: 2026-12-25
 category: trai-dat
-imageQuery: "Dallol Ethiopia"
+imageQuery: Dallol
 tags:
-  - "địa chất"
-  - "núi lửa"
-  - "kỷ lục"
+  - địa chất
+  - núi lửa
+  - kỷ lục
 sources:
-  - name: "Wikipedia (English) – Danakil Depression"
-    url: "https://en.wikipedia.org/wiki/Danakil_Depression"
-  - name: "Wikipedia (English) – Dallol (hydrothermal system)"
-    url: "https://en.wikipedia.org/wiki/Dallol_(hydrothermal_system)"
-  - name: "Wikipedia (English) – Afar Triangle"
-    url: "https://en.wikipedia.org/wiki/Afar_Triangle"
-  - name: "Wikipedia (English) – Erta Ale"
-    url: "https://en.wikipedia.org/wiki/Erta_Ale"
+  - name: Wikipedia (English) – Danakil Depression
+    url: https://en.wikipedia.org/wiki/Danakil_Depression
+  - name: Wikipedia (English) – Dallol (hydrothermal system)
+    url: https://en.wikipedia.org/wiki/Dallol_(hydrothermal_system)
+  - name: Wikipedia (English) – Afar Triangle
+    url: https://en.wikipedia.org/wiki/Afar_Triangle
+  - name: Wikipedia (English) – Erta Ale
+    url: https://en.wikipedia.org/wiki/Erta_Ale
 ---
 
 Ở vùng đông bắc **Ethiopia**, gần biên giới với Eritrea, có một vùng đất mà nhiều người mô tả là "**cánh cửa địa ngục**": mặt đất trắng xóa muối, những hồ nước màu vàng chanh, xanh lục, đỏ cam sôi sùng sục, không khí nóng như lò nung. Đó là **lòng chảo Danakil**, một trong những nơi nóng và khắc nghiệt nhất hành tinh.

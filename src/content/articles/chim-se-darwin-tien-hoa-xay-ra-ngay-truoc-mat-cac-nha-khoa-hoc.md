@@ -19,20 +19,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Galápagos_Islands
 images:
   - src: /images/chim-se-darwin-tien-hoa-xay-ra-ngay-truoc-mat-cac-nha-khoa-hoc/1.jpg
-    alt: Darwin's finches in the Darwin museum in Moscow
+    alt: Tiêu bản các loài chim sẻ Darwin với kích thước mỏ khác nhau
     author: Ctac
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Darwin%27s_finches_in_the_Darwin_museum_in_Moscow.jpg
   - src: /images/chim-se-darwin-tien-hoa-xay-ra-ngay-truoc-mat-cac-nha-khoa-hoc/2.jpg
-    alt: Darwin's finches or Galapagos finches.
+    alt: Hình vẽ mỏ của bốn loài chim sẻ Galápagos trong sách của Darwin
     author: John Gould (14.Sep.1804 - 3.Feb.1881)
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Darwin%27s_finches_by_Gould.jpg
   - src: /images/chim-se-darwin-tien-hoa-xay-ra-ngay-truoc-mat-cac-nha-khoa-hoc/3.jpg
-    alt: Darwin's Finches display, located in a Third-Level Wildlife Hall at the Denver Museum of Nature and Science
+    alt: Bảng giới thiệu các loài chim sẻ Darwin trên quần đảo Galápagos tại một bảo tàng
     author: Avrand6
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -48,8 +48,9 @@ Quần đảo Galápagos nằm giữa Thái Bình Dương, cách bờ biển **E
 
 Về Anh, nhà điểu học **John Gould** chỉ ra rằng những con chim này thuộc **hơn chục loài khác nhau**, có họ hàng gần, khác biệt chủ yếu ở **hình dạng chiếc mỏ**. Phát hiện này góp phần giúp Darwin hình thành thuyết tiến hóa.
 
+
 <!-- auto-img -->
-<figure><img src="/images/chim-se-darwin-tien-hoa-xay-ra-ngay-truoc-mat-cac-nha-khoa-hoc/2.jpg" alt="Darwin's finches or Galapagos finches." loading="lazy" /><figcaption>Darwin's finches or Galapagos finches. <span class="credit">Ảnh: John Gould (14.Sep.1804 - 3.Feb.1881) / <a href="https://commons.wikimedia.org/wiki/File:Darwin%27s_finches_by_Gould.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/chim-se-darwin-tien-hoa-xay-ra-ngay-truoc-mat-cac-nha-khoa-hoc/2.jpg" alt="Hình vẽ mỏ của bốn loài chim sẻ Galápagos trong sách của Darwin" loading="lazy" /><figcaption>Hình vẽ mỏ của bốn loài chim sẻ Galápagos trong sách của Darwin. <span class="credit">Ảnh: John Gould (14.Sep.1804 - 3.Feb.1881) / <a href="https://commons.wikimedia.org/wiki/File:Darwin%27s_finches_by_Gould.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Mỗi chiếc mỏ một nghề
@@ -61,8 +62,9 @@ Ngày nay, các nhà khoa học công nhận khoảng **18 loài** chim sẻ Dar
 - Một loài dùng **cành cây hoặc gai xương rồng** như công cụ để khều sâu trong thân cây.
 - Một loài ở đảo xa còn được gọi là **chim sẻ ma cà rồng**, mổ vào da chim biển để uống máu.
 
+
 <!-- auto-img -->
-<figure><img src="/images/chim-se-darwin-tien-hoa-xay-ra-ngay-truoc-mat-cac-nha-khoa-hoc/3.jpg" alt="Darwin's Finches display, located in a Third-Level Wildlife Hall at the Denver Museum of Nature and Science" loading="lazy" /><figcaption>Darwin's Finches display, located in a Third-Level Wildlife Hall at the Denver Museum of Nature and Science. <span class="credit">Ảnh: Avrand6 / <a href="https://commons.wikimedia.org/wiki/File:Darwin%27s_Finches,_Denver_Museum_of_Nature_and_Science.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/chim-se-darwin-tien-hoa-xay-ra-ngay-truoc-mat-cac-nha-khoa-hoc/3.jpg" alt="Bảng giới thiệu các loài chim sẻ Darwin trên quần đảo Galápagos tại một bảo tàng" loading="lazy" /><figcaption>Bảng giới thiệu các loài chim sẻ Darwin trên quần đảo Galápagos tại một bảo tàng. <span class="credit">Ảnh: Avrand6 / <a href="https://commons.wikimedia.org/wiki/File:Darwin%27s_Finches,_Denver_Museum_of_Nature_and_Science.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## 40 năm trên đảo Daphne Major

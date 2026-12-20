@@ -20,21 +20,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Sorek_desalination_plant
 images:
   - src: /images/bien-nuoc-bien-thanh-nuoc-ngot-cong-nghe-khu-man-hoat-dong-ra-sao/1.png
-    alt: Labels in English added to original file uploaded by Togo~eswiki on Spanish Wikipedia
+    alt: "Sơ đồ một nhà máy khử mặn bằng thẩm thấu ngược: cửa lấy nước, bể lọc cát, bơm cao áp và các mô-đun màng lọc"
     author: Togo~eswiki
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:PlantaSchemaNotional.png
-  - src: /images/bien-nuoc-bien-thanh-nuoc-ngot-cong-nghe-khu-man-hoat-dong-ra-sao/2.png
-    alt: Industrielle Anlage zur Umkehrosmose Von mir als Teil einer Erstsemesterarbeit erstellt; basiert auf Nachforschungen im Internet, Büchern un
-    author: The original uploader was Togo at German Wikipedia .
-    license: CC BY-SA 3.0
-    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:RO-Plant-Layout.png
   - src: /images/bien-nuoc-bien-thanh-nuoc-ngot-cong-nghe-khu-man-hoat-dong-ra-sao/3.jpg
-    alt: "1965: Desalination technologies A desalination pilot plant at ORNL used highly efficient heat transfer tubes to desalt large amounts of seaw"
+    alt: Nhà máy khử mặn thử nghiệm năm 1965 tại Phòng thí nghiệm Quốc gia Oak Ridge (Mỹ)
     author: Oak Ridge National Laboratory
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -50,8 +43,9 @@ Cách đơn giản nhất là **chưng cất**: đun nước biển cho bay hơi
 
 Ở quy mô công nghiệp, các nhà máy dùng phương pháp **chưng cất nhanh nhiều tầng**: nước biển nóng được đưa qua nhiều buồng có **áp suất giảm dần**, ở mỗi buồng một phần nước sôi "bùng" thành hơi. Cách này tốn nhiều năng lượng, nên thường dùng ở những nước giàu dầu khí như Ả Rập Xê Út, Kuwait, UAE, đôi khi tận dụng nhiệt thừa từ nhà máy điện.
 
+
 <!-- auto-img -->
-<figure><img src="/images/bien-nuoc-bien-thanh-nuoc-ngot-cong-nghe-khu-man-hoat-dong-ra-sao/2.png" alt="Industrielle Anlage zur Umkehrosmose Von mir als Teil einer Erstsemesterarbeit erstellt; basiert auf Nachforschungen im Internet, Büchern un" loading="lazy" /><figcaption>Industrielle Anlage zur Umkehrosmose Von mir als Teil einer Erstsemesterarbeit erstellt; basiert auf Nachforschungen im Internet, Büchern un. <span class="credit">Ảnh: The original uploader was Togo at German Wikipedia . / <a href="https://commons.wikimedia.org/wiki/File:RO-Plant-Layout.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/bien-nuoc-bien-thanh-nuoc-ngot-cong-nghe-khu-man-hoat-dong-ra-sao/3.jpg" alt="Nhà máy khử mặn thử nghiệm năm 1965 tại Phòng thí nghiệm Quốc gia Oak Ridge (Mỹ)" loading="lazy" /><figcaption>Nhà máy khử mặn thử nghiệm năm 1965 tại Phòng thí nghiệm Quốc gia Oak Ridge (Mỹ). <span class="credit">Ảnh: Oak Ridge National Laboratory / <a href="https://commons.wikimedia.org/wiki/File:ORNL_History_(44660458660).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Cách mới: thẩm thấu ngược
@@ -62,9 +56,6 @@ Hiện tượng **thẩm thấu** quen thuộc trong tự nhiên: khi hai dung d
 
 Thẩm thấu ngược làm điều ngược lại: dùng máy bơm tạo **áp suất rất cao**, khoảng **55–80 bar** (gấp 55–80 lần áp suất khí quyển), ép nước biển đi qua màng lọc. Các phân tử nước chui qua những lỗ cực nhỏ của màng, còn phần lớn ion muối bị giữ lại. Nước thu được có thể loại bỏ **trên 99%** lượng muối.
 
-<!-- auto-img -->
-<figure><img src="/images/bien-nuoc-bien-thanh-nuoc-ngot-cong-nghe-khu-man-hoat-dong-ra-sao/3.jpg" alt="1965: Desalination technologies A desalination pilot plant at ORNL used highly efficient heat transfer tubes to desalt large amounts of seaw" loading="lazy" /><figcaption>1965: Desalination technologies A desalination pilot plant at ORNL used highly efficient heat transfer tubes to desalt large amounts of seaw. <span class="credit">Ảnh: Oak Ridge National Laboratory / <a href="https://commons.wikimedia.org/wiki/File:ORNL_History_(44660458660).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Một nhà máy RO gồm những gì?
 

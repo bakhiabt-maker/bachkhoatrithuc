@@ -1,22 +1,22 @@
 ---
-title: "Henrietta Leavitt và sao Cepheid: \"cây thước\" đo khoảng cách tới các thiên hà"
-description: "Một nữ \"máy tính người\" ở Harvard phát hiện quy luật của những ngôi sao nhấp nháy, giúp nhân loại lần đầu đo được vũ trụ rộng tới đâu."
+title: 'Henrietta Leavitt và sao Cepheid: "cây thước" đo khoảng cách tới các thiên hà'
+description: Một nữ "máy tính người" ở Harvard phát hiện quy luật của những ngôi sao nhấp nháy, giúp nhân loại lần đầu đo được vũ trụ rộng tới đâu.
 date: 2026-12-21
 category: vu-tru
-imageQuery: "Henrietta Swan Leavitt"
+imageQuery: Harvard Computers
 tags:
-  - "thiên văn"
-  - "vật lý"
-  - "lịch sử thế giới"
+  - thiên văn
+  - vật lý
+  - lịch sử thế giới
 sources:
-  - name: "Wikipedia (English) – Henrietta Swan Leavitt"
-    url: "https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt"
-  - name: "Wikipedia (English) – Cepheid variable"
-    url: "https://en.wikipedia.org/wiki/Cepheid_variable"
-  - name: "Wikipedia (English) – Period-luminosity relation"
-    url: "https://en.wikipedia.org/wiki/Period-luminosity_relation"
-  - name: "Wikipedia (English) – Cosmic distance ladder"
-    url: "https://en.wikipedia.org/wiki/Cosmic_distance_ladder"
+  - name: Wikipedia (English) – Henrietta Swan Leavitt
+    url: https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt
+  - name: Wikipedia (English) – Cepheid variable
+    url: https://en.wikipedia.org/wiki/Cepheid_variable
+  - name: Wikipedia (English) – Period-luminosity relation
+    url: https://en.wikipedia.org/wiki/Period-luminosity_relation
+  - name: Wikipedia (English) – Cosmic distance ladder
+    url: https://en.wikipedia.org/wiki/Cosmic_distance_ladder
 ---
 
 Nhìn lên bầu trời, ta thấy sao sáng và sao mờ. Nhưng một ngôi sao mờ có thể là sao yếu ở gần, cũng có thể là sao cực sáng ở rất xa. Suốt nhiều thế kỷ, các nhà thiên văn không có cách nào phân biệt hai trường hợp đó. Lời giải đến từ một người phụ nữ làm công việc đếm sao với mức lương khiêm tốn: **Henrietta Swan Leavitt**.

@@ -1,23 +1,23 @@
 ---
-title: "Hiệu ứng Tyndall: vì sao ta nhìn thấy \"cột sáng\" xuyên qua sương mù và khói bụi?"
-description: "Tia nắng xuyên qua khe cửa phòng bụi, đèn pha xe trong sương, cốc nước pha sữa ánh xanh... tất cả đều nhờ ánh sáng bị hạt nhỏ tán xạ."
+title: 'Hiệu ứng Tyndall: vì sao ta nhìn thấy "cột sáng" xuyên qua sương mù và khói bụi?'
+description: Tia nắng xuyên qua khe cửa phòng bụi, đèn pha xe trong sương, cốc nước pha sữa ánh xanh... tất cả đều nhờ ánh sáng bị hạt nhỏ tán xạ.
 date: 2026-12-21
 category: khoa-hoc
-imageQuery: "Tyndall effect"
+imageQuery: Crepuscular rays forest
 tags:
-  - "vật lý"
-  - "hỏi đáp vì sao"
-  - "hóa học"
-  - "ánh sáng"
+  - vật lý
+  - hỏi đáp vì sao
+  - hóa học
+  - ánh sáng
 sources:
-  - name: "Wikipedia (English) – Tyndall effect"
-    url: "https://en.wikipedia.org/wiki/Tyndall_effect"
-  - name: "Wikipedia (English) – John Tyndall"
-    url: "https://en.wikipedia.org/wiki/John_Tyndall"
-  - name: "Wikipedia (English) – Colloid"
-    url: "https://en.wikipedia.org/wiki/Colloid"
-  - name: "Wikipedia (English) – Rayleigh scattering"
-    url: "https://en.wikipedia.org/wiki/Rayleigh_scattering"
+  - name: Wikipedia (English) – Tyndall effect
+    url: https://en.wikipedia.org/wiki/Tyndall_effect
+  - name: Wikipedia (English) – John Tyndall
+    url: https://en.wikipedia.org/wiki/John_Tyndall
+  - name: Wikipedia (English) – Colloid
+    url: https://en.wikipedia.org/wiki/Colloid
+  - name: Wikipedia (English) – Rayleigh scattering
+    url: https://en.wikipedia.org/wiki/Rayleigh_scattering
 ---
 
 Buổi sáng, nắng lọt qua khe cửa vào căn phòng nhiều bụi, ta thấy rõ một **dải sáng** lơ lửng trong không khí. Ban đêm, chiếc ô tô đi trong sương mù để lại hai **luồng sáng** đèn pha như hai cây cột. Nhưng ở nơi không khí trong lành, ánh sáng đi qua mà ta hầu như không thấy đường đi của nó. Sự khác biệt ấy đến từ **hiệu ứng Tyndall**.

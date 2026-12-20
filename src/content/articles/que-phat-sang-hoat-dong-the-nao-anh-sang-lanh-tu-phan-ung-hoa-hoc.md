@@ -19,20 +19,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Luminol
 images:
   - src: /images/que-phat-sang-hoat-dong-the-nao-anh-sang-lanh-tu-phan-ung-hoa-hoc/1.jpg
-    alt: Glow sticks on Baga beach at night
+    alt: Que phát sáng trên bãi biển ban đêm
     author: Slyronit
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Glow_sticks_on_Baga_beach_at_night.jpg
   - src: /images/que-phat-sang-hoat-dong-the-nao-anh-sang-lanh-tu-phan-ung-hoa-hoc/2.jpg
-    alt: Chemical lights
+    alt: Những chiếc que phát sáng nhiều màu
     author: Snow64 ( talk )
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Chemical-light01.jpg
   - src: /images/que-phat-sang-hoat-dong-the-nao-anh-sang-lanh-tu-phan-ung-hoa-hoc/3.jpg
-    alt: Glow sticks
+    alt: Khán giả cầm que phát sáng trong một sự kiện thể thao
     author: mark6mauno
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
@@ -51,8 +51,9 @@ Một que phát sáng gồm hai phần tách biệt:
 
 Khi ta bẻ cong que, ống thủy tinh bên trong vỡ ra. Hai dung dịch trộn vào nhau và phản ứng bắt đầu. Lớp nhựa dẻo bên ngoài giữ các mảnh thủy tinh không văng ra ngoài.
 
+
 <!-- auto-img -->
-<figure><img src="/images/que-phat-sang-hoat-dong-the-nao-anh-sang-lanh-tu-phan-ung-hoa-hoc/2.jpg" alt="Chemical lights" loading="lazy" /><figcaption>Chemical lights. <span class="credit">Ảnh: Snow64 ( talk ) / <a href="https://commons.wikimedia.org/wiki/File:Chemical-light01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/que-phat-sang-hoat-dong-the-nao-anh-sang-lanh-tu-phan-ung-hoa-hoc/2.jpg" alt="Những chiếc que phát sáng nhiều màu" loading="lazy" /><figcaption>Những chiếc que phát sáng nhiều màu. <span class="credit">Ảnh: Snow64 ( talk ) / <a href="https://commons.wikimedia.org/wiki/File:Chemical-light01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Từ năng lượng hóa học tới ánh sáng
@@ -66,8 +67,9 @@ Phản ứng diễn ra qua vài bước:
 
 Điểm hay là **màu sắc phụ thuộc vào chất nhuộm**, không phụ thuộc vào phản ứng. Đổi chất nhuộm là có que màu xanh lá, đỏ, vàng hay xanh dương.
 
+
 <!-- auto-img -->
-<figure><img src="/images/que-phat-sang-hoat-dong-the-nao-anh-sang-lanh-tu-phan-ung-hoa-hoc/3.jpg" alt="Glow sticks" loading="lazy" /><figcaption>Glow sticks. <span class="credit">Ảnh: mark6mauno / <a href="https://commons.wikimedia.org/wiki/File:Glow_sticks_(7476630664).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/que-phat-sang-hoat-dong-the-nao-anh-sang-lanh-tu-phan-ung-hoa-hoc/3.jpg" alt="Khán giả cầm que phát sáng trong một sự kiện thể thao" loading="lazy" /><figcaption>Khán giả cầm que phát sáng trong một sự kiện thể thao. <span class="credit">Ảnh: mark6mauno / <a href="https://commons.wikimedia.org/wiki/File:Glow_sticks_(7476630664).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## "Ánh sáng lạnh"

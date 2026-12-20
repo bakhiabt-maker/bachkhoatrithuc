@@ -1,23 +1,23 @@
 ---
 title: "Mí mắt tự nhiên giật liên tục: nguyên nhân là gì, có đáng lo không?"
-description: "Mí mắt giật vài giây rồi lại giật, kéo dài cả tuần. Đa số là lành tính do căng thẳng, thiếu ngủ, cà phê. Khi nào cần gặp bác sĩ?"
+description: Mí mắt giật vài giây rồi lại giật, kéo dài cả tuần. Đa số là lành tính do căng thẳng, thiếu ngủ, cà phê. Khi nào cần gặp bác sĩ?
 date: 2026-12-25
 category: suc-khoe
-imageQuery: "Human eye close-up"
+imageQuery: Human eye
 tags:
-  - "cơ thể người"
-  - "sức khỏe"
-  - "hỏi đáp vì sao"
-  - "giấc ngủ"
+  - cơ thể người
+  - sức khỏe
+  - hỏi đáp vì sao
+  - giấc ngủ
 sources:
-  - name: "Wikipedia (English) – Myokymia"
-    url: "https://en.wikipedia.org/wiki/Myokymia"
-  - name: "Wikipedia (English) – Blepharospasm"
-    url: "https://en.wikipedia.org/wiki/Blepharospasm"
-  - name: "Wikipedia (English) – Hemifacial spasm"
-    url: "https://en.wikipedia.org/wiki/Hemifacial_spasm"
-  - name: "Wikipedia (English) – Orbicularis oculi muscle"
-    url: "https://en.wikipedia.org/wiki/Orbicularis_oculi_muscle"
+  - name: Wikipedia (English) – Myokymia
+    url: https://en.wikipedia.org/wiki/Myokymia
+  - name: Wikipedia (English) – Blepharospasm
+    url: https://en.wikipedia.org/wiki/Blepharospasm
+  - name: Wikipedia (English) – Hemifacial spasm
+    url: https://en.wikipedia.org/wiki/Hemifacial_spasm
+  - name: Wikipedia (English) – Orbicularis oculi muscle
+    url: https://en.wikipedia.org/wiki/Orbicularis_oculi_muscle
 ---
 
 Đang làm việc, bỗng **mí mắt dưới** (hoặc mí trên) **giật giật** liên hồi. Người khác nhìn vào thường chẳng thấy gì, nhưng ta cảm nhận rõ từng nhịp rung. Dân gian có câu "giật mắt trái" hay "giật mắt phải" để đoán điềm lành dữ. Thực ra, khoa học có lời giải thích đơn giản hơn nhiều.

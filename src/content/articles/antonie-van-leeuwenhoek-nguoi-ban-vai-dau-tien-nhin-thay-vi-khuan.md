@@ -1,22 +1,22 @@
 ---
 title: "Antonie van Leeuwenhoek: người bán vải đầu tiên nhìn thấy vi khuẩn"
-description: "Không học đại học, không biết tiếng Latin, một thương nhân Hà Lan tự mài kính và phát hiện cả một thế giới sinh vật nhỏ bé trong giọt nước."
+description: Không học đại học, không biết tiếng Latin, một thương nhân Hà Lan tự mài kính và phát hiện cả một thế giới sinh vật nhỏ bé trong giọt nước.
 date: 2026-12-22
 category: lich-su
-imageQuery: "Antonie van Leeuwenhoek microscope"
+imageQuery: Leeuwenhoek microscope
 tags:
-  - "lịch sử thế giới"
-  - "phát minh"
-  - "sức khỏe"
+  - lịch sử thế giới
+  - phát minh
+  - sức khỏe
 sources:
-  - name: "Wikipedia (English) – Antonie van Leeuwenhoek"
-    url: "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek"
-  - name: "Wikipedia (English) – Micrographia"
-    url: "https://en.wikipedia.org/wiki/Micrographia"
-  - name: "Wikipedia (English) – Robert Hooke"
-    url: "https://en.wikipedia.org/wiki/Robert_Hooke"
-  - name: "Wikipedia (English) – Microscope"
-    url: "https://en.wikipedia.org/wiki/Microscope"
+  - name: Wikipedia (English) – Antonie van Leeuwenhoek
+    url: https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek
+  - name: Wikipedia (English) – Micrographia
+    url: https://en.wikipedia.org/wiki/Micrographia
+  - name: Wikipedia (English) – Robert Hooke
+    url: https://en.wikipedia.org/wiki/Robert_Hooke
+  - name: Wikipedia (English) – Microscope
+    url: https://en.wikipedia.org/wiki/Microscope
 ---
 
 Thế kỷ 17, chẳng ai biết rằng trong một giọt nước ao, trên răng mỗi người hay trong một miếng thịt có hàng triệu sinh vật sống. Người đầu tiên tận mắt nhìn thấy chúng không phải giáo sư đại học, mà là một **thương nhân bán vải** ở thành phố Delft, Hà Lan: **Antonie van Leeuwenhoek** (1632–1723).

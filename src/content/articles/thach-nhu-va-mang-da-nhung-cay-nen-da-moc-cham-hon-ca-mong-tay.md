@@ -1,22 +1,22 @@
 ---
-title: "Thạch nhũ và măng đá: những \"cây nến đá\" mọc chậm hơn cả móng tay"
-description: "Trong hang động đá vôi, nhũ đá rủ từ trần, măng đá mọc từ nền. Chúng hình thành từ từng giọt nước, mất hàng nghìn tới hàng vạn năm."
+title: 'Thạch nhũ và măng đá: những "cây nến đá" mọc chậm hơn cả móng tay'
+description: Trong hang động đá vôi, nhũ đá rủ từ trần, măng đá mọc từ nền. Chúng hình thành từ từng giọt nước, mất hàng nghìn tới hàng vạn năm.
 date: 2026-12-23
 category: trai-dat
-imageQuery: "Stalactites and stalagmites cave"
+imageQuery: Stalactites
 tags:
-  - "địa chất"
-  - "hóa học"
-  - "hỏi đáp vì sao"
+  - địa chất
+  - hóa học
+  - hỏi đáp vì sao
 sources:
-  - name: "Wikipedia (English) – Stalactite"
-    url: "https://en.wikipedia.org/wiki/Stalactite"
-  - name: "Wikipedia (English) – Stalagmite"
-    url: "https://en.wikipedia.org/wiki/Stalagmite"
-  - name: "Wikipedia (English) – Speleothem"
-    url: "https://en.wikipedia.org/wiki/Speleothem"
-  - name: "Wikipedia (English) – Karst"
-    url: "https://en.wikipedia.org/wiki/Karst"
+  - name: Wikipedia (English) – Stalactite
+    url: https://en.wikipedia.org/wiki/Stalactite
+  - name: Wikipedia (English) – Stalagmite
+    url: https://en.wikipedia.org/wiki/Stalagmite
+  - name: Wikipedia (English) – Speleothem
+    url: https://en.wikipedia.org/wiki/Speleothem
+  - name: Wikipedia (English) – Karst
+    url: https://en.wikipedia.org/wiki/Karst
 ---
 
 Bước vào những hang động như **Phong Nha**, **Thiên Đường** hay các hang ở **vịnh Hạ Long**, ta thấy những khối đá rủ xuống từ trần như rèm, những cột đá mọc từ nền như cây nến khổng lồ. Chúng được gọi chung là **thạch nhũ**. Mỗi khối đá ấy được tạo nên từ những giọt nước nhỏ, qua hàng nghìn, thậm chí hàng chục nghìn năm.

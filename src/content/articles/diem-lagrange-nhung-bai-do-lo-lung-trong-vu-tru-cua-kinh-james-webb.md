@@ -20,21 +20,14 @@ sources:
     url: https://en.wikipedia.org/wiki/James_Webb_Space_Telescope
 images:
   - src: /images/diem-lagrange-nhung-bai-do-lo-lung-trong-vu-tru-cua-kinh-james-webb/1.png
-    alt: Lagrange Points
+    alt: Vị trí năm điểm Lagrange L1–L5 trong hệ Mặt Trời – Trái Đất
     author: European Space Agency
     license: CC BY-SA 3.0 igo
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Lagrange_Points_ESA25064460.png
-  - src: /images/diem-lagrange-nhung-bai-do-lo-lung-trong-vu-tru-cua-kinh-james-webb/2.jpg
-    alt: Lagrange points are places in space where the gravitational forces of two massive bodies, such as the Sun and a planet, balance out, making
-    author: "NOIRLab/NSF/AURA/J. da Silva Acknowledgment: M. Zamani (NSF’s NOIRLab)"
-    license: CC BY 4.0
-    licenseUrl: https://creativecommons.org/licenses/by/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Earth-Sun_Lagrange_Points_(noirlab2205b).jpg
   - src: /images/diem-lagrange-nhung-bai-do-lo-lung-trong-vu-tru-cua-kinh-james-webb/3.jpg
-    alt: Gaia is placed at L2.
+    alt: "Sơ đồ các điểm Lagrange: L4 và L5 tạo với Mặt Trời và Trái Đất hai tam giác đều, L2 nằm sau Trái Đất"
     author: Space Travel Blog / Rute Marta Jansone / Marie-Liis Aru
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -50,8 +43,9 @@ Hãy tưởng tượng hệ Mặt Trời – Trái Đất. Một vật nhỏ, nh
 
 Nhà toán học **Leonhard Euler** tìm ra ba điểm đầu tiên vào giữa thế kỷ 18. Năm **1772**, nhà toán học **Joseph-Louis Lagrange** tìm ra hai điểm còn lại. Năm điểm này mang tên ông: **L1, L2, L3, L4, L5**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/diem-lagrange-nhung-bai-do-lo-lung-trong-vu-tru-cua-kinh-james-webb/2.jpg" alt="Lagrange points are places in space where the gravitational forces of two massive bodies, such as the Sun and a planet, balance out, making" loading="lazy" /><figcaption>Lagrange points are places in space where the gravitational forces of two massive bodies, such as the Sun and a planet, balance out, making. <span class="credit">Ảnh: NOIRLab/NSF/AURA/J. da Silva Acknowledgment: M. Zamani (NSF’s NOIRLab) / <a href="https://commons.wikimedia.org/wiki/File:Earth-Sun_Lagrange_Points_(noirlab2205b).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/diem-lagrange-nhung-bai-do-lo-lung-trong-vu-tru-cua-kinh-james-webb/3.jpg" alt="Sơ đồ các điểm Lagrange: L4 và L5 tạo với Mặt Trời và Trái Đất hai tam giác đều, L2 nằm sau Trái Đất" loading="lazy" /><figcaption>Sơ đồ các điểm Lagrange: L4 và L5 tạo với Mặt Trời và Trái Đất hai tam giác đều, L2 nằm sau Trái Đất. <span class="credit">Ảnh: Space Travel Blog / Rute Marta Jansone / Marie-Liis Aru / <a href="https://commons.wikimedia.org/wiki/File:Sun-Earth_Lagrange_points.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Năm điểm, năm vị trí
@@ -61,9 +55,6 @@ Nhà toán học **Leonhard Euler** tìm ra ba điểm đầu tiên vào giữa 
 - **L3**: nằm ở **phía bên kia Mặt Trời**, đối diện Trái Đất, nơi ta không bao giờ nhìn thấy trực tiếp.
 - **L4 và L5**: nằm trên quỹ đạo Trái Đất, đi trước và đi sau Trái Đất **60 độ**, tạo với Mặt Trời và Trái Đất thành hai **tam giác đều**.
 
-<!-- auto-img -->
-<figure><img src="/images/diem-lagrange-nhung-bai-do-lo-lung-trong-vu-tru-cua-kinh-james-webb/3.jpg" alt="Gaia is placed at L2." loading="lazy" /><figcaption>Gaia is placed at L2. <span class="credit">Ảnh: Space Travel Blog / Rute Marta Jansone / Marie-Liis Aru / <a href="https://commons.wikimedia.org/wiki/File:Sun-Earth_Lagrange_points.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao kính James Webb chọn L2?
 

@@ -19,26 +19,12 @@ sources:
     url: https://en.wikipedia.org/wiki/Gypsum
 images:
   - src: /images/hang-naica-o-mexico-nhung-tinh-the-khong-lo-dai-hon-10-met-trong-lo-nhiet/1.jpg
-    alt: Gypsum crystals of the Naica cave.
+    alt: Những tinh thể thạch cao khổng lồ trong Hang Tinh thể Naica; người đứng bên cạnh trông nhỏ bé
     author: Alexander Van Driessche
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Cristales_cueva_de_Naica.JPG
-  - src: /images/hang-naica-o-mexico-nhung-tinh-the-khong-lo-dai-hon-10-met-trong-lo-nhiet/2.jpg
-    alt: Cover image for the Wikibook Let's Talk about Crystallization in the Naica Mine for children 6–8 years.
-    author: CarolGC
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Portada_llibre_Naica.jpg
-  - src: /images/hang-naica-o-mexico-nhung-tinh-the-khong-lo-dai-hon-10-met-trong-lo-nhiet/3.jpg
-    alt: imagen para 10-Àtoms i molècules dels cristalls de guix del viquilibro Parlem de la cristal·lització a la mina de Naica para niños de 6 a 8
-    author: CarolGC
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Ima.9_cristalls_de_Naica.jpg
 ---
 
 Năm **2000**, hai anh em thợ mỏ đang đào đường hầm trong **mỏ Naica** ở bang Chihuahua, miền bắc Mexico, thì xuyên vào một căn hang mà không ai tưởng tượng nổi. Ánh đèn pin chiếu lên những **cột tinh thể trắng trong** to như thân cây, nằm ngổn ngang chồng lên nhau như một khu rừng bị đổ. Đó là **Hang Tinh thể** (Cueva de los Cristales), nơi chứa những tinh thể tự nhiên lớn nhất từng được biết đến.
@@ -49,9 +35,6 @@ Hang nằm ở độ sâu khoảng **300 m** dưới mặt đất. Bên trong c�
 
 Các tinh thể này là **selenit**, một dạng trong suốt của khoáng vật **thạch cao** (canxi sunfat ngậm nước, CaSO₄·2H₂O), loại khoáng vật vẫn dùng làm phấn viết bảng hay vữa trát tường.
 
-<!-- auto-img -->
-<figure><img src="/images/hang-naica-o-mexico-nhung-tinh-the-khong-lo-dai-hon-10-met-trong-lo-nhiet/2.jpg" alt="Cover image for the Wikibook Let's Talk about Crystallization in the Naica Mine for children 6–8 years." loading="lazy" /><figcaption>Cover image for the Wikibook Let's Talk about Crystallization in the Naica Mine for children 6–8 years. <span class="credit">Ảnh: CarolGC / <a href="https://commons.wikimedia.org/wiki/File:Portada_llibre_Naica.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Lò nung tự nhiên
 
@@ -59,9 +42,6 @@ Bên dưới vùng Naica là một khối **magma** đang nguội dần, khiến
 
 Các nhóm nghiên cứu phải mặc **bộ đồ làm mát** có túi đá lạnh và thở bằng mặt nạ cấp khí mát, nhờ vậy làm việc được khoảng nửa giờ đến một giờ.
 
-<!-- auto-img -->
-<figure><img src="/images/hang-naica-o-mexico-nhung-tinh-the-khong-lo-dai-hon-10-met-trong-lo-nhiet/3.jpg" alt="imagen para 10-Àtoms i molècules dels cristalls de guix del viquilibro Parlem de la cristal·lització a la mina de Naica para niños de 6 a 8" loading="lazy" /><figcaption>imagen para 10-Àtoms i molècules dels cristalls de guix del viquilibro Parlem de la cristal·lització a la mina de Naica para niños de 6 a 8. <span class="credit">Ảnh: CarolGC / <a href="https://commons.wikimedia.org/wiki/File:Ima.9_cristalls_de_Naica.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Bí quyết lớn chậm
 

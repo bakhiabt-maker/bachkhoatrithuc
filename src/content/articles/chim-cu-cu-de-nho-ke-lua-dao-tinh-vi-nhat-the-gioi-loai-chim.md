@@ -19,21 +19,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Coevolution
 images:
   - src: /images/chim-cu-cu-de-nho-ke-lua-dao-tinh-vi-nhat-the-gioi-loai-chim/1.jpg
-    alt: kattampally kannur Kerala india
+    alt: Chim cu cu đậu trên cành cây
     author: Afsarnayakkan
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Common_cuckoo_7.jpg
   - src: /images/chim-cu-cu-de-nho-ke-lua-dao-tinh-vi-nhat-the-gioi-loai-chim/2.jpg
-    alt: Eggs of Common Cuckoo egg in a clutch of Eurasian Reed Warbler eggs; collection of Jacques Perrin de Brichambaut.
+    alt: Một quả trứng chim cu cu nằm lẫn trong ổ trứng chim chích sậy
     author: Roger Culos
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Cuculus_canorus_canorus_MHNT.ZOO.2010.11.149.14.jpg
   - src: /images/chim-cu-cu-de-nho-ke-lua-dao-tinh-vi-nhat-the-gioi-loai-chim/3.jpg
-    alt: Egg of common cuckoo ssp.
+    alt: Trứng chim cu cu có hoa văn lốm đốm giống trứng của loài chim chủ
     author: Roger Culos
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -49,16 +49,18 @@ Chim cu cu cái thường chọn tổ của các loài chim nhỏ như **chích 
 
 Một con cu cu cái có thể đẻ trứng vào **hàng chục tổ khác nhau** trong một mùa sinh sản, mỗi tổ một quả.
 
+
 <!-- auto-img -->
-<figure><img src="/images/chim-cu-cu-de-nho-ke-lua-dao-tinh-vi-nhat-the-gioi-loai-chim/2.jpg" alt="Eggs of Common Cuckoo egg in a clutch of Eurasian Reed Warbler eggs; collection of Jacques Perrin de Brichambaut." loading="lazy" /><figcaption>Eggs of Common Cuckoo egg in a clutch of Eurasian Reed Warbler eggs; collection of Jacques Perrin de Brichambaut. <span class="credit">Ảnh: Roger Culos / <a href="https://commons.wikimedia.org/wiki/File:Cuculus_canorus_canorus_MHNT.ZOO.2010.11.149.14.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/chim-cu-cu-de-nho-ke-lua-dao-tinh-vi-nhat-the-gioi-loai-chim/2.jpg" alt="Một quả trứng chim cu cu nằm lẫn trong ổ trứng chim chích sậy" loading="lazy" /><figcaption>Một quả trứng chim cu cu nằm lẫn trong ổ trứng chim chích sậy. <span class="credit">Ảnh: Roger Culos / <a href="https://commons.wikimedia.org/wiki/File:Cuculus_canorus_canorus_MHNT.ZOO.2010.11.149.14.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Trứng "ngụy trang"
 
 Nhiều loài chim chủ biết nhận ra trứng lạ và vứt nó đi. Để đối phó, chim cu cu chia thành nhiều "dòng" khác nhau, mỗi dòng chuyên ký sinh một loài chủ và đẻ **trứng có màu sắc, hoa văn giống trứng của loài chủ** đó. Dòng chuyên đẻ nhờ chích sậy có trứng xanh lốm đốm, dòng đẻ nhờ chim đỏ đuôi lại có trứng màu khác.
 
+
 <!-- auto-img -->
-<figure><img src="/images/chim-cu-cu-de-nho-ke-lua-dao-tinh-vi-nhat-the-gioi-loai-chim/3.jpg" alt="Egg of common cuckoo ssp." loading="lazy" /><figcaption>Egg of common cuckoo ssp. <span class="credit">Ảnh: Roger Culos / <a href="https://commons.wikimedia.org/wiki/File:Cuculus_canorus_canorus_MHNT.ZOO.2010.11.149.36.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/chim-cu-cu-de-nho-ke-lua-dao-tinh-vi-nhat-the-gioi-loai-chim/3.jpg" alt="Trứng chim cu cu có hoa văn lốm đốm giống trứng của loài chim chủ" loading="lazy" /><figcaption>Trứng chim cu cu có hoa văn lốm đốm giống trứng của loài chim chủ. <span class="credit">Ảnh: Roger Culos / <a href="https://commons.wikimedia.org/wiki/File:Cuculus_canorus_canorus_MHNT.ZOO.2010.11.149.36.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chim non sát thủ

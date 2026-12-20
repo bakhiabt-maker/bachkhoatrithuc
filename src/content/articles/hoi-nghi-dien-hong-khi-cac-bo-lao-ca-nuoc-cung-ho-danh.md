@@ -1,21 +1,21 @@
 ---
-title: "Hội nghị Diên Hồng: khi các bô lão cả nước cùng hô \"Đánh!\""
-description: "Trước cuộc xâm lược lần thứ hai của quân Nguyên Mông, nhà Trần mời các bô lão về hỏi kế. Câu trả lời đồng thanh đã đi vào sử sách."
+title: 'Hội nghị Diên Hồng: khi các bô lão cả nước cùng hô "Đánh!"'
+description: Trước cuộc xâm lược lần thứ hai của quân Nguyên Mông, nhà Trần mời các bô lão về hỏi kế. Câu trả lời đồng thanh đã đi vào sử sách.
 date: 2026-12-25
 category: lich-su
-imageQuery: "Tran dynasty"
+imageQuery: Tran Hung Dao statue
 tags:
-  - "lịch sử Việt Nam"
-  - "Việt Nam"
+  - lịch sử Việt Nam
+  - Việt Nam
 sources:
-  - name: "Wikipedia – Hội nghị Diên Hồng"
-    url: "https://vi.wikipedia.org/wiki/Hội_nghị_Diên_Hồng"
-  - name: "Wikipedia – Trần Thánh Tông"
-    url: "https://vi.wikipedia.org/wiki/Trần_Thánh_Tông"
-  - name: "Wikipedia – Hịch tướng sĩ"
-    url: "https://vi.wikipedia.org/wiki/Hịch_tướng_sĩ"
-  - name: "Wikipedia – Hội nghị Bình Than"
-    url: "https://vi.wikipedia.org/wiki/Hội_nghị_Bình_Than"
+  - name: Wikipedia – Hội nghị Diên Hồng
+    url: https://vi.wikipedia.org/wiki/Hội_nghị_Diên_Hồng
+  - name: Wikipedia – Trần Thánh Tông
+    url: https://vi.wikipedia.org/wiki/Trần_Thánh_Tông
+  - name: Wikipedia – Hịch tướng sĩ
+    url: https://vi.wikipedia.org/wiki/Hịch_tướng_sĩ
+  - name: Wikipedia – Hội nghị Bình Than
+    url: https://vi.wikipedia.org/wiki/Hội_nghị_Bình_Than
 ---
 
 Trong lịch sử Việt Nam, có một khoảnh khắc mà cả triều đình lắng nghe tiếng nói của **những người dân bình thường**, và câu trả lời của họ trở thành biểu tượng cho tinh thần đoàn kết dân tộc. Đó là **Hội nghị Diên Hồng** thời nhà Trần.
