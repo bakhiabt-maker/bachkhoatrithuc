@@ -18,6 +18,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Hemifacial_spasm
   - name: Wikipedia (English) – Orbicularis oculi muscle
     url: https://en.wikipedia.org/wiki/Orbicularis_oculi_muscle
+images:
+  - src: /images/mi-mat-tu-nhien-giat-lien-tuc-nguyen-nhan-la-gi-co-dang-lo-khong/1.jpg
+    alt: Brown-throated wattle-eye at Kibale forest National Park
+    author: Giles Laurent
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:022_Brown-throated_wattle-eye_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg
+  - src: /images/mi-mat-tu-nhien-giat-lien-tuc-nguyen-nhan-la-gi-co-dang-lo-khong/2.jpg
+    alt: Eye of an Asian male human taken in dim light (with flash photography), exhibiting a very dilated pupil and light brown iris.
+    author: Rapidreflex
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Human_eye_in_dim_light.jpg
+  - src: /images/mi-mat-tu-nhien-giat-lien-tuc-nguyen-nhan-la-gi-co-dang-lo-khong/3.jpg
+    alt: Anterior view of an Asian male human eye, showing light brown iris with a prominent and dark limbal ring.
+    author: Rapidreflex
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Human_eye,_anterior_view.jpg
 ---
 
 Đang làm việc, bỗng **mí mắt dưới** (hoặc mí trên) **giật giật** liên hồi. Người khác nhìn vào thường chẳng thấy gì, nhưng ta cảm nhận rõ từng nhịp rung. Dân gian có câu "giật mắt trái" hay "giật mắt phải" để đoán điềm lành dữ. Thực ra, khoa học có lời giải thích đơn giản hơn nhiều.
@@ -34,6 +56,10 @@ Quanh mắt có một cơ hình vòng gọi là **cơ vòng mi**, giúp ta nhắ
 - Không đau, không ảnh hưởng thị lực.
 
 
+<!-- auto-img -->
+<figure><img src="/images/mi-mat-tu-nhien-giat-lien-tuc-nguyen-nhan-la-gi-co-dang-lo-khong/2.jpg" alt="Eye of an Asian male human taken in dim light (with flash photography), exhibiting a very dilated pupil and light brown iris." loading="lazy" /><figcaption>Eye of an Asian male human taken in dim light (with flash photography), exhibiting a very dilated pupil and light brown iris. <span class="credit">Ảnh: Rapidreflex / <a href="https://commons.wikimedia.org/wiki/File:Human_eye_in_dim_light.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Những "thủ phạm" quen thuộc
 
 Nguyên nhân chính xác chưa được hiểu rõ, nhưng giật mí mắt thường gắn với:
@@ -44,6 +70,10 @@ Nguyên nhân chính xác chưa được hiểu rõ, nhưng giật mí mắt th�
 - **Mỏi mắt** do nhìn màn hình máy tính, điện thoại quá lâu.
 - **Khô mắt**, kích ứng mắt, dị ứng.
 
+
+<!-- auto-img -->
+<figure><img src="/images/mi-mat-tu-nhien-giat-lien-tuc-nguyen-nhan-la-gi-co-dang-lo-khong/3.jpg" alt="Anterior view of an Asian male human eye, showing light brown iris with a prominent and dark limbal ring." loading="lazy" /><figcaption>Anterior view of an Asian male human eye, showing light brown iris with a prominent and dark limbal ring. <span class="credit">Ảnh: Rapidreflex / <a href="https://commons.wikimedia.org/wiki/File:Human_eye,_anterior_view.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Làm sao cho đỡ?
 
