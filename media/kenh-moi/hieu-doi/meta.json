@@ -28,5 +28,25 @@
   "kind": "long",
   "ch": "hieu-doi",
   "thumb": "thumb/hd-l1221.jpg"
+ },
+ "hd-s1223": {
+  "file": "2026-12-23_0630_short_quy-tac-72.mp4",
+  "title": "Quy tắc 72: tính nhẩm bao lâu tiền gấp đôi 📈 #shorts",
+  "desc": "Lấy 72 chia cho lãi suất mỗi năm (lãi kép) là ra số năm để tiền gấp đôi. Dùng ngược với lạm phát để biết bao lâu tiền mất nửa giá trị.\nNguồn: Luca Pacioli, Summa de arithmetica (1494).",
+  "date": "2026-12-23",
+  "time": "06:30",
+  "kind": "short",
+  "ch": "hieu-doi",
+  "thumb": "thumb/hd-s1223.jpg"
+ },
+ "hd-l1223": {
+  "file": "2026-12-23_2000_dai_5-bay-tam-ly-tieu-tien.mp4",
+  "title": "5 cái bẫy tâm lý khiến bạn tiêu tiền mà không hay biết | Hiểu Đời",
+  "desc": "Giá gốc gạch ngang, gói chim mồi, chi phí chìm, nỗi sợ mất và cái ví vô hình trong đầu: 5 bẫy tâm lý mà cửa hàng hiểu rõ hơn chúng ta.\n\nNguồn tham khảo: Tversky & Kahneman (1974, 1979); Dan Ariely, Predictably Irrational (2008); Richard Thaler, Mental Accounting (1985, 1999); Prelec & Simester (2001).",
+  "date": "2026-12-23",
+  "time": "20:00",
+  "kind": "long",
+  "ch": "hieu-doi",
+  "thumb": "thumb/hd-l1223.jpg"
  }
 }
