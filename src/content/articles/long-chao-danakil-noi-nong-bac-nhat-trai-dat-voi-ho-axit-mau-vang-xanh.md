@@ -19,21 +19,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Erta_Ale
 images:
   - src: /images/long-chao-danakil-noi-nong-bac-nhat-trai-dat-voi-ho-axit-mau-vang-xanh/1.jpg
-    alt: Ethiopia - an aerial view of the Dallol, the hydrothermal system in the Danakil Depression - taken during an overlanding trip to Ethiopia in
+    alt: Toàn cảnh khu thủy nhiệt Dallol trong lòng chảo Danakil nhìn từ trên cao
     author: Thomas Fuhrmann
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ethiopia_-_Dallol.jpg
   - src: /images/long-chao-danakil-noi-nong-bac-nhat-trai-dat-voi-ho-axit-mau-vang-xanh/2.jpg
-    alt: Dallol gejzer solny
+    alt: Mạch nước nóng phun lên giữa lớp muối ở Dallol
     author: Jan Markiewicz
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Dallol_gejzer_solny_-_panoramio.jpg
   - src: /images/long-chao-danakil-noi-nong-bac-nhat-trai-dat-voi-ho-axit-mau-vang-xanh/3.png
-    alt: Hydrothermal chimneys, salt pillars and terraces of Dallol.
+    alt: Ống khói thủy nhiệt, cột muối và các bậc khoáng chất vàng xanh ở Dallol
     author: Electra Kotopoulou
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -49,8 +49,9 @@ Danakil là một vùng trũng dài khoảng **200 km**, nhiều nơi nằm **th
 
 Tại khu vực **Dallol**, các trạm đo từ năm 1960 tới 1966 ghi nhận **nhiệt độ trung bình cả năm khoảng 34–35°C**, cao nhất trong số những nơi có người sinh sống. Mùa hè, nhiệt độ ban ngày thường vượt **45°C**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/long-chao-danakil-noi-nong-bac-nhat-trai-dat-voi-ho-axit-mau-vang-xanh/2.jpg" alt="Dallol gejzer solny" loading="lazy" /><figcaption>Dallol gejzer solny. <span class="credit">Ảnh: Jan Markiewicz / <a href="https://commons.wikimedia.org/wiki/File:Dallol_gejzer_solny_-_panoramio.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/long-chao-danakil-noi-nong-bac-nhat-trai-dat-voi-ho-axit-mau-vang-xanh/2.jpg" alt="Mạch nước nóng phun lên giữa lớp muối ở Dallol" loading="lazy" /><figcaption>Mạch nước nóng phun lên giữa lớp muối ở Dallol. <span class="credit">Ảnh: Jan Markiewicz / <a href="https://commons.wikimedia.org/wiki/File:Dallol_gejzer_solny_-_panoramio.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nơi ba mảng kiến tạo tách ra
@@ -59,8 +60,9 @@ Bí mật của Danakil nằm sâu dưới lòng đất. Vùng này thuộc **ta
 
 Khi vỏ Trái Đất mỏng đi, mặt đất lún xuống và magma dâng lên gần bề mặt. Các nhà địa chất cho rằng trong hàng triệu năm tới, nước biển sẽ tràn vào đây, biến vùng đất này thành **một đại dương mới**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/long-chao-danakil-noi-nong-bac-nhat-trai-dat-voi-ho-axit-mau-vang-xanh/3.png" alt="Hydrothermal chimneys, salt pillars and terraces of Dallol." loading="lazy" /><figcaption>Hydrothermal chimneys, salt pillars and terraces of Dallol. <span class="credit">Ảnh: Electra Kotopoulou / <a href="https://commons.wikimedia.org/wiki/File:The_hydrothermal_system_of_Dallol,_Ethiopia.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/long-chao-danakil-noi-nong-bac-nhat-trai-dat-voi-ho-axit-mau-vang-xanh/3.png" alt="Ống khói thủy nhiệt, cột muối và các bậc khoáng chất vàng xanh ở Dallol" loading="lazy" /><figcaption>Ống khói thủy nhiệt, cột muối và các bậc khoáng chất vàng xanh ở Dallol. <span class="credit">Ảnh: Electra Kotopoulou / <a href="https://commons.wikimedia.org/wiki/File:The_hydrothermal_system_of_Dallol,_Ethiopia.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hồ axit sặc sỡ ở Dallol

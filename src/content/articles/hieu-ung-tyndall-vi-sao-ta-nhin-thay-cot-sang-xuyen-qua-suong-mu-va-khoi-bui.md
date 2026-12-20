@@ -3,7 +3,7 @@ title: 'Hiệu ứng Tyndall: vì sao ta nhìn thấy "cột sáng" xuyên qua s
 description: Tia nắng xuyên qua khe cửa phòng bụi, đèn pha xe trong sương, cốc nước pha sữa ánh xanh... tất cả đều nhờ ánh sáng bị hạt nhỏ tán xạ.
 date: 2026-12-21
 category: khoa-hoc
-imageQuery: Crepuscular rays forest
+imageQuery: Sunbeams fog
 tags:
   - vật lý
   - hỏi đáp vì sao

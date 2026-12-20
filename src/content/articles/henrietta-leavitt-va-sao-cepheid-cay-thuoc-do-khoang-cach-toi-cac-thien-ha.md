@@ -19,19 +19,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Cosmic_distance_ladder
 images:
   - src: /images/henrietta-leavitt-va-sao-cepheid-cay-thuoc-do-khoang-cach-toi-cac-thien-ha/1.jpg
-    alt: Photograph of the Harvard Computers , a group of women who worked under Edward Charles Pickering at the Harvard College Observatory.
+    alt: Nhóm "máy tính người" ở Đài thiên văn Harvard, nơi Henrietta Leavitt làm việc
     author: Unknown author Unknown author
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Edward_Charles_Pickering%27s_Harem_13_May_1913.jpg
   - src: /images/henrietta-leavitt-va-sao-cepheid-cay-thuoc-do-khoang-cach-toi-cac-thien-ha/2.jpg
-    alt: The group of Women Astronomical Computers at the Harvard College Observatory, who worked for the astronomer Edward Charles Pickering.
+    alt: Các nữ nhân viên tính toán đo đạc ảnh chụp bầu trời tại Đài thiên văn Harvard
     author: Harvard College Observatory
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Astronomer_Edward_Charles_Pickering%27s_Harvard_computers.jpg
   - src: /images/henrietta-leavitt-va-sao-cepheid-cay-thuoc-do-khoang-cach-toi-cac-thien-ha/3.jpg
-    alt: A cross-generational group photo of the women who worked at Harvard.
+    alt: Ảnh chụp chung các thế hệ nữ nhân viên làm việc tại Đài thiên văn Harvard
     author: Harvard University Archives
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -47,8 +47,9 @@ Cuối thế kỷ 19, Đài thiên văn Đại học Harvard thu được hàng 
 
 Leavitt (1868–1921) vào làm ở đây từ năm 1895. Bà được giao nghiên cứu các **sao biến quang**, những ngôi sao có độ sáng thay đổi theo thời gian, trong **Đám mây Magellan Nhỏ**, một thiên hà lùn nhìn thấy từ Nam bán cầu. Năm **1908**, bà công bố danh sách **1.777 sao biến quang** ở đó.
 
+
 <!-- auto-img -->
-<figure><img src="/images/henrietta-leavitt-va-sao-cepheid-cay-thuoc-do-khoang-cach-toi-cac-thien-ha/2.jpg" alt="The group of Women Astronomical Computers at the Harvard College Observatory, who worked for the astronomer Edward Charles Pickering." loading="lazy" /><figcaption>The group of Women Astronomical Computers at the Harvard College Observatory, who worked for the astronomer Edward Charles Pickering. <span class="credit">Ảnh: Harvard College Observatory / <a href="https://commons.wikimedia.org/wiki/File:Astronomer_Edward_Charles_Pickering%27s_Harvard_computers.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/henrietta-leavitt-va-sao-cepheid-cay-thuoc-do-khoang-cach-toi-cac-thien-ha/2.jpg" alt="Các nữ nhân viên tính toán đo đạc ảnh chụp bầu trời tại Đài thiên văn Harvard" loading="lazy" /><figcaption>Các nữ nhân viên tính toán đo đạc ảnh chụp bầu trời tại Đài thiên văn Harvard. <span class="credit">Ảnh: Harvard College Observatory / <a href="https://commons.wikimedia.org/wiki/File:Astronomer_Edward_Charles_Pickering%27s_Harvard_computers.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Phát hiện năm 1912
@@ -57,8 +58,9 @@ Leavitt để ý một nhóm sao đặc biệt: **sao Cepheid**, được đặt
 
 Vì mọi sao trong Đám mây Magellan Nhỏ ở cách Trái Đất **gần như cùng một khoảng**, sự khác biệt về độ sáng biểu kiến giữa chúng phản ánh đúng sự khác biệt về độ sáng thật. Năm **1912**, khi phân tích 25 sao Cepheid, Leavitt nhận ra một quy luật đơn giản đến bất ngờ: **sao càng sáng thì chu kỳ nhấp nháy càng dài**. Quy luật này nay gọi là **quan hệ chu kỳ – độ sáng**, hay "định luật Leavitt".
 
+
 <!-- auto-img -->
-<figure><img src="/images/henrietta-leavitt-va-sao-cepheid-cay-thuoc-do-khoang-cach-toi-cac-thien-ha/3.jpg" alt="A cross-generational group photo of the women who worked at Harvard." loading="lazy" /><figcaption>A cross-generational group photo of the women who worked at Harvard. <span class="credit">Ảnh: Harvard University Archives / <a href="https://commons.wikimedia.org/wiki/File:Observatory_Women_photographic_group_portrait,_1925.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/henrietta-leavitt-va-sao-cepheid-cay-thuoc-do-khoang-cach-toi-cac-thien-ha/3.jpg" alt="Ảnh chụp chung các thế hệ nữ nhân viên làm việc tại Đài thiên văn Harvard" loading="lazy" /><figcaption>Ảnh chụp chung các thế hệ nữ nhân viên làm việc tại Đài thiên văn Harvard. <span class="credit">Ảnh: Harvard University Archives / <a href="https://commons.wikimedia.org/wiki/File:Observatory_Women_photographic_group_portrait,_1925.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Từ quy luật thành cây thước

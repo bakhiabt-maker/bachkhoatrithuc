@@ -18,21 +18,21 @@ sources:
     url: https://vi.wikipedia.org/wiki/Hội_nghị_Bình_Than
 images:
   - src: /images/hoi-nghi-dien-hong-khi-cac-bo-lao-ca-nuoc-cung-ho-danh/1.jpg
-    alt: Great general who defeated three Mongol invasions; Ho Chi Minh City.
+    alt: Tượng Hưng Đạo Vương Trần Quốc Tuấn tại đền thờ ở TP Hồ Chí Minh
     author: Gary Todd from Xinzheng, China
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Tran_Hung_Dao_Temple_(9982025783).jpg
   - src: /images/hoi-nghi-dien-hong-khi-cac-bo-lao-ca-nuoc-cung-ho-danh/2.jpg
-    alt: Чан Хынг Дао (вьетн. Trần Hưng Đạo; настоящее имя Чан Куок Туан (Trần Quốc Tuấn); также известен как Хынг Дао выонг (Hưng Đạo Vương, «король
+    alt: Tượng đài Trần Hưng Đạo, vị tướng chỉ huy quân dân Đại Việt ba lần đánh thắng quân Nguyên Mông
     author: Odessey
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Tran_Hung_Dao_-_Nha_Trang_-1.jpg
   - src: /images/hoi-nghi-dien-hong-khi-cac-bo-lao-ca-nuoc-cung-ho-danh/3.jpg
-    alt: Statue of Tran Hung Dao in his hometown of Nam Dinh, Vietnam
+    alt: Tượng Trần Hưng Đạo ở quê hương Nam Định
     author: vi:User:Nguyễn Thanh Quang
     license: Public domain
     source: Wikimedia Commons
@@ -47,8 +47,9 @@ Thế kỷ 13, **đế quốc Mông Cổ** chinh phục phần lớn châu Á v�
 
 Năm **1282**, triều đình nhà Trần họp các vương hầu, tướng lĩnh ở **Bình Than** để bàn kế chống giặc. Đến năm 1284, tin tức cho biết một đạo quân Nguyên rất lớn do **Thoát Hoan**, con trai Hốt Tất Liệt, chỉ huy sắp tràn sang.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hoi-nghi-dien-hong-khi-cac-bo-lao-ca-nuoc-cung-ho-danh/2.jpg" alt="Чан Хынг Дао (вьетн. Trần Hưng Đạo; настоящее имя Чан Куок Туан (Trần Quốc Tuấn); также известен как Хынг Дао выонг (Hưng Đạo Vương, «король" loading="lazy" /><figcaption>Чан Хынг Дао (вьетн. Trần Hưng Đạo; настоящее имя Чан Куок Туан (Trần Quốc Tuấn); также известен как Хынг Дао выонг (Hưng Đạo Vương, «король. <span class="credit">Ảnh: Odessey / <a href="https://commons.wikimedia.org/wiki/File:Tran_Hung_Dao_-_Nha_Trang_-1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/hoi-nghi-dien-hong-khi-cac-bo-lao-ca-nuoc-cung-ho-danh/2.jpg" alt="Tượng đài Trần Hưng Đạo, vị tướng chỉ huy quân dân Đại Việt ba lần đánh thắng quân Nguyên Mông" loading="lazy" /><figcaption>Tượng đài Trần Hưng Đạo, vị tướng chỉ huy quân dân Đại Việt ba lần đánh thắng quân Nguyên Mông. <span class="credit">Ảnh: Odessey / <a href="https://commons.wikimedia.org/wiki/File:Tran_Hung_Dao_-_Nha_Trang_-1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hỏi ý dân trước giờ đại chiến
@@ -59,8 +60,9 @@ Theo **Đại Việt sử ký toàn thư**, các bô lão **đều nói "Đánh!
 
 Điều đặc biệt là những người được hỏi không phải tướng lĩnh hay quan lại, mà là **người cao tuổi đại diện cho các làng xã**. Trong xã hội Việt truyền thống, bô lão là những người có tiếng nói, được dân làng kính trọng. Lời "Đánh!" của họ cho thấy quyết tâm của cả nước, không chỉ của triều đình.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hoi-nghi-dien-hong-khi-cac-bo-lao-ca-nuoc-cung-ho-danh/3.jpg" alt="Statue of Tran Hung Dao in his hometown of Nam Dinh, Vietnam" loading="lazy" /><figcaption>Statue of Tran Hung Dao in his hometown of Nam Dinh, Vietnam. <span class="credit">Ảnh: vi:User:Nguyễn Thanh Quang / <a href="https://commons.wikimedia.org/wiki/File:Tran_Hung_Dao_statue.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/hoi-nghi-dien-hong-khi-cac-bo-lao-ca-nuoc-cung-ho-danh/3.jpg" alt="Tượng Trần Hưng Đạo ở quê hương Nam Định" loading="lazy" /><figcaption>Tượng Trần Hưng Đạo ở quê hương Nam Định. <span class="credit">Ảnh: vi:User:Nguyễn Thanh Quang / <a href="https://commons.wikimedia.org/wiki/File:Tran_Hung_Dao_statue.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Cả nước cùng một lòng

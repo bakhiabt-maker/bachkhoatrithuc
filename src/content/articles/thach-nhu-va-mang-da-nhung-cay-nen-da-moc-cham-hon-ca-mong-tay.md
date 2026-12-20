@@ -3,7 +3,7 @@ title: 'Thạch nhũ và măng đá: những "cây nến đá" mọc chậm hơn
 description: Trong hang động đá vôi, nhũ đá rủ từ trần, măng đá mọc từ nền. Chúng hình thành từ từng giọt nước, mất hàng nghìn tới hàng vạn năm.
 date: 2026-12-23
 category: trai-dat
-imageQuery: Stalactites
+imageQuery: Stalagmite
 tags:
   - địa chất
   - hóa học

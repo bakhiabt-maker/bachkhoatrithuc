@@ -3,7 +3,7 @@ title: "Mí mắt tự nhiên giật liên tục: nguyên nhân là gì, có đ�
 description: Mí mắt giật vài giây rồi lại giật, kéo dài cả tuần. Đa số là lành tính do căng thẳng, thiếu ngủ, cà phê. Khi nào cần gặp bác sĩ?
 date: 2026-12-25
 category: suc-khoe
-imageQuery: Human eye
+imageQuery: Eyelid
 tags:
   - cơ thể người
   - sức khỏe
