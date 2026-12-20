@@ -266,67 +266,66 @@
   "Luca Pacioli"
  ],
  "coins-stack": [
-  "stacked coins",
-  "coins stack growth"
+  "coins",
+  "money coins"
  ],
  "supermarket": [
-  "supermarket shelves prices",
-  "price tags supermarket"
+  "supermarket",
+  "grocery store"
  ],
  "bank": [
   "bank building Vietnam",
   "bank interior counter"
  ],
  "sale-sign": [
-  "sale sign shop window",
-  "discount sign store"
+  "sale",
+  "clearance sale"
  ],
  "mall": [
   "shopping mall interior",
   "shopping centre atrium"
  ],
  "popcorn": [
-  "popcorn cinema",
-  "popcorn bucket"
+  "popcorn"
  ],
  "cinema": [
-  "cinema seats audience",
-  "movie theater interior"
+  "cinema",
+  "movie theater"
  ],
  "buffet": [
   "buffet food restaurant",
   "buffet table"
  ],
  "credit-card": [
-  "credit card payment terminal",
-  "credit cards"
+  "credit card",
+  "payment terminal"
  ],
  "cash": [
   "paying with cash hand banknotes",
   "cash payment"
  ],
  "red-envelope": [
-  "red envelope lunar new year",
-  "hongbao red packet"
+  "hongbao",
+  "red envelope"
  ],
  "kahneman": [
-  "Daniel Kahneman"
+  "Kahneman"
  ],
  "thaler": [
-  "Richard Thaler economist"
+  "Richard Thaler"
  ],
  "ariely": [
-  "Dan Ariely"
+  "Ariely"
  ],
  "cart": [
-  "shopping cart supermarket",
-  "shopping trolley"
+  "shopping cart",
+  "trolley supermarket"
  ],
  "newsstand": [
   "newsstand magazines",
   "magazine stand"
  ],
  "hourglass": [
-  "hourglass sand timer"
+  "hourglass"
  ]
 }
