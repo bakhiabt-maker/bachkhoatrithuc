@@ -336,5 +336,72 @@
  "hourglass": [
   "hourglass",
   "sand timer"
+ ],
+ "pisa": [
+  "Leaning Tower of Pisa",
+  "Pisa tower"
+ ],
+ "pisa-square": [
+  "Piazza dei Miracoli",
+  "Pisa cathedral"
+ ],
+ "venice": [
+  "Venice Grand Canal",
+  "Venice"
+ ],
+ "venice-flood": [
+  "acqua alta",
+  "Venice flood"
+ ],
+ "mose": [
+  "MOSE Venice",
+  "Venice barrier"
+ ],
+ "wood-piles": [
+  "wooden piles",
+  "timber piles"
+ ],
+ "rialto": [
+  "Rialto Bridge"
+ ],
+ "panama-canal": [
+  "Panama Canal",
+  "Miraflores Locks"
+ ],
+ "panama-locks": [
+  "Panama Canal locks",
+  "Gatun Locks"
+ ],
+ "lesseps": [
+  "Ferdinand de Lesseps"
+ ],
+ "gorgas": [
+  "William Crawford Gorgas"
+ ],
+ "culebra": [
+  "Culebra Cut",
+  "Gaillard Cut"
+ ],
+ "gatun": [
+  "Gatun Lake"
+ ],
+ "mosquito": [
+  "Aedes aegypti",
+  "mosquito"
+ ],
+ "canal-construction": [
+  "Panama Canal construction",
+  "Panama canal 1913"
+ ],
+ "cape-horn": [
+  "Cape Horn"
+ ],
+ "agua-clara": [
+  "Agua Clara Locks",
+  "Cocoli Locks"
+ ],
+ "container-ship": [
+  "container ship",
+  "Panamax ship"
  ]
 }
