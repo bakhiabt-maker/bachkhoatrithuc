@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Devil%27s_Pool_(Victoria_Falls)
 images:
   - src: /images/thac-victoria-lan-khoi-biet-gam-rong-gan-1-7-km-giua-long-chau-phi/1.jpg
-    alt: Aerial view of the Victoria Falls of the Zambezi River , border between Zambia and Zimbabwe .
+    alt: "Thác Victoria nhìn từ trên cao: sông Zambezi đổ vào khe vực hẹp, cột hơi nước và cầu vồng bốc lên"
     author: Diego Delso
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_05.jpg
   - src: /images/thac-victoria-lan-khoi-biet-gam-rong-gan-1-7-km-giua-long-chau-phi/2.jpg
-    alt: Victoria Falls, Zimbabwe
+    alt: Một đoạn thác Victoria vào mùa nước thấp, phía Zimbabwe
     author: Bernard Gagnon
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Victoria_Falls,_Zimbabwe_01.jpg
   - src: /images/thac-victoria-lan-khoi-biet-gam-rong-gan-1-7-km-giua-long-chau-phi/3.jpg
-    alt: Victoria Falls Bridge‎, Zambia-Zimbabwe
+    alt: Cầu thác Victoria bắc qua hẻm vực, nối Zambia với Zimbabwe
     author: Diego Delso
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -48,8 +48,9 @@ Thác Victoria nằm trên **sông Zambezi**, đúng đường biên giới gi�
 
 Vào mùa lũ, thường khoảng tháng 3 – tháng 4, lượng nước đổ qua thác có thể vượt **500 triệu lít mỗi phút**. Hơi nước bắn ngược lên cao **hơn 400 mét**, nhìn thấy được từ khoảng cách tới **50 km**. Bụi nước nuôi dưỡng một khu **rừng mưa** nhỏ ngay đối diện thác, giữa vùng khí hậu khô hạn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/thac-victoria-lan-khoi-biet-gam-rong-gan-1-7-km-giua-long-chau-phi/2.jpg" alt="Victoria Falls, Zimbabwe" loading="lazy" /><figcaption>Victoria Falls, Zimbabwe. <span class="credit">Ảnh: Bernard Gagnon / <a href="https://commons.wikimedia.org/wiki/File:Victoria_Falls,_Zimbabwe_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/thac-victoria-lan-khoi-biet-gam-rong-gan-1-7-km-giua-long-chau-phi/2.jpg" alt="Một đoạn thác Victoria vào mùa nước thấp, phía Zimbabwe" loading="lazy" /><figcaption>Một đoạn thác Victoria vào mùa nước thấp, phía Zimbabwe. <span class="credit">Ảnh: Bernard Gagnon / <a href="https://commons.wikimedia.org/wiki/File:Victoria_Falls,_Zimbabwe_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Người châu Âu đầu tiên và cái tên của nữ hoàng
@@ -58,8 +59,9 @@ Ngày **16 tháng 11 năm 1855**, nhà truyền giáo và thám hiểm người 
 
 Ông viết rằng cảnh tượng đẹp đến mức "hẳn các thiên thần đã ngắm nhìn khi bay qua". Năm **1989**, thác Victoria được UNESCO công nhận là **Di sản thế giới**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/thac-victoria-lan-khoi-biet-gam-rong-gan-1-7-km-giua-long-chau-phi/3.jpg" alt="Victoria Falls Bridge‎, Zambia-Zimbabwe" loading="lazy" /><figcaption>Victoria Falls Bridge‎, Zambia-Zimbabwe. <span class="credit">Ảnh: Diego Delso / <a href="https://commons.wikimedia.org/wiki/File:Puente_de_las_cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_10.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/thac-victoria-lan-khoi-biet-gam-rong-gan-1-7-km-giua-long-chau-phi/3.jpg" alt="Cầu thác Victoria bắc qua hẻm vực, nối Zambia với Zimbabwe" loading="lazy" /><figcaption>Cầu thác Victoria bắc qua hẻm vực, nối Zambia với Zimbabwe. <span class="credit">Ảnh: Diego Delso / <a href="https://commons.wikimedia.org/wiki/File:Puente_de_las_cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_10.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Thác nước "đi lùi" qua hàng trăm nghìn năm
