@@ -5,7 +5,7 @@ I = "/home/user/repo/public"
 END = ("END", "Theo dõi Bách Khoa Tri Thức để biết thêm điều thú vị mỗi ngày!")
 INTRO0 = "Xin chào, đây là Bách Khoa Tri Thức. "
 OUTRO = ("OUTRO", "Cảm ơn bạn đã xem. Hãy đăng ký kênh và ghé bachkhoatrithuc.com để đọc thêm mỗi ngày nhé!")
-FIX = {"[Tycho]": "Tycho", "Per source. Please credit": "Family photos (Wikimedia Commons)"}
+FIX = {"In source box": "Scientific Animations", "пресс": "Gazprom Neft", "derivative work: user:The Explaner": "The Explaner", "NASA's Scientific Visualization": "NASA SVS", "ESA/Herschel": "ESA/Herschel, NASA", "NASA/METI/AIST": "NASA/METI/ASTER", "ASTER: NASA": "NASA/METI/ASTER", "NASA/GSFC/METI": "NASA/METI/ASTER", "Oregon's Mt. Hood": "Oregon's Mt. Hood Territory", "[Tycho]": "Tycho", "Per source. Please credit": "Family photos (Wikimedia Commons)"}
 def credit(a, lic):
     a = a.strip().strip('"').strip("'")
     if a.startswith("Original: "): a = a.split(";")[0].replace("Original: ", "")
@@ -38,289 +38,289 @@ def long(id, date, time, slugs, title, intro, chapters, ytitle, ydesc, outro=OUT
     V.append(dict(id=id, kind="long", date=date, time=time, slugs=slugs, title=title, images=im, cover="a1",
                   items=items, ytitle=ytitle, ydesc=ydesc, art=arts))
 
-# ===================== SHORTS =====================
-short("s1225a", "2026-12-25", "07:00", "sao-bac-cuc-co-that-su-dung-yen-tren-bau-troi", "Sao Bắc Cực\ncó đứng yên?", [
- ("a2", "Chụp ảnh bầu trời phía bắc suốt nhiều giờ, bạn sẽ thấy các ngôi sao vẽ thành những vòng tròn."),
- ("a2", "Ngay giữa tâm là một ngôi sao gần như không nhúc nhích: Sao Bắc Cực."),
- ("a1", "Thật ra các ngôi sao không quay quanh chúng ta. Chính Trái Đất tự quay, và trục quay của nó chỉ vào một điểm gọi là thiên cực Bắc."),
- ("a1", "Sao Bắc Cực nằm lệch điểm đó chưa tới 1 độ, nên trông như đứng yên."),
- ("a3", "Nó không phải ngôi sao sáng nhất, mà chỉ xếp khoảng thứ 48 trên bầu trời đêm."),
- ("a3", "Nó cũng sẽ không mãi là sao Bắc. Trục Trái Đất lắc chậm như con quay, nên khoảng năm 14.000, Sao Chức Nữ sẽ thay thế vai trò này."),
-], "Sao Bắc Cực có thật sự đứng yên? ⭐ #shorts")
-short("s1225b", "2026-12-25", "11:30", "vi-sao-soi-mi-an-lien-lai-xoan-tit", "Vì sao sợi mì\nlại xoăn tít?", [
- ("a3", "Vắt mì ăn liền nào cũng xoăn tít. Nhưng đó không phải để trông cho đẹp."),
- ("a2", "Mì ăn liền do ông Momofuku Ando phát minh ở Nhật Bản năm 1958, bằng cách chiên sợi mì trong dầu nóng."),
- ("a3", "Sợi xoăn tạo ra khe hở, giúp dầu nóng luồn qua đều, nên sợi mì chín và khô nhanh, không bị dính bết."),
- ("a3", "Khi chế nước sôi, nước len vào các khe hở, nên mì mềm chỉ sau 2 đến 3 phút."),
- ("a1", "Các sợi xoăn đan vào nhau thành vắt mì chắc chắn, ít gãy vụn, lại nhét được sợi mì dài vào một gói nhỏ."),
- ("a1", "Trong nhà máy, sợi mì rơi lên băng chuyền chạy chậm hơn, nên bị dồn lại và uốn sóng tự nhiên."),
-], "Vì sao sợi mì ăn liền lại xoăn tít? 🍜 #shorts")
-short("s1226a", "2026-12-26", "07:00", "vi-sao-ta-hay-ngap-va-ngap-lai-lay-sang-nguoi-khac", "Vì sao ngáp\nlại lây?", [
- ("a1", "Chỉ cần đọc chữ ngáp vài lần, có thể bạn đã muốn ngáp rồi."),
- ("a1", "Thai nhi đã biết ngáp từ khoảng tuần thứ 11 của thai kỳ."),
- ("a2", "Gần như mọi loài động vật có xương sống đều ngáp, từ chó, mèo, sư tử đến chim và cá."),
- ("a3", "Ta ngáp không hẳn vì thiếu oxy. Một giả thuyết được quan tâm hơn là ngáp giúp làm mát não và tăng tỉnh táo."),
- ("a2", "Còn ngáp lây thì liên quan tới sự đồng cảm. Ta dễ ngáp theo người thân quen hơn người lạ."),
- ("a1", "Trẻ dưới 4 đến 5 tuổi ít khi bị lây ngáp, vì khả năng hiểu cảm xúc người khác chưa phát triển đủ."),
-], "Vì sao ngáp lại lây sang người khác? 🥱 #shorts")
-short("s1226b", "2026-12-26", "11:30", "chim-ruoi-loai-chim-nho-nhat-co-the-bay-lui-va-tim-dap-1-200-lan-moi-phut", "Loài chim\nbay lùi được", [
- ("a1", "Chim ruồi là nhóm chim nhỏ bé, lấp lánh như ngọc, chỉ sống ở châu Mỹ."),
- ("a1", "Loài nhỏ nhất là chim ruồi ong ở Cuba, nặng chưa tới 2 gam, nhẹ hơn một đồng xu."),
- ("a2", "Cánh của chúng vỗ khoảng 50 đến 80 lần mỗi giây, giúp đứng yên giữa không trung để hút mật."),
- ("a2", "Nhờ khớp vai đặc biệt, chim ruồi là nhóm chim duy nhất có thể bay lùi thành thạo."),
- ("a3", "Khi hoạt động mạnh, tim chúng đập tới khoảng 1.200 lần mỗi phút."),
- ("a3", "Ban đêm, chúng rơi vào trạng thái ngủ lịm, giảm nhịp tim để tiết kiệm tới 90% năng lượng."),
-], "Chim ruồi: loài chim duy nhất bay lùi được 🐦 #shorts")
-short("s1227a", "2026-12-27", "07:00", "vi-sao-kim-dong-ho-quay-theo-chieu-kim-dong-ho", "Vì sao kim\nquay sang phải?", [
- ("a1", "Vì sao kim đồng hồ lại quay theo chiều kim đồng hồ, mà không phải ngược lại?"),
- ("a1", "Câu trả lời nằm ở bóng nắng. Trước khi có đồng hồ cơ, con người xem giờ bằng đồng hồ Mặt Trời."),
- ("a2", "Ở Bắc bán cầu, Mặt Trời mọc ở phía đông, lên cao ở phía nam rồi lặn ở phía tây."),
- ("a2", "Bóng của chiếc que vì thế di chuyển từ trái, qua trên, rồi sang phải."),
- ("a3", "Những chiếc đồng hồ cơ đầu tiên ra đời ở châu Âu, cũng ở Bắc bán cầu, nên kim được thiết kế quay theo đúng chiều bóng nắng quen thuộc."),
- ("a3", "Nếu đồng hồ cơ được phát minh ở Nam bán cầu, có lẽ ngày nay kim đã quay theo chiều ngược lại."),
-], "Vì sao kim đồng hồ quay theo chiều kim đồng hồ? 🕐 #shorts")
-short("s1227b", "2026-12-27", "11:30", "to-nhen-co-that-su-ben-hon-thep", "Tơ nhện\nbền hơn thép?", [
- ("a1", "Tơ nhện bền hơn thép, nghe như phóng đại. Nhưng nếu so trên cùng khối lượng, điều đó gần như đúng."),
- ("a1", "Tơ kéo của nhện bền tương đương thép cường độ cao, nhưng nhẹ hơn khoảng 6 lần."),
- ("a2", "Về độ dai, tơ nhện còn vượt cả sợi Kevlar dùng trong áo chống đạn, vì nó vừa bền vừa co giãn được."),
- ("a2", "Một con nhện có thể tạo ra tới 7 loại tơ khác nhau, từ tơ khung chịu lực đến tơ dính để bắt mồi."),
- ("a3", "Không thể nuôi nhện như nuôi tằm, vì chúng ăn thịt lẫn nhau. Người ta từng thu tơ từ hơn 1 triệu con nhện chỉ để dệt một tấm vải dài khoảng 3,4 mét."),
-], "Tơ nhện có thật sự bền hơn thép? 🕸️ #shorts")
-short("s1228a", "2026-12-28", "07:00", "vi-sao-bong-bong-xa-phong-co-mau-cau-vong", "Bong bóng xà phòng\ncó màu cầu vồng?", [
- ("a1", "Những dải màu lấp lánh trên bong bóng xà phòng không đến từ chất tạo màu nào cả."),
- ("a2", "Bong bóng là một lớp nước mỏng kẹp giữa hai lớp xà phòng, mỏng hơn sợi tóc hàng trăm lần."),
- ("a3", "Ánh sáng phản xạ ở mặt ngoài và mặt trong của màng, rồi gặp lại nhau."),
- ("a3", "Có màu được cộng hưởng sáng rực, có màu bị triệt tiêu. Hiện tượng này gọi là giao thoa màng mỏng."),
- ("a1", "Màng ở đỉnh mỏng dần vì nước chảy xuống, nên các dải màu xoáy và trôi không ngừng."),
- ("a2", "Vệt dầu loang trên mặt đường ướt hay mặt đĩa CD lấp lánh cũng nhờ cùng nguyên lý này."),
-], "Vì sao bong bóng xà phòng có màu cầu vồng? 🫧 #shorts")
-short("s1228b", "2026-12-28", "11:30", "buou-lac-da-chua-nuoc-hay-chua-mo", "Bướu lạc đà\nchứa gì?", [
- ("a1", "Nhiều người nghĩ bướu lạc đà chứa nước. Thực ra, bướu chủ yếu chứa mỡ, có thể nặng tới khoảng 35 kg."),
- ("a1", "Khi thiếu thức ăn, lạc đà đốt mỡ này lấy năng lượng, và cái bướu sẽ teo lại."),
- ("a2", "Vậy chúng chịu khát nhờ đâu? Một con lạc đà khát có thể uống khoảng 100 lít nước chỉ trong 10 phút."),
- ("a2", "Hồng cầu của lạc đà có hình bầu dục, không bị vỡ khi uống quá nhiều nước một lúc."),
- ("a3", "Chúng có thể mất tới khoảng 25% lượng nước cơ thể mà vẫn sống, trong khi con người đã nguy hiểm khi mất khoảng 15%."),
- ("a3", "Ban ngày, thân nhiệt lạc đà có thể tăng lên khoảng 40°C trước khi đổ mồ hôi, nhờ vậy đỡ mất nước."),
-], "Bướu lạc đà chứa nước hay chứa mỡ? 🐪 #shorts")
-short("s1229a", "2026-12-29", "07:00", "vi-sao-ban-phim-may-tinh-khong-xep-chu-theo-thu-tu-abc", "Bàn phím sao\nkhông xếp ABC?", [
- ("a1", "Hàng phím trên cùng của bàn phím bắt đầu bằng các chữ QWERTY. Vì sao lại lộn xộn như vậy?"),
- ("a2", "Bố cục này ra đời từ máy đánh chữ của nhà phát minh người Mỹ Christopher Sholes, vào những năm 1870."),
- ("a2", "Những phiên bản đầu tiên của ông xếp phím gần như theo thứ tự bảng chữ cái."),
- ("a3", "Nhưng máy cơ khí có các cần chữ dễ va vào nhau và bị kẹt khi gõ nhanh, nên các cặp chữ hay đi liền nhau được xếp ra xa."),
- ("a3", "Khi hàng triệu người đã quen gõ theo kiểu này, việc đổi sang bố cục khác trở nên quá tốn kém."),
- ("a1", "Người Việt vẫn dùng bàn phím ấy, kết hợp với kiểu gõ Telex hay VNI để thêm dấu."),
-], "Vì sao bàn phím không xếp chữ theo ABC? ⌨️ #shorts")
-short("s1229b", "2026-12-29", "11:30", "sao-la-ky-lan-chau-a-bi-an-cua-viet-nam", "Sao la\nkỳ lân châu Á", [
- ("a1", "Năm 1992, các nhà khoa học tìm thấy trong nhà một thợ săn ở Vũ Quang, Hà Tĩnh, một bộ sừng dài, thẳng, rất lạ."),
- ("a3", "Đó là bằng chứng đầu tiên về một loài thú lớn hoàn toàn mới với khoa học: sao la."),
- ("a1", "Sao la nặng khoảng 80 đến 100 kg, lông nâu sẫm, trên mặt có những vệt trắng nổi bật."),
- ("a2", "Cả con đực và con cái đều có cặp sừng gần như thẳng, dài tới khoảng 50 cm."),
- ("a1", "Chúng chỉ sống ở rừng Trường Sơn, và chưa nhà khoa học nào tận mắt thấy sao la trong tự nhiên."),
- ("a3", "Sao la đang cực kỳ nguy cấp. Mối đe dọa lớn nhất là bẫy dây đặt tràn lan trong rừng."),
-], "Sao la: kỳ lân châu Á bí ẩn của Việt Nam 🦌 #shorts")
-short("s1230a", "2026-12-30", "07:00", "vi-sao-sua-dun-soi-de-trao-ma-nuoc-thi-khong", "Vì sao sữa\ndễ trào?", [
- ("a1", "Đun nước, bạn có thể để đó vài phút. Nhưng đun sữa, chỉ quay đi một chút là sữa trào khắp bếp."),
- ("a2", "Sữa bò có khoảng 87% là nước, phần còn lại là chất béo, đạm và đường."),
- ("a2", "Khi đun, đạm và chất béo ở bề mặt kết lại thành một lớp váng mỏng."),
- ("a3", "Bọt hơi nước từ đáy nồi nổi lên bị đạm và chất béo bao quanh, nên khó vỡ."),
- ("a3", "Lớp váng giữ hơi nước lại như chiếc nắp, đẩy bọt phồng lên và tràn ra chỉ trong vài giây."),
- ("a1", "Mẹo nhỏ: đun lửa nhỏ, khuấy đều, hoặc đặt một chiếc thìa gỗ nằm ngang trên miệng nồi để phá bọt."),
-], "Vì sao sữa đun sôi dễ trào mà nước thì không? 🥛 #shorts")
-short("s1230b", "2026-12-30", "11:30", "gau-truc-la-loai-an-thit-sao-lai-chi-an-tre", "Gấu trúc ăn thịt\nsao chỉ ăn tre?", [
- ("a1", "Gấu trúc thuộc bộ Ăn thịt, cùng họ với gấu nâu. Ruột của chúng vẫn ngắn như thú ăn thịt."),
- ("a1", "Thế nhưng khoảng 99% thức ăn của gấu trúc hoang dã lại là tre."),
- ("a2", "Vì tiêu hóa kém, chúng chỉ hấp thụ được khoảng 17% dinh dưỡng, nên phải ăn 12 đến 38 kg tre mỗi ngày."),
- ("a2", "Gấu trúc có một xương cổ tay phát triển to ra, hoạt động như ngón cái giả để nắm chặt thân tre."),
- ("a3", "Gene cảm nhận vị ngọt thịt của chúng đã mất chức năng, có lẽ vì thế mà thịt không còn hấp dẫn nữa."),
- ("a3", "Nhờ bảo vệ rừng tre, số gấu trúc hoang dã đã tăng lên khoảng 1.800 cá thể."),
-], "Gấu trúc là loài ăn thịt, sao lại chỉ ăn tre? 🐼 #shorts")
-short("s1231a", "2026-12-31", "07:00", "vi-sao-cam-thay-thoi-gian-troi-nhanh-hon-khi-lon-tuoi", "Vì sao thời gian\ntrôi nhanh hơn?", [
- ("a1", "Mới đó mà đã hết năm. Vì sao càng lớn tuổi, thời gian dường như trôi càng nhanh?"),
- ("a2", "Với một đứa trẻ 5 tuổi, một năm là 20% cuộc đời. Với người 50 tuổi, một năm chỉ là 2%."),
- ("a3", "Một giải thích khác liên quan tới trí nhớ. Tuổi thơ đầy những lần đầu tiên, nên não ghi lại rất nhiều ký ức."),
- ("a3", "Khi trưởng thành, cuộc sống lặp lại, não ghi nhớ ít hơn, nên nhìn lại một năm như trôi vèo."),
- ("a1", "Muốn năm mới trôi chậm hơn? Hãy học điều mới, đi tới nơi mới và gặp gỡ người mới."),
-], "Vì sao lớn tuổi thấy thời gian trôi nhanh hơn? ⏳ #shorts")
-short("s1231b", "2026-12-31", "11:30", "vi-sao-cay-xau-ho-cup-la-khi-bi-cham-vao", "Vì sao cây xấu hổ\ncụp lá?", [
- ("a3", "Chạm nhẹ vào lá cây xấu hổ, chỉ vài giây sau lá đã khép lại. Thực vật làm sao phản ứng nhanh vậy?"),
- ("a1", "Ở gốc mỗi lá có một chỗ phình nhỏ gọi là thể gối, chứa đầy những tế bào căng nước."),
- ("a1", "Khi bị chạm, một tín hiệu điện lan dọc cuống lá đến thể gối."),
- ("a2", "Các tế bào ở một phía thải ion ra ngoài, nước thoát theo, khiến thể gối xẹp xuống như quả bóng xì hơi."),
- ("a2", "Lá chét khép lại, cuống lá rủ xuống. Khoảng 10 đến 20 phút sau, lá mới từ từ xòe ra."),
- ("a3", "Cách này có thể giúp cây dọa côn trùng và làm lộ ra những chiếc gai nhỏ trên thân."),
-], "Vì sao cây xấu hổ cụp lá khi bị chạm vào? 🌿 #shorts")
+# ===================== SHORTS 1–7/1/2027 =====================
+short("s0101a", "2027-01-01", "07:00", "vi-sao-thang-hai-chi-co-28-ngay-va-cu-4-nam-lai-co-ngay-29", "Vì sao tháng Hai\nchỉ có 28 ngày?", [
+ ("a1", "Năm mới, lịch mới. Nhưng vì sao tháng Hai lại ngắn nhất, chỉ có 28 ngày?"),
+ ("a1", "Theo truyền thuyết, lịch La Mã đầu tiên chỉ có 10 tháng, bắt đầu từ tháng Ba. Mùa đông không được tính vào tháng nào."),
+ ("a2", "Khoảng năm 713 trước Công nguyên, vua Nu ma thêm hai tháng mới: tháng Một và tháng Hai."),
+ ("a2", "Người La Mã tin số chẵn là xui xẻo, nên các tháng có 29 hoặc 31 ngày. Để tổng số ngày khớp, đành để một tháng có 28 ngày: đó là tháng Hai."),
+ ("a1", "Năm 46 trước Công nguyên, Giu li út Xê da đặt ra quy tắc cứ 4 năm thêm một ngày vào tháng Hai. Năm nhuận ra đời từ đó."),
+ ("a2", "Dấu vết lịch cũ vẫn còn: tên tháng Xép tem bơ trong tiếng Anh có gốc từ số 7, vì nó từng là tháng thứ bảy."),
+], "Vì sao tháng Hai chỉ có 28 ngày? 📅 #shorts")
+short("s0101b", "2027-01-01", "11:30", "phao-hoa-lay-mau-sac-tu-dau", "Pháo hoa lấy\nmàu từ đâu?", [
+ ("a2", "Đêm giao thừa, bầu trời rực rỡ pháo hoa đủ màu. Những màu sắc ấy đến từ đâu?"),
+ ("a1", "Bí mật là kim loại. Khi bị nung nóng, các e léc trôn trong nguyên tử nhảy lên mức năng lượng cao, rồi rơi xuống và phát ra ánh sáng."),
+ ("a1", "Mỗi nguyên tố cho một màu riêng, như dấu vân tay ánh sáng."),
+ ("a2", "Màu đỏ đến từ hợp chất stron ti, màu vàng từ na tri, màu xanh lục từ ba ri, màu xanh lam từ đồng."),
+ ("a2", "Xanh lam là màu khó tạo nhất, vì hợp chất đồng dễ bị phân hủy nếu ngọn lửa quá nóng."),
+ ("a1", "Còn những tia trắng bạc lấp lánh là bột nhôm, ma giê hoặc ti tan cháy rất nóng và sáng."),
+], "Pháo hoa lấy màu sắc từ đâu? 🎆 #shorts")
+short("s0102a", "2027-01-02", "07:00", "vi-sao-nuoc-da-lai-noi-tren-mat-nuoc", "Vì sao nước đá\nlại nổi?", [
+ ("a1", "Với hầu hết các chất, dạng rắn đặc hơn dạng lỏng nên sẽ chìm. Nhưng nước đá lại nổi."),
+ ("a2", "Khi đóng băng, các phân tử nước xếp thành mạng tinh thể hình lục giác, có rất nhiều khoảng trống."),
+ ("a2", "Vì thế, nước đá chiếm thể tích lớn hơn nước lỏng khoảng 9%, nên nhẹ hơn và nổi lên."),
+ ("a1", "Điều này cứu sống cả sinh vật dưới nước. Mùa đông ở xứ lạnh, mặt hồ đóng băng thành một lớp vỏ như tấm chăn, giữ cho nước bên dưới không đông cứng."),
+ ("a2", "Nếu nước đá chìm, hồ sẽ đóng băng từ đáy lên, và cá khó sống sót qua mùa đông."),
+ ("a1", "Đó cũng là lý do chai nước để quên trong ngăn đá có thể bị nứt vỡ."),
+], "Vì sao nước đá lại nổi trên mặt nước? 🧊 #shorts")
+short("s0102b", "2027-01-02", "11:30", "te-te-loai-thu-duy-nhat-phu-vay-va-bi-buon-lau-nhieu-nhat-the-gioi", "Loài thú duy nhất\ncó vảy", [
+ ("a2", "Trông như một quả thông biết đi, tê tê là loài thú có vú duy nhất có lớp vảy cứng phủ gần kín cơ thể."),
+ ("a2", "Vảy tê tê làm từ ke ra tin, chính là chất tạo nên tóc và móng tay của con người."),
+ ("a1", "Khi gặp nguy hiểm, tê tê cuộn tròn lại. Ngay cả sư tử cũng khó cắn thủng quả bóng giáp này."),
+ ("a3", "Tê tê không có răng. Chúng dùng chiếc lưỡi dài và dính để vét kiến, mối trong tổ."),
+ ("a3", "Việt Nam có hai loài tê tê, cả hai đều ở mức cực kỳ nguy cấp."),
+ ("a1", "Đáng buồn, tê tê được xem là loài thú bị buôn bán trái phép nhiều nhất thế giới. Hãy nói không với sản phẩm từ tê tê."),
+], "Tê tê: loài thú duy nhất có vảy 🦔 #shorts")
+short("s0103a", "2027-01-03", "07:00", "vi-sao-ga-trong-gay-vao-buoi-sang", "Vì sao gà trống\ngáy buổi sáng?", [
+ ("a1", "Ở làng quê Việt Nam, tiếng gà gáy từ lâu là chiếc đồng hồ báo thức tự nhiên. Nhưng gà biết giờ bằng cách nào?"),
+ ("a1", "Nhiều người nghĩ gà gáy vì nhìn thấy ánh bình minh. Năm 2013, các nhà khoa học Nhật Bản đã thử nuôi gà trong phòng ánh sáng mờ suốt 24 giờ."),
+ ("a2", "Kết quả: gà vẫn gáy đúng vào khoảng giờ bình minh, ngày nào cũng vậy."),
+ ("a1", "Điều đó cho thấy gà trống có một đồng hồ sinh học bên trong, giúp nó biết trời sắp sáng mà không cần nhìn Mặt Trời."),
+ ("a2", "Tiếng gáy là cách gà trống tuyên bố lãnh thổ: đây là địa bàn của tôi!"),
+ ("a2", "Đồng hồ sinh học cũng có thể bị đánh thức sớm: gà trống vẫn gáy giữa đêm nếu bất chợt thấy đèn pha ô tô hay nghe tiếng động lớn."),
+], "Vì sao gà trống gáy vào buổi sáng? 🐓 #shorts")
+short("s0103b", "2027-01-03", "11:30", "banh-mi-phet-bo-roi-xuong-co-that-luon-up-mat-bo", "Bánh mì rơi\nluôn úp mặt bơ?", [
+ ("a1", "Lát bánh mì phết bơ rơi khỏi bàn hình như luôn úp mặt bơ xuống sàn. Xui xẻo, hay có lý do khoa học?"),
+ ("a2", "Không phải vì bơ nặng hơn. Lớp bơ rất mỏng, gần như không làm thay đổi trọng lượng."),
+ ("a1", "Khi trượt khỏi mép bàn, một nửa lát bánh bị kéo xuống trước, nên nó bắt đầu xoay."),
+ ("a1", "Bàn ăn chỉ cao khoảng 75 cm, đủ thời gian để lát bánh quay được khoảng nửa vòng. Mặt bơ đang ngửa sẽ thành úp."),
+ ("a2", "Một thí nghiệm ở Anh với gần 10.000 lát bánh cho thấy khoảng 62% lần rơi úp mặt bơ xuống."),
+ ("a2", "Nghiên cứu vui này từng đoạt giải Ích Nô ben, giải thưởng dành cho những nghiên cứu khiến người ta cười rồi suy nghĩ."),
+], "Bánh mì phết bơ rơi có luôn úp mặt bơ? 🍞 #shorts")
+short("s0104a", "2027-01-04", "07:00", "luon-dien-phong-dien-manh-toi-muc-nao", "Lươn điện\nmạnh cỡ nào?", [
+ ("a1", "Ở các dòng sông vùng A ma dôn, có một sinh vật phóng điện đủ mạnh để làm choáng cả một con ngựa: lươn điện."),
+ ("a1", "Dù tên là lươn, nó thực ra là một loài cá dao, dài tới khoảng 2 mét."),
+ ("a2", "Khoảng 80% cơ thể lươn điện là cơ quan phát điện, gồm hàng nghìn tế bào xếp chồng như những viên pin nối tiếp."),
+ ("a2", "Năm 2019, các nhà khoa học ghi nhận một loài lươn điện phóng điện tới khoảng 860 vôn, cao nhất trong các loài động vật."),
+ ("a1", "Để so sánh, điện lưới trong nhà ở Việt Nam chỉ là 220 vôn."),
+ ("a2", "Lươn điện còn dùng những xung điện yếu như một chiếc ra đa để nhìn trong làn nước đục."),
+], "Lươn điện phóng điện mạnh tới mức nào? ⚡ #shorts")
+short("s0104b", "2027-01-04", "11:30", "vi-sao-ta-bi-nac-cut-va-lam-sao-de-het", "Vì sao ta\nbị nấc cụt?", [
+ ("a1", "Hức! Ai cũng từng bị nấc cụt, thường sau khi ăn quá no hay uống nước có ga."),
+ ("a1", "Bên dưới phổi có một tấm cơ hình vòm gọi là cơ hoành. Khi nấc, cơ hoành co thắt đột ngột ngoài ý muốn, hút mạnh không khí vào."),
+ ("a2", "Ngay sau đó, nắp thanh môn ở cổ họng đóng sập lại, chặn luồng khí và tạo ra tiếng hức quen thuộc."),
+ ("a2", "Thai nhi trong bụng mẹ cũng nấc rất thường xuyên. Có thể đó là cách luyện tập cơ hô hấp."),
+ ("a1", "Nín thở hay uống một cốc nước liền một hơi có thể giúp hết nấc, vì chúng làm tăng khí các bô níc trong máu hoặc kích thích dây thần kinh."),
+ ("a2", "Nếu nấc kéo dài hơn hai ngày, bạn nên đi khám bác sĩ."),
+], "Vì sao ta bị nấc cụt và làm sao để hết? 😮 #shorts")
+short("s0105a", "2027-01-05", "07:00", "vi-sao-guong-dao-trai-phai-ma-khong-dao-tren-duoi", "Gương có đảo\ntrái phải?", [
+ ("a1", "Vì sao gương đảo trái phải mà không đảo trên dưới? Câu trả lời bất ngờ: gương không đảo cả hai."),
+ ("a2", "Đứng trước gương và giơ tay phải lên. Tay của hình ảnh cũng ở đúng phía bên phải đó. Đầu vẫn ở trên."),
+ ("a2", "Thứ duy nhất bị đảo là trước và sau. Bạn nhìn vào gương, còn hình ảnh nhìn ngược ra phía bạn."),
+ ("a1", "Cảm giác trái phải bị đảo là do não. Ta vô thức tưởng tượng hình trong gương là một người thật đã xoay người lại để đối diện ta."),
+ ("a1", "Nếu xoay thật, tay phải của người ấy sẽ nằm bên tay trái của ta, nên ta thấy như bị đảo."),
+ ("a2", "Nhà vật lý Fây man từng rất thích giải thích câu đố này trên truyền hình."),
+], "Gương có thật sự đảo trái phải? 🪞 #shorts")
+short("s0105b", "2027-01-05", "11:30", "thu-mo-vit-loai-vat-ky-la-den-muc-tung-bi-nghi-la-hang-gia", "Con vật bị nghi\nlà hàng giả", [
+ ("a2", "Năm 1799, khi mẫu thú mỏ vịt đầu tiên được gửi về nước Anh, các nhà khoa học còn nghi ai đó khâu mỏ vịt vào thân một con thú."),
+ ("a1", "Nhưng thú mỏ vịt có thật: mỏ như vịt, đuôi như hải ly, chân có màng như rái cá."),
+ ("a1", "Nó là một trong số rất ít loài thú đẻ trứng. Con mẹ đẻ trứng, rồi nuôi con bằng sữa."),
+ ("a2", "Thú mỏ vịt không có núm vú. Sữa rỉ ra từ da bụng để con non liếm."),
+ ("a1", "Khi lặn, nó nhắm mắt, đóng tai, và tìm mồi nhờ khoảng 40.000 thụ thể cảm nhận điện trên mỏ."),
+ ("a2", "Con đực còn có cựa chứa nọc độc ở chân sau, đủ gây đau dữ dội cho người."),
+], "Thú mỏ vịt: con vật từng bị nghi là hàng giả 🦆 #shorts")
+short("s0106a", "2027-01-06", "07:00", "vi-sao-hat-trong-phong-tam-lai-nghe-hay-hon-binh-thuong", "Vì sao hát trong\nphòng tắm hay hơn?", [
+ ("a1", "Nhiều người chỉ thành ca sĩ dưới vòi sen. Giọng hát trong phòng tắm nghe vang hơn, dày hơn. Đó không phải tưởng tượng."),
+ ("a1", "Tường phòng tắm ốp gạch men, đá, kính, là những bề mặt cứng gần như không hút âm."),
+ ("a2", "Âm thanh dội qua dội lại nhiều lần trước khi tắt dần. Hiện tượng này gọi là âm vang."),
+ ("a2", "Âm vang kéo dài nốt nhạc và làm mờ những chỗ hát lệch tông, giống hiệu ứng trong phòng thu."),
+ ("a1", "Căn phòng nhỏ còn cộng hưởng một số âm trầm, khiến giọng nghe ấm và to hơn."),
+ ("a2", "Thêm nữa, ở một mình ta thả lỏng, không sợ ai chê, nên hát tự nhiên hơn."),
+], "Vì sao hát trong phòng tắm nghe hay hơn? 🚿 #shorts")
+short("s0106b", "2027-01-06", "11:30", "ky-lan-bien-chiec-sung-dai-3-met-thuc-ra-la-mot-chiec-rang", "Chiếc sừng\nlà một cái răng", [
+ ("a1", "Ở vùng biển băng giá Bắc Cực có một loài cá voi mang trên đầu chiếc sừng xoắn dài tới 3 mét: kỳ lân biển."),
+ ("a3", "Chiếc sừng ấy thực ra là một chiếc răng nanh, mọc xuyên qua môi trên và dài ra phía trước."),
+ ("a3", "Nó xoắn theo hình xoắn ốc và có thể nặng tới khoảng 10 kg. Hầu như chỉ con đực mới có."),
+ ("a2", "Khoảng 1 trong 500 con đực còn mọc tới hai chiếc ngà."),
+ ("a1", "Bề mặt ngà có khoảng 10 triệu ống nhỏ li ti dẫn tới dây thần kinh, nên có thể cảm nhận nhiệt độ và độ mặn của nước biển."),
+ ("a2", "Kỳ lân biển không có vây lưng, giúp chúng dễ bơi dưới lớp băng dày."),
+], "Kỳ lân biển: chiếc sừng 3 mét là một cái răng 🦄 #shorts")
+short("s0107a", "2027-01-07", "07:00", "suc-cang-be-mat-vi-sao-con-gong-vo-di-duoc-tren-mat-nuoc", "Đi trên mặt nước\nbằng cách nào?", [
+ ("a1", "Trên mặt ao, con gọng vó chạy thoăn thoắt mà không chìm. Bí mật là sức căng bề mặt."),
+ ("a3", "Các phân tử nước hút nhau rất mạnh. Ở bề mặt, chúng chỉ bị kéo xuống dưới và sang hai bên, nên co lại như một tấm màng căng."),
+ ("a3", "Chân gọng vó chỉ làm mặt nước lõm xuống mà không xuyên thủng tấm màng ấy."),
+ ("a2", "Chân của nó dài, phủ hàng nghìn sợi lông siêu nhỏ có lớp sáp không thấm nước."),
+ ("a1", "Sức căng bề mặt cũng khiến giọt nước tròn, và giúp chiếc kim khâu đặt nhẹ có thể nổi trên cốc nước."),
+ ("a2", "Nhỏ một giọt xà phòng vào, sức căng bề mặt giảm mạnh, và chiếc kim sẽ chìm ngay."),
+], "Vì sao con gọng vó đi được trên mặt nước? 💧 #shorts")
+short("s0107b", "2027-01-07", "11:30", "vi-sao-tac-ke-hoa-doi-mau", "Tắc kè hoa\nđổi màu để làm gì?", [
+ ("a1", "Nhiều người tin tắc kè hoa đổi màu để hòa vào nền xung quanh. Thực ra, lý do chính lại khác."),
+ ("a1", "Năm 2015, các nhà khoa học phát hiện trong da chúng có những tinh thể cực nhỏ xếp thành mạng lưới."),
+ ("a2", "Khi da căng hay giãn, khoảng cách giữa các tinh thể thay đổi, làm ánh sáng phản xạ chuyển từ xanh sang vàng, cam, đỏ."),
+ ("a2", "Tắc kè hoa đổi màu chủ yếu để giao tiếp: con đực khoe màu rực rỡ để thu hút bạn tình hoặc đe dọa đối thủ."),
+ ("a1", "Chúng còn đổi màu để điều hòa nhiệt độ: sáng lạnh thì sẫm màu để hút nhiệt, trời nóng thì nhạt màu."),
+ ("a1", "Đôi mắt tắc kè hoa xoay độc lập, có thể nhìn hai hướng cùng lúc."),
+], "Tắc kè hoa đổi màu để làm gì? 🦎 #shorts")
 
-# ===================== LONG =====================
-long("l1225", "2026-12-25", "17:00", ["mat-trang-ra-doi-nhu-the-nao", "vi-sao-mat-trang-co-luc-tron-luc-khuyet", "nhat-thuc-va-nguyet-thuc-xay-ra-nhu-the-nao"],
- "Mặt Trăng\nBa bí mật của chị Hằng",
- "Hôm nay, chúng ta cùng tìm hiểu ba bí mật của Mặt Trăng, người hàng xóm gần gũi nhất của Trái Đất.", [
- ("Phần 1\nMặt Trăng ra đời thế nào?", [
-  ("a1", "Nguồn gốc của Mặt Trăng từng là một câu đố lớn. Manh mối quan trọng đến từ hơn 380 kg đá do các phi hành gia Apollo mang về."),
-  ("a2", "Giả thuyết được ủng hộ nhiều nhất là va chạm khổng lồ. Khoảng 4,5 tỷ năm trước, một hành tinh cỡ Sao Hỏa tên là Theia đã đâm vào Trái Đất."),
-  ("a2", "Cú va chạm hất tung vật chất nóng chảy lên quỹ đạo, rồi chúng tụ lại thành Mặt Trăng."),
-  ("a3", "Bằng chứng là đá Mặt Trăng có thành phần gần giống hệt đá Trái Đất, còn lõi sắt của Mặt Trăng lại rất nhỏ."),
-  ("a1", "Ngày nay, Mặt Trăng vẫn đang lùi xa Trái Đất khoảng 3,8 cm mỗi năm.")]),
- ("Phần 2\nVì sao trăng tròn, trăng khuyết?", [
-  ("b1", "Mặt Trăng không tự phát sáng, nó chỉ phản chiếu ánh sáng Mặt Trời. Lúc nào cũng có một nửa Mặt Trăng được chiếu sáng."),
-  ("b2", "Mặt Trăng quay quanh Trái Đất khoảng 29,5 ngày. Góc nhìn của ta tới nửa sáng thay đổi liên tục, nên trăng lớn dần rồi khuyết dần."),
-  ("b2", "Mùng 1 âm lịch là trăng non, gần như không thấy. Ngày rằm, ta thấy trọn nửa được chiếu sáng: trăng tròn."),
-  ("b3", "Nhiều người nghĩ trăng khuyết là do bóng Trái Đất che. Thực ra đó chỉ là vấn đề góc nhìn."),
-  ("b1", "Tháng âm lịch của người Việt dựa vào chu kỳ này, nên có tháng đủ 30 ngày và tháng thiếu 29 ngày.")]),
- ("Phần 3\nNhật thực và nguyệt thực", [
-  ("c1", "Nhật thực xảy ra khi Mặt Trăng đi vào giữa Mặt Trời và Trái Đất, che khuất Mặt Trời."),
-  ("c2", "Thật trùng hợp, Mặt Trời lớn hơn Mặt Trăng khoảng 400 lần, nhưng cũng ở xa hơn khoảng 400 lần, nên nhìn từ Trái Đất, hai thiên thể trông gần bằng nhau."),
-  ("c3", "Khi nhật thực toàn phần, bầu trời tối sầm giữa ban ngày, và quanh vầng Mặt Trời đen là vầng hào quang trắng bạc."),
-  ("c1", "Còn nguyệt thực xảy ra khi bóng Trái Đất phủ lên Mặt Trăng vào đêm rằm. Khi đó, Mặt Trăng chuyển sang màu đỏ đồng, gọi là trăng máu."),
-  ("c2", "Lưu ý: tuyệt đối không nhìn thẳng vào Mặt Trời khi có nhật thực nếu không có kính lọc chuyên dụng. Còn nguyệt thực thì xem bằng mắt thường an toàn.")]),
- ], "Mặt Trăng: nguồn gốc, tuần trăng, nhật thực và nguyệt thực | Bách Khoa Tri Thức",
- "Mặt Trăng ra đời thế nào? Vì sao trăng có lúc tròn, lúc khuyết? Nhật thực và nguyệt thực xảy ra ra sao? Cùng khám phá ba bí mật của Mặt Trăng.")
+# ===================== LONG 1–7/1/2027 =====================
+long("l0101", "2027-01-01", "17:00", ["big-bang-la-gi-vu-tru-bat-dau-nhu-the-nao", "ngoi-sao-song-va-chet-nhu-the-nao", "lo-den-la-gi-va-vi-sao-anh-sang-cung-khong-thoat-ra-duoc"],
+ "Vũ trụ\nTừ khởi đầu đến lỗ đen",
+ "Năm mới, chúng ta cùng quay về khởi đầu của mọi thứ: vũ trụ ra đời thế nào, các ngôi sao sống và chết ra sao, và lỗ đen là gì.", [
+ ("Phần 1\nBig Bang là gì?", [
+  ("a1", "Cái tên Vụ Nổ Lớn dễ khiến ta tưởng tượng một quả bom nổ giữa khoảng không. Thực ra, lý thuyết này nói rằng chính không gian đang giãn nở."),
+  ("a1", "Những năm 1920, các nhà thiên văn nhận thấy hầu hết các thiên hà đang lùi xa chúng ta. Tua ngược thời gian, mọi thứ phải từng ở rất gần nhau."),
+  ("a2", "Năm 1965, hai kỹ sư Mỹ bắt được một tín hiệu vi sóng mờ nhạt đến từ mọi hướng. Lúc đầu, họ còn tưởng đó là nhiễu do phân chim trong ăng ten."),
+  ("a2", "Hóa ra đó là ánh sáng còn sót lại từ khi vũ trụ mới khoảng 380.000 năm tuổi, đúng như lý thuyết dự đoán."),
+  ("a1", "Ngày nay, các nhà khoa học ước tính vũ trụ bắt đầu giãn nở từ khoảng 13,8 tỷ năm trước.")]),
+ ("Phần 2\nNgôi sao sống và chết", [
+  ("b1", "Các ngôi sao ra đời trong những đám mây khí và bụi gọi là tinh vân. Lực hấp dẫn kéo vật chất co lại và nóng dần lên."),
+  ("b2", "Khi lõi đạt khoảng 10 triệu độ, hy đờ rô bắt đầu tổng hợp thành hê li, và ngôi sao bật sáng."),
+  ("b1", "Sao càng nặng càng đốt nhiên liệu nhanh, nên sống càng ngắn. Mặt Trời khoảng 4,6 tỷ tuổi, và còn khoảng 5 tỷ năm nữa."),
+  ("b2", "Ngôi sao nặng hơn khoảng 8 lần Mặt Trời sẽ kết thúc bằng một vụ nổ siêu tân tinh, có thể sáng hơn cả một thiên hà."),
+  ("b1", "Sắt trong máu và can xi trong xương của chúng ta được tạo ra trong lòng các ngôi sao. Theo nghĩa đen, con người được làm từ bụi sao.")]),
+ ("Phần 3\nLỗ đen", [
+  ("c1", "Lỗ đen là vật thể nặng và đặc đến mức muốn thoát khỏi nó phải đi nhanh hơn cả ánh sáng. Vì vậy, ngay cả ánh sáng cũng không thoát ra được."),
+  ("c2", "Ranh giới không lối về quanh lỗ đen gọi là chân trời sự kiện. Thứ gì đã vượt qua thì không thể quay lại."),
+  ("c1", "Ở trung tâm Dải Ngân Hà có một lỗ đen siêu khối lượng, nặng khoảng 4 triệu lần Mặt Trời."),
+  ("c2", "Năm 2019, các nhà khoa học công bố bức ảnh đầu tiên về bóng của một lỗ đen, nhờ một mạng kính thiên văn trải khắp Trái Đất."),
+  ("c1", "Lỗ đen không hút mọi thứ như máy hút bụi. Nếu Mặt Trời bị thay bằng một lỗ đen cùng khối lượng, Trái Đất vẫn quay như cũ, chỉ là trời sẽ tối và lạnh.")]),
+ ], "Big Bang, vòng đời ngôi sao và lỗ đen | Bách Khoa Tri Thức",
+ "Vũ trụ ra đời thế nào? Ngôi sao sinh ra, già đi và chết ra sao? Lỗ đen là gì mà ánh sáng cũng không thoát ra được? Cùng khám phá câu chuyện của vũ trụ.")
 
-long("l1226", "2026-12-26", "17:00", ["da-rosetta-chia-khoa-giai-ma-chu-tuong-hinh-ai-cap", "doi-quan-dat-nung-cua-tan-thuy-hoang-co-gi-dac-biet", "hang-lascaux-nha-nguyen-sistine-cua-nguoi-tien-su"],
- "Kho báu khảo cổ\nBa phát hiện chấn động",
- "Hôm nay, chúng ta cùng khám phá ba phát hiện khảo cổ đã thay đổi hiểu biết của nhân loại về quá khứ.", [
- ("Phần 1\nĐá Rosetta", [
-  ("a1", "Trong nhiều thế kỷ, chữ tượng hình Ai Cập là câu đố không ai giải được."),
-  ("a1", "Năm 1799, lính Pháp tìm thấy một phiến đá gần thị trấn Rosetta. Nó cao khoảng 1,1 mét, nặng khoảng 760 kg."),
-  ("a3", "Phiến đá khắc cùng một sắc lệnh bằng ba loại chữ: chữ tượng hình, chữ Demotic và chữ Hy Lạp cổ."),
-  ("a3", "Vì đọc được tiếng Hy Lạp, các học giả có một bản dịch song song để đối chiếu."),
-  ("a1", "Năm 1822, học giả Pháp Champollion giải mã thành công, mở ra cả ngành Ai Cập học. Ngày nay, đá Rosetta nằm ở Bảo tàng Anh tại Luân Đôn.")]),
- ("Phần 2\nĐội quân đất nung", [
-  ("b1", "Năm 1974, những người nông dân đào giếng gần thành phố Tây An, Trung Quốc, bất ngờ đào trúng mảnh vỡ của một bức tượng đất nung."),
-  ("b1", "Đó là đội quân được chôn để bảo vệ Tần Thủy Hoàng, vị hoàng đế đầu tiên của Trung Hoa, ở thế giới bên kia."),
-  ("b2", "Ba hố chính được ước tính chứa hơn 8.000 tượng binh lính, khoảng 130 chiến xa và hàng trăm tượng ngựa."),
-  ("b3", "Tượng to như người thật, mỗi tượng có gương mặt và kiểu tóc khác nhau. Ban đầu chúng còn được sơn màu rực rỡ."),
-  ("b2", "Lăng chính của Tần Thủy Hoàng đến nay vẫn chưa được khai quật.")]),
- ("Phần 3\nHang Lascaux", [
-  ("c1", "Năm 1940, bốn thiếu niên Pháp đi tìm con chó lọt xuống hố, và bước vào một hang động có những con vật khổng lồ vẽ trên vách."),
-  ("c3", "Đó là hang Lascaux, với khoảng 600 hình vẽ có tuổi khoảng 17.000 năm."),
-  ("c2", "Người tiền sử dùng đất son cho màu đỏ, vàng, dùng than cho màu đen, và thắp đèn mỡ động vật để vẽ trong hang tối."),
-  ("c3", "Họ còn tận dụng chỗ lồi lõm của vách đá để con vật trông như có khối."),
-  ("c2", "Hơi thở của du khách làm tranh bị hư hại, nên từ năm 1963 hang bị đóng cửa. Người Pháp đã xây những bản sao giống hệt để mọi người tham quan.")]),
- ], "Đá Rosetta, đội quân đất nung, hang Lascaux: 3 phát hiện khảo cổ chấn động | Bách Khoa Tri Thức",
- "Ba phát hiện khảo cổ đã thay đổi hiểu biết của nhân loại: đá Rosetta giải mã chữ tượng hình, đội quân đất nung của Tần Thủy Hoàng và tranh hang Lascaux 17.000 năm tuổi.")
+long("l0102", "2027-01-02", "17:00", ["chieu-doi-do-nam-1010-vi-sao-ly-thai-to-chon-thang-long", "hoang-thanh-thang-long-13-the-ky-lich-su-duoi-long-dat-ha-noi", "ha-noi-36-pho-phuong-vi-sao-pho-nao-cung-mang-ten-hang"],
+ "Thăng Long\nNghìn năm văn hiến",
+ "Hôm nay, chúng ta cùng ngược dòng lịch sử, tìm hiểu vì sao Thăng Long được chọn làm kinh đô, và những bí mật của Hà Nội xưa.", [
+ ("Phần 1\nChiếu dời đô năm 1010", [
+  ("a1", "Mùa thu năm 1010, vua Lý Thái Tổ cùng triều đình rời kinh đô Hoa Lư, về thành Đại La."),
+  ("a1", "Tương truyền khi thuyền vua cập bến, có rồng vàng bay lên, nên vua đổi tên thành Thăng Long, nghĩa là rồng bay lên."),
+  ("a2", "Hoa Lư có núi đá vôi hiểm trở, rất hợp để phòng thủ. Nhưng khi đất nước đã ổn định, nơi đây lại chật hẹp, khó phát triển."),
+  ("a2", "Trong Chiếu dời đô, nhà vua ca ngợi Đại La ở nơi trung tâm trời đất, địa thế rộng mà bằng, đất đai cao mà thoáng."),
+  ("a1", "Quyết định ấy đã mở ra một kinh đô tồn tại suốt hơn một nghìn năm.")]),
+ ("Phần 2\nHoàng thành dưới lòng đất", [
+  ("b1", "Năm 2002, khi chuẩn bị xây Nhà Quốc hội mới ở Ba Đình, các nhà khảo cổ đã tiến hành khai quật."),
+  ("b2", "Dưới lòng đất là cả một bảo tàng, với dấu tích kiến trúc và hàng triệu hiện vật."),
+  ("b2", "Các lớp di tích chồng lên nhau từ thời Đại La, Đinh, Tiền Lê, Lý, Trần, Lê cho đến nhà Nguyễn."),
+  ("b3", "Nổi bật là những viên gạch in chữ Đại Việt quốc quân thành chuyên, cùng đầu rồng, đầu phượng bằng đất nung."),
+  ("b1", "Năm 2010, đúng dịp kỷ niệm 1.000 năm Thăng Long, Hoàng thành được công nhận là Di sản Văn hóa Thế giới.")]),
+ ("Phần 3\nBa mươi sáu phố phường", [
+  ("c2", "Đi giữa phố cổ Hà Nội, ta gặp rất nhiều tên phố bắt đầu bằng chữ Hàng: Hàng Bạc, Hàng Đào, Hàng Mã."),
+  ("c1", "Xưa kia, thợ thủ công từ các làng nghề kéo về kinh đô. Người cùng nghề ở tập trung một chỗ, và phố được gọi theo mặt hàng được bán."),
+  ("c3", "Hàng Bạc là phố của thợ bạc, Hàng Đào bán vải lụa màu đào, Hàng Buồm từng bán buồm cho thuyền bè."),
+  ("c2", "Con số 36 có lẽ chỉ mang tính ước lệ. Thực tế khu phố cổ có hơn 70 tuyến phố."),
+  ("c3", "Nhà ống ở phố cổ có mặt tiền hẹp nhưng sâu tới hàng chục mét, được cho là vì thuế xưa tính theo chiều rộng mặt tiền.")]),
+ ], "Chiếu dời đô, Hoàng thành Thăng Long và 36 phố phường | Bách Khoa Tri Thức",
+ "Vì sao Lý Thái Tổ chọn Thăng Long? Dưới lòng đất Hà Nội có gì? Vì sao phố cổ nào cũng mang tên Hàng? Cùng khám phá Thăng Long nghìn năm văn hiến.")
 
-long("l1227", "2026-12-27", "17:00", ["cao-nguyen-da-dong-van-cong-vien-dia-chat-toan-cau-dau-tien-cua-viet-nam", "fansipan-noc-nha-dong-duong-cao-bao-nhieu-va-hinh-thanh-the-nao", "ho-ba-be-ho-nuoc-ngot-tu-nhien-lon-nhat-viet-nam"],
- "Kỳ quan miền Bắc\nNúi đá, đỉnh cao, hồ xanh",
- "Hôm nay, chúng ta cùng du lịch tới ba kỳ quan thiên nhiên của miền Bắc Việt Nam.", [
- ("Phần 1\nCao nguyên đá Đồng Văn", [
-  ("a3", "Ở vùng cực bắc Tổ quốc có một vùng đất mênh mông đá xám, rộng khoảng 2.350 km²: Cao nguyên đá Đồng Văn."),
-  ("a1", "Năm 2010, nơi đây được UNESCO công nhận là Công viên địa chất toàn cầu đầu tiên của Việt Nam."),
-  ("a1", "Phần lớn cao nguyên là đá vôi hình thành dưới đáy biển cổ, có những lớp đá tuổi hơn 500 triệu năm."),
-  ("a3", "Nước mưa hòa tan đá vôi qua hàng triệu năm, tạo nên vô số đỉnh đá tai mèo, hang động và hẻm vực sâu."),
-  ("a2", "Đất canh tác rất hiếm, người dân phải gùi từng gùi đất đổ vào hốc đá để trồng ngô.")]),
- ("Phần 2\nFansipan, nóc nhà Đông Dương", [
-  ("b1", "Với độ cao 3.143 mét, Fansipan ở dãy Hoàng Liên Sơn là đỉnh núi cao nhất ba nước Đông Dương."),
-  ("b3", "Vùng núi này được nâng lên do va chạm giữa mảng Ấn Độ và mảng Á Âu, cũng là va chạm đã tạo nên dãy Himalaya."),
-  ("b2", "Đá ở Fansipan chủ yếu là granit rất cứng, ít bị bào mòn, nên tạo thành những đỉnh núi cao và sắc."),
-  ("b3", "Nhiệt độ trung bình trên đỉnh chỉ khoảng 8 đến 10°C, mùa đông có khi có tuyết và băng giá."),
-  ("b1", "Trước kia leo Fansipan mất 2 đến 3 ngày. Từ năm 2016, cáp treo đưa du khách lên gần đỉnh chỉ trong 15 đến 20 phút.")]),
- ("Phần 3\nHồ Ba Bể", [
-  ("c1", "Giữa núi đá vôi trùng điệp là hồ Ba Bể, hồ nước ngọt tự nhiên lớn nhất Việt Nam, dài khoảng 8 km."),
-  ("c2", "Hồ gồm ba nhánh thông nhau là Pé Lầm, Pé Lù và Pé Lèng. Trong tiếng Tày, pé nghĩa là bể."),
-  ("c3", "Hồ hình thành khi nước hòa tan đá vôi, cùng với đứt gãy kiến tạo làm sụt lún một thung lũng."),
-  ("c1", "Quanh hồ là rừng nguyên sinh, động Puông và thác Đầu Đẳng, nơi sinh sống của nhiều loài quý hiếm."),
-  ("c3", "Năm 2011, hồ Ba Bể được công nhận là khu Ramsar, vùng đất ngập nước có tầm quan trọng quốc tế.")]),
- ], "Cao nguyên đá Đồng Văn, Fansipan, hồ Ba Bể: 3 kỳ quan thiên nhiên miền Bắc | Bách Khoa Tri Thức",
- "Cùng du lịch tới ba kỳ quan thiên nhiên của miền Bắc Việt Nam: Cao nguyên đá Đồng Văn, đỉnh Fansipan nóc nhà Đông Dương và hồ Ba Bể.")
+long("l0103", "2027-01-03", "17:00", ["nui-lua-phun-trao-dieu-gi-dien-ra-duoi-long-dat", "song-than-hinh-thanh-nhu-the-nao", "do-lon-dong-dat-duoc-do-nhu-the-nao-thang-richter-co-con-dung"],
+ "Trái Đất cuồng nộ\nNúi lửa, sóng thần, động đất",
+ "Hôm nay, chúng ta cùng tìm hiểu ba hiện tượng cho thấy Trái Đất bên dưới chân ta vẫn đang chuyển động không ngừng.", [
+ ("Phần 1\nNúi lửa phun trào", [
+  ("a1", "Trên Trái Đất có khoảng 1.350 núi lửa có khả năng hoạt động, chưa kể rất nhiều núi lửa ẩn dưới đáy đại dương."),
+  ("a2", "Ở một số nơi, đá nóng bên dưới vỏ Trái Đất bị nóng chảy thành mắc ma. Mắc ma nhẹ hơn đá xung quanh nên từ từ nổi lên."),
+  ("a2", "Mắc ma chứa nhiều khí hòa tan, giống khí ga trong chai nước ngọt. Khi lên gần mặt đất, khí thoát ra thành bọt."),
+  ("a1", "Nếu mắc ma loãng, dung nham chảy tràn khá êm như ở Ha oai. Nếu mắc ma đặc quánh, khí bị kẹt lại và núi lửa nổ tung dữ dội."),
+  ("a2", "Núi lửa nguy hiểm, nhưng đất núi lửa lại rất màu mỡ, nên nhiều vùng trồng trọt trù phú nằm ngay cạnh chúng.")]),
+ ("Phần 2\nSóng thần", [
+  ("b1", "Ngày 26 tháng 12 năm 2004, một trận động đất ngoài khơi In đô nê xi a tạo ra sóng thần, cướp đi khoảng 230.000 sinh mạng."),
+  ("b2", "Sóng thần khác sóng gió bình thường. Nó làm dịch chuyển cả cột nước từ đáy biển lên tới mặt biển."),
+  ("b1", "Ngoài khơi, sóng thần lao đi nhanh như máy bay, tới 700 đến 800 km/h, nhưng chỉ cao vài chục cen ti mét."),
+  ("b2", "Khi vào vùng nước nông, sóng chậm lại và dựng đứng lên, có thể cao hơn chục mét."),
+  ("b1", "Nếu thấy nước biển rút ra xa bất thường, hãy chạy ngay lên chỗ cao. Sóng thần thường đến thành nhiều đợt, đợt sau có thể lớn hơn.")]),
+ ("Phần 3\nĐo động đất", [
+  ("c3", "Năm 1935, nhà địa chấn học Mỹ Rích tơ xây dựng thang đo để so sánh các trận động đất."),
+  ("c1", "Đây là thang lô ga rít. Mỗi bậc tăng 1 độ, năng lượng giải phóng tăng khoảng 32 lần."),
+  ("c2", "Như vậy, một trận động đất 7 độ mạnh gấp khoảng 1.000 lần trận 5 độ."),
+  ("c3", "Thang Rích tơ gốc không phân biệt tốt những trận rất lớn, nên ngày nay các nhà khoa học dùng thang độ lớn mô men chính xác hơn."),
+  ("c1", "Tuy vậy, báo chí vẫn quen gọi là độ Rích tơ, vì hai thang cho kết quả khá gần nhau ở mức trung bình.")]),
+ ], "Núi lửa, sóng thần và động đất | Bách Khoa Tri Thức",
+ "Điều gì xảy ra dưới lòng đất khi núi lửa phun trào? Sóng thần hình thành ra sao? Độ Richter nghĩa là gì? Cùng tìm hiểu ba hiện tượng dữ dội nhất của Trái Đất.")
 
-long("l1228", "2026-12-28", "17:00", ["nha-may-thuy-dien-bien-suc-nuoc-thanh-dien-nhu-the-nao", "tua-bin-gio-bien-gio-thanh-dien-nhu-the-nao", "tam-pin-mat-troi-bien-anh-nang-thanh-dien-nhu-the-nao"],
- "Điện sạch\nTừ nước, gió và nắng",
- "Hôm nay, chúng ta cùng tìm hiểu cách con người biến sức nước, sức gió và ánh nắng thành điện.", [
- ("Phần 1\nThủy điện", [
-  ("a1", "Nguyên lý của thủy điện khá đơn giản. Đập chắn ngang dòng sông, tạo ra một hồ nước ở trên cao."),
-  ("a2", "Khi mở van, nước lao xuống qua đường ống, đập vào cánh tua-bin và làm tua-bin quay."),
-  ("a2", "Tua-bin nối với máy phát điện. Nam châm quay giữa các cuộn dây tạo ra dòng điện."),
-  ("a3", "Thủy điện Hòa Bình trên sông Đà hoàn thành năm 1994, vừa phát điện vừa cắt lũ cho đồng bằng sông Hồng."),
-  ("a3", "Thủy điện Sơn La khánh thành năm 2012, công suất 2.400 MW, lớn nhất Đông Nam Á.")]),
- ("Phần 2\nĐiện gió", [
-  ("b1", "Cánh tua-bin gió có tiết diện giống cánh máy bay. Gió thổi qua tạo ra lực nâng, đẩy cánh quay."),
-  ("b3", "Cánh quạt chỉ quay khoảng 10 đến 20 vòng mỗi phút. Hộp số trên đỉnh tháp tăng tốc độ lên hàng nghìn vòng để chạy máy phát."),
-  ("b1", "Cảm biến đo hướng gió giúp tua-bin tự xoay để luôn đón gió trực diện, và dừng lại khi có bão."),
-  ("b2", "Những tua-bin ngoài khơi hiện đại có cánh dài hơn 100 mét, công suất trên 15 MW."),
-  ("b3", "Việt Nam có bờ biển dài hơn 3.200 km, với tiềm năng điện gió ngoài khơi rất lớn.")]),
- ("Phần 3\nPin mặt trời", [
-  ("c1", "Tấm pin mặt trời biến ánh nắng thành điện mà không có bộ phận nào chuyển động."),
-  ("c2", "Ánh sáng gồm những hạt năng lượng gọi là photon. Khi chiếu vào tấm pin silic, photon đánh bật electron ra khỏi nguyên tử."),
-  ("c2", "Điện trường ở chỗ tiếp giáp giữa hai lớp silic đẩy electron chạy qua mạch ngoài, tạo ra dòng điện."),
-  ("c3", "Tấm pin phổ biến hiện nay biến được khoảng 20 đến 23% năng lượng ánh nắng thành điện."),
-  ("c1", "Nghe có vẻ ngược đời, nhưng pin mặt trời lại hoạt động kém hơn khi quá nóng.")]),
- ], "Thủy điện, điện gió, pin mặt trời hoạt động thế nào? | Bách Khoa Tri Thức",
- "Con người biến sức nước, sức gió và ánh nắng thành điện như thế nào? Cùng tìm hiểu nguyên lý của thủy điện, tua-bin gió và tấm pin mặt trời.")
+long("l0104", "2027-01-04", "17:00", ["tri-tue-nhan-tao-hoc-nhu-the-nao", "chatbot-ai-hieu-va-tra-loi-cau-hoi-nhu-the-nao", "deepfake-la-gi-va-lam-sao-de-nhan-biet"],
+ "Trí tuệ nhân tạo\nHọc, trò chuyện và giả mạo",
+ "Hôm nay, chúng ta cùng tìm hiểu trí tuệ nhân tạo học như thế nào, chatbot trả lời ra sao, và cách nhận biết video giả do máy tạo ra.", [
+ ("Phần 1\nMáy học như thế nào?", [
+  ("a1", "Làm sao dạy máy tính nhận ra con mèo? Viết quy tắc tai nhọn, có ria thì luôn có ngoại lệ."),
+  ("a1", "Trí tuệ nhân tạo hiện đại làm khác: cho máy xem hàng triệu ví dụ, để nó tự tìm ra quy luật. Cách này gọi là học máy."),
+  ("a2", "Phần lớn hệ thống ngày nay dùng mạng nơ ron nhân tạo, gồm nhiều lớp phép tính đơn giản nối với nhau."),
+  ("a3", "Lớp đầu nhận ra nét và cạnh, lớp sau ghép thành mắt, tai, lớp cuối kết luận đây là con mèo."),
+  ("a2", "Mỗi lần đoán sai, máy tự điều chỉnh một chút. Lặp lại hàng triệu lần, nó giỏi dần lên.")]),
+ ("Phần 2\nChatbot trả lời ra sao?", [
+  ("b1", "Các trợ lý trò chuyện dựa trên mô hình ngôn ngữ lớn, được huấn luyện để làm một việc nghe rất đơn giản: đoán từ tiếp theo."),
+  ("b1", "Ví dụ, sau cụm từ thủ đô của Việt Nam là, mô hình học được rằng Hà Nội là khả năng cao nhất."),
+  ("b2", "Để đoán giỏi trên hàng nghìn tỷ từ, mô hình buộc phải nắm được ngữ pháp, kiến thức và cách lập luận ẩn trong ngôn ngữ."),
+  ("b2", "Năm 2017, kiến trúc Trans phó mơ ra đời, giúp mô hình xem xét mối liên hệ giữa mọi từ trong câu để hiểu ngữ cảnh."),
+  ("b1", "Chatbot vẫn có thể trả lời sai một cách rất tự tin, nên với thông tin quan trọng, hãy luôn kiểm tra lại.")]),
+ ("Phần 3\nNhận biết deepfake", [
+  ("c1", "Đíp phếch là hình ảnh, video hay giọng nói được trí tuệ nhân tạo tạo ra hoặc chỉnh sửa để trông như thật."),
+  ("c2", "Công nghệ này có thể ghép mặt người này sang người khác, hoặc nhân bản giọng nói chỉ từ vài giây ghi âm."),
+  ("c1", "Kẻ gian dùng nó để giả làm người thân gọi video nhờ chuyển tiền gấp."),
+  ("c2", "Hãy để ý khuôn mặt mờ, viền mặt lệch, khẩu hình không khớp, hay cuộc gọi bị ngắt nhanh."),
+  ("c1", "Cách an toàn nhất: khi có ai nhờ chuyển tiền, hãy gọi lại bằng số điện thoại quen thuộc để xác minh.")]),
+ ], "Trí tuệ nhân tạo học thế nào, chatbot và deepfake | Bách Khoa Tri Thức",
+ "Máy tính học như thế nào? Chatbot hiểu và trả lời câu hỏi ra sao? Làm sao nhận biết video deepfake? Cùng tìm hiểu trí tuệ nhân tạo quanh ta.")
 
-long("l1229", "2026-12-29", "17:00", ["ca-hoi-boi-nguoc-dong-hang-nghin-cay-so-de-lam-gi", "rua-bien-tim-ve-dung-bai-bien-noi-minh-sinh-ra-nhu-the-nao", "vi-sao-chim-di-cu-bay-theo-doi-hinh-chu-v"],
- "Hành trình di cư\nCá hồi, rùa biển, chim trời",
- "Hôm nay, chúng ta cùng theo chân ba cuộc di cư kỳ diệu nhất của thế giới động vật.", [
- ("Phần 1\nCá hồi bơi ngược dòng", [
-  ("a1", "Mỗi mùa thu ở Alaska hay Canada, hàng triệu con cá hồi bơi ngược dòng sông, nhảy vượt cả thác nước."),
-  ("a2", "Cá hồi nở ở suối nước ngọt, bơi ra biển để lớn lên, rồi quay về đúng con suối nơi mình sinh ra để đẻ trứng."),
-  ("a3", "Chúng tìm đường nhờ từ trường Trái Đất và khứu giác cực nhạy, nhận ra mùi của con suối quê nhà."),
-  ("a1", "Có đàn bơi ngược dòng gần 3.000 km, gần như không ăn gì, và nhảy cao tới khoảng 3 mét để vượt thác."),
-  ("a3", "Hầu hết cá hồi Thái Bình Dương chết sau khi đẻ trứng. Xác của chúng mang dinh dưỡng từ biển vào nuôi cả cánh rừng ven sông.")]),
- ("Phần 2\nRùa biển tìm về nơi sinh ra", [
-  ("b1", "Rùa con nở dưới cát rồi hối hả bò ra biển. Chỉ khoảng 1 trong 1.000 con sống tới tuổi trưởng thành."),
-  ("b2", "Khoảng 20 đến 30 năm sau, rùa cái bơi hàng nghìn km để trở về gần đúng bãi biển nơi chúng sinh ra."),
-  ("b2", "Mỗi vùng bờ biển có một dấu vân tay từ trường riêng, và rùa con được cho là ghi nhớ dấu vân tay ấy."),
-  ("b3", "Ở Florida, khi từ trường dọc bờ biển dịch chuyển, các tổ rùa cũng dịch chuyển theo."),
-  ("b3", "Đèn điện ven biển có thể khiến rùa con nhầm hướng, bò vào đất liền thay vì ra biển.")]),
- ("Phần 3\nChim bay hình chữ V", [
-  ("c1", "Những đàn ngỗng trời thường bay thành hình chữ V khổng lồ. Đây là một chiến lược tiết kiệm sức tuyệt vời."),
-  ("c2", "Ở đầu mút cánh của con chim phía trước có luồng khí đi lên. Con phía sau bay chếch sang bên để được nâng miễn phí."),
-  ("c2", "Năm 2014, các nhà khoa học phát hiện chim còn vỗ cánh đồng nhịp với con phía trước để đón đúng luồng khí."),
-  ("c3", "Con dẫn đầu mệt nhất, nên cả đàn thay phiên nhau bay ở vị trí đầu."),
-  ("c3", "Đội hình chữ V còn giúp chúng dễ quan sát nhau, tránh va chạm khi bay đường dài.")]),
- ], "Cá hồi, rùa biển, chim trời: 3 cuộc di cư kỳ diệu nhất | Bách Khoa Tri Thức",
- "Cá hồi bơi ngược dòng hàng nghìn km, rùa biển tìm về đúng bãi biển nơi sinh ra, chim bay theo hình chữ V. Cùng khám phá ba cuộc di cư kỳ diệu của thế giới động vật.")
+long("l0105", "2027-01-05", "17:00", ["cam-lanh-va-cum-khac-nhau-the-nao", "khang-sinh-khong-diet-duoc-virus-vi-sao-lai-the", "vac-xin-hoat-dong-nhu-the-nao"],
+ "Mùa cảm cúm\nHiểu đúng để phòng đúng",
+ "Mùa đông là mùa cảm cúm. Hôm nay, chúng ta cùng tìm hiểu cảm lạnh khác cúm thế nào, vì sao kháng sinh không trị được vi rút, và vắc xin bảo vệ ta ra sao.", [
+ ("Phần 1\nCảm lạnh hay cúm?", [
+  ("a1", "Nhiều người gọi chung là cảm cúm, nhưng cảm lạnh và cúm là hai bệnh khác nhau, do các loại vi rút khác nhau gây ra."),
+  ("a1", "Cảm lạnh đến từ từ: hắt hơi, sổ mũi, đau họng nhẹ, thường không sốt và tự khỏi sau khoảng một tuần."),
+  ("a2", "Cúm thì khởi phát đột ngột: sốt cao, ớn lạnh, đau nhức toàn thân, mệt lả, có khi phải nằm bẹp vài ngày."),
+  ("a2", "Cúm có thể gây biến chứng như viêm phổi, đặc biệt ở người cao tuổi, trẻ nhỏ, phụ nữ mang thai và người có bệnh mạn tính."),
+  ("a1", "Nếu sốt cao kéo dài, khó thở hay đau ngực, cần đi khám ngay.")]),
+ ("Phần 2\nKháng sinh và vi rút", [
+  ("b1", "Bị cảm, nhiều người ra hiệu thuốc mua kháng sinh. Nhưng phần lớn cảm cúm do vi rút, và kháng sinh không có tác dụng."),
+  ("b2", "Vi khuẩn là sinh vật đơn bào có thành tế bào. Vi rút nhỏ hơn rất nhiều, phải chui vào tế bào của ta mới nhân lên được."),
+  ("b1", "Kháng sinh tấn công những bộ phận chỉ vi khuẩn mới có, ví dụ thành tế bào. Vi rút không có những thứ đó, nên kháng sinh không có gì để đánh."),
+  ("b2", "Dùng kháng sinh bừa bãi còn giúp những vi khuẩn kháng thuốc sống sót và nhân lên."),
+  ("b1", "Vì vậy, chỉ dùng kháng sinh khi bác sĩ kê đơn, và dùng đủ liều.")]),
+ ("Phần 3\nVắc xin hoạt động ra sao?", [
+  ("c1", "Vắc xin giúp hệ miễn dịch tập dượt trước khi gặp kẻ thù thật."),
+  ("c2", "Sau khi gặp một mầm bệnh, cơ thể giữ lại các tế bào trí nhớ. Lần sau, chúng phản ứng nhanh và mạnh hơn nhiều."),
+  ("c3", "Vắc xin đưa vào cơ thể một chân dung của mầm bệnh mà không gây bệnh thật, có thể là mầm bệnh đã chết, đã làm yếu, hoặc chỉ một phần của nó."),
+  ("c2", "Khi đủ nhiều người được tiêm, mầm bệnh khó lây lan, gián tiếp bảo vệ cả người chưa tiêm được."),
+  ("c1", "Vi rút cúm thay đổi liên tục, nên vắc xin cúm cần được tiêm nhắc lại mỗi năm.")]),
+ ], "Cảm lạnh, cúm, kháng sinh và vắc xin | Bách Khoa Tri Thức",
+ "Cảm lạnh và cúm khác nhau thế nào? Vì sao kháng sinh không diệt được virus? Vắc-xin bảo vệ cơ thể ra sao? Hiểu đúng để phòng bệnh đúng mùa đông này.")
 
-long("l1230", "2026-12-30", "17:00", ["set-hinh-thanh-nhu-the-nao-va-nong-den-muc-nao", "loc-xoay-khac-bao-nhu-the-nao", "du-bao-thoi-tiet-duoc-lam-nhu-the-nao"],
- "Thời tiết dữ dội\nSét, lốc xoáy và dự báo",
- "Hôm nay, chúng ta cùng tìm hiểu sét, lốc xoáy, và cách các nhà khoa học dự báo thời tiết.", [
- ("Phần 1\nSét hình thành thế nào?", [
-  ("a1", "Mỗi giây, trên toàn Trái Đất có khoảng 40 đến 50 tia sét."),
-  ("a2", "Trong đám mây dông cao lớn, các hạt băng va chạm vào nhau làm tách điện tích. Đỉnh mây tích điện dương, đáy mây tích điện âm."),
-  ("a2", "Khi chênh lệch điện thế lên tới hàng trăm triệu vôn, không khí bị đánh thủng và tia sét lóe lên."),
-  ("a3", "Kênh sét chỉ rộng vài cm nhưng nóng tới khoảng 30.000°C, gấp khoảng 5 lần bề mặt Mặt Trời."),
-  ("a1", "Không khí trong kênh sét giãn nở đột ngột như một vụ nổ, tạo ra tiếng sấm.")]),
- ("Phần 2\nLốc xoáy khác bão thế nào?", [
-  ("b1", "Bão hình thành trên biển ấm, đường kính tới hàng trăm km, kéo dài nhiều ngày và có thể dự báo trước."),
-  ("b3", "Lốc xoáy thì nhỏ hơn nhiều, thường chỉ rộng vài chục đến vài trăm mét, và chỉ kéo dài vài phút."),
-  ("b3", "Nhưng sức gió của lốc xoáy có thể vượt 300 km/h, mạnh nhất trong các hiện tượng thời tiết."),
-  ("b1", "Lốc xoáy thường sinh ra từ những đám mây siêu dông. Cột khí xoay bị kéo căng và quay ngày càng nhanh, giống vận động viên trượt băng thu tay lại."),
-  ("b2", "Vì vậy, lốc xoáy rất khó dự báo, thường chỉ cảnh báo được trước vài phút đến vài chục phút.")]),
- ("Phần 3\nDự báo thời tiết", [
-  ("c1", "Để dự báo thời tiết, dữ liệu được thu thập liên tục từ trạm mặt đất, bóng thám không, radar, máy bay và tàu biển."),
-  ("c3", "Vệ tinh khí tượng chụp mây, đo nhiệt độ mặt biển và hơi nước trong không khí."),
-  ("c2", "Siêu máy tính chia khí quyển thành một lưới ô khổng lồ, rồi giải các phương trình vật lý cho từng ô."),
-  ("c2", "Các trung tâm lớn chạy cùng một mô hình hàng chục lần với số liệu hơi khác nhau."),
-  ("c1", "Khi bản tin nói khả năng mưa 70%, nghĩa là trong điều kiện tương tự, khoảng 7 trên 10 lần sẽ có mưa.")]),
- ], "Sét, lốc xoáy và dự báo thời tiết: khoa học đằng sau | Bách Khoa Tri Thức",
- "Sét hình thành thế nào và nóng đến mức nào? Lốc xoáy khác bão ra sao? Các nhà khoa học dự báo thời tiết bằng cách nào?")
+long("l0106", "2027-01-06", "17:00", ["cay-an-thit-bat-moi-nhu-the-nao", "nam-khong-phai-la-thuc-vat-vay-chung-la-gi", "cay-coi-co-noi-chuyen-voi-nhau-qua-mang-luoi-nam-duoi-long-dat"],
+ "Thế giới xanh kỳ lạ\nCây ăn thịt và nấm",
+ "Hôm nay, chúng ta cùng khám phá thế giới xanh kỳ lạ: cây biết ăn thịt, nấm không phải thực vật, và mạng lưới bí mật dưới lòng đất.", [
+ ("Phần 1\nCây ăn thịt", [
+  ("a1", "Có hơn 800 loài cây đã đảo ngược luật chơi: chúng bẫy và tiêu hóa côn trùng, thậm chí cả ếch nhái nhỏ."),
+  ("a3", "Cây ăn thịt vẫn quang hợp, nhưng thường sống ở đầm lầy nghèo dinh dưỡng. Côn trùng bổ sung ni tơ và phốt pho quý giá."),
+  ("a1", "Cây bẫy ruồi có những chiếc lá như hàm răng, mặt trong có vài sợi lông cảm ứng."),
+  ("a2", "Bẫy chỉ sập khi lông bị chạm hai lần trong khoảng 20 đến 30 giây, và đóng lại chỉ trong khoảng 0,1 giây."),
+  ("a3", "Nhờ biết đếm như vậy, cây không lãng phí năng lượng vì một hạt mưa hay chiếc lá rơi vào.")]),
+ ("Phần 2\nNấm là gì?", [
+  ("b1", "Nấm từng được xếp chung với thực vật. Nhưng nấm không có diệp lục và không tự quang hợp được."),
+  ("b2", "Phân tích di truyền cho thấy nấm có họ hàng gần với động vật hơn là thực vật."),
+  ("b3", "Cây nấm ta hái ăn chỉ là phần quả. Phần chính là mạng sợi nấm mảnh như tơ, lan rộng dưới đất."),
+  ("b3", "Một cá thể nấm ở Mỹ trải rộng gần 10 ki lô mét vuông, là một trong những sinh vật lớn nhất thế giới."),
+  ("b1", "Nấm cùng vi khuẩn phân hủy lá rụng, gỗ mục. Không có chúng, rừng sẽ ngập trong xác lá.")]),
+ ("Phần 3\nMạng lưới dưới lòng đất", [
+  ("c1", "Dưới mặt đất rừng, rễ cây có thể được nối với nhau bằng mạng sợi nấm siêu nhỏ. Người ta gọi vui là mạng In tơ nét của rừng."),
+  ("c2", "Khoảng 90% loài thực vật trên cạn sống cộng sinh với nấm ở rễ."),
+  ("c1", "Nấm hút nước và khoáng chất cho cây. Đổi lại, cây cho nấm đường từ quang hợp."),
+  ("c2", "Nghiên cứu cho thấy các bon có thể di chuyển giữa những cây khác loài qua mạng nấm này."),
+  ("c1", "Nhiều nhà khoa học vẫn đang tranh luận cây chia sẻ với nhau tới mức nào, nhưng rõ ràng rừng là một cộng đồng gắn kết hơn ta tưởng.")]),
+ ], "Cây ăn thịt, nấm và mạng lưới bí mật của rừng | Bách Khoa Tri Thức",
+ "Cây ăn thịt bắt mồi thế nào? Nấm không phải thực vật vậy là gì? Cây cối có nói chuyện với nhau qua mạng nấm dưới lòng đất? Cùng khám phá thế giới xanh kỳ lạ.")
 
-long("l1231", "2026-12-31", "17:00", ["sputnik-1-qua-cau-kim-loai-mo-ra-ky-nguyen-vu-tru", "yuri-gagarin-108-phut-dua-con-nguoi-len-vu-tru", "apollo-11-hanh-trinh-dua-con-nguoi-len-mat-trang"],
- "Chinh phục vũ trụ\nBa cột mốc lịch sử",
- "Ngày cuối năm, chúng ta cùng nhìn lại ba cột mốc vĩ đại đưa loài người vào vũ trụ.", [
- ("Phần 1\nSputnik 1", [
-  ("a3", "Ngày 4 tháng 10 năm 1957, Liên Xô phóng Sputnik 1, vệ tinh nhân tạo đầu tiên của loài người."),
-  ("a1", "Nó chỉ là một quả cầu kim loại đường kính 58 cm, nặng khoảng 83,6 kg, với bốn chiếc ăng-ten dài."),
-  ("a2", "Sputnik bay quanh Trái Đất mỗi 96 phút, phát tín hiệu bíp bíp mà người chơi vô tuyến khắp thế giới đều bắt được."),
-  ("a1", "Tín hiệu kéo dài 21 ngày cho đến khi pin cạn."),
-  ("a2", "Thành công này gây chấn động nước Mỹ, và năm 1958, Mỹ thành lập NASA.")]),
- ("Phần 2\nYuri Gagarin bay vào vũ trụ", [
-  ("b3", "Ngày 12 tháng 4 năm 1961, phi công 27 tuổi Yuri Gagarin bay vào vũ trụ trên tàu Vostok 1."),
-  ("b3", "Khi tên lửa cất cánh, ông thốt lên: Ta đi nào!"),
-  ("b1", "Chuyến bay vòng quanh Trái Đất kéo dài khoảng 108 phút. Từ cửa sổ, ông nói: Tôi nhìn thấy Trái Đất. Nó thật đẹp!"),
-  ("b2", "Các bác sĩ khi đó chưa chắc con người có thể hành động bình thường khi không trọng lực, nên mọi thao tác đều tự động."),
-  ("b1", "Khi trở về, ở độ cao khoảng 7 km, Gagarin bật ra khỏi khoang tàu và hạ cánh bằng dù.")]),
- ("Phần 3\nApollo 11 lên Mặt Trăng", [
-  ("c2", "Ngày 16 tháng 7 năm 1969, tên lửa Saturn V cao khoảng 110 mét phóng ba phi hành gia của tàu Apollo 11."),
-  ("c3", "Khi hạ cánh, Armstrong phải tự điều khiển để tránh bãi đá tảng, lúc nhiên liệu chỉ còn đủ cho vài chục giây."),
-  ("c1", "Ngày 20 tháng 7 năm 1969, Neil Armstrong trở thành người đầu tiên đặt chân lên Mặt Trăng, theo sau là Buzz Aldrin."),
-  ("c1", "Ông nói: Đó là một bước nhỏ của một con người, nhưng là bước nhảy vọt khổng lồ của nhân loại."),
-  ("c3", "Khoảng 600 triệu người trên thế giới đã theo dõi khoảnh khắc ấy qua truyền hình.")]),
- ], "Sputnik, Gagarin, Apollo 11: 3 cột mốc chinh phục vũ trụ | Bách Khoa Tri Thức",
- "Ba cột mốc vĩ đại đưa loài người vào vũ trụ: vệ tinh Sputnik 1, chuyến bay 108 phút của Yuri Gagarin và Apollo 11 đặt chân lên Mặt Trăng.",
- outro=("OUTRO", "Cảm ơn bạn đã đồng hành cùng Bách Khoa Tri Thức. Chúc bạn một năm mới thật nhiều khám phá. Hãy đăng ký kênh và ghé bachkhoatrithuc.com nhé!"))
+long("l0107", "2027-01-07", "17:00", ["kim-tu-thap-khong-phai-do-no-le-xay-bang-chung-tu-lang-cong-nhan-giza", "stonehenge-duoc-dung-len-de-lam-gi", "vuon-treo-babylon-ky-quan-co-dai-duy-nhat-chua-tim-thay-dau-vet"],
+ "Kỳ quan cổ đại\nBa bí ẩn bằng đá",
+ "Hôm nay, chúng ta cùng giải mã ba công trình cổ đại nổi tiếng: ai xây kim tự tháp, Stonehenge để làm gì, và vườn treo Babylon có thật không.", [
+ ("Phần 1\nAi xây kim tự tháp?", [
+  ("a1", "Phim ảnh thường vẽ cảnh hàng nghìn nô lệ bị roi vọt kéo đá. Nhưng khảo cổ học kể một câu chuyện khác."),
+  ("a2", "Gần kim tự tháp Gi da, các nhà khảo cổ tìm thấy cả một làng công nhân, với lò nướng bánh mì và dấu vết ăn rất nhiều thịt."),
+  ("a1", "Những người thợ được chôn cất cẩn thận gần kim tự tháp. Có bộ xương còn cho thấy dấu hiệu từng được chữa gãy xương."),
+  ("a2", "Các đội thợ còn đặt cho mình biệt danh như Những người bạn của vua Khu phu."),
+  ("a1", "Lực lượng xây dựng có lẽ là thợ lành nghề cùng nông dân làm luân phiên, nhất là vào mùa lũ khi ruộng đồng ngập nước.")]),
+ ("Phần 2\nBí ẩn Stonehenge", [
+  ("b1", "Ở miền nam nước Anh, một vòng tròn đá khổng lồ đã đứng đó khoảng 5.000 năm."),
+  ("b2", "Những khối đá lớn cao tới khoảng 7 mét, nặng tới khoảng 25 tấn. Một số đá nhỏ hơn được mang từ xứ Uên, cách khoảng 240 km."),
+  ("b1", "Người thời đồ đá không có bánh xe hay kim loại. Họ có lẽ dùng xe trượt gỗ, dây thừng và sức người để kéo đá."),
+  ("b2", "Trục chính của công trình hướng thẳng về phía Mặt Trời mọc ngày hạ chí, nên có thể từng là một cuốn lịch thiên văn."),
+  ("b1", "Nơi đây còn là chỗ an táng và tụ họp lễ hội. Có lẽ Stonehenge mang nhiều ý nghĩa cùng lúc.")]),
+ ("Phần 3\nVườn treo Babylon", [
+  ("c1", "Vườn treo Ba by lon là kỳ quan cổ đại duy nhất chưa tìm thấy dấu vết chắc chắn."),
+  ("c3", "Theo truyền thuyết, nhà vua xây vườn tặng hoàng hậu, vì bà nhớ quê hương núi non xanh tươi."),
+  ("c1", "Các tác giả cổ mô tả vườn trồng trên những tầng sân thượng cao dần, từ xa trông như treo lơ lửng trên không."),
+  ("c2", "Điều lạ là người Ba by lon để lại rất nhiều bia ký, nhưng không văn bản nào nhắc tới khu vườn."),
+  ("c3", "Có giả thuyết cho rằng vườn treo thật ra nằm ở một thành phố khác, cách đó khoảng 500 km về phía bắc.")]),
+ ], "Kim tự tháp, Stonehenge và Vườn treo Babylon | Bách Khoa Tri Thức",
+ "Ai thực sự xây kim tự tháp? Stonehenge được dựng lên để làm gì? Vườn treo Babylon có thật không? Cùng giải mã ba bí ẩn của thế giới cổ đại.")
 
-for v in V: v["items"] = [list(x) for x in v["items"]]
 BY_ID = {v["id"]: v for v in V}
 SAY = [
  ("bachkhoatrithuc.com", "bách khoa tri thức chấm com"), ("Momofuku Ando", "Mô mô phu cu An đô"), ("oxy", "ô xi"),
@@ -334,4 +334,5 @@ SAY = [
  ("Saturn V", "Xa tơn năm"), ("Neil Armstrong", "Niu Ác xtrông"), ("Armstrong", "Ác xtrông"), ("Buzz Aldrin", "Bơ Ôn đrin"),
  ("mùng 1", "mùng một"), ("tuần thứ 11", "tuần thứ mười một"), ("thứ 48", "thứ bốn mươi tám"), ("Sputnik 1", "Xpút ních một"),
 ]
+SAY += [("Big Bang", "Bích Beng"), ("Chatbot", "Chát bót"), ("chatbot", "chát bót"), ("deepfake", "đíp phếch"), ("Stonehenge", "Xtôn hen"), ("Babylon", "Ba by lon"), ("video", "vi đê ô")]
 SAY.sort(key=lambda x: -len(x[0]))

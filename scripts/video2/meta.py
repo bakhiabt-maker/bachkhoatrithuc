@@ -2,8 +2,7 @@ import sys, json
 sys.path.insert(0, "/tmp/work")
 from videos import V
 TAG = {"vu-tru":"#VuTru","sinh-hoc":"#SinhHoc","kham-pha":"#KhamPha","khoa-hoc":"#KhoaHoc","lich-su":"#LichSu","trai-dat":"#TraiDat","cong-nghe":"#CongNghe","suc-khoe":"#SucKhoe"}
-NAMES = {"s1225a":"sao-bac-cuc","s1225b":"soi-mi-xoan","s1226a":"vi-sao-ngap","s1226b":"chim-ruoi","s1227a":"kim-dong-ho","s1227b":"to-nhen","s1228a":"bong-bong-xa-phong","s1228b":"buou-lac-da","s1229a":"ban-phim-qwerty","s1229b":"sao-la","s1230a":"sua-de-trao","s1230b":"gau-truc","s1231a":"thoi-gian-troi-nhanh","s1231b":"cay-xau-ho",
- "l1225":"mat-trang","l1226":"kho-bau-khao-co","l1227":"ky-quan-mien-bac","l1228":"dien-sach","l1229":"hanh-trinh-di-cu","l1230":"thoi-tiet-du-doi","l1231":"chinh-phuc-vu-tru"}
+NAMES = {"s0101a":"thang-hai-28-ngay","s0101b":"phao-hoa","s0102a":"nuoc-da-noi","s0102b":"te-te","s0103a":"ga-trong-gay","s0103b":"banh-mi-bo","s0104a":"luon-dien","s0104b":"nac-cut","s0105a":"guong-trai-phai","s0105b":"thu-mo-vit","s0106a":"hat-phong-tam","s0106b":"ky-lan-bien","s0107a":"gong-vo","s0107b":"tac-ke-hoa","l0101":"vu-tru","l0102":"thang-long","l0103":"thien-tai","l0104":"tri-tue-nhan-tao","l0105":"cam-cum","l0106":"the-gioi-xanh","l0107":"ky-quan-co-dai"}
 URL = "https://bachkhoatrithuc.com/bai-viet/%s/"
 def ts(s): s=int(s); return f"{s//60:02d}:{s%60:02d}"
 meta = {}; plan = []
@@ -37,4 +36,4 @@ for v in V:
     plan.append(dict(key=vid, yt="", date=v["date"], time=v["time"], slugs=v["slugs"], kind=v["kind"], label=label, file=fn))
 json.dump(meta, open("/tmp/work/meta_new.json","w"), ensure_ascii=False, indent=1)
 json.dump(plan, open("/tmp/work/plan_new.json","w"), ensure_ascii=False, indent=1)
-print(len(meta)); print(meta["l1225"]["desc"]); print(meta["s1225a"]["desc"])
+print(len(meta)); print(meta["l0101"]["desc"]); print(meta["s0101a"]["desc"])
