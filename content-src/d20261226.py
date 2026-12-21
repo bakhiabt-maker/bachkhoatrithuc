@@ -147,44 +147,48 @@ Mắt người có **3 loại** tế bào cảm nhận màu. Tôm tít có từ 
 Điều thú vị là nhiều loại tế bào cảm màu không có nghĩa là phân biệt màu giỏi hơn người. Thí nghiệm năm 2014 cho thấy tôm tít khó phân biệt những màu gần nhau. Có lẽ chúng nhận diện màu sắc thật nhanh theo kiểu "đọc mã", thay vì so sánh tinh tế như não người, một cách thích nghi phù hợp với lối sống săn mồi chớp nhoáng.
 '''),
 
-dict(c='suc-khoe', t='Vì sao ăn kem hay uống nước đá vội lại bị buốt đầu?', img='Ice cream cone',
-d='Cơn buốt đầu khi ăn đồ lạnh vội có tên khoa học riêng. Nó đến từ phản ứng của mạch máu và dây thần kinh ở vòm miệng, và có cách làm dịu nhanh.',
-tags=['hỏi đáp vì sao', 'cơ thể người', 'não bộ'], src=[E('Ice-cream_headache'), E('Trigeminal_nerve'), E('Anterior_cerebral_artery')],
+dict(c='suc-khoe', t='Hội chứng Raynaud: vì sao ngón tay trắng bệch rồi tím tái khi trời lạnh?', img='Raynaud syndrome',
+d='Gặp lạnh, ngón tay bỗng trắng bệch, tê buốt rồi tím tái và đỏ lên. Đó có thể là hội chứng Raynaud, khá phổ biến nhưng ít người biết tên.',
+tags=['cơ thể người', 'tim mạch', 'sức khỏe'], src=[E('Raynaud_syndrome'), E('Maurice_Raynaud'), E('Vasospasm')],
 b='''
-Bạn cắn một miếng kem lớn hoặc hút một hơi trà đá thật nhanh, rồi bỗng thấy **buốt nhói ở trán** như bị điện giật. Vài chục giây sau, cơn đau biến mất như chưa từng có. Hiện tượng này phổ biến đến mức tiếng Anh gọi vui là *brain freeze* ("não đông cứng"), còn y học gọi là **đau đầu do kích thích lạnh**.
+Mùa đông miền Bắc, có người chỉ cần rửa tay bằng nước lạnh hay cầm chai nước trong tủ lạnh là vài ngón tay **trắng bệch như sáp**, tê cứng, rồi chuyển sang **tím tái**, sau đó **đỏ ửng** và châm chích khi ấm lại. Hiện tượng này có tên là **hội chứng Raynaud**.
 
-## Đau ở trán nhưng bắt đầu từ vòm miệng
+## Một hiện tượng được mô tả từ năm 1862
 
-Cơn đau xảy ra khi đồ ăn hoặc nước rất lạnh chạm vào **vòm miệng** (phần trên của khoang miệng) hoặc phía sau họng. Thường chỉ vài giây sau khi nuốt, cơn đau xuất hiện ở trán hoặc thái dương, mạnh nhất trong khoảng **20–60 giây** rồi dịu dần. Phần lớn các trường hợp kéo dài **chưa tới hai phút**.
+Hội chứng mang tên bác sĩ người Pháp **Maurice Raynaud**, người mô tả nó trong luận án y khoa năm **1862**. Các nghiên cứu cho thấy khoảng **3–5% dân số** thế giới mắc hội chứng này, tỷ lệ cao hơn ở **phụ nữ** và ở những nơi có khí hậu lạnh. Nhiều người bị nhẹ mà không biết, chỉ nghĩ mình "tay chân lạnh hơn người khác".
 
-Điều lạ là bộ não không có cảm giác đau, và vòm miệng cách trán khá xa. Vậy vì sao lại đau ở trán?
+## Chuyện gì xảy ra trong mạch máu?
 
-## Mạch máu co rồi giãn đột ngột
+Khi trời lạnh, cơ thể có phản xạ tự nhiên: **co các mạch máu nhỏ** ở da ngón tay, ngón chân để giữ nhiệt cho các cơ quan quan trọng bên trong. Ở người mắc hội chứng Raynaud, phản xạ này **quá mức**: các động mạch nhỏ co thắt mạnh gần như đóng hẳn, gọi là **co thắt mạch**.
 
-Năm 2012, một nhóm nhà khoa học tại Đại học Harvard (Mỹ) cho người tình nguyện uống nước đá qua ống hút sát vòm miệng và đo dòng máu lên não. Họ thấy khi cơn buốt đầu xuất hiện, **động mạch não trước**, mạch máu nằm ở phía trước não, **giãn ra nhanh** và lượng máu chảy qua tăng vọt. Khi động mạch co lại, cơn đau cũng hết.
+Đó là lý do ngón tay đổi màu theo ba giai đoạn:
 
-Giả thuyết được nhiều người ủng hộ là: khi vòm miệng bị lạnh đột ngột, cơ thể phản ứng để **giữ ấm cho não** bằng cách tăng lượng máu đưa lên. Sự thay đổi nhanh về kích thước mạch máu và áp lực trong hộp sọ kích thích các đầu dây thần kinh cảm giác đau.
+- **Trắng**: máu gần như không tới được ngón tay.
+- **Xanh tím**: phần máu còn lại cạn oxy.
+- **Đỏ**: khi ấm lên, mạch máu giãn ra, máu ồ ạt chảy trở lại, gây nóng rát, châm chích như kiến bò.
 
-## Dây thần kinh "báo nhầm địa chỉ"
+Một cơn có thể kéo dài từ vài phút tới hơn một giờ. Ngoài cái lạnh, **căng thẳng, xúc động mạnh** cũng có thể kích hoạt cơn, vì hệ thần kinh giao cảm vừa điều khiển phản ứng căng thẳng vừa điều khiển việc co mạch. Ngón tay là nơi hay gặp nhất, nhưng ngón chân, mũi, vành tai, thậm chí núm vú cũng có thể bị.
 
-Cảm giác ở vùng mặt, vòm miệng và trán phần lớn được truyền về não qua cùng một dây thần kinh lớn, gọi là **dây thần kinh sinh ba**. Khi tín hiệu đau đến từ vùng vòm miệng và mạch máu, não "đọc" nhầm nguồn gốc và cảm nhận cơn đau ở trán. Hiện tượng này gọi là **đau quy chiếu**, tương tự cách cơn đau tim đôi khi lại cảm thấy ở cánh tay trái.
+## Hai dạng: nguyên phát và thứ phát
 
-## Ăn càng vội, càng dễ bị
+- **Raynaud nguyên phát** là dạng phổ biến nhất, không do bệnh nào khác gây ra. Thường bắt đầu ở tuổi **15–30**, hay gặp ở nữ, có thể có yếu tố gia đình. Dạng này thường **nhẹ** và hiếm khi gây tổn thương lâu dài.
+- **Raynaud thứ phát** đi kèm một bệnh hoặc nguyên nhân khác, như các bệnh tự miễn (xơ cứng bì, lupus), làm việc lâu năm với **máy rung** như máy khoan, máy cưa, **hút thuốc lá**, hoặc tác dụng phụ của một số loại thuốc. Dạng này thường khởi phát muộn hơn, sau 30–40 tuổi, và có thể nặng hơn, thậm chí gây loét đầu ngón.
 
-Năm 2002, tạp chí y khoa *BMJ* đăng một nghiên cứu vui nhưng nghiêm túc với **145 học sinh** Canada. Nhóm được yêu cầu ăn 100 ml kem trong vòng 5 giây có khoảng **27%** bị buốt đầu, trong khi nhóm ăn chậm (trên 30 giây) chỉ khoảng **13%**. Kết luận rất rõ: ăn từ tốn giúp giảm nguy cơ một nửa.
+## Sống chung với hội chứng Raynaud
 
-Một số nghiên cứu khác cho thấy người hay bị **đau nửa đầu** (migraine) cũng dễ gặp cơn buốt đầu do lạnh hơn người bình thường.
+Phần lớn người bị dạng nguyên phát có thể kiểm soát tốt bằng cách:
 
-## Làm sao cho hết nhanh?
+- **Giữ ấm toàn thân**, không chỉ đôi tay: mặc đủ ấm, đội mũ, đi tất. Khi thân nhiệt giảm, cơ thể càng co mạch ở tay chân.
+- **Đeo găng tay** khi ra trời lạnh, khi lấy đồ trong tủ lạnh, tủ đông.
+- Dùng **nước ấm** để rửa tay, rửa bát vào mùa đông.
+- **Không hút thuốc**, vì nicotin làm mạch máu co lại.
+- **Kiểm soát căng thẳng**, tập thể dục đều đặn để cải thiện tuần hoàn.
 
-- **Áp lưỡi lên vòm miệng**: lưỡi ấm sẽ làm vòm miệng ấm lại nhanh hơn.
-- **Uống một ngụm nước ấm** hoặc nước ở nhiệt độ phòng.
-- **Ngừng ăn đồ lạnh** vài giây và thở chậm bằng miệng.
-- Lần sau, **ăn miếng nhỏ**, để kem tan trong phần trước của miệng trước khi nuốt.
+Khi cơn xảy ra, hãy làm ấm ngón tay từ từ: kẹp tay dưới nách, ngâm nước ấm (không dùng nước nóng vì ngón tay đang tê dễ bị bỏng), xoa nhẹ hoặc vẩy tay theo vòng tròn.
 
-## Có nguy hiểm không?
+## Khi nào cần đi khám?
 
-Cơn buốt đầu do ăn đồ lạnh **vô hại** và tự hết. Tuy vậy, nếu bạn thường xuyên bị đau đầu dữ dội kéo dài, đau kèm sốt, nôn, cứng cổ hoặc yếu tay chân, đó là những dấu hiệu khác hẳn và cần đi khám bác sĩ.
+Nên đi khám nếu các cơn xảy ra **thường xuyên và nặng**, chỉ ở **một bên tay**, bắt đầu sau tuổi 30, xuất hiện **vết loét, vết thương lâu lành** ở đầu ngón, hoặc kèm các dấu hiệu khác như đau khớp, phát ban, da căng cứng, mệt mỏi kéo dài. Bác sĩ sẽ tìm nguyên nhân và có thể kê thuốc giúp giãn mạch máu trong trường hợp cần thiết.
 '''),
 
 dict(c='lich-su', t='Chữ Nôm: thứ chữ người Việt tự sáng tạo để ghi tiếng nói của mình', img='Chữ Nôm',
@@ -337,49 +341,44 @@ Tinh vân Con Cua là một trong những thiên thể được nghiên cứu nh
 ]
 
 d29 = [
-dict(c='khoa-hoc', t='Băng khô là gì và vì sao nó "bốc khói" mà không tan chảy thành nước?', img='Dry ice',
-d='Băng khô là CO2 đông đặc ở -78,5°C. Nó biến thẳng từ rắn thành khí, tạo màn sương trắng nhưng cũng có thể gây bỏng lạnh và ngạt thở.',
-tags=['hóa học', 'vật lý', 'hỏi đáp vì sao'], src=[E('Dry_ice'), E('Sublimation_(phase_transition)'), E('Carbon_dioxide')],
+dict(c='khoa-hoc', t='Chất lỏng từ tính: thứ chất lỏng dựng gai như nhím khi gặp nam châm', img='Ferrofluid',
+d='Ra đời từ một dự án của NASA, chất lỏng từ tính dựng thành những chiếc gai đen bóng khi gặp nam châm và có mặt trong ổ cứng, loa.',
+tags=['vật lý', 'từ trường', 'vật liệu', 'phát minh'], src=[E('Ferrofluid'), E('Rosensweig_instability'), E('Superparamagnetism')],
 b='''
-Trong các bữa tiệc, sân khấu hay quầy hải sản, ta hay thấy những viên đá trắng bốc "khói" mù mịt nhưng không hề để lại vũng nước nào. Đó là **băng khô**, một chất có đặc tính rất khác với nước đá thông thường.
+Đặt một nam châm dưới đĩa chứa vũng chất lỏng đen bóng, lập tức mặt chất lỏng **dựng lên hàng chục chiếc gai nhọn** xếp đều như lưng nhím. Rút nam châm ra, nó lại phẳng lì như dầu. Đó là **chất lỏng từ tính** (ferrofluid), một vật liệu vừa đẹp mắt vừa hữu ích.
 
-## Băng khô thực chất là gì?
+## Ra đời từ bài toán nhiên liệu tên lửa
 
-Băng khô là **khí cacbonic (CO₂) ở thể rắn**, chính là loại khí ta thở ra hằng ngày và tạo bọt trong nước ngọt có ga. Ở áp suất khí quyển bình thường, CO₂ chỉ đông đặc khi nhiệt độ xuống tới **-78,5°C**, lạnh hơn nhiều so với tủ đông gia đình (khoảng -18°C).
+Năm **1963**, kỹ sư **Steve Papell** của NASA tìm cách điều khiển nhiên liệu lỏng trong tên lửa khi ở môi trường **không trọng lực**. Ở đó, chất lỏng trôi lơ lửng khắp bình chứa thay vì đọng ở đáy, khiến việc bơm nhiên liệu vào động cơ rất khó khăn. Ý tưởng của ông: trộn các hạt từ tính siêu nhỏ vào nhiên liệu, rồi dùng nam châm "kéo" nhiên liệu về chỗ cần thiết.
 
-Băng khô cũng nặng hơn nước đá: khối lượng riêng khoảng **1,4 – 1,6 g/cm³**, trong khi nước đá chỉ khoảng 0,92 g/cm³. Thả vào nước, băng khô chìm xuống đáy.
+Cách này rốt cuộc không được dùng cho tên lửa, nhưng chất lỏng mà Papell tạo ra mở ra cả một lĩnh vực mới. Nhà khoa học **Ronald Rosensweig** sau đó nghiên cứu sâu hơn và đưa chất lỏng từ tính vào công nghiệp.
 
-## Vì sao không tan thành chất lỏng?
+## Chất lỏng từ tính được làm từ gì?
 
-Nước đá khi ấm lên sẽ chảy thành nước rồi mới bay hơi. Băng khô thì **biến thẳng từ thể rắn sang thể khí**, hiện tượng gọi là **thăng hoa**.
+Chất lỏng từ tính gồm ba thành phần:
 
-Lý do nằm ở đặc tính của CO₂. Mỗi chất có một **điểm ba**, tức điều kiện nhiệt độ và áp suất mà cả ba thể rắn, lỏng, khí cùng tồn tại. Với CO₂, điểm ba nằm ở khoảng **5,1 lần áp suất khí quyển** và **-56,6°C**. Dưới áp suất đó, CO₂ không thể tồn tại ở dạng lỏng. Vì áp suất không khí quanh ta chỉ bằng 1 atm, băng khô bỏ qua giai đoạn lỏng, nên mới có tên là băng "khô".
+- **Hạt từ tính** cực nhỏ, thường là oxit sắt **magnetit (Fe₃O₄)**, đường kính chỉ khoảng **10 nanomet**, nhỏ hơn sợi tóc hàng nghìn lần.
+- **Chất hoạt động bề mặt** bọc quanh từng hạt, giống như lớp áo giúp các hạt không dính chụm vào nhau.
+- **Chất lỏng nền**, như dầu hoặc nước, chiếm phần lớn thể tích.
 
-## "Khói" trắng thực ra là nước
+Vì hạt quá nhỏ, chuyển động nhiệt hỗn loạn của các phân tử chất lỏng đủ để giữ chúng lơ lửng mãi mà không lắng xuống. Mỗi hạt giống như một nam châm tí hon, nhưng khi không có từ trường, chúng quay hỗn loạn theo mọi hướng nên cả khối chất lỏng **không có từ tính**. Hiện tượng này gọi là **siêu thuận từ**. Chỉ khi gặp nam châm, các hạt mới đồng loạt xoay theo từ trường.
 
-Làn khói trắng quanh băng khô **không phải là CO₂**, vì khí CO₂ trong suốt và không màu. Khi băng khô thăng hoa, khí CO₂ cực lạnh làm lạnh không khí xung quanh, khiến **hơi nước trong không khí ngưng tụ** thành vô số giọt li ti, giống như sương mù.
+## Vì sao lại dựng gai?
 
-Khi thả băng khô vào nước ấm, quá trình thăng hoa diễn ra mạnh hơn và tạo ra lượng sương dày đặc. Vì khí lạnh nặng hơn không khí, màn sương này **lan sát mặt đất**, tạo hiệu ứng sân khấu huyền ảo.
+Khi có nam châm, các hạt bị hút về phía nơi từ trường mạnh và kéo theo cả chất lỏng. Mặt chất lỏng phẳng trở nên **không ổn định**: chỉ cần một gợn nhỏ nhô lên là từ trường ở đỉnh gợn mạnh hơn, hút chất lỏng lên cao hơn nữa.
 
-## Ai tìm ra băng khô?
+Trong khi đó, **trọng lực** kéo chất lỏng xuống và **sức căng bề mặt** cố giữ cho mặt chất lỏng phẳng. Sự giằng co giữa ba lực tạo ra những chiếc gai xếp thành hoa văn đều đặn, thường là lục giác. Hiện tượng này được gọi là **bất ổn định Rosensweig**, theo tên nhà khoa học kể trên.
 
-Năm **1835**, nhà hóa học người Pháp **Adrien-Jean-Pierre Thilorier** lần đầu mô tả băng khô. Khi mở nắp một bình chứa CO₂ lỏng nén áp suất cao, ông thấy CO₂ bay hơi nhanh làm lạnh phần còn lại đến mức tạo thành những bông "tuyết" rắn. Đến những năm **1920**, băng khô bắt đầu được sản xuất và bán thương mại ở Mỹ.
+## Có mặt trong máy móc quanh ta
 
-## Băng khô dùng để làm gì?
+- **Gioăng làm kín**: một vòng chất lỏng từ tính được nam châm giữ quanh trục quay tạo thành lớp chắn kín khí mà gần như không ma sát. Kiểu gioăng này được dùng trong nhiều **ổ cứng máy tính** để chặn bụi, và trong các buồng chân không công nghiệp.
+- **Loa**: nhiều loa tép (loa âm cao) có một lớp chất lỏng từ tính quanh cuộn dây, giúp **tản nhiệt** và **giảm rung** không mong muốn, cho âm thanh trong hơn.
+- **Y học**: các hạt oxit sắt nano đang được nghiên cứu để tăng độ tương phản khi chụp cộng hưởng từ, dẫn thuốc tới đúng chỗ hoặc làm nóng tiêu diệt tế bào ung thư.
+- **Nghệ thuật**: các nghệ sĩ dùng nam châm điện điều khiển chất lỏng từ tính để tạo nên những tác phẩm điêu khắc chuyển động đầy mê hoặc.
 
-- **Bảo quản lạnh**: vận chuyển thực phẩm đông lạnh, mẫu sinh học, một số loại vắc xin cần nhiệt độ rất thấp. Ưu điểm là không để lại nước làm ướt hàng hóa.
-- **Làm sạch công nghiệp**: bắn các viên băng khô nhỏ vào bề mặt máy móc để bóc lớp bẩn. Băng khô thăng hoa hết, không để lại cặn.
-- **Hiệu ứng sân khấu, phim ảnh** và trình bày món ăn.
-- Trong tự nhiên, **chỏm cực Sao Hỏa** cũng có một phần là băng CO₂ đông đặc theo mùa.
+## Lưu ý khi chơi
 
-## Những nguy hiểm cần biết
-
-Băng khô tuy thú vị nhưng **không phải đồ chơi**:
-
-- **Bỏng lạnh**: cầm băng khô bằng tay trần chỉ vài giây có thể gây tổn thương da như bỏng. Luôn dùng găng tay cách nhiệt hoặc kẹp.
-- **Ngạt thở**: 1 kg băng khô tạo ra khoảng 500 lít khí CO₂. Trong phòng kín, xe hơi đóng cửa hay hầm, khí CO₂ tích tụ sát sàn có thể gây chóng mặt, ngạt thở. Chỉ dùng ở nơi thông thoáng.
-- **Nổ**: tuyệt đối không cho băng khô vào chai, lọ đậy kín. Khí sinh ra làm áp suất tăng nhanh, có thể làm vỡ bình gây thương tích.
-- **Không ăn hoặc ngậm** băng khô, vì có thể gây bỏng lạnh miệng và đường tiêu hóa.
+Chất lỏng từ tính bán làm đồ chơi khoa học thường **rất khó lau sạch**, bám vào da, quần áo và nam châm. Nên dùng trong lọ kín, đeo găng tay và không để trẻ nhỏ nuốt phải.
 '''),
 
 dict(c='cong-nghe', t='Graphene: vật liệu mỏng nhất thế giới được tìm ra nhờ… băng dính', img='Graphene',
@@ -462,49 +461,51 @@ Cá mặt trăng vô hại với con người, đôi khi còn tò mò bơi lại
 ]
 
 d30 = [
-dict(c='suc-khoe', t='Vì sao chạy bộ hay bị đau xóc hông và làm sao để hết?', img='Running',
-d='Cơn đau nhói bên sườn khi chạy gặp ở khoảng 70% người chạy bộ mỗi năm. Khoa học đã có lời giải thích và vài mẹo để phòng tránh.',
-tags=['hỏi đáp vì sao', 'cơ thể người', 'tiêu hóa'], src=[E('Side_stitch'), E('Peritoneum'), E('Thoracic_diaphragm')],
+dict(c='suc-khoe', t='Lẹo mắt và chắp mắt khác nhau thế nào, chữa sao cho đúng?', img='Hordeolum',
+d='Lẹo và chắp đều là cục sưng trên mí mắt nhưng nguyên nhân khác nhau. Chườm ấm đúng cách giúp khỏi nhanh, tuyệt đối không tự nặn.',
+tags=['cơ thể người', 'thị giác', 'vi khuẩn', 'sức khỏe'], src=[E('Stye'), E('Chalazion'), E('Meibomian_gland')],
 b='''
-Đang chạy bộ hăng say, bỗng một **cơn đau nhói** xuất hiện ở bên sườn, thường ngay dưới xương sườn, khiến bạn phải chậm lại hoặc dừng hẳn. Người Việt gọi đó là **đau xóc hông**. Trong y học, nó có tên là **đau bụng thoáng qua liên quan đến vận động**.
+Một sáng thức dậy, bạn thấy mí mắt **sưng một cục nhỏ, đỏ và đau** khi chớp mắt. Dân gian hay đùa rằng đó là do "nhìn trộm", nhưng thực ra nguyên nhân nằm ở những **tuyến nhờn li ti** trên mí mắt. Cục sưng ấy có thể là **lẹo** hoặc **chắp**, hai tình trạng trông giống nhau nhưng khác hẳn về bản chất.
 
-## Phổ biến hơn bạn nghĩ
+## Mí mắt có những tuyến gì?
 
-Đau xóc hông có thể gặp ở mọi người, từ học sinh chạy thể dục tới vận động viên chuyên nghiệp. Các khảo sát cho thấy khoảng **70% người chạy bộ** bị ít nhất một lần trong năm. Trong một giải chạy, cứ khoảng **5 người** thì có **1 người** gặp phải.
+Mỗi mí mắt chứa **hàng chục tuyến Meibomius** nằm dọc theo bờ mi. Chúng tiết ra một lớp dầu mỏng phủ lên nước mắt, giúp nước mắt không bay hơi quá nhanh. Ngoài ra, ở chân mỗi sợi lông mi còn có các tuyến nhờn và tuyến mồ hôi nhỏ. Khi những tuyến này bị **tắc** hoặc **nhiễm khuẩn**, cục sưng sẽ xuất hiện.
 
-Không chỉ chạy bộ, các môn có **chuyển động thân người lặp lại** đều dễ gây xóc hông. Một khảo sát gần 1.000 vận động viên cho thấy tỷ lệ rất cao ở người **bơi lội**, **cưỡi ngựa** và chạy. Ngược lại, đạp xe, môn mà thân người khá cố định, ít gặp hơn hẳn.
+## Lẹo mắt: nhiễm khuẩn cấp tính
 
-Đau thường ở **bên phải** bụng, hay ngay dưới xương sườn. Một số người còn bị đau lan lên **đỉnh vai**. Cơn đau có thể nhói như dao đâm hoặc âm ỉ như chuột rút. Người trẻ bị nhiều hơn người lớn tuổi, và người tập thường xuyên thường bị ít hơn khi cơ thể đã quen.
+**Lẹo** là tình trạng **nhiễm khuẩn** một tuyến ở mí mắt, phần lớn do vi khuẩn **tụ cầu vàng** (*Staphylococcus aureus*), loại vi khuẩn sống trên da nhiều người.
 
-## Vì sao bị đau xóc hông?
+- **Lẹo ngoài**: nằm ở chân lông mi, gần bờ mi, thường có **đầu mủ vàng** nhỏ.
+- **Lẹo trong**: do nhiễm khuẩn tuyến Meibomius, nằm sâu bên trong mí.
 
-Các nhà khoa học vẫn chưa hoàn toàn thống nhất. Có vài giả thuyết chính:
+Dấu hiệu: mí mắt **sưng, đỏ, nóng và đau**, đôi khi chảy nước mắt, cộm như có bụi. Phần lớn lẹo **tự vỡ và khỏi** sau khoảng một đến hai tuần.
 
-- **Kích thích lớp màng bụng**: khoang bụng được lót bởi **phúc mạc**, một lớp màng mỏng. Lớp ngoài của nó có nhiều dây thần kinh cảm giác. Khi chạy, các cơ quan trong bụng nảy lên xuống và cọ xát, đặc biệt khi dạ dày căng đầy, có thể kích thích lớp màng này và gây đau. Giả thuyết này giải thích được vì sao cơn đau có vị trí rõ ràng và đôi khi lan lên vai.
-- **Căng dây chằng**: gan, dạ dày được treo vào **cơ hoành** bằng các dây chằng. Mỗi bước chạy làm chúng bị kéo giật, có thể gây đau.
-- **Cơ hoành thiếu máu**: giả thuyết cũ cho rằng cơ hoành, cơ chính giúp ta thở, bị co thắt do thiếu máu. Tuy nhiên, giả thuyết này không giải thích được vì sao người bơi và cưỡi ngựa, vốn thở theo kiểu khác, cũng hay bị.
+## Chắp mắt: tắc tuyến, không nhiễm khuẩn
 
-## Ăn uống trước khi tập ảnh hưởng thế nào?
+**Chắp** xảy ra khi một tuyến Meibomius bị **tắc** khiến chất dầu ứ đọng lại và gây viêm, nhưng **không phải do vi khuẩn**. Chắp thường:
 
-Nhiều nghiên cứu cho thấy **ăn no hoặc uống nhiều nước ngay trước khi tập** làm tăng nguy cơ đau xóc hông. Đồ uống **nhiều đường**, như nước ngọt hay nước trái cây đậm đặc, gây đau nhiều hơn nước lọc hoặc đồ uống loãng, có lẽ vì chúng làm dạ dày rỗng chậm hơn.
+- Là một cục **chắc, tròn**, nằm sâu hơn trong mí, cách xa bờ mi.
+- **Ít hoặc không đau**, không đỏ nhiều.
+- Lớn chậm và có thể tồn tại **nhiều tuần đến vài tháng**.
 
-## Làm sao để hết?
+Đôi khi một cái lẹo trong sau khi hết nhiễm khuẩn để lại cục cứng và trở thành chắp.
 
-Khi bị đau xóc hông, bạn có thể thử:
+## Ai dễ bị?
 
-- **Giảm tốc độ** hoặc chuyển sang đi bộ cho tới khi hết đau.
-- **Ấn tay** vào chỗ đau và **cúi người về phía trước** một chút.
-- **Hít thở sâu và chậm**, thở bằng bụng; thử thở ra khi chân bên trái chạm đất thay vì bên phải.
-- Siết nhẹ cơ bụng hoặc thắt dây đai bụng vừa phải, giúp các cơ quan trong bụng ít bị xóc.
+Lẹo và chắp hay gặp ở người bị **viêm bờ mi**, da dầu, mụn trứng cá đỏ, người hay **dụi mắt** bằng tay bẩn, dùng chung khăn mặt, trang điểm mắt mà không tẩy sạch, hoặc đeo kính áp tròng không vệ sinh đúng cách.
 
-## Phòng tránh từ đầu
+## Chữa thế nào cho đúng?
 
-- Tránh **ăn bữa lớn** trong khoảng 2 giờ trước khi tập.
-- Uống nước từng ngụm nhỏ, không uống ừng ực một lượng lớn ngay trước khi chạy.
-- **Khởi động** kỹ và tăng tốc độ từ từ.
-- Tập **cơ bụng và cơ lưng** thường xuyên. Một số nghiên cứu cho thấy cơ thân người khỏe giúp giảm đau xóc hông.
+- **Chườm ấm**: dùng khăn sạch nhúng nước ấm vừa phải, vắt ráo, đặt lên mí mắt khoảng **10–15 phút**, **3–4 lần mỗi ngày**. Hơi ấm giúp chất dầu đặc tan ra, tuyến thông thoáng và lẹo nhanh vỡ mủ. Đây là cách hiệu quả nhất cho cả lẹo lẫn chắp.
+- **Xoa nhẹ** vùng mí sau khi chườm, theo chiều từ trong ra bờ mi.
+- **Giữ vệ sinh bờ mi**, rửa tay trước khi chạm vào mắt.
+- **Tạm ngừng trang điểm mắt và đeo kính áp tròng** cho tới khi khỏi.
 
-Đau xóc hông thường **vô hại** và biến mất sau vài phút nghỉ. Tuy nhiên, nếu cơn đau xuất hiện cả khi không vận động, kéo dài, kèm sốt, nôn, hoặc đau ngực, khó thở, hãy đi khám ngay vì đó có thể là dấu hiệu của bệnh khác.
+Những điều **không nên làm**: tuyệt đối **không tự nặn, chích** lẹo vì có thể làm nhiễm khuẩn lan rộng ra vùng quanh mắt; không tự ý nhỏ thuốc có chứa corticoid khi chưa có chỉ định của bác sĩ.
+
+## Khi nào cần đi khám?
+
+Hãy đến bác sĩ mắt nếu cục sưng **không đỡ sau 1–2 tuần** chườm ấm, sưng đỏ **lan rộng ra cả mí hoặc má**, kèm **sốt**, **nhìn mờ**, đau nhiều trong mắt, hoặc lẹo, chắp **tái phát liên tục**. Với chắp to kéo dài, bác sĩ có thể chích rạch nhỏ để lấy chất ứ đọng ra, một thủ thuật đơn giản và nhanh chóng.
 '''),
 
 dict(c='lich-su', t='Bản đồ Piri Reis 1513: tấm bản đồ cổ vẽ châu Mỹ chỉ 21 năm sau Columbus', img='Piri Reis map',
