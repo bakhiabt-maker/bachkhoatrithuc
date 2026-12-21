@@ -18,26 +18,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Meibomian_gland
 images:
   - src: /images/leo-mat-va-chap-mat-khac-nhau-the-nao-chua-sao-cho-dung/1.jpg
-    alt: Chalazion on lower part of a person's eye
+    alt: Cục chắp sưng đỏ ở mí mắt dưới
     author: Michal Klajban
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Hordeolum.JPG
   - src: /images/leo-mat-va-chap-mat-khac-nhau-the-nao-chua-sao-cho-dung/2.jpg
-    alt: 8 years old boy suffering from external hordeolum of lower lid
+    alt: Lẹo ngoài ở mí mắt dưới của một bé trai 8 tuổi, sưng đỏ gần chân lông mi
     author: Imrankabirhossain
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:External_hordeolum.jpg
-  - src: /images/leo-mat-va-chap-mat-khac-nhau-the-nao-chua-sao-cho-dung/3.jpg
-    alt: An external hordeolum on my eyelid lol.
-    author: Maolmhuire
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Internal_hordeolum.jpg
 ---
 
 Một sáng thức dậy, bạn thấy mí mắt **sưng một cục nhỏ, đỏ và đau** khi chớp mắt. Dân gian hay đùa rằng đó là do "nhìn trộm", nhưng thực ra nguyên nhân nằm ở những **tuyến nhờn li ti** trên mí mắt. Cục sưng ấy có thể là **lẹo** hoặc **chắp**, hai tình trạng trông giống nhau nhưng khác hẳn về bản chất.
@@ -46,8 +39,9 @@ Một sáng thức dậy, bạn thấy mí mắt **sưng một cục nhỏ, đ�
 
 Mỗi mí mắt chứa **hàng chục tuyến Meibomius** nằm dọc theo bờ mi. Chúng tiết ra một lớp dầu mỏng phủ lên nước mắt, giúp nước mắt không bay hơi quá nhanh. Ngoài ra, ở chân mỗi sợi lông mi còn có các tuyến nhờn và tuyến mồ hôi nhỏ. Khi những tuyến này bị **tắc** hoặc **nhiễm khuẩn**, cục sưng sẽ xuất hiện.
 
+
 <!-- auto-img -->
-<figure><img src="/images/leo-mat-va-chap-mat-khac-nhau-the-nao-chua-sao-cho-dung/2.jpg" alt="8 years old boy suffering from external hordeolum of lower lid" loading="lazy" /><figcaption>8 years old boy suffering from external hordeolum of lower lid. <span class="credit">Ảnh: Imrankabirhossain / <a href="https://commons.wikimedia.org/wiki/File:External_hordeolum.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/leo-mat-va-chap-mat-khac-nhau-the-nao-chua-sao-cho-dung/2.jpg" alt="Lẹo ngoài ở mí mắt dưới của một bé trai 8 tuổi, sưng đỏ gần chân lông mi" loading="lazy" /><figcaption>Lẹo ngoài ở mí mắt dưới của một bé trai 8 tuổi, sưng đỏ gần chân lông mi. <span class="credit">Ảnh: Imrankabirhossain / <a href="https://commons.wikimedia.org/wiki/File:External_hordeolum.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Lẹo mắt: nhiễm khuẩn cấp tính
@@ -59,9 +53,6 @@ Mỗi mí mắt chứa **hàng chục tuyến Meibomius** nằm dọc theo bờ 
 
 Dấu hiệu: mí mắt **sưng, đỏ, nóng và đau**, đôi khi chảy nước mắt, cộm như có bụi. Phần lớn lẹo **tự vỡ và khỏi** sau khoảng một đến hai tuần.
 
-<!-- auto-img -->
-<figure><img src="/images/leo-mat-va-chap-mat-khac-nhau-the-nao-chua-sao-cho-dung/3.jpg" alt="An external hordeolum on my eyelid lol." loading="lazy" /><figcaption>An external hordeolum on my eyelid lol. <span class="credit">Ảnh: Maolmhuire / <a href="https://commons.wikimedia.org/wiki/File:Internal_hordeolum.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Chắp mắt: tắc tuyến, không nhiễm khuẩn
 
