@@ -1622,5 +1622,362 @@
   "license": "CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Hourglass_with_sand.jpg",
   "q": "hourglass"
+ },
+ "pisa_1": {
+  "title": "File:The Duomo and Tower of Pisa at sunrise.jpg",
+  "artist": "MHoser",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Duomo_and_Tower_of_Pisa_at_sunrise.jpg",
+  "q": "Leaning Tower of Pisa"
+ },
+ "pisa_2": {
+  "title": "File:The Leaning Tower of Pisa SB.jpeg",
+  "artist": "Saffron Blaze",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Leaning_Tower_of_Pisa_SB.jpeg",
+  "q": "Leaning Tower of Pisa"
+ },
+ "pisa_3": {
+  "title": "File:Exterior of the Leaning Tower (Pisa) in April 2024.jpg",
+  "artist": "PaestumPaestum",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Leaning_Tower_(Pisa)_in_April_2024.jpg",
+  "q": "Leaning Tower of Pisa"
+ },
+ "pisa-square_1": {
+  "title": "File:Pisa - Cattedrale da Battistero 02.jpg",
+  "artist": "Luca Aless",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pisa_-_Cattedrale_da_Battistero_02.jpg",
+  "q": "Pisa cathedral"
+ },
+ "pisa-square_2": {
+  "title": "File:View of the Cathedral facade from the Baptistry (Pisa).jpg",
+  "artist": "PaestumPaestum",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Cathedral_facade_from_the_Baptistry_(Pisa).jpg",
+  "q": "Pisa cathedral"
+ },
+ "pisa-square_3": {
+  "title": "File:Pisa Cathedral 2014.jpg",
+  "artist": "Perituss",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pisa_Cathedral_2014.jpg",
+  "q": "Pisa cathedral"
+ },
+ "venice_1": {
+  "title": "File:Panorama of Canal Grande and Ponte di Rialto, Venice - September 2017.jpg",
+  "artist": "Martin Falbisoner",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg",
+  "q": "Venice Grand Canal"
+ },
+ "venice_2": {
+  "title": "File:Canal Grande Chiesa della Salute e Dogana dal ponte dell Accademia.jpg",
+  "artist": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but ple",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Canal_Grande_Chiesa_della_Salute_e_Dogana_dal_ponte_dell_Accademia.jpg",
+  "q": "Venice Grand Canal"
+ },
+ "venice_3": {
+  "title": "File:Venice awakes (20618763815).jpg",
+  "artist": "Benh LIEU SONG (Flickr)",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Venice_awakes_(20618763815).jpg",
+  "q": "Venice Grand Canal"
+ },
+ "venice-flood_1": {
+  "title": "File:Acqua alta in Venice, Fondamenta di Borgo, 2019.jpg",
+  "artist": "Marco Ober",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Acqua_alta_in_Venice,_Fondamenta_di_Borgo,_2019.jpg",
+  "q": "acqua alta"
+ },
+ "venice-flood_2": {
+  "title": "File:Acqua alta in Venice, Fondamenta del Squero, 2019.jpg",
+  "artist": "Marco Ober",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Acqua_alta_in_Venice,_Fondamenta_del_Squero,_2019.jpg",
+  "q": "acqua alta"
+ },
+ "venice-flood_3": {
+  "title": "File:Acqua alta in Venice, Campo Santa Margherita, 2019.jpg",
+  "artist": "Marco Ober",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Acqua_alta_in_Venice,_Campo_Santa_Margherita,_2019.jpg",
+  "q": "acqua alta"
+ },
+ "mose_1": {
+  "title": "File:\"No MOSE\" banner in Venice.jpg",
+  "artist": "Syced",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:%22No_MOSE%22_banner_in_Venice.jpg",
+  "q": "Venice barrier"
+ },
+ "mose_2": {
+  "title": "File:L00 230 Diga Sottomarina, MOSE-Landanlagen.jpg",
+  "artist": "Falk2",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:L00_230_Diga_Sottomarina,_MOSE-Landanlagen.jpg",
+  "q": "Venice barrier"
+ },
+ "mose_3": {
+  "title": "File:L00 228 Diga Sottomarina.jpg",
+  "artist": "Falk2",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:L00_228_Diga_Sottomarina.jpg",
+  "q": "Venice barrier"
+ },
+ "rialto_1": {
+  "title": "File:Ponte di Rialto Venice 1.jpg",
+  "artist": "kallerna",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ponte_di_Rialto_Venice_1.jpg",
+  "q": "Rialto Bridge"
+ },
+ "rialto_2": {
+  "title": "File:Rialto Gondoliers.jpg",
+  "artist": "Saffron Blaze",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rialto_Gondoliers.jpg",
+  "q": "Rialto Bridge"
+ },
+ "rialto_3": {
+  "title": "File:Panorama of Canal Grande and Ponte di Rialto, Venice - September 2017.jpg",
+  "artist": "Martin Falbisoner",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg",
+  "q": "Rialto Bridge"
+ },
+ "panama-canal_1": {
+  "title": "File:Aktie Canal de Panama 1880.jpg",
+  "artist": "Issued by Compagnie Universelle Canal Océanique de Panama, reproduced from an or",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Aktie_Canal_de_Panama_1880.jpg",
+  "q": "Panama Canal"
+ },
+ "panama-canal_2": {
+  "title": "File:Victor Gillam A Thing Well Begun Is Half Done 1899 Cornell CUL PJM 1136 01.jpg",
+  "artist": "Victor Gillam",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Victor_Gillam_A_Thing_Well_Begun_Is_Half_Done_1899_Cornell_CUL_PJM_1136_01.jpg",
+  "q": "Panama Canal"
+ },
+ "panama-canal_3": {
+  "title": "File:Panama Canal Gatun Locks.jpg",
+  "artist": "User:Stan Shebs",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panama_Canal_Gatun_Locks.jpg",
+  "q": "Panama Canal"
+ },
+ "panama-locks_1": {
+  "title": "File:Miraflores Locks Panama 1914.JPG",
+  "artist": "Gordon Panoramic Photo Co.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Miraflores_Locks_Panama_1914.JPG",
+  "q": "Panama Canal locks"
+ },
+ "panama-locks_2": {
+  "title": "File:Panama Canal, Agua Clara locks, Control tower (Torre de control).jpg",
+  "artist": "Dr. Thomas Liptak",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panama_Canal,_Agua_Clara_locks,_Control_tower_(Torre_de_control).jpg",
+  "q": "Panama Canal locks"
+ },
+ "panama-locks_3": {
+  "title": "File:Panama Canal, Agua Clara locks.jpg",
+  "artist": "Dr. Thomas Liptak",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panama_Canal,_Agua_Clara_locks.jpg",
+  "q": "Panama Canal locks"
+ },
+ "lesseps_1": {
+  "title": "File:Aktie Canal de Panama 1880.jpg",
+  "artist": "Issued by Compagnie Universelle Canal Océanique de Panama, reproduced from an or",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Aktie_Canal_de_Panama_1880.jpg",
+  "q": "Ferdinand de Lesseps"
+ },
+ "lesseps_2": {
+  "title": "File:(Ferdinand de Lesseps) Mathieu-Déroche Mathieu-Deroche (1837-19 btv1b8450248z 1.jpg",
+  "artist": "Mathieu Deroche",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:(Ferdinand_de_Lesseps)_Mathieu-D%C3%A9roche_Mathieu-Deroche_(1837-19_btv1b8450248z_1.jpg",
+  "q": "Ferdinand de Lesseps"
+ },
+ "lesseps_3": {
+  "title": "File:Ferdinand de Lesseps (1805-1894) (8751749170).jpg",
+  "artist": "Political Graveyard from Ann Arbor, MI",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ferdinand_de_Lesseps_(1805-1894)_(8751749170).jpg",
+  "q": "Ferdinand de Lesseps"
+ },
+ "gorgas_1": {
+  "title": "File:William Crawford Gorgas 1914.jpg",
+  "artist": "Harris & Ewing",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:William_Crawford_Gorgas_1914.jpg",
+  "q": "William Crawford Gorgas"
+ },
+ "gorgas_2": {
+  "title": "File:William Crawford Gorgas Scientific Monthly.png",
+  "artist": "Underwood and Underwood",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:William_Crawford_Gorgas_Scientific_Monthly.png",
+  "q": "William Crawford Gorgas"
+ },
+ "gorgas_3": {
+  "title": "File:William Crawford Gorgas.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:William_Crawford_Gorgas.jpg",
+  "q": "William Crawford Gorgas"
+ },
+ "culebra_1": {
+  "title": "File:Labourers at work on the panama canal at Culebra Cut 1904.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Labourers_at_work_on_the_panama_canal_at_Culebra_Cut_1904.jpg",
+  "q": "Culebra Cut"
+ },
+ "culebra_2": {
+  "title": "File:Jonas Lie - Culebra Cut (1913).jpg",
+  "artist": "Jonas Lie",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Jonas_Lie_-_Culebra_Cut_(1913).jpg",
+  "q": "Culebra Cut"
+ },
+ "culebra_3": {
+  "title": "File:A new realistic view of the Cucaracha Slide in the Culebra Cut Panama Canal. 1915.jpg",
+  "artist": "Unknown photographer",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:A_new_realistic_view_of_the_Cucaracha_Slide_in_the_Culebra_Cut_Panama_Canal._1915.jpg",
+  "q": "Culebra Cut"
+ },
+ "gatun_1": {
+  "title": "File:Gatun Lake.jpg",
+  "artist": "User:Stan Shebs",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gatun_Lake.jpg",
+  "q": "Gatun Lake"
+ },
+ "gatun_2": {
+  "title": "File:Gatun Lake - 50088345977.jpg",
+  "artist": "David Brossard",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gatun_Lake_-_50088345977.jpg",
+  "q": "Gatun Lake"
+ },
+ "gatun_3": {
+  "title": "File:Panama, Gatun Lake 1.jpg",
+  "artist": "Dr. Thomas Liptak",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panama,_Gatun_Lake_1.jpg",
+  "q": "Gatun Lake"
+ },
+ "mosquito_1": {
+  "title": "File:Aedes aegypti biting human.jpg",
+  "artist": "Original author: US Department of Agriculture; then denoised rescaled, enhanced ",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_biting_human.jpg",
+  "q": "Aedes aegypti"
+ },
+ "mosquito_2": {
+  "title": "File:Aedes aegypti on leaf.jpg",
+  "artist": "Wee Hong",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_on_leaf.jpg",
+  "q": "Aedes aegypti"
+ },
+ "mosquito_3": {
+  "title": "File:Aedes aegypti (83920).jpg",
+  "artist": "Dr. Chinchu C.",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_(83920).jpg",
+  "q": "Aedes aegypti"
+ },
+ "canal-construction_1": {
+  "title": "File:Miraflores Locks Panama 1914.JPG",
+  "artist": "Gordon Panoramic Photo Co.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Miraflores_Locks_Panama_1914.JPG",
+  "q": "Panama Canal construction"
+ },
+ "canal-construction_2": {
+  "title": "File:Panama Canal under construction, 1907.jpg",
+  "artist": "H.C. White Co.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Panama_Canal_under_construction,_1907.jpg",
+  "q": "Panama Canal construction"
+ },
+ "canal-construction_3": {
+  "title": "File:Panama Canal under construction, 1907, stereograph.png",
+  "artist": "H.C. White Co.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Panama_Canal_under_construction,_1907,_stereograph.png",
+  "q": "Panama Canal construction"
+ },
+ "cape-horn_1": {
+  "title": "File:00 4479 Cape Horn.jpg",
+  "artist": "W. Bulach",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:00_4479_Cape_Horn.jpg",
+  "q": "Cape Horn"
+ },
+ "cape-horn_2": {
+  "title": "File:00 2477 Cape Horn - Chile.jpg",
+  "artist": "W. Bulach",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:00_2477_Cape_Horn_-_Chile.jpg",
+  "q": "Cape Horn"
+ },
+ "cape-horn_3": {
+  "title": "File:Cape Horn, Auckland 03.jpg",
+  "artist": "russellstreet",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cape_Horn,_Auckland_03.jpg",
+  "q": "Cape Horn"
+ },
+ "agua-clara_1": {
+  "title": "File:Agua Clara Locks 09 2019 0752.jpg",
+  "artist": "Mariordo (Mario Roberto Durán Ortiz)",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Agua_Clara_Locks_09_2019_0752.jpg",
+  "q": "Agua Clara Locks"
+ },
+ "agua-clara_2": {
+  "title": "File:Agua Clara Locks 09 2019 0962.jpg",
+  "artist": "Mariordo (Mario Roberto Durán Ortiz)",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Agua_Clara_Locks_09_2019_0962.jpg",
+  "q": "Agua Clara Locks"
+ },
+ "agua-clara_3": {
+  "title": "File:Agua Clara Locks 09 2019 0713.jpg",
+  "artist": "Mariordo (Mario Roberto Durán Ortiz)",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Agua_Clara_Locks_09_2019_0713.jpg",
+  "q": "Agua Clara Locks"
+ },
+ "container-ship_1": {
+  "title": "File:2021-11-19 Damaged container ship, MV ZIM KINGSTON - IMO 9389693.jpg",
+  "artist": "Gordon Leggett",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2021-11-19_Damaged_container_ship,_MV_ZIM_KINGSTON_-_IMO_9389693.jpg",
+  "q": "container ship"
+ },
+ "container-ship_2": {
+  "title": "File:MSC HARMONY III (container ship, 2006) in Port Koper (SIKOP, 2024).jpg",
+  "artist": "Petar Milošević",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:MSC_HARMONY_III_(container_ship,_2006)_in_Port_Koper_(SIKOP,_2024).jpg",
+  "q": "container ship"
+ },
+ "container-ship_3": {
+  "title": "File:MAERSK HANOI Container Ship (Port Koper SIKOP, 2023).jpg",
+  "artist": "Petar Milošević",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:MAERSK_HANOI_Container_Ship_(Port_Koper_SIKOP,_2023).jpg",
+  "q": "container ship"
  }
 }
