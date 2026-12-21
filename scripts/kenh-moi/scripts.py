@@ -1,6 +1,7 @@
 # Kịch bản video các kênh mới. item = (big, text_hiển_thị, tts_tùy_chọn)
 CH = {
  "hieu-doi": dict(name="Hiểu Đời", handle="@hieudoivn", end="Theo dõi Hiểu Đời để mỗi ngày hiểu thêm một chút, sống khéo hơn một chút."),
+ "mo-mang": dict(name="Mở Mang", handle="@momangvn.official", end="Theo dõi Mở Mang để mỗi tập mở rộng thêm một chân trời."),
 }
 V = []
 def add(**k): V.append(k)
@@ -101,6 +102,56 @@ add(id="hd-l1223", ch="hieu-doi", kind="long", date="2026-12-23", time="20:00", 
  ("24 GIỜ", "Mẹo chung cho cả 5 bẫy: với món không cần gấp, hãy đợi 24 giờ rồi mới mua. Phần lớn cơn thèm sẽ tự qua.", "Mẹo chung cho cả năm bẫy: với món không cần gấp, hãy đợi hai mươi bốn giờ rồi mới mua. Phần lớn cơn thèm sẽ tự qua."),
  ("TÓM LẠI", "Mỏ neo, chim mồi, chi phí chìm, nỗi sợ mất và cái ví vô hình. Bạn hay mắc bẫy nào nhất? Hãy kể trong phần bình luận nhé.", None),
  ])
+add(id="mm-s1222", ch="mo-mang", kind="short", date="2026-12-22", time="09:00", slug="thap-pisa",
+ hook="Tháp Pisa nghiêng\nsao vẫn không đổ?",
+ ytitle="Tháp Pisa nghiêng gần 850 năm mà không đổ: bí mật nằm dưới đất 🏛️ #shorts",
+ ydesc="Tháp nghiêng ngay từ lúc đang xây vì nền đất mềm. Năm 1990 tháp phải đóng cửa; các kỹ sư rút bớt đất ở phía bắc để kéo tháp thẳng lại khoảng 45 cm.\nNguồn tham khảo: Burland, Jamiolkowski & Viggiani, The Stabilisation of the Leaning Tower of Pisa (2003).",
+ items=[
+ ("1173", "Tháp nghiêng Pisa ở Ý được khởi công năm 1173, và nó bắt đầu nghiêng khi mới xây tới tầng ba.", "Tháp nghiêng Pi-da ở Ý được khởi công năm một nghìn một trăm bảy mươi ba, và nó bắt đầu nghiêng khi mới xây tới tầng ba."),
+ ("ĐẤT MỀM", "Thủ phạm là nền đất: phía nam là đất sét mềm, lún nhiều hơn phía bắc.", None),
+ ("NGỪNG XÂY", "Chiến tranh làm công trình dừng gần một trăm năm. Nhờ vậy đất kịp nén chặt lại và tháp không đổ.", "May mắn là chiến tranh làm công trình bị dừng gần một trăm năm. Trong thời gian đó, đất có thời gian nén chặt lại, nhờ vậy tháp không đổ."),
+ ("1990", "Đến năm 1990, tháp nghiêng tới mức phải đóng cửa với du khách.", "Đến năm một nghìn chín trăm chín mươi, tháp nghiêng tới mức phải đóng cửa với du khách."),
+ ("RÚT ĐẤT", "Các kỹ sư dùng mũi khoan rút từng chút đất dưới phía bắc, để tháp tự lún về phía đó và thẳng lại khoảng 45 cm.", "Các kỹ sư dùng mũi khoan rút từng chút đất dưới phía bắc, để tháp tự lún về phía đó và thẳng lại khoảng bốn mươi lăm xăng ti mét."),
+ ("200 NĂM", "Năm 2001 tháp mở cửa trở lại. Các kỹ sư ước tính nó sẽ đứng vững ít nhất 200 năm nữa, và vẫn nghiêng đủ để chụp ảnh.", "Năm hai nghìn không trăm lẻ một tháp mở cửa trở lại. Các kỹ sư ước tính nó sẽ đứng vững ít nhất hai trăm năm nữa, và vẫn nghiêng đủ để chụp ảnh."),
+ ])
+
+add(id="mm-s1223", ch="mo-mang", kind="short", date="2026-12-23", time="09:00", slug="venice-khong-chim",
+ hook="Venice xây trên bùn\nsao không chìm?",
+ ytitle="Cả thành phố Venice đứng trên… cọc gỗ dưới bùn 🌊 #shorts",
+ ydesc="Nhà cửa Venice đứng trên hàng triệu cọc gỗ đóng xuống bùn. Ngập trong nước, thiếu không khí, gỗ gần như không mục.\nNguồn tham khảo: UNESCO, Venice and its Lagoon; Consorzio Venezia Nuova (hệ thống MOSE).",
+ items=[
+ ("CỌC GỖ", "Venice được xây trên đầm phá đầy bùn. Bí mật nằm ở hàng triệu cây cọc gỗ đóng sâu xuống dưới móng nhà.", "Vơ-ni-dơ được xây trên đầm phá đầy bùn. Bí mật nằm ở hàng triệu cây cọc gỗ đóng sâu xuống dưới móng nhà."),
+ ("NÉN CHẶT", "Cọc đóng sát nhau làm lớp bùn và cát bị nén chặt, tạo thành nền đủ cứng để đỡ nhà đá phía trên.", None),
+ ("KHÔNG MỤC", "Gỗ ngập hoàn toàn trong nước và bùn, thiếu không khí nên nấm và vi khuẩn gây mục gần như không sống được.", None),
+ ("HÀNG TRĂM NĂM", "Nhờ vậy nhiều cây cọc đã đỡ nhà cửa hàng trăm năm. Nhưng Venice vẫn lún dần, mỗi năm vài mi li mét.", "Nhờ vậy nhiều cây cọc đã đỡ nhà cửa hàng trăm năm. Nhưng Vơ-ni-dơ vẫn lún dần, mỗi năm vài mi li mét."),
+ ("NƯỚC LÊN", "Kèm theo mực nước biển dâng, quảng trường San Marco ngày càng hay bị ngập khi triều cường.", "Kèm theo mực nước biển dâng, quảng trường Xan Mác-cô ngày càng hay bị ngập khi triều cường."),
+ ("MOSE", "Từ năm 2020, hệ thống đê nổi MOSE được nâng lên khi triều cao, chặn nước biển tràn vào đầm phá.", "Từ năm hai nghìn không trăm hai mươi, hệ thống đê nổi Mô-dê được nâng lên khi triều cao, chặn nước biển tràn vào đầm phá."),
+ ])
+
+add(id="mm-l1223", ch="mo-mang", kind="long", date="2026-12-23", time="21:00", slug="kenh-dao-panama",
+ hook="Kênh đào Panama\ncái giá để nối hai đại dương",
+ ytitle="Kênh đào Panama: hàng chục nghìn mạng người để nối hai đại dương | Mở Mang",
+ ydesc="Từ thất bại của người Pháp, cuộc chiến với muỗi, đến hệ thống âu tàu nâng cả con tàu lên 26 mét: câu chuyện kênh đào Panama.\n\nNguồn tham khảo: Panama Canal Authority (pancanal.com); David McCullough, The Path Between the Seas (1977); Smithsonian Institution.",
+ items=[
+ ("2 ĐẠI DƯƠNG", "Trước năm 1914, một con tàu đi từ New York sang San Francisco phải vòng xuống tận mũi Horn ở cực nam châu Mỹ. Một con kênh dài khoảng 80 cây số đã thay đổi tất cả. Hôm nay Mở Mang kể câu chuyện kênh đào Panama.", "Trước năm một nghìn chín trăm mười bốn, một con tàu đi từ Niu Oóc sang Xan Phran-xít-cô phải vòng xuống tận mũi Hoóc ở cực nam châu Mỹ. Một con kênh dài khoảng tám mươi cây số đã thay đổi tất cả. Hôm nay Mở Mang kể câu chuyện kênh đào Pa-na-ma."),
+ ("MŨI HORN", "Vùng biển mũi Horn nổi tiếng gió bão và sóng lớn, là nghĩa địa của rất nhiều con tàu.", "Vùng biển mũi Hoóc nổi tiếng gió bão và sóng lớn, là nghĩa địa của rất nhiều con tàu."),
+ ("1881", "Năm 1881, người Pháp bắt tay đào kênh, do Ferdinand de Lesseps dẫn đầu, chính là người đã làm nên kênh đào Suez.", "Năm một nghìn tám trăm tám mươi mốt, người Pháp bắt tay đào kênh, do Phéc-đi-năng đơ Lét-xép dẫn đầu, chính là người đã làm nên kênh đào Xuy-ê."),
+ ("SAI LẦM", "Ông muốn đào một con kênh bằng phẳng như ở Suez. Nhưng Panama là núi và rừng mưa, đất đá liên tục sạt lở xuống lòng kênh.", "Ông muốn đào một con kênh bằng phẳng như ở Xuy-ê. Nhưng Pa-na-ma là núi và rừng mưa, đất đá liên tục sạt lở xuống lòng kênh."),
+ ("MUỖI", "Kẻ thù đáng sợ nhất lại là con muỗi. Sốt rét và sốt vàng da cướp đi khoảng hai mươi nghìn người trong thời kỳ người Pháp.", None),
+ ("1889", "Năm 1889, công ty của người Pháp phá sản. Hàng nghìn nhà đầu tư mất trắng.", "Năm một nghìn tám trăm tám mươi chín, công ty của người Pháp phá sản. Hàng nghìn nhà đầu tư mất trắng."),
+ ("1904", "Năm 1904, nước Mỹ tiếp quản công trình. Họ học từ thất bại, và việc đầu tiên không phải là đào đất mà là diệt muỗi.", "Năm một nghìn chín trăm lẻ bốn, nước Mỹ tiếp quản công trình. Họ học từ thất bại, và việc đầu tiên không phải là đào đất mà là diệt muỗi."),
+ ("GORGAS", "Bác sĩ William Gorgas cho phun thuốc, lấp vũng nước đọng, lắp lưới chắn ở nhà. Đến năm 1906, sốt vàng da gần như biến mất khỏi khu kênh.", "Bác sĩ Uy-li-am Go-gát cho phun thuốc, lấp vũng nước đọng, lắp lưới chắn ở nhà. Đến năm một nghìn chín trăm lẻ sáu, sốt vàng da gần như biến mất khỏi khu kênh."),
+ ("ÂU TÀU", "Thay đổi lớn thứ hai là thiết kế. Thay vì đào xuống ngang mặt biển, họ nâng con tàu lên bằng các âu tàu, giống như những bậc thang bằng nước.", None),
+ ("26 MÉT", "Mỗi âu là một khoang khổng lồ có cửa ở hai đầu. Nước được xả vào để nâng tàu lên từng bậc, tổng cộng khoảng 26 mét.", "Mỗi âu là một khoang khổng lồ có cửa ở hai đầu. Nước được xả vào để nâng tàu lên từng bậc, tổng cộng khoảng hai mươi sáu mét."),
+ ("HỒ GATUN", "Ở trên cao là hồ Gatun, được tạo ra bằng cách đắp đập chặn sông Chagres. Khi hoàn thành, đây là hồ nhân tạo lớn nhất thế giới.", "Ở trên cao là hồ Ga-tun, được tạo ra bằng cách đắp đập chặn sông Cha-grét. Khi hoàn thành, đây là hồ nhân tạo lớn nhất thế giới."),
+ ("CULEBRA", "Đoạn khó nhất là xẻ dãy núi ở Culebra. Hàng nghìn công nhân, máy xúc hơi nước và thuốc nổ làm việc suốt nhiều năm.", "Đoạn khó nhất là xẻ dãy núi ở Cu-le-bra. Hàng nghìn công nhân, máy xúc hơi nước và thuốc nổ làm việc suốt nhiều năm."),
+ ("1914", "Ngày 15 tháng 8 năm 1914, con tàu Ancon chính thức đi qua kênh. Tổng số người chết trong cả hai giai đoạn ước tính hơn hai mươi lăm nghìn người.", "Ngày mười lăm tháng tám năm một nghìn chín trăm mười bốn, con tàu An-côn chính thức đi qua kênh. Tổng số người chết trong cả hai giai đoạn ước tính hơn hai mươi lăm nghìn người."),
+ ("HÀNG NGHÌN KM", "Con kênh rút ngắn quãng đường New York đến San Francisco hơn mười hai nghìn cây số so với vòng qua mũi Horn.", "Con kênh rút ngắn quãng đường Niu Oóc đến Xan Phran-xít-cô hơn mười hai nghìn cây số so với vòng qua mũi Hoóc."),
+ ("NƯỚC NGỌT", "Có một điều ít ai biết: mỗi lượt tàu qua kênh dùng hàng chục triệu lít nước ngọt từ hồ chảy ra biển. Năm khô hạn, kênh phải giới hạn số tàu.", None),
+ ("1999", "Ngày 31 tháng 12 năm 1999, Mỹ trao lại toàn bộ kênh đào cho Panama.", "Ngày ba mươi mốt tháng mười hai năm một nghìn chín trăm chín mươi chín, Mỹ trao lại toàn bộ kênh đào cho Pa-na-ma."),
+ ("2016", "Năm 2016, Panama mở thêm các âu tàu mới lớn hơn, có bể chứa để tái sử dụng một phần nước, cho những tàu container khổng lồ đi qua.", "Năm hai nghìn không trăm mười sáu, Pa-na-ma mở thêm các âu tàu mới lớn hơn, có bể chứa để tái sử dụng một phần nước, cho những tàu công-te-nơ khổng lồ đi qua."),
+ ("BÀI HỌC", "Bài học từ Panama: người Pháp thua vì muỗi và vì một thiết kế không hợp địa hình. Hiểu đúng vấn đề quan trọng không kém sức người. Bạn muốn Mở Mang kể về công trình nào tiếp theo? Hãy để lại bình luận nhé.", "Bài học từ Pa-na-ma: người Pháp thua vì muỗi và vì một thiết kế không hợp địa hình. Hiểu đúng vấn đề quan trọng không kém sức người. Bạn muốn Mở Mang kể về công trình nào tiếp theo? Hãy để lại bình luận nhé."),
+ ])
 BY_ID = {v["id"]: v for v in V}
 # Ảnh thật cho từng cảnh (khóa ảnh trong media/kenh-moi/img, "_1" = ảnh chọn); phần tử đầu = thẻ tiêu đề
 IMGS = {
@@ -109,6 +160,11 @@ IMGS = {
  "hd-l1221": ["classroom_3", "classroom_3", "wallet_1", "notebook_3", "piggybank_1", "listening_2", "listening_3", "handshake_1",
               "clock_1", "eisenhower_1", "jogging_2", "firstaid2_1", "ambulance2_2", "cpr_2", "heimlich_3", "newspapers_1", "smartphone_1",
               "thinking_2", "cooking_3", "cooking_2", "sleep2_2", "meeting2_3", "handshake_1", "vendor2_1", "sunrise_1", "sunrise_1"],
+ "mm-s1222": ["pisa_2", "pisa_1", "pisa_3", "pisa-square_3", "pisa_2", "pisa_3", "pisa_1", "pisa-square_1"],
+ "mm-s1223": ["venice_2", "venice_1", "rialto_2", "venice_3", "rialto_1", "venice-flood_3", "mose_2", "venice_2"],
+ "mm-l1223": ["panama-canal_3", "panama-canal_3", "cape-horn_1", "lesseps_2", "culebra_2", "mosquito_1", "panama-canal_1", "canal-construction_2",
+              "gorgas_3", "panama-locks_3", "panama-locks_2", "gatun_2", "culebra_1", "canal-construction_3", "panama-canal_2", "gatun_1",
+              "panama-canal_3", "agua-clara_1", "container-ship_3", "panama-locks_3"],
  "hd-s1223": ["piggybank_1", "coins-stack_3", "calculator_2", "hourglass_1", "piggybank_2", "cash_1", "pacioli_1", "piggybank_1"],
  "hd-l1223": ["supermarket_1", "supermarket_1", "supermarket_3", "mall_1", "kahneman_1", "newsstand_2", "newsstand_3", "ariely_1",
               "cinema_1", "popcorn_2", "buffet_1", "mall_3", "cash_1", "hourglass_3", "red-envelope_1", "thaler_1", "credit-card_1",
@@ -124,4 +180,8 @@ THUMB = {
     "hd-s1223": dict(lines=["TIỀN GẤP ĐÔI", "SAU BAO LÂU?", "QUY TẮC 72"], hl=2, photos=["coins-stack_3", "pacioli_1"], sticker="TÍNH\nNHẨM"),
     "hd-l1223": dict(big="5", side=["BẪY", "TÂM LÝ"], lines=["KHIẾN BẠN TIÊU TIỀN"], hl=0,
                      vlines=["5 BẪY TÂM LÝ", "KHIẾN BẠN TIÊU TIỀN"], photos=["supermarket_1", "credit-card_1", "popcorn_2", "red-envelope_1"], sticker="ĐỪNG\nMẮC"),
+    "mm-s1222": dict(lines=["THÁP PISA", "NGHIÊNG 850 NĂM", "SAO KHÔNG ĐỔ?"], hl=2, photos=["pisa_2", "pisa_1"], sticker="BÍ\nMẬT"),
+    "mm-s1223": dict(lines=["VENICE", "XÂY TRÊN BÙN", "SAO KHÔNG CHÌM?"], hl=2, photos=["venice_2", "venice-flood_3"], sticker="LẠ\nMÀ HAY"),
+    "mm-l1223": dict(lines=["KÊNH ĐÀO PANAMA", "HƠN 25.000 MẠNG NGƯỜI", "NỐI 2 ĐẠI DƯƠNG"], hl=1,
+                     photos=["panama-canal_3", "canal-construction_2", "mosquito_1", "agua-clara_1"], sticker="CHUYỆN\nCÓ THẬT"),
 }

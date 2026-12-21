@@ -17,7 +17,7 @@ IMGD = "/home/user/bachkhoatrithuc/media/kenh-moi/img"; CRED = json.load(open(IM
 KEYS = IMGS[vid]
 def photo(i):
     k = KEYS[i]; im = Image.open(f"{IMGD}/{k}.jpg").convert("RGB"); c_ = CRED[k]
-    return im, f"Ảnh: {c_['artist']} / Wikimedia Commons, {c_['license']}"
+    return im, f"Ảnh: {' '.join(c_['artist'].split())} / Wikimedia Commons, {c_['license']}"
 def rounded(im, r):
     m = Image.new("L", im.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, im.size[0]-1, im.size[1]-1), r, fill=255)
     im = im.convert("RGBA"); im.putalpha(m); return im
