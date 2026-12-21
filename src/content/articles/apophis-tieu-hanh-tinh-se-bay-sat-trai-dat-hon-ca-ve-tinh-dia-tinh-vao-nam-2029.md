@@ -17,7 +17,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Torino_scale
 images:
   - src: /images/apophis-tieu-hanh-tinh-se-bay-sat-trai-dat-hon-ca-ve-tinh-dia-tinh-vao-nam-2029/1.jpg
-    alt: Radar Observations of Asteroid 99942 Apophis
+    alt: Ảnh radar tiểu hành tinh Apophis do các đài Goldstone và Green Bank chụp tháng 3/2021, giúp loại trừ nguy cơ va chạm
     author: NASA/JPL-Caltech and NSF/AUI/GBO
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/

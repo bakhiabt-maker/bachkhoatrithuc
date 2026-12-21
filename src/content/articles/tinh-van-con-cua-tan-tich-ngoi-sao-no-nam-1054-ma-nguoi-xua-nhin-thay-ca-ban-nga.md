@@ -17,26 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Crab_Pulsar
 images:
   - src: /images/tinh-van-con-cua-tan-tich-ngoi-sao-no-nam-1054-ma-nguoi-xua-nhin-thay-ca-ban-nga/1.jpg
-    alt: Most Detailed Image of the Crab Nebula
+    alt: Tinh vân Con Cua qua kính thiên văn Hubble, với mạng lưới sợi khí đỏ cam bao quanh lõi xanh
     author: NASA/ESA/JPL/Arizona State Univ.
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
     source: NASA Image Library
     sourceUrl: https://images.nasa.gov/details/PIA03606
   - src: /images/tinh-van-con-cua-tan-tich-ngoi-sao-no-nam-1054-ma-nguoi-xua-nhin-thay-ca-ban-nga/2.jpg
-    alt: Observatories Combine to Crack Open the Crab Nebula
+    alt: Tinh vân Con Cua ghép từ dữ liệu của nhiều đài quan sát, từ sóng vô tuyến tới tia X
     author: GSFC
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
     source: NASA Image Library
     sourceUrl: https://images.nasa.gov/details/GSFC_20171208_Archive_e000053
-  - src: /images/tinh-van-con-cua-tan-tich-ngoi-sao-no-nam-1054-ma-nguoi-xua-nhin-thay-ca-ban-nga/3.jpg
-    alt: Crab Nebula
-    author: GSFC
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/GSFC_20171208_Archive_e002159
 ---
 
 Ngày **4 tháng 7 năm 1054**, các nhà thiên văn triều Tống (Trung Quốc) ghi lại một hiện tượng lạ: một **"sao khách"** bỗng xuất hiện gần chòm sao mà ngày nay ta gọi là **Kim Ngưu**. Nó sáng đến mức có thể nhìn thấy **giữa ban ngày suốt 23 ngày**, và ban đêm vẫn còn thấy được gần **hai năm**. Ngày nay, ta biết đó là một **siêu tân tinh**, cái chết rực rỡ của một ngôi sao. Phần xác còn lại của nó là **tinh vân Con Cua**.
@@ -47,8 +40,9 @@ Năm **1731**, nhà thiên văn người Anh **John Bevis** lần đầu quan s�
 
 Cái tên "Con Cua" xuất phát từ bức vẽ của **Lord Rosse** người Ireland vào những năm 1840. Qua kính thiên văn lớn của ông, tinh vân có những tua dài trông giống chân cua.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tinh-van-con-cua-tan-tich-ngoi-sao-no-nam-1054-ma-nguoi-xua-nhin-thay-ca-ban-nga/2.jpg" alt="Observatories Combine to Crack Open the Crab Nebula" loading="lazy" /><figcaption>Observatories Combine to Crack Open the Crab Nebula. <span class="credit">Ảnh: GSFC / <a href="https://images.nasa.gov/details/GSFC_20171208_Archive_e000053" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
+<figure><img src="/images/tinh-van-con-cua-tan-tich-ngoi-sao-no-nam-1054-ma-nguoi-xua-nhin-thay-ca-ban-nga/2.jpg" alt="Tinh vân Con Cua ghép từ dữ liệu của nhiều đài quan sát, từ sóng vô tuyến tới tia X" loading="lazy" /><figcaption>Tinh vân Con Cua ghép từ dữ liệu của nhiều đài quan sát, từ sóng vô tuyến tới tia X. <span class="credit">Ảnh: GSFC / <a href="https://images.nasa.gov/details/GSFC_20171208_Archive_e000053" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Một đám mây khổng lồ đang nở ra
@@ -59,9 +53,6 @@ Hiện nay, đám mây khí có đường kính khoảng **11 năm ánh sáng** 
 
 Những bức ảnh của kính thiên văn **Hubble** và **James Webb** cho thấy tinh vân như một mạng lưới sợi đỏ, cam, vàng đan xen, chứa các nguyên tố nặng như ô xy, lưu huỳnh, sắt do ngôi sao tạo ra trong lòng và tung ra khi nổ.
 
-<!-- auto-img -->
-<figure><img src="/images/tinh-van-con-cua-tan-tich-ngoi-sao-no-nam-1054-ma-nguoi-xua-nhin-thay-ca-ban-nga/3.jpg" alt="Crab Nebula" loading="lazy" /><figcaption>Crab Nebula. <span class="credit">Ảnh: GSFC / <a href="https://images.nasa.gov/details/GSFC_20171208_Archive_e002159" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Trái tim quay 30 vòng mỗi giây
 

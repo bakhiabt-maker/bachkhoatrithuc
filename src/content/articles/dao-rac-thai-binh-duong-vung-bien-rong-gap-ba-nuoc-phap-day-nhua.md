@@ -17,20 +17,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Microplastics
 images:
   - src: /images/dao-rac-thai-binh-duong-vung-bien-rong-gap-ba-nuoc-phap-day-nhua/1.jpg
-    alt: Marine debris accumulation locations in the North Pacific Ocean
+    alt: Các dòng hải lưu Bắc Thái Bình Dương và những vùng tích tụ rác thải (bản đồ của NOAA)
     author: NOAA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Pacific-garbage-patch-map_2010_noaamdp.jpg
   - src: /images/dao-rac-thai-binh-duong-vung-bien-rong-gap-ba-nuoc-phap-day-nhua/2.png
-    alt: QUITE PATCH Size the Great Pacific Garbage Patch parison Germany km Great Pacific Garbage Patch million km times the size
+    alt: So sánh diện tích Vùng rác lớn Thái Bình Dương (khoảng 1,6 triệu km²) với nước Đức
     author: "Graphic: PLASTIC ATLAS | Appenzeller/Hecher/Sack"
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Plastic_Atlas_-_%27Quite_a_patch%27_-_Size_of_the_Great_Pacific_Garbage_Patch_in_comparison_(4.5_times_the_size_of_Germany).png
   - src: /images/dao-rac-thai-binh-duong-vung-bien-rong-gap-ba-nuoc-phap-day-nhua/3.jpg
-    alt: Ocean plastic mass concentrations for August 2015, as predicted by the data-calibrated model by the authors of the 2018 report Evidence that
+    alt: Mật độ nhựa ước tính giữa Hawaii và California theo nghiên cứu năm 2018
     author: L. Lebreton, B. Slat, F. Ferrari, B. Sainte-Rose, J. Aitken, R. Marthouse, S. Ha
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -48,8 +48,9 @@ Vùng rác lớn nhất có tên **Great Pacific Garbage Patch** (Vùng rác l�
 - Chứa ít nhất **79.000 tấn** nhựa.
 - Gồm khoảng **1.800 tỷ mảnh** nhựa lớn nhỏ.
 
+
 <!-- auto-img -->
-<figure><img src="/images/dao-rac-thai-binh-duong-vung-bien-rong-gap-ba-nuoc-phap-day-nhua/2.png" alt="QUITE PATCH Size the Great Pacific Garbage Patch parison Germany km Great Pacific Garbage Patch million km times the size" loading="lazy" /><figcaption>QUITE PATCH Size the Great Pacific Garbage Patch parison Germany km Great Pacific Garbage Patch million km times the size. <span class="credit">Ảnh: Graphic: PLASTIC ATLAS | Appenzeller/Hecher/Sack / <a href="https://commons.wikimedia.org/wiki/File:Plastic_Atlas_-_%27Quite_a_patch%27_-_Size_of_the_Great_Pacific_Garbage_Patch_in_comparison_(4.5_times_the_size_of_Germany).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/dao-rac-thai-binh-duong-vung-bien-rong-gap-ba-nuoc-phap-day-nhua/2.png" alt="So sánh diện tích Vùng rác lớn Thái Bình Dương (khoảng 1,6 triệu km²) với nước Đức" loading="lazy" /><figcaption>So sánh diện tích Vùng rác lớn Thái Bình Dương (khoảng 1,6 triệu km²) với nước Đức. <span class="credit">Ảnh: Graphic: PLASTIC ATLAS | Appenzeller/Hecher/Sack / <a href="https://commons.wikimedia.org/wiki/File:Plastic_Atlas_-_%27Quite_a_patch%27_-_Size_of_the_Great_Pacific_Garbage_Patch_in_comparison_(4.5_times_the_size_of_Germany).png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao rác lại tụ về một chỗ?
@@ -58,8 +59,9 @@ Vùng rác lớn nhất có tên **Great Pacific Garbage Patch** (Vùng rác l�
 
 Trên thế giới có **5 vòng hoàn lưu lớn** ở Bắc và Nam Thái Bình Dương, Bắc và Nam Đại Tây Dương, và Ấn Độ Dương. Mỗi nơi đều có vùng tích tụ rác, nhưng vùng ở Bắc Thái Bình Dương là lớn nhất.
 
+
 <!-- auto-img -->
-<figure><img src="/images/dao-rac-thai-binh-duong-vung-bien-rong-gap-ba-nuoc-phap-day-nhua/3.jpg" alt="Ocean plastic mass concentrations for August 2015, as predicted by the data-calibrated model by the authors of the 2018 report Evidence that" loading="lazy" /><figcaption>Ocean plastic mass concentrations for August 2015, as predicted by the data-calibrated model by the authors of the 2018 report Evidence that. <span class="credit">Ảnh: L. Lebreton, B. Slat, F. Ferrari, B. Sainte-Rose, J. Aitken, R. Marthouse, S. Ha / <a href="https://commons.wikimedia.org/wiki/File:Great_Pacific_Garbage_Patch-Map-2017.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/dao-rac-thai-binh-duong-vung-bien-rong-gap-ba-nuoc-phap-day-nhua/3.jpg" alt="Mật độ nhựa ước tính giữa Hawaii và California theo nghiên cứu năm 2018" loading="lazy" /><figcaption>Mật độ nhựa ước tính giữa Hawaii và California theo nghiên cứu năm 2018. <span class="credit">Ảnh: L. Lebreton, B. Slat, F. Ferrari, B. Sainte-Rose, J. Aitken, R. Marthouse, S. Ha / <a href="https://commons.wikimedia.org/wiki/File:Great_Pacific_Garbage_Patch-Map-2017.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ai phát hiện ra?
