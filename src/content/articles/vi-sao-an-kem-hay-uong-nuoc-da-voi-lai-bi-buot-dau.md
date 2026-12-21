@@ -1,20 +1,42 @@
 ---
-title: "Vì sao ăn kem hay uống nước đá vội lại bị buốt đầu?"
-description: "Cơn buốt đầu khi ăn đồ lạnh vội có tên khoa học riêng. Nó đến từ phản ứng của mạch máu và dây thần kinh ở vòm miệng, và có cách làm dịu nhanh."
+title: Vì sao ăn kem hay uống nước đá vội lại bị buốt đầu?
+description: Cơn buốt đầu khi ăn đồ lạnh vội có tên khoa học riêng. Nó đến từ phản ứng của mạch máu và dây thần kinh ở vòm miệng, và có cách làm dịu nhanh.
 date: 2026-12-27
 category: suc-khoe
-imageQuery: "Ice cream cone"
+imageQuery: Ice cream cone
 tags:
-  - "hỏi đáp vì sao"
-  - "cơ thể người"
-  - "não bộ"
+  - hỏi đáp vì sao
+  - cơ thể người
+  - não bộ
 sources:
-  - name: "Wikipedia (English) – Ice-cream headache"
-    url: "https://en.wikipedia.org/wiki/Ice-cream_headache"
-  - name: "Wikipedia (English) – Trigeminal nerve"
-    url: "https://en.wikipedia.org/wiki/Trigeminal_nerve"
-  - name: "Wikipedia (English) – Anterior cerebral artery"
-    url: "https://en.wikipedia.org/wiki/Anterior_cerebral_artery"
+  - name: Wikipedia (English) – Ice-cream headache
+    url: https://en.wikipedia.org/wiki/Ice-cream_headache
+  - name: Wikipedia (English) – Trigeminal nerve
+    url: https://en.wikipedia.org/wiki/Trigeminal_nerve
+  - name: Wikipedia (English) – Anterior cerebral artery
+    url: https://en.wikipedia.org/wiki/Anterior_cerebral_artery
+images:
+  - src: /images/vi-sao-an-kem-hay-uong-nuoc-da-voi-lai-bi-buot-dau/1.jpg
+    alt: three multicoloured ice creams in cones with sprinkles around the edge
+    author: AlphaLemur
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ice_cream_in_cones.jpg
+  - src: /images/vi-sao-an-kem-hay-uong-nuoc-da-voi-lai-bi-buot-dau/2.jpg
+    alt: "Purbeck Ice Cream, with flavours: Serious Chocolate Banoffee Ripple Both were bought from Brighton Beach Hut."
+    author: Andy Li
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:2_ice_cream_cones_2025-05-02.jpg
+  - src: /images/vi-sao-an-kem-hay-uong-nuoc-da-voi-lai-bi-buot-dau/3.jpg
+    alt: Ice Cream Cone in Chimaltenango, Guatemala
+    author: Drew Coffman
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ice_Cream_Cone_-_Chimaltenango_Guatemala.jpg
 ---
 
 Bạn cắn một miếng kem lớn hoặc hút một hơi trà đá thật nhanh, rồi bỗng thấy **buốt nhói ở trán** như bị điện giật. Vài chục giây sau, cơn đau biến mất như chưa từng có. Hiện tượng này phổ biến đến mức tiếng Anh gọi vui là *brain freeze* ("não đông cứng"), còn y học gọi là **đau đầu do kích thích lạnh**.
@@ -25,11 +47,19 @@ Cơn đau xảy ra khi đồ ăn hoặc nước rất lạnh chạm vào **vòm 
 
 Điều lạ là bộ não không có cảm giác đau, và vòm miệng cách trán khá xa. Vậy vì sao lại đau ở trán?
 
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-an-kem-hay-uong-nuoc-da-voi-lai-bi-buot-dau/2.jpg" alt="Purbeck Ice Cream, with flavours: Serious Chocolate Banoffee Ripple Both were bought from Brighton Beach Hut." loading="lazy" /><figcaption>Purbeck Ice Cream, with flavours: Serious Chocolate Banoffee Ripple Both were bought from Brighton Beach Hut. <span class="credit">Ảnh: Andy Li / <a href="https://commons.wikimedia.org/wiki/File:2_ice_cream_cones_2025-05-02.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Mạch máu co rồi giãn đột ngột
 
 Năm 2012, một nhóm nhà khoa học tại Đại học Harvard (Mỹ) cho người tình nguyện uống nước đá qua ống hút sát vòm miệng và đo dòng máu lên não. Họ thấy khi cơn buốt đầu xuất hiện, **động mạch não trước**, mạch máu nằm ở phía trước não, **giãn ra nhanh** và lượng máu chảy qua tăng vọt. Khi động mạch co lại, cơn đau cũng hết.
 
 Giả thuyết được nhiều người ủng hộ là: khi vòm miệng bị lạnh đột ngột, cơ thể phản ứng để **giữ ấm cho não** bằng cách tăng lượng máu đưa lên. Sự thay đổi nhanh về kích thước mạch máu và áp lực trong hộp sọ kích thích các đầu dây thần kinh cảm giác đau.
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-an-kem-hay-uong-nuoc-da-voi-lai-bi-buot-dau/3.jpg" alt="Ice Cream Cone in Chimaltenango, Guatemala" loading="lazy" /><figcaption>Ice Cream Cone in Chimaltenango, Guatemala. <span class="credit">Ảnh: Drew Coffman / <a href="https://commons.wikimedia.org/wiki/File:Ice_Cream_Cone_-_Chimaltenango_Guatemala.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Dây thần kinh "báo nhầm địa chỉ"
 

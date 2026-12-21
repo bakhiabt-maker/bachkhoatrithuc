@@ -1,19 +1,41 @@
 ---
 title: "Chữ Nôm: thứ chữ người Việt tự sáng tạo để ghi tiếng nói của mình"
-description: "Mượn chữ Hán để ghi âm tiếng Việt, chữ Nôm đã lưu giữ Truyện Kiều, thơ Hồ Xuân Hương và nhiều thế kỷ văn hóa dân tộc."
+description: Mượn chữ Hán để ghi âm tiếng Việt, chữ Nôm đã lưu giữ Truyện Kiều, thơ Hồ Xuân Hương và nhiều thế kỷ văn hóa dân tộc.
 date: 2026-12-27
 category: lich-su
-imageQuery: "Chữ Nôm"
+imageQuery: Chữ Nôm
 tags:
-  - "lịch sử Việt Nam"
-  - "Việt Nam"
+  - lịch sử Việt Nam
+  - Việt Nam
 sources:
-  - name: "Wikipedia (English) – Chữ Nôm"
-    url: "https://en.wikipedia.org/wiki/Chữ_Nôm"
-  - name: "Wikipedia – Chữ Nôm"
-    url: "https://vi.wikipedia.org/wiki/Chữ_Nôm"
-  - name: "Wikipedia (English) – The Tale of Kieu"
-    url: "https://en.wikipedia.org/wiki/The_Tale_of_Kieu"
+  - name: Wikipedia (English) – Chữ Nôm
+    url: https://en.wikipedia.org/wiki/Chữ_Nôm
+  - name: Wikipedia – Chữ Nôm
+    url: https://vi.wikipedia.org/wiki/Chữ_Nôm
+  - name: Wikipedia (English) – The Tale of Kieu
+    url: https://en.wikipedia.org/wiki/The_Tale_of_Kieu
+images:
+  - src: /images/chu-nom-thu-chu-nguoi-viet-tu-sang-tao-de-ghi-tieng-noi-cua-minh/1.png
+    alt: Numbers 1-10 in chữ Nôm, using the Minh Nguyen font.
+    author: Gorotya
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Numbers_1-10_in_ch%E1%BB%AF_N%C3%B4m.png
+  - src: /images/chu-nom-thu-chu-nguoi-viet-tu-sang-tao-de-ghi-tieng-noi-cua-minh/2.jpg
+    alt: The combination of Glyphwiki Chữ and Nôm.
+    author: Malboy1611
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Glyphwiki_Ch%E1%BB%AF_N%C3%B4m_(vertical).jpg
+  - src: /images/chu-nom-thu-chu-nguoi-viet-tu-sang-tao-de-ghi-tieng-noi-cua-minh/3.png
+    alt: chữ nôm giản thể (Simplified Chu Nom)
+    author: Nocarebearsgiven
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ch%E1%BB%AF_n%C3%B4m_gi%E1%BA%A3n_th%E1%BB%83_(Simplified_Chu_Nom)_7.png
 ---
 
 Trong hơn một nghìn năm, giấy tờ, sách vở chính thức ở nước ta được viết bằng **chữ Hán**, nhưng người Việt lại nói tiếng Việt. Khoảng cách giữa "nói một đằng, viết một nẻo" ấy đã thôi thúc ông cha ta tạo ra một hệ chữ riêng: **chữ Nôm**.
@@ -21,6 +43,10 @@ Trong hơn một nghìn năm, giấy tờ, sách vở chính thức ở nước 
 ## "Nôm" nghĩa là gì?
 
 "Nôm" có nghĩa là **tiếng nói của người phương Nam**, tức tiếng Việt, đối lập với chữ Hán của triều đình phương Bắc. Chữ Nôm là hệ thống chữ viết dùng chính các nét và bộ phận của chữ Hán, nhưng ghép lại theo cách mới để **ghi âm và nghĩa của từ tiếng Việt**.
+
+<!-- auto-img -->
+<figure><img src="/images/chu-nom-thu-chu-nguoi-viet-tu-sang-tao-de-ghi-tieng-noi-cua-minh/2.jpg" alt="The combination of Glyphwiki Chữ and Nôm." loading="lazy" /><figcaption>The combination of Glyphwiki Chữ and Nôm. <span class="credit">Ảnh: Malboy1611 / <a href="https://commons.wikimedia.org/wiki/File:Glyphwiki_Ch%E1%BB%AF_N%C3%B4m_(vertical).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Chữ Nôm được tạo ra như thế nào?
 
@@ -31,6 +57,10 @@ Người xưa dùng một số cách chính:
 - **Ghép hai chữ chỉ nghĩa**. Chữ "trời" 𡗶 được tạo từ chữ 天 (trời) đặt trên chữ 上 (trên), tức "cái ở trên cao".
 
 Nhờ vậy, người biết chữ Hán có thể đọc hiểu chữ Nôm tương đối nhanh. Ngược lại, người không biết chữ Hán thì rất khó học, vì một chữ Nôm thường phức tạp và nhiều nét.
+
+<!-- auto-img -->
+<figure><img src="/images/chu-nom-thu-chu-nguoi-viet-tu-sang-tao-de-ghi-tieng-noi-cua-minh/3.png" alt="chữ nôm giản thể (Simplified Chu Nom)" loading="lazy" /><figcaption>chữ nôm giản thể (Simplified Chu Nom). <span class="credit">Ảnh: Nocarebearsgiven / <a href="https://commons.wikimedia.org/wiki/File:Ch%E1%BB%AF_n%C3%B4m_gi%E1%BA%A3n_th%E1%BB%83_(Simplified_Chu_Nom)_7.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Dấu vết từ thời Lý – Trần
 
