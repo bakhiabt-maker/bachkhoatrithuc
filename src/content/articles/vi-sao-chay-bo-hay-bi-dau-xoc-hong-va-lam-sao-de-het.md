@@ -1,20 +1,20 @@
 ---
-title: "Vì sao chạy bộ hay bị đau xóc hông và làm sao để hết?"
-description: "Cơn đau nhói bên sườn khi chạy gặp ở khoảng 70% người chạy bộ mỗi năm. Khoa học đã có lời giải thích và vài mẹo để phòng tránh."
+title: Vì sao chạy bộ hay bị đau xóc hông và làm sao để hết?
+description: Cơn đau nhói bên sườn khi chạy gặp ở khoảng 70% người chạy bộ mỗi năm. Khoa học đã có lời giải thích và vài mẹo để phòng tránh.
 date: 2026-12-30
 category: suc-khoe
-imageQuery: "Running"
+imageQuery: Marathon runners
 tags:
-  - "hỏi đáp vì sao"
-  - "cơ thể người"
-  - "tiêu hóa"
+  - hỏi đáp vì sao
+  - cơ thể người
+  - tiêu hóa
 sources:
-  - name: "Wikipedia (English) – Side stitch"
-    url: "https://en.wikipedia.org/wiki/Side_stitch"
-  - name: "Wikipedia (English) – Peritoneum"
-    url: "https://en.wikipedia.org/wiki/Peritoneum"
-  - name: "Wikipedia (English) – Thoracic diaphragm"
-    url: "https://en.wikipedia.org/wiki/Thoracic_diaphragm"
+  - name: Wikipedia (English) – Side stitch
+    url: https://en.wikipedia.org/wiki/Side_stitch
+  - name: Wikipedia (English) – Peritoneum
+    url: https://en.wikipedia.org/wiki/Peritoneum
+  - name: Wikipedia (English) – Thoracic diaphragm
+    url: https://en.wikipedia.org/wiki/Thoracic_diaphragm
 ---
 
 Đang chạy bộ hăng say, bỗng một **cơn đau nhói** xuất hiện ở bên sườn, thường ngay dưới xương sườn, khiến bạn phải chậm lại hoặc dừng hẳn. Người Việt gọi đó là **đau xóc hông**. Trong y học, nó có tên là **đau bụng thoáng qua liên quan đến vận động**.
@@ -27,6 +27,7 @@ Không chỉ chạy bộ, các môn có **chuyển động thân người lặp 
 
 Đau thường ở **bên phải** bụng, hay ngay dưới xương sườn. Một số người còn bị đau lan lên **đỉnh vai**. Cơn đau có thể nhói như dao đâm hoặc âm ỉ như chuột rút. Người trẻ bị nhiều hơn người lớn tuổi, và người tập thường xuyên thường bị ít hơn khi cơ thể đã quen.
 
+
 ## Vì sao bị đau xóc hông?
 
 Các nhà khoa học vẫn chưa hoàn toàn thống nhất. Có vài giả thuyết chính:
@@ -34,6 +35,7 @@ Các nhà khoa học vẫn chưa hoàn toàn thống nhất. Có vài giả thuy
 - **Kích thích lớp màng bụng**: khoang bụng được lót bởi **phúc mạc**, một lớp màng mỏng. Lớp ngoài của nó có nhiều dây thần kinh cảm giác. Khi chạy, các cơ quan trong bụng nảy lên xuống và cọ xát, đặc biệt khi dạ dày căng đầy, có thể kích thích lớp màng này và gây đau. Giả thuyết này giải thích được vì sao cơn đau có vị trí rõ ràng và đôi khi lan lên vai.
 - **Căng dây chằng**: gan, dạ dày được treo vào **cơ hoành** bằng các dây chằng. Mỗi bước chạy làm chúng bị kéo giật, có thể gây đau.
 - **Cơ hoành thiếu máu**: giả thuyết cũ cho rằng cơ hoành, cơ chính giúp ta thở, bị co thắt do thiếu máu. Tuy nhiên, giả thuyết này không giải thích được vì sao người bơi và cưỡi ngựa, vốn thở theo kiểu khác, cũng hay bị.
+
 
 ## Ăn uống trước khi tập ảnh hưởng thế nào?
 

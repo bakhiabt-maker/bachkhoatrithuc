@@ -1,21 +1,28 @@
 ---
 title: "Cá mặt trăng Mola: con cá xương nặng nhất thế giới đẻ tới 300 triệu trứng"
-description: "Cá mặt trăng trông như chiếc đầu cá khổng lồ không đuôi, nặng tới hơn 2 tấn và giữ kỷ lục đẻ nhiều trứng nhất trong các loài có xương sống."
+description: Cá mặt trăng trông như chiếc đầu cá khổng lồ không đuôi, nặng tới hơn 2 tấn và giữ kỷ lục đẻ nhiều trứng nhất trong các loài có xương sống.
 date: 2026-12-29
 category: sinh-hoc
-imageQuery: "Mola mola"
+imageQuery: Mola mola
 tags:
-  - "động vật"
-  - "động vật biển"
-  - "đại dương"
-  - "kỷ lục"
+  - động vật
+  - động vật biển
+  - đại dương
+  - kỷ lục
 sources:
-  - name: "Wikipedia (English) – Ocean sunfish"
-    url: "https://en.wikipedia.org/wiki/Ocean_sunfish"
-  - name: "Wikipedia (English) – Mola alexandrini"
-    url: "https://en.wikipedia.org/wiki/Mola_alexandrini"
-  - name: "Wikipedia (English) – Mola (fish)"
-    url: "https://en.wikipedia.org/wiki/Mola_(fish)"
+  - name: Wikipedia (English) – Ocean sunfish
+    url: https://en.wikipedia.org/wiki/Ocean_sunfish
+  - name: Wikipedia (English) – Mola alexandrini
+    url: https://en.wikipedia.org/wiki/Mola_alexandrini
+  - name: Wikipedia (English) – Mola (fish)
+    url: https://en.wikipedia.org/wiki/Mola_(fish)
+images:
+  - src: /images/ca-mat-trang-mola-con-ca-xuong-nang-nhat-the-gioi-de-toi-300-trieu-trung/2.jpg
+    alt: Cá mặt trăng trong thủy cung Nordsøen (Đan Mạch), với thân dẹt và vây lưng, vây hậu môn cao vút
+    author: Per-Ola Norman
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Sunfish2.jpg
 ---
 
 Nếu từng thấy ảnh một con cá tròn dẹt khổng lồ, trông như **chỉ có cái đầu mà không có thân**, hai vây cao vút trên dưới, thì đó có lẽ là **cá mặt trăng**, hay cá Mola. Đây là một trong những sinh vật kỳ lạ nhất đại dương.
@@ -26,11 +33,13 @@ Cá mặt trăng thuộc chi **Mola**, sống ở vùng biển nhiệt đới v�
 
 Tháng 12 năm **2021**, một con cá mặt trăng loài *Mola alexandrini* được tìm thấy dạt vào bờ ở **quần đảo Azores** (Bồ Đào Nha). Nó dài khoảng **3,25 mét** và nặng **2.744 kg**, trở thành **con cá xương nặng nhất từng được ghi nhận**. Lưu ý: cá mập voi và một số loài cá mập lớn hơn nhiều, nhưng chúng là cá sụn, không phải cá xương.
 
+
 ## Không có đuôi thật sự
 
 Thân cá mặt trăng dẹt bên, ngắn cụt. Phần cuối cơ thể không có vây đuôi bình thường mà là một dải viền gọi là **clavus**, hình thành từ các tia vây lưng và vây hậu môn gập vào. Cá bơi chủ yếu bằng cách vẫy đồng thời **vây lưng và vây hậu môn** sang hai bên, giống như mái chèo, còn clavus đóng vai trò như bánh lái.
 
 Bộ xương của chúng chứa nhiều sụn và nhẹ hơn so với các loài cá xương khác, giúp cơ thể khổng lồ không quá nặng nề trong nước. Cá mặt trăng cũng không có bóng bơi như nhiều loài cá khác.
+
 
 ## Tắm nắng và "trạm rửa xe" trên biển
 

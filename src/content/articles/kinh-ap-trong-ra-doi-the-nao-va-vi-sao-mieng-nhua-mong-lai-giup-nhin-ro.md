@@ -1,21 +1,36 @@
 ---
-title: "Kính áp tròng ra đời thế nào và vì sao miếng nhựa mỏng lại giúp nhìn rõ?"
-description: "Từ bản phác thảo của Leonardo da Vinci đến chiếc máy làm kính từ bộ đồ chơi lắp ghép, kính áp tròng có một lịch sử bất ngờ."
+title: Kính áp tròng ra đời thế nào và vì sao miếng nhựa mỏng lại giúp nhìn rõ?
+description: Từ bản phác thảo của Leonardo da Vinci đến chiếc máy làm kính từ bộ đồ chơi lắp ghép, kính áp tròng có một lịch sử bất ngờ.
 date: 2026-12-26
 category: cong-nghe
-imageQuery: "Contact lens"
+imageQuery: Contact lens
 tags:
-  - "phát minh"
-  - "thị giác"
-  - "quang học"
-  - "cơ thể người"
+  - phát minh
+  - thị giác
+  - quang học
+  - cơ thể người
 sources:
-  - name: "Wikipedia (English) – Contact lens"
-    url: "https://en.wikipedia.org/wiki/Contact_lens"
-  - name: "Wikipedia (English) – Otto Wichterle"
-    url: "https://en.wikipedia.org/wiki/Otto_Wichterle"
-  - name: "Wikipedia (English) – Adolf Eugen Fick"
-    url: "https://en.wikipedia.org/wiki/Adolf_Eugen_Fick"
+  - name: Wikipedia (English) – Contact lens
+    url: https://en.wikipedia.org/wiki/Contact_lens
+  - name: Wikipedia (English) – Otto Wichterle
+    url: https://en.wikipedia.org/wiki/Otto_Wichterle
+  - name: Wikipedia (English) – Adolf Eugen Fick
+    url: https://en.wikipedia.org/wiki/Adolf_Eugen_Fick
+images:
+  - src: /images/kinh-ap-trong-ra-doi-the-nao-va-vi-sao-mieng-nhua-mong-lai-giup-nhin-ro/1.jpg
+    alt: Kính áp tròng mềm nằm trên giác mạc, gần như không nhìn thấy
+    author: Reinhard Müller
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Eye_with_contact_lens.jpg
+  - src: /images/kinh-ap-trong-ra-doi-the-nao-va-vi-sao-mieng-nhua-mong-lai-giup-nhin-ro/2.jpg
+    alt: Một chiếc kính áp tròng mềm ngậm nước, thấm oxy tốt
+    author: Albarubescens
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Corrective_soft_contact_lenses,_with_high_oxigen_permeability.jpg
 ---
 
 Hàng trăm triệu người trên thế giới mỗi sáng đặt lên mắt một miếng nhựa mỏng hơn cả móng tay để nhìn rõ mọi thứ. **Kính áp tròng** nay đã quen thuộc, nhưng con đường để nó ra đời kéo dài gần 500 năm.
@@ -24,11 +39,17 @@ Hàng trăm triệu người trên thế giới mỗi sáng đặt lên mắt m�
 
 Năm **1508**, **Leonardo da Vinci** mô tả trong một cuốn sổ tay rằng nếu nhúng mắt vào một bát nước, cách ta nhìn thấy sẽ thay đổi. Hơn một thế kỷ sau, năm **1636**, nhà triết học **René Descartes** đề xuất đặt một ống thủy tinh chứa nước trực tiếp lên giác mạc. Cả hai ý tưởng đều không thực tế, nhưng chúng chứa nguyên lý cốt lõi: thay đổi bề mặt khúc xạ phía trước mắt.
 
+
+<!-- auto-img -->
+<figure><img src="/images/kinh-ap-trong-ra-doi-the-nao-va-vi-sao-mieng-nhua-mong-lai-giup-nhin-ro/2.jpg" alt="Một chiếc kính áp tròng mềm ngậm nước, thấm oxy tốt" loading="lazy" /><figcaption>Một chiếc kính áp tròng mềm ngậm nước, thấm oxy tốt. <span class="credit">Ảnh: Albarubescens / <a href="https://commons.wikimedia.org/wiki/File:Corrective_soft_contact_lenses,_with_high_oxigen_permeability.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Kính thủy tinh đầu tiên
 
 Năm **1888**, bác sĩ nhãn khoa người Đức **Adolf Eugen Fick** chế tạo và cho đeo thử những chiếc kính áp tròng bằng **thủy tinh thổi**. Chúng to, phủ cả phần lòng trắng của mắt, nặng và chỉ đeo được vài giờ vì mắt thiếu oxy. Cùng thời gian đó, một số người khác ở Đức và Pháp cũng thử nghiệm ý tưởng tương tự.
 
 Đến những năm 1930–1940, **nhựa PMMA** (thủy tinh hữu cơ) thay thế thủy tinh, giúp kính nhẹ hơn. Năm **1948**, kính áp tròng cứng cỡ nhỏ chỉ phủ giác mạc xuất hiện, nhưng người đeo vẫn thấy cộm và khó chịu.
+
 
 ## Chiếc máy làm từ đồ chơi lắp ghép
 

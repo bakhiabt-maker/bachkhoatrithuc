@@ -1,20 +1,35 @@
 ---
-title: "Băng khô là gì và vì sao nó \"bốc khói\" mà không tan chảy thành nước?"
-description: "Băng khô là CO2 đông đặc ở -78,5°C. Nó biến thẳng từ rắn thành khí, tạo màn sương trắng nhưng cũng có thể gây bỏng lạnh và ngạt thở."
+title: Băng khô là gì và vì sao nó "bốc khói" mà không tan chảy thành nước?
+description: Băng khô là CO2 đông đặc ở -78,5°C. Nó biến thẳng từ rắn thành khí, tạo màn sương trắng nhưng cũng có thể gây bỏng lạnh và ngạt thở.
 date: 2026-12-29
 category: khoa-hoc
-imageQuery: "Dry ice"
+imageQuery: Dry ice
 tags:
-  - "hóa học"
-  - "vật lý"
-  - "hỏi đáp vì sao"
+  - hóa học
+  - vật lý
+  - hỏi đáp vì sao
 sources:
-  - name: "Wikipedia (English) – Dry ice"
-    url: "https://en.wikipedia.org/wiki/Dry_ice"
-  - name: "Wikipedia (English) – Sublimation (phase transition)"
-    url: "https://en.wikipedia.org/wiki/Sublimation_(phase_transition)"
-  - name: "Wikipedia (English) – Carbon dioxide"
-    url: "https://en.wikipedia.org/wiki/Carbon_dioxide"
+  - name: Wikipedia (English) – Dry ice
+    url: https://en.wikipedia.org/wiki/Dry_ice
+  - name: Wikipedia (English) – Sublimation (phase transition)
+    url: https://en.wikipedia.org/wiki/Sublimation_(phase_transition)
+  - name: Wikipedia (English) – Carbon dioxide
+    url: https://en.wikipedia.org/wiki/Carbon_dioxide
+images:
+  - src: /images/bang-kho-la-gi-va-vi-sao-no-boc-khoi-ma-khong-tan-chay-thanh-nuoc/2.jpg
+    alt: Băng khô thả vào nước tạo màn sương trắng tràn sát mặt bàn
+    author: Dr. Vikas Agarwal
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Dry_Ice_and_Water.jpg
+  - src: /images/bang-kho-la-gi-va-vi-sao-no-boc-khoi-ma-khong-tan-chay-thanh-nuoc/3.jpg
+    alt: "Thí nghiệm băng khô trong bình nước màu: khí CO₂ sủi lên kéo theo sương trắng"
+    author: Philsacor
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Sublimation_of_dry_ice_in_both_red_and_blue_Erlenmeyer_flasks.jpg
 ---
 
 Trong các bữa tiệc, sân khấu hay quầy hải sản, ta hay thấy những viên đá trắng bốc "khói" mù mịt nhưng không hề để lại vũng nước nào. Đó là **băng khô**, một chất có đặc tính rất khác với nước đá thông thường.
@@ -25,11 +40,17 @@ Băng khô là **khí cacbonic (CO₂) ở thể rắn**, chính là loại khí
 
 Băng khô cũng nặng hơn nước đá: khối lượng riêng khoảng **1,4 – 1,6 g/cm³**, trong khi nước đá chỉ khoảng 0,92 g/cm³. Thả vào nước, băng khô chìm xuống đáy.
 
+
+<!-- auto-img -->
+<figure><img src="/images/bang-kho-la-gi-va-vi-sao-no-boc-khoi-ma-khong-tan-chay-thanh-nuoc/3.jpg" alt="Thí nghiệm băng khô trong bình nước màu: khí CO₂ sủi lên kéo theo sương trắng" loading="lazy" /><figcaption>Thí nghiệm băng khô trong bình nước màu: khí CO₂ sủi lên kéo theo sương trắng. <span class="credit">Ảnh: Philsacor / <a href="https://commons.wikimedia.org/wiki/File:Sublimation_of_dry_ice_in_both_red_and_blue_Erlenmeyer_flasks.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vì sao không tan thành chất lỏng?
 
 Nước đá khi ấm lên sẽ chảy thành nước rồi mới bay hơi. Băng khô thì **biến thẳng từ thể rắn sang thể khí**, hiện tượng gọi là **thăng hoa**.
 
 Lý do nằm ở đặc tính của CO₂. Mỗi chất có một **điểm ba**, tức điều kiện nhiệt độ và áp suất mà cả ba thể rắn, lỏng, khí cùng tồn tại. Với CO₂, điểm ba nằm ở khoảng **5,1 lần áp suất khí quyển** và **-56,6°C**. Dưới áp suất đó, CO₂ không thể tồn tại ở dạng lỏng. Vì áp suất không khí quanh ta chỉ bằng 1 atm, băng khô bỏ qua giai đoạn lỏng, nên mới có tên là băng "khô".
+
 
 ## "Khói" trắng thực ra là nước
 
