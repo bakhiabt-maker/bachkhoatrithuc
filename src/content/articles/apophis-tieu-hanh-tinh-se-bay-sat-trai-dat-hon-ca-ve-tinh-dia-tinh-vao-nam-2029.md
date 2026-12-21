@@ -1,20 +1,28 @@
 ---
 title: "Apophis: tiểu hành tinh sẽ bay sát Trái Đất hơn cả vệ tinh địa tĩnh vào năm 2029"
-description: "Ngày 13/4/2029, tiểu hành tinh Apophis rộng khoảng 340 m sẽ lướt qua cách mặt đất chỉ hơn 31.000 km, đủ gần để nhìn bằng mắt thường."
+description: Ngày 13/4/2029, tiểu hành tinh Apophis rộng khoảng 340 m sẽ lướt qua cách mặt đất chỉ hơn 31.000 km, đủ gần để nhìn bằng mắt thường.
 date: 2026-12-26
 category: vu-tru
-imageQuery: "99942 Apophis"
+imageQuery: 99942 Apophis
 tags:
-  - "thiên văn"
-  - "Hệ Mặt Trời"
-  - "kỷ lục"
+  - thiên văn
+  - Hệ Mặt Trời
+  - kỷ lục
 sources:
-  - name: "Wikipedia (English) – 99942 Apophis"
-    url: "https://en.wikipedia.org/wiki/99942_Apophis"
-  - name: "Wikipedia (English) – OSIRIS-REx"
-    url: "https://en.wikipedia.org/wiki/OSIRIS-REx"
-  - name: "Wikipedia (English) – Torino scale"
-    url: "https://en.wikipedia.org/wiki/Torino_scale"
+  - name: Wikipedia (English) – 99942 Apophis
+    url: https://en.wikipedia.org/wiki/99942_Apophis
+  - name: Wikipedia (English) – OSIRIS-REx
+    url: https://en.wikipedia.org/wiki/OSIRIS-REx
+  - name: Wikipedia (English) – Torino scale
+    url: https://en.wikipedia.org/wiki/Torino_scale
+images:
+  - src: /images/apophis-tieu-hanh-tinh-se-bay-sat-trai-dat-hon-ca-ve-tinh-dia-tinh-vao-nam-2029/1.jpg
+    alt: Radar Observations of Asteroid 99942 Apophis
+    author: NASA/JPL-Caltech and NSF/AUI/GBO
+    license: Public domain (NASA)
+    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
+    source: NASA Image Library
+    sourceUrl: https://images.nasa.gov/details/PIA24168
 ---
 
 Có những vị khách vũ trụ chỉ ghé ngang Trái Đất một lần trong hàng nghìn năm. **Apophis** là một trong số đó. Vào ngày **13 tháng 4 năm 2029**, khối đá rộng khoảng **340 mét** này sẽ bay qua gần hành tinh chúng ta tới mức hàng tỷ người có thể nhìn thấy nó mà không cần kính thiên văn.
