@@ -185,3 +185,11 @@ THUMB = {
     "mm-l1223": dict(lines=["KÊNH ĐÀO PANAMA", "HƠN 25.000 MẠNG NGƯỜI", "NỐI 2 ĐẠI DƯƠNG"], hl=1,
                      photos=["panama-canal_3", "canal-construction_2", "mosquito_1", "agua-clara_1"], sticker="CHUYỆN\nCÓ THẬT"),
 }
+
+
+THUMB2 = {  # ảnh bìa kiểu 2 (user 22/12: đẹp, giật tít, gây tò mò): id -> (kênh, spec thumb2.make)
+ 'hd-s1223':('hieu-doi',dict(bg='piggybank_1',focus=(.5,.6),lines=['TIỀN GẤP ĐÔI','CHỈ NHỜ','SỐ 72?'],hl=2,insets=['coins-stack_3'],ring_inset=True,sticker='SIÊU\nDỄ')),
+ 'hd-l1223':('hieu-doi',dict(bg='supermarket_1',big='5',side=['CÁI BẪY','MOI TIỀN'],lines=['BẠN DÍNH MẤY CÁI?'],hl=0,vlines=['5 CÁI BẪY','MOI TIỀN BẠN','BẠN DÍNH MẤY CÁI?'],vhl=2,insets=['credit-card_1'],ring_inset=True,sticker='MỖI\nNGÀY')),
+ 'mm-s1223':('mo-mang',dict(bg='venice-flood_2',focus=(.5,.6),lines=['CẢ THÀNH PHỐ','ĐỨNG TRÊN','CỌC GỖ?'],hl=2,circle=(.80,.80,.15),sticker='HÀNG\nTRIỆU CỌC')),
+ 'mm-l1223':('mo-mang',dict(bg='panama-canal_3',lines=['HƠN 25.000','NGƯỜI BỎ MẠNG','VÌ CON KÊNH NÀY'],hl=1,insets=['mosquito_1','canal-construction_2'],ring_inset=True,sticker='CHUYỆN\nCÓ THẬT')),
+}
