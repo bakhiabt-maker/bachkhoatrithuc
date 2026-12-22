@@ -68,6 +68,10 @@ def footer(im, k, n):
     d.rounded_rectangle((x0, y - 4, x1, y + 4), 4, fill=(255, 255, 255, 50))
     d.rounded_rectangle((x0, y - 4, x0 + (x1 - x0) * k / n, y + 4), 4, fill=ACC)
 def title_card():
+    import scripts as _S
+    if vid in getattr(_S, 'THUMB2', {}):  # ảnh bìa kiểu 2 (giật tít) làm khung hình đầu
+        import thumb2 as TH2
+        return TH2.make(_S.THUMB2[vid][1], V['ch'], W, H).convert("RGBA")
     return TH.make(THUMB[vid], V['ch'], W, H)
 def slide(it, k, n, end=False):
     if end:
