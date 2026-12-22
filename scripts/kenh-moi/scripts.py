@@ -2,6 +2,8 @@
 CH = {
  "hieu-doi": dict(name="Hiểu Đời", handle="@hieudoivn", end="Theo dõi Hiểu Đời để mỗi ngày hiểu thêm một chút, sống khéo hơn một chút."),
  "mo-mang": dict(name="Mở Mang", handle="@momangvn.official", end="Theo dõi Mở Mang để mỗi tập mở rộng thêm một chân trời."),
+ "doi-co-gi-hay": dict(name="Đời Thú Vị", handle="@doithuvi.official", end="Theo dõi Đời Thú Vị để mỗi ngày biết thêm một chuyện hay quanh ta."),
+ "mot-chut-tri-thuc": dict(name="Một Chút Tri Thức", handle="@motchuttrithuc.official", end="Theo dõi Một Chút Tri Thức để mỗi ngày giỏi lên một chút."),
 }
 V = []
 def add(**k): V.append(k)
@@ -251,6 +253,58 @@ add(id="mm-l1225", ch="mo-mang", kind="long", date="2026-12-25", time="21:00", s
  ("TUẦN TRA BĂNG", "Lực lượng tuần tra băng quốc tế cũng được lập ra để theo dõi băng trôi ở Bắc Đại Tây Dương, và vẫn hoạt động cho tới hôm nay.", None),
  ("1985", "Năm 1985, xác tàu được tìm thấy ở độ sâu khoảng 3.800 mét, gãy làm hai phần.", "Năm một nghìn chín trăm tám mươi lăm, xác tàu được tìm thấy ở độ sâu khoảng ba nghìn tám trăm mét, gãy làm hai phần."),
  ("BÀI HỌC", "Bài học từ Titanic: thảm họa hiếm khi do một lỗi duy nhất, mà do nhiều sai lầm nhỏ cộng lại với sự tự tin thái quá. Bạn muốn Mở Mang kể về sự kiện nào tiếp theo? Hãy để lại bình luận nhé.", "Bài học từ Tai-ta-nic: thảm họa hiếm khi do một lỗi duy nhất, mà do nhiều sai lầm nhỏ cộng lại với sự tự tin thái quá. Bạn muốn Mở Mang kể về sự kiện nào tiếp theo? Hãy để lại bình luận nhé."),
+ ])
+
+add(id="dtv-s1224", ch="doi-co-gi-hay", kind="short", date="2026-12-24", time="07:30", slug="cat-hanh-cay-mat",
+ hook="Vì sao cắt hành\nlại chảy nước mắt?",
+ ytitle="Vì sao cắt hành lại chảy nước mắt? Mẹo hết cay mắt 🧅 #shorts",
+ ydesc="Hành tây tự vệ bằng một loại khí gây cay mắt khi bị cắt. Biết nguyên nhân rồi thì có mẹo để cắt hành không rơi lệ.\nNguồn tham khảo: Library of Congress, Everyday Mysteries; Imai và cộng sự, Nature (2002).",
+ items=[
+ ("CHẢY NƯỚC MẮT", "Cắt hành mà nước mắt chảy ròng ròng? Không phải bạn yếu đuối, đó là cơ chế tự vệ của củ hành.", None),
+ ("TẾ BÀO VỠ", "Khi dao cắt qua, tế bào hành vỡ ra, các chất chứa lưu huỳnh gặp enzyme và biến đổi rất nhanh.", "Khi dao cắt qua, tế bào hành vỡ ra, các chất chứa lưu huỳnh gặp en dim và biến đổi rất nhanh."),
+ ("KHÍ CAY", "Kết quả là một loại khí bay lên mắt. Gặp nước trên mắt, nó gây xót, và mắt tiết nước mắt để rửa trôi.", None),
+ ("ĐỂ LẠNH", "Mẹo 1: để hành vào ngăn mát khoảng 30 phút. Lạnh làm phản ứng chậm lại, khí bay lên ít hơn.", "Mẹo một: để hành vào ngăn mát khoảng ba mươi phút. Lạnh làm phản ứng chậm lại, khí bay lên ít hơn."),
+ ("DAO SẮC", "Mẹo 2: dùng dao thật sắc. Dao cùn dập nát nhiều tế bào hơn nên thoát ra nhiều khí hơn.", "Mẹo hai: dùng dao thật sắc. Dao cùn dập nát nhiều tế bào hơn nên thoát ra nhiều khí hơn."),
+ ("CẮT RỄ SAU", "Mẹo 3: chừa phần gốc rễ cắt sau cùng, vì đó là nơi tập trung nhiều chất gây cay nhất.", "Mẹo ba: chừa phần gốc rễ cắt sau cùng, vì đó là nơi tập trung nhiều chất gây cay nhất."),
+ ])
+
+add(id="dtv-s1225", ch="doi-co-gi-hay", kind="short", date="2026-12-25", time="07:30", slug="meo-thich-hop-giay",
+ hook="Vì sao mèo mê\nchui vào hộp giấy?",
+ ytitle="Vì sao mèo cứ thấy hộp giấy là chui vào? Khoa học giải thích 🐱 #shorts",
+ ydesc="Mèo thấy hộp là chui vào không phải vô cớ: hộp giúp mèo bớt căng thẳng, giữ ấm và thỏa bản năng rình mồi.\nNguồn tham khảo: Vinke và cộng sự, Applied Animal Behaviour Science (2014); Smith và cộng sự, Applied Animal Behaviour Science (2021).",
+ items=[
+ ("HỘP GIẤY", "Mua đồ chơi đắt tiền, mèo chê. Đưa cái hộp giấy rỗng, mèo chui vào ngay. Vì sao vậy?", None),
+ ("BỚT SỢ", "Một nghiên cứu ở Hà Lan năm 2014 cho thấy mèo mới vào trại có hộp để trốn thì bớt căng thẳng nhanh hơn hẳn.", "Một nghiên cứu ở Hà Lan năm hai nghìn không trăm mười bốn cho thấy mèo mới vào trại có hộp để trốn thì bớt căng thẳng nhanh hơn hẳn."),
+ ("GIỮ ẤM", "Mèo thích ấm hơn người. Hộp giấy nhỏ, kín, giữ hơi ấm cơ thể nên nằm trong đó rất dễ chịu.", None),
+ ("RÌNH MỒI", "Mèo là thợ săn kiểu rình. Nấp trong hộp, nó quan sát mọi thứ mà không bị ai thấy.", None),
+ ("Ô VUÔNG ẢO", "Năm 2021, các nhà khoa học còn thấy mèo chịu ngồi vào cả một ô vuông ảo vẽ bằng ảo giác thị giác.", "Năm hai nghìn không trăm hai mươi mốt, các nhà khoa học còn thấy mèo chịu ngồi vào cả một ô vuông ảo vẽ bằng ảo giác thị giác."),
+ ("TẶNG HỘP", "Vậy lần sau, đừng vội vứt hộp giấy. Đó có thể là món quà rẻ nhất mà mèo nhà bạn thích nhất.", None),
+ ])
+
+add(id="mct-s1224", ch="mot-chut-tri-thuc", kind="short", date="2026-12-24", time="08:00", slug="vi-sao-troi-xanh",
+ hook="Vì sao bầu trời\nmàu xanh?",
+ ytitle="Vì sao bầu trời màu xanh mà không phải màu tím? 🌤️ #shorts",
+ ydesc="Ánh nắng trắng chứa đủ màu, nhưng không khí tán xạ màu xanh mạnh hơn nhiều, nên cả bầu trời ánh lên màu xanh.\nNguồn tham khảo: NASA Space Place, Why Is the Sky Blue?",
+ items=[
+ ("ÁNH SÁNG TRẮNG", "Ánh nắng trông trắng, nhưng thật ra là hỗn hợp đủ màu, như ta thấy ở cầu vồng.", None),
+ ("TÁN XẠ", "Khi đi qua không khí, ánh sáng va vào các phân tử khí và bị hắt ra mọi hướng.", None),
+ ("GẦN 6 LẦN", "Màu xanh có bước sóng ngắn nên bị hắt ra mạnh hơn màu đỏ gần 6 lần. Vì vậy nhìn đâu cũng thấy xanh.", "Màu xanh có bước sóng ngắn nên bị hắt ra mạnh hơn màu đỏ gần sáu lần. Vì vậy nhìn đâu cũng thấy xanh."),
+ ("SAO KHÔNG TÍM?", "Màu tím còn tán xạ mạnh hơn, nhưng Mặt Trời phát ít tím, và mắt người lại kém nhạy với màu tím.", None),
+ ("HOÀNG HÔN ĐỎ", "Lúc hoàng hôn, ánh sáng đi xuyên lớp khí dày hơn, màu xanh bị hắt hết dọc đường, còn lại cam đỏ.", None),
+ ("SAO HỎA", "Trên Sao Hỏa thì ngược lại: trời ban ngày màu vàng nâu, còn hoàng hôn lại có màu xanh.", None),
+ ])
+
+add(id="mct-s1225", ch="mot-chut-tri-thuc", kind="short", date="2026-12-25", time="08:00", slug="vi-sao-bien-man",
+ hook="Vì sao nước biển\nlại mặn?",
+ ytitle="Nước sông thì ngọt, sao nước biển lại mặn? 🌊 #shorts",
+ ydesc="Muối trong biển đến từ đá trên đất liền, được nước mưa và sông ngòi mang ra biển suốt hàng triệu năm.\nNguồn tham khảo: NOAA Ocean Service, Why is the ocean salty?; USGS.",
+ items=[
+ ("MƯA HÒA TAN ĐÁ", "Nước mưa hơi có tính axít. Rơi xuống đất, nó hòa tan dần khoáng chất trong đá.", None),
+ ("SÔNG CHỞ MUỐI", "Sông suối mang các khoáng chất đó ra biển. Lượng rất nhỏ nên nước sông vẫn thấy ngọt.", None),
+ ("CHỈ BỐC HƠI", "Ở biển, nắng làm nước bốc hơi, còn muối thì ở lại. Hàng triệu năm cứ thế, biển mặn dần.", None),
+ ("3,5%", "Trung bình mỗi lít nước biển có khoảng 35 gam muối, tức khoảng 3,5 phần trăm.", "Trung bình mỗi lít nước biển có khoảng ba mươi lăm gam muối, tức khoảng ba phẩy năm phần trăm."),
+ ("150 MÉT", "Nếu lấy hết muối trong biển rải lên đất liền, ta được một lớp dày hơn 150 mét.", "Nếu lấy hết muối trong biển rải lên đất liền, ta được một lớp dày hơn một trăm năm mươi mét."),
+ ("BIỂN CHẾT", "Biển Chết còn mặn gần gấp 10 lần biển thường, mặn tới mức người nằm nổi lềnh bềnh.", "Biển Chết còn mặn gần gấp mười lần biển thường, mặn tới mức người nằm nổi lềnh bềnh."),
  ])
 
 BY_ID = {v["id"]: v for v in V}

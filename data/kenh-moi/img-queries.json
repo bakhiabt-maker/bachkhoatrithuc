@@ -582,5 +582,101 @@
  "titanic-stairs": [
   "Titanic grand staircase",
   "Olympic grand staircase"
+ ],
+ "onion": [
+  "onion",
+  "red onion"
+ ],
+ "onion-cut": [
+  "chopping onion",
+  "cut onion"
+ ],
+ "tears": [
+  "crying eye tear",
+  "tear drop eye"
+ ],
+ "onion-root": [
+  "onion root",
+  "onion bulb"
+ ],
+ "fridge": [
+  "refrigerator food",
+  "open refrigerator"
+ ],
+ "kitchen-knife": [
+  "chef knife",
+  "kitchen knife cutting board"
+ ],
+ "cat-box": [
+  "cat in box",
+  "cat cardboard box"
+ ],
+ "cat-sleep": [
+  "cat sleeping",
+  "sleeping cat warm"
+ ],
+ "cat-hunt": [
+  "cat hunting",
+  "cat stalking"
+ ],
+ "cat-shelter": [
+  "animal shelter cat",
+  "cat shelter"
+ ],
+ "cat-toy": [
+  "cat toy",
+  "cat playing"
+ ],
+ "kanizsa": [
+  "Kanizsa triangle",
+  "illusory contour"
+ ],
+ "blue-sky": [
+  "blue sky clouds",
+  "clear blue sky"
+ ],
+ "rainbow": [
+  "rainbow",
+  "double rainbow"
+ ],
+ "prism": [
+  "prism dispersion",
+  "prism light spectrum"
+ ],
+ "violet": [
+  "violet flower",
+  "purple violet"
+ ],
+ "sunset": [
+  "sunset sky",
+  "red sunset"
+ ],
+ "mars-sunset": [
+  "Mars sunset Curiosity",
+  "Mars blue sunset"
+ ],
+ "ocean": [
+  "ocean waves",
+  "sea waves"
+ ],
+ "rain": [
+  "rain drops",
+  "heavy rain"
+ ],
+ "river": [
+  "river delta",
+  "river mouth sea"
+ ],
+ "salt-pan": [
+  "salt evaporation pond",
+  "salt field"
+ ],
+ "sea-salt": [
+  "sea salt crystals",
+  "salt crystals"
+ ],
+ "dead-sea": [
+  "Dead Sea floating",
+  "Dead Sea salt"
  ]
 }
