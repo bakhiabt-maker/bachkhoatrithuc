@@ -330,6 +330,10 @@ IMGS = {
  "mm-s1224": ["great-wall_1", "great-wall_1", "great-wall_2", "great-wall2_3", "yang-liwei_3", "iss_2", "great-wall2_2", "great-wall_3"],
  "mm-s1225": ["eiffel_1", "eiffel_1", "eiffel-detail_2", "eiffel-build_1", "eiffel_2", "eiffel-detail_3", "eiffel-radio_2", "eiffel_3"],
  "mm-l1225": ["titanic-port_1", "titanic-port_1", "titanic_1", "titanic-plan_1", "marconi_2", "titanic-port_3", "crows-nest_1", "iceberg_3", "iceberg_1", "titanic-plan_2", "titanic-stairs_1", "titanic-lifeboat_1", "titanic-lifeboat_3", "carpathia_1", "titanic-news_2", "titanic-news_3", "ice-patrol_1", "titanic-wreck_1", "iceberg_2", "titanic_2"],
+ "dtv-s1224": ["onion_1", "onion-cut_1", "onion_3", "onion-root_2", "fridge_3", "kitchen-knife_1", "onion-root_3", "onion_1"],
+ "dtv-s1225": ["cat-box_3", "cat-box_1", "cat-shelter_3", "cat-sleep_2", "cat-box_2", "kanizsa_1", "cat-sleep_3", "cat-box_3"],
+ "mct-s1224": ["blue-sky_1", "prism_3", "blue-sky_3", "prism_1", "violet_1", "sunset_3", "mars-sunset_2", "blue-sky_1"],
+ "mct-s1225": ["ocean_2", "rain_2", "river_2", "salt-pan_1", "sea-salt_1", "salt-pan_2", "salt-pan_3", "ocean_3"],
 }
 
 # Ảnh bìa (thumbnail) + khung hình đầu: ảnh thật sáng, chữ to, giật tít vừa phải
@@ -359,4 +363,8 @@ THUMB2 = {  # ảnh bìa kiểu 2 (user 22/12: đẹp, giật tít, gây tò mò
  'mm-s1224':('mo-mang',dict(bg='great-wall_1',lines=['THẤY TỪ','VŨ TRỤ?','SỰ THẬT LÀ...'],hl=1,insets=['iss_1'],ring_inset=True,sticker='BẤT\nNGỜ')),
  'mm-s1225':('mo-mang',dict(bg='eiffel_1',lines=['THÁP EIFFEL','TỰ CAO THÊM','15 CM?'],hl=2,insets=['eiffel-detail_2'],ring_inset=True,sticker='CHUYỆN\nTHẬT')),
  'mm-l1225':('mo-mang',dict(bg='titanic-port_1',lines=['KHÔNG PHẢI','TẢNG BĂNG','ĐÃ GIẾT TITANIC'],hl=1,insets=['iceberg_2','crows-nest_1'],ring_inset=True,sticker='ÍT AI\nBIẾT')),
+ 'dtv-s1224':('doi-co-gi-hay',dict(bg='onion_1',lines=['CẮT HÀNH','KHÔNG RƠI','MỘT GIỌT LỆ?'],hl=2,insets=['kitchen-knife_3'],ring_inset=True,sticker='3\nMẸO')),
+ 'dtv-s1225':('doi-co-gi-hay',dict(bg='cat-box_3',lines=['THẤY HỘP','LÀ CHUI VÀO?','KHOA HỌC NÓI GÌ'],hl=1,insets=['kanizsa_1'],ring_inset=True,sticker='BẤT\nNGỜ')),
+ 'mct-s1224':('mot-chut-tri-thuc',dict(bg='blue-sky_1',lines=['TRỜI XANH','SAO KHÔNG','MÀU TÍM?'],hl=2,insets=['prism_3'],ring_inset=True,sticker='AI CŨNG\nTỪNG HỎI')),
+ 'mct-s1225':('mot-chut-tri-thuc',dict(bg='ocean_2',lines=['SÔNG THÌ NGỌT','SAO BIỂN','LẠI MẶN?'],hl=2,insets=['salt-pan_2'],ring_inset=True,sticker='GIẢI\nĐÁP')),
 }
