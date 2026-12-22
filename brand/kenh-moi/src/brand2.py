@@ -11,7 +11,7 @@ PH = {
  "mot-chut-tri-thuc": ["b-galaxy_3", "b-globe_1", "b-microscope_2", "b-map_3", "b-books_2", "b-galaxy_2"],
  "mo-mang": ["b-map_1", "b-books_1", "b-museum_2", "b-globe_3", "b-travel_1", "b-microscope_1"],
 }
-SLOGAN = {"hieu-doi": "Hiểu thêm một chút, sống khéo hơn một chút", "doi-co-gi-hay": "Đời có bao điều hay, xem là mê",
+SLOGAN = {"hieu-doi": "Hiểu thêm một chút, sống khéo hơn một chút", "doi-co-gi-hay": "Đời thú vị lắm, xem là mê",
           "mot-chut-tri-thuc": "Mỗi ngày một chút, giỏi lên mỗi ngày", "mo-mang": "Mở mang đầu óc, nhìn rộng thế giới"}
 
 def icon_only(ch):

@@ -3,7 +3,7 @@ C = {
  "hieu-doi": dict(name="Hiểu Đời", up="HIỂU ĐỜI", tag="HIỂU THÊM · SỐNG KHÉO HƠN",
    topics="Kỹ năng sống · Bài học xã hội · Kiến thức thực tế", bg1="#14684F", bg2="#0A2E24", acc="#F4B63F", soft="#FFE3A3", base="#0F4C3A",
    mark='<rect width="64" height="64" rx="16" fill="#0F4C3A"/><circle cx="32" cy="26" r="15" fill="#FFF4DC"/><path d="M25 37h14v6H25z" fill="#FFF4DC"/><rect x="25" y="45" width="14" height="4" rx="2" fill="#F4B63F"/><rect x="28" y="51" width="8" height="3.5" rx="1.75" fill="#F4B63F"/><path d="M32 39V25" stroke="#0F4C3A" stroke-width="2.4" stroke-linecap="round"/><path d="M32 32C26.5 31.5 23.5 27 24.5 21.5C29.5 21.5 33 25.5 32 32Z" fill="#14684F"/><path d="M32 27.5C36.5 27 39.5 23 38.8 18C34.5 18.2 31.3 21.8 32 27.5Z" fill="#F4B63F"/>'),
- "doi-co-gi-hay": dict(name="Đời Có Gì Hay", up="ĐỜI CÓ GÌ HAY", tag="KHÁM PHÁ · ĐỜI SỐNG QUANH TA",
+ "doi-co-gi-hay": dict(name="Đời Thú Vị", up="ĐỜI THÚ VỊ", tag="KHÁM PHÁ · ĐỜI SỐNG QUANH TA",
    topics="Chuyện lạ · Phong tục · Ẩm thực · Thế giới quanh ta", bg1="#4A1F5C", bg2="#1E0F2B", acc="#FF5A36", soft="#FFD23F", base="#2B1640",
    mark='<rect width="64" height="64" rx="16" fill="#2B1640"/><circle cx="28" cy="28" r="14" fill="#3D2257" stroke="#FFF1E6" stroke-width="5"/><path d="M38.5 38.5L50 50" stroke="#FF5A36" stroke-width="7.5" stroke-linecap="round"/><path d="M28 18Q29.3 26.7 38 28Q29.3 29.3 28 38Q26.7 29.3 18 28Q26.7 26.7 28 18Z" fill="#FFD23F"/>'),
  "mot-chut-tri-thuc": dict(name="Một Chút Tri Thức", up="MỘT CHÚT TRI THỨC", tag="MỖI NGÀY · MỘT CHÚT HIỂU BIẾT",
