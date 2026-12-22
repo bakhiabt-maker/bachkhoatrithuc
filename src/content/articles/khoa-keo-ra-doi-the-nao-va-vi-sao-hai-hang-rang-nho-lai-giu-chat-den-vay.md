@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/YKK
 images:
   - src: /images/khoa-keo-ra-doi-the-nao-va-vi-sao-hai-hang-rang-nho-lai-giu-chat-den-vay/1.jpg
-    alt: A black worn leather jacket made by Jofama AB in Malung, Sweden.
+    alt: Khóa kéo kim loại trên một chiếc áo khoác da
     author: W.carter
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Black_worn_leather_jacket_detail_1.jpg
   - src: /images/khoa-keo-ra-doi-the-nao-va-vi-sao-hai-hang-rang-nho-lai-giu-chat-den-vay/2.jpg
-    alt: Zippers with coil, plastic or metal teeth.
+    alt: "Ba loại khóa kéo: răng kim loại, răng xoắn và răng nhựa"
     author: Woodbine9
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Coil_plastic_and_metal_zippers.jpg
   - src: /images/khoa-keo-ra-doi-the-nao-va-vi-sao-hai-hang-rang-nho-lai-giu-chat-den-vay/3.jpg
-    alt: The zipper caught the lining of a slit pocket in a Gaastra coat.
+    alt: Khóa kéo bị kẹt vải lót túi áo
     author: Bertux
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -47,8 +47,9 @@ Từ năm **1851**, **Elias Howe**, người nổi tiếng với máy khâu, đ�
 
 Hơn 40 năm sau, kỹ sư người Mỹ **Whitcomb Judson** tạo ra "khóa móc cài" để khỏi phải cúi xuống buộc hay gài hàng cúc dài trên những đôi giày cao cổ. Ông đem trưng bày ở **Hội chợ Thế giới Chicago năm 1893**, nhưng gần như không ai quan tâm. Chiếc khóa dùng móc và khoen này vướng víu và **hay bung ra** không đúng lúc.
 
+
 <!-- auto-img -->
-<figure><img src="/images/khoa-keo-ra-doi-the-nao-va-vi-sao-hai-hang-rang-nho-lai-giu-chat-den-vay/2.jpg" alt="Zippers with coil, plastic or metal teeth." loading="lazy" /><figcaption>Zippers with coil, plastic or metal teeth. <span class="credit">Ảnh: Woodbine9 / <a href="https://commons.wikimedia.org/wiki/File:Coil_plastic_and_metal_zippers.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/khoa-keo-ra-doi-the-nao-va-vi-sao-hai-hang-rang-nho-lai-giu-chat-den-vay/2.jpg" alt="Ba loại khóa kéo: răng kim loại, răng xoắn và răng nhựa" loading="lazy" /><figcaption>Ba loại khóa kéo: răng kim loại, răng xoắn và răng nhựa. <span class="credit">Ảnh: Woodbine9 / <a href="https://commons.wikimedia.org/wiki/File:Coil_plastic_and_metal_zippers.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Người sửa được chiếc khóa
@@ -57,8 +58,9 @@ Năm **1906**, công ty của Judson tuyển một kỹ sư điện gốc Thụy
 
 Sundback nhận bằng sáng chế cho mẫu đầu tiên năm 1913, rồi hoàn thiện thành "khóa tách rời được" với bằng sáng chế năm **1917**. Ông còn chế tạo luôn **cỗ máy sản xuất** loại khóa đó. Về cơ bản, chiếc khóa trên áo bạn hôm nay vẫn theo thiết kế này.
 
+
 <!-- auto-img -->
-<figure><img src="/images/khoa-keo-ra-doi-the-nao-va-vi-sao-hai-hang-rang-nho-lai-giu-chat-den-vay/3.jpg" alt="The zipper caught the lining of a slit pocket in a Gaastra coat." loading="lazy" /><figcaption>The zipper caught the lining of a slit pocket in a Gaastra coat. <span class="credit">Ảnh: Bertux / <a href="https://commons.wikimedia.org/wiki/File:Zipper_catched_the_lining.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/khoa-keo-ra-doi-the-nao-va-vi-sao-hai-hang-rang-nho-lai-giu-chat-den-vay/3.jpg" alt="Khóa kéo bị kẹt vải lót túi áo" loading="lazy" /><figcaption>Khóa kéo bị kẹt vải lót túi áo. <span class="credit">Ảnh: Bertux / <a href="https://commons.wikimedia.org/wiki/File:Zipper_catched_the_lining.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bí mật: răng lệch nhau nửa nhịp

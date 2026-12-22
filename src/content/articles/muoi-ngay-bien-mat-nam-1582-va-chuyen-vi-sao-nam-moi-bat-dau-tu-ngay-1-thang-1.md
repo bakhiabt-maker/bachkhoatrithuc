@@ -17,25 +17,18 @@ sources:
     url: https://en.wikipedia.org/wiki/New_Year%27s_Day
 images:
   - src: /images/muoi-ngay-bien-mat-nam-1582-va-chuyen-vi-sao-nam-moi-bat-dau-tu-ngay-1-thang-1/1.jpg
-    alt: Two pages of a Greek-French Julian-Gregorian calendar, Sept.
+    alt: Hai trang sổ lịch Hy Lạp – Pháp ghi song song ngày theo lịch Julius và lịch Gregory
     author: Unknown author Unknown author
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:1914-julian-gregorian-calendar-Greek-French.jpg
   - src: /images/muoi-ngay-bien-mat-nam-1582-va-chuyen-vi-sao-nam-moi-bat-dau-tu-ngay-1-thang-1/2.png
-    alt: Kalender ab 15.Oktober 1582
+    alt: Bảng lịch vạn niên Gregory tính từ ngày 15 tháng 10 năm 1582
     author: Karl Nimtsch
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ewiger_Kalender_gregorianisch.png
-  - src: /images/muoi-ngay-bien-mat-nam-1582-va-chuyen-vi-sao-nam-moi-bat-dau-tu-ngay-1-thang-1/3.jpg
-    alt: 2 gregorian calendar examples
-    author: Bgedwards7 Bgedwards7, just me
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Gregorian_Calendar.jpg
 ---
 
 Tối thứ Năm, ngày **4 tháng 10 năm 1582**, người dân ở Ý, Tây Ban Nha và Bồ Đào Nha đi ngủ như thường lệ. Sáng hôm sau họ thức dậy vào thứ Sáu, ngày **15 tháng 10**. Mười ngày ở giữa chưa bao giờ tồn tại trên lịch của họ.
@@ -48,8 +41,9 @@ Chênh lệch khoảng **11 phút mỗi năm** nghe không đáng kể. Nhưng s
 
 Với Giáo hội Công giáo, đây là chuyện lớn, vì ngày lễ **Phục Sinh** được tính dựa vào xuân phân. Lịch lệch nghĩa là ngày lễ quan trọng nhất trong năm cũng bị lệch.
 
+
 <!-- auto-img -->
-<figure><img src="/images/muoi-ngay-bien-mat-nam-1582-va-chuyen-vi-sao-nam-moi-bat-dau-tu-ngay-1-thang-1/2.png" alt="Kalender ab 15.Oktober 1582" loading="lazy" /><figcaption>Kalender ab 15.Oktober 1582. <span class="credit">Ảnh: Karl Nimtsch / <a href="https://commons.wikimedia.org/wiki/File:Ewiger_Kalender_gregorianisch.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/muoi-ngay-bien-mat-nam-1582-va-chuyen-vi-sao-nam-moi-bat-dau-tu-ngay-1-thang-1/2.png" alt="Bảng lịch vạn niên Gregory tính từ ngày 15 tháng 10 năm 1582" loading="lazy" /><figcaption>Bảng lịch vạn niên Gregory tính từ ngày 15 tháng 10 năm 1582. <span class="credit">Ảnh: Karl Nimtsch / <a href="https://commons.wikimedia.org/wiki/File:Ewiger_Kalender_gregorianisch.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Cách sửa của Giáo hoàng Gregory XIII
@@ -61,9 +55,6 @@ Bản thiết kế lịch mới do thầy thuốc người Ý **Aloysius Lilius*
 
 Nhờ quy tắc này, lịch chỉ lệch khoảng **một ngày sau hơn 3.000 năm**.
 
-<!-- auto-img -->
-<figure><img src="/images/muoi-ngay-bien-mat-nam-1582-va-chuyen-vi-sao-nam-moi-bat-dau-tu-ngay-1-thang-1/3.jpg" alt="2 gregorian calendar examples" loading="lazy" /><figcaption>2 gregorian calendar examples. <span class="credit">Ảnh: Bgedwards7 Bgedwards7, just me / <a href="https://commons.wikimedia.org/wiki/File:Gregorian_Calendar.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Mỗi nước một ngày khác nhau
 

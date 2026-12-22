@@ -17,26 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/774%E2%80%93775_carbon-14_spike
 images:
   - src: /images/nguoi-viking-den-chau-my-nam-1021-bang-chung-nam-trong-nhung-vong-go/1.jpg
-    alt: Norse silhouette sculpture above L'Anse aux Meadows National Historic Site , Newfoundland Canada on August 27, 2022.
+    alt: Tượng bóng người Bắc Âu tại khu di tích L'Anse aux Meadows, Newfoundland, Canada
     author: Gordon Leggett
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:2022-08-27_04_Silhouette_sculpture_of_Norsemen_above_L%27Anse_aux_Meadows,_NFL_CAN.jpg
   - src: /images/nguoi-viking-den-chau-my-nam-1021-bang-chung-nam-trong-nhung-vong-go/2.jpg
-    alt: "\"Meeting of Two Worlds\"– a weathered bronze sculpture by Luben Boykov and Richard Brixel at L'Anse aux Meadows National Historic Site, Newfo"
+    alt: Tác phẩm "Cuộc gặp gỡ của hai thế giới" tại L'Anse aux Meadows
     author: Gordon Leggett
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:2022-08-28_06_Meeting_of_Two_Worlds_%E2%80%93_Boykov_%E2%80%93_Brixel_-_L%27Anse_aux_Meadows,_NFL_CAN.jpg
-  - src: /images/nguoi-viking-den-chau-my-nam-1021-bang-chung-nam-trong-nhung-vong-go/3.jpg
-    alt: Detail of "Meeting of Two Worlds"– a weathered bronze sculpture by Luben Boykov and Richard Brixel at L'Anse aux Meadows National Historic S
-    author: Gordon Leggett
-    license: CC BY 4.0
-    licenseUrl: https://creativecommons.org/licenses/by/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:2022-08-28_09_Detail_of_Meeting_of_Two_Worlds_%E2%80%93_Boykov_%E2%80%93_Brixel_-_L%27Anse_aux_Meadows,_NFL_CAN.jpg
 ---
 
 Năm 1492, Columbus vượt Đại Tây Dương. Nhưng khi ông chưa ra đời, đã có những người châu Âu dựng nhà, rèn sắt và đốn gỗ trên đất Bắc Mỹ. Họ là **người Viking**, và nay ta biết chính xác một năm họ có mặt ở đó: **1021**.
@@ -47,8 +40,9 @@ Các bản **saga** của Iceland, được chép lại vào thế kỷ 13, kể
 
 Suốt nhiều thế kỷ, người ta không biết đó là sự thật hay chỉ là truyền thuyết.
 
+
 <!-- auto-img -->
-<figure><img src="/images/nguoi-viking-den-chau-my-nam-1021-bang-chung-nam-trong-nhung-vong-go/2.jpg" alt="&quot;Meeting of Two Worlds&quot;– a weathered bronze sculpture by Luben Boykov and Richard Brixel at L'Anse aux Meadows National Historic Site, Newfo" loading="lazy" /><figcaption>&quot;Meeting of Two Worlds&quot;– a weathered bronze sculpture by Luben Boykov and Richard Brixel at L'Anse aux Meadows National Historic Site, Newfo. <span class="credit">Ảnh: Gordon Leggett / <a href="https://commons.wikimedia.org/wiki/File:2022-08-28_06_Meeting_of_Two_Worlds_%E2%80%93_Boykov_%E2%80%93_Brixel_-_L%27Anse_aux_Meadows,_NFL_CAN.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/nguoi-viking-den-chau-my-nam-1021-bang-chung-nam-trong-nhung-vong-go/2.jpg" alt="Tác phẩm &quot;Cuộc gặp gỡ của hai thế giới&quot; tại L'Anse aux Meadows" loading="lazy" /><figcaption>Tác phẩm &quot;Cuộc gặp gỡ của hai thế giới&quot; tại L'Anse aux Meadows. <span class="credit">Ảnh: Gordon Leggett / <a href="https://commons.wikimedia.org/wiki/File:2022-08-28_06_Meeting_of_Two_Worlds_%E2%80%93_Boykov_%E2%80%93_Brixel_-_L%27Anse_aux_Meadows,_NFL_CAN.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những gò đất phủ cỏ
@@ -63,9 +57,6 @@ Vợ ông, nhà khảo cổ **Anne Stine Ingstad**, chỉ huy cuộc khai quật
 
 Năm **1978**, nơi này trở thành một trong những Di sản Thế giới UNESCO đầu tiên.
 
-<!-- auto-img -->
-<figure><img src="/images/nguoi-viking-den-chau-my-nam-1021-bang-chung-nam-trong-nhung-vong-go/3.jpg" alt="Detail of &quot;Meeting of Two Worlds&quot;– a weathered bronze sculpture by Luben Boykov and Richard Brixel at L'Anse aux Meadows National Historic S" loading="lazy" /><figcaption>Detail of &quot;Meeting of Two Worlds&quot;– a weathered bronze sculpture by Luben Boykov and Richard Brixel at L'Anse aux Meadows National Historic S. <span class="credit">Ảnh: Gordon Leggett / <a href="https://commons.wikimedia.org/wiki/File:2022-08-28_09_Detail_of_Meeting_of_Two_Worlds_%E2%80%93_Boykov_%E2%80%93_Brixel_-_L%27Anse_aux_Meadows,_NFL_CAN.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Cơn bão Mặt Trời làm đồng hồ
 

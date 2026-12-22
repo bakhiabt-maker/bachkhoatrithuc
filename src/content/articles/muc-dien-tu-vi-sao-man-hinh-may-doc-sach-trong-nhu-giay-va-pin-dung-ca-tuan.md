@@ -18,20 +18,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Electrophoresis
 images:
   - src: /images/muc-dien-tu-vi-sao-man-hinh-may-doc-sach-trong-nhu-giay-va-pin-dung-ca-tuan/1.jpg
-    alt: Hanlin V3
+    alt: Một máy đọc sách đời đầu dùng màn hình mực điện tử
     author: Dingar
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Hanlin_V3.JPG
   - src: /images/muc-dien-tu-vi-sao-man-hinh-may-doc-sach-trong-nhu-giay-va-pin-dung-ca-tuan/2.jpg
-    alt: Prototype of high resolution electronic paper, shown during the opening ceremony of Merck's Material Research Center in Darmstadt (Germany).
+    alt: Nguyên mẫu tấm giấy điện tử độ phân giải cao
     author: Kuebi = Armin Kübelbeck
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:E-Paper_01.jpg
   - src: /images/muc-dien-tu-vi-sao-man-hinh-may-doc-sach-trong-nhu-giay-va-pin-dung-ca-tuan/3.jpg
-    alt: Dual-screen Entourage Edge.
+    alt: Thiết bị hai màn hình, bên trái là màn hình mực điện tử
     author: Jim.henderson
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
@@ -52,8 +52,9 @@ Phía dưới lớp viên nang là lưới điện cực. Khi điện cực ở 
 
 Hiện tượng hạt mang điện di chuyển trong chất lỏng gọi là **điện di**, nên loại màn hình này còn có tên là màn hình điện di.
 
+
 <!-- auto-img -->
-<figure><img src="/images/muc-dien-tu-vi-sao-man-hinh-may-doc-sach-trong-nhu-giay-va-pin-dung-ca-tuan/2.jpg" alt="Prototype of high resolution electronic paper, shown during the opening ceremony of Merck's Material Research Center in Darmstadt (Germany)." loading="lazy" /><figcaption>Prototype of high resolution electronic paper, shown during the opening ceremony of Merck's Material Research Center in Darmstadt (Germany). <span class="credit">Ảnh: Kuebi = Armin Kübelbeck / <a href="https://commons.wikimedia.org/wiki/File:E-Paper_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/muc-dien-tu-vi-sao-man-hinh-may-doc-sach-trong-nhu-giay-va-pin-dung-ca-tuan/2.jpg" alt="Nguyên mẫu tấm giấy điện tử độ phân giải cao" loading="lazy" /><figcaption>Nguyên mẫu tấm giấy điện tử độ phân giải cao. <span class="credit">Ảnh: Kuebi = Armin Kübelbeck / <a href="https://commons.wikimedia.org/wiki/File:E-Paper_01.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao pin lâu hết đến vậy?
@@ -62,8 +63,9 @@ Khi các hạt đã vào vị trí, chúng **nằm yên tại chỗ** dù ngắt
 
 Màn hình điện thoại thì phải làm mới hàng chục lần mỗi giây và luôn phát sáng, dù bạn chỉ đang nhìn một trang chữ đứng yên.
 
+
 <!-- auto-img -->
-<figure><img src="/images/muc-dien-tu-vi-sao-man-hinh-may-doc-sach-trong-nhu-giay-va-pin-dung-ca-tuan/3.jpg" alt="Dual-screen Entourage Edge." loading="lazy" /><figcaption>Dual-screen Entourage Edge. <span class="credit">Ảnh: Jim.henderson / <a href="https://commons.wikimedia.org/wiki/File:Entourage_Edge_B%26H_Photo_jeh.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/muc-dien-tu-vi-sao-man-hinh-may-doc-sach-trong-nhu-giay-va-pin-dung-ca-tuan/3.jpg" alt="Thiết bị hai màn hình, bên trái là màn hình mực điện tử" loading="lazy" /><figcaption>Thiết bị hai màn hình, bên trái là màn hình mực điện tử. <span class="credit">Ảnh: Jim.henderson / <a href="https://commons.wikimedia.org/wiki/File:Entourage_Edge_B%26H_Photo_jeh.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao đọc ngoài nắng lại rõ?

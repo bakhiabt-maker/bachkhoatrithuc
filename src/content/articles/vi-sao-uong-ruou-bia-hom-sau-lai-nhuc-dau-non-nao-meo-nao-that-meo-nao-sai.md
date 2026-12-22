@@ -3,7 +3,7 @@ title: "Vì sao uống rượu bia hôm sau lại nhức đầu, nôn nao? Mẹo
 description: "Nôn nao sau khi uống rượu đến từ mất nước, ngủ kém, viêm và chất độc acetaldehyde. Không có cách chữa ngay, nhưng có cách giảm khó chịu."
 date: 2026-12-31
 category: suc-khoe
-imageQuery: "Champagne flutes"
+imageQuery: Wine glasses
 tags:
   - "cơ thể người"
   - "hỏi đáp vì sao"

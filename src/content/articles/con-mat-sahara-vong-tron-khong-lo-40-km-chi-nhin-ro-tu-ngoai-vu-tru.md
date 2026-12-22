@@ -18,20 +18,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Acheulean
 images:
   - src: /images/con-mat-sahara-vong-tron-khong-lo-40-km-chi-nhin-ro-tu-ngoai-vu-tru/1.jpg
-    alt: "PIA04963: Richat Structure, Mauritania - This prominent circular feature, known as the Richat Structure, in the Sahara desert of Mauritania"
+    alt: Cấu trúc Richat ở Mauritania, dựng phối cảnh từ dữ liệu vệ tinh của NASA
     author: NASA/JPL/NIMA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Richat_Structure_-_SRTM.jpg
   - src: /images/con-mat-sahara-vong-tron-khong-lo-40-km-chi-nhin-ro-tu-ngoai-vu-tru/2.jpg
-    alt: Guelb er Richât, Mauritania
+    alt: Khung cảnh sa mạc tại Guelb er Richât, Mauritania, nhìn từ mặt đất
     author: Clemens Schmillen
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:RichatStructure.jpg
   - src: /images/con-mat-sahara-vong-tron-khong-lo-40-km-chi-nhin-ro-tu-ngoai-vu-tru/3.png
-    alt: Topographic map of the Richat Structure, Mauritania, Northwest Africa created using hillshaded 30 m SRTM data.
+    alt: Bản đồ địa hình cấu trúc Richat, cho thấy rõ các vòng đồng tâm
     author: Diamonddavej
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -47,8 +47,9 @@ Cấu trúc này rộng khoảng **40 km**, gần bằng quãng đường từ t
 
 Từ khi con người bay vào vũ trụ, Richat trở thành **cột mốc quen thuộc của phi hành gia**, vì nó nổi bật hẳn giữa vùng cát đơn điệu.
 
+
 <!-- auto-img -->
-<figure><img src="/images/con-mat-sahara-vong-tron-khong-lo-40-km-chi-nhin-ro-tu-ngoai-vu-tru/2.jpg" alt="Guelb er Richât, Mauritania" loading="lazy" /><figcaption>Guelb er Richât, Mauritania. <span class="credit">Ảnh: Clemens Schmillen / <a href="https://commons.wikimedia.org/wiki/File:RichatStructure.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/con-mat-sahara-vong-tron-khong-lo-40-km-chi-nhin-ro-tu-ngoai-vu-tru/2.jpg" alt="Khung cảnh sa mạc tại Guelb er Richât, Mauritania, nhìn từ mặt đất" loading="lazy" /><figcaption>Khung cảnh sa mạc tại Guelb er Richât, Mauritania, nhìn từ mặt đất. <span class="credit">Ảnh: Clemens Schmillen / <a href="https://commons.wikimedia.org/wiki/File:RichatStructure.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Không phải hố thiên thạch
@@ -57,8 +58,9 @@ Với hình dáng ấy, ban đầu các nhà khoa học nghĩ ngay tới một *
 
 Trung tâm của hố thiên thạch thường là nơi đất đá bị xáo trộn dữ dội. Ở Richat thì các lớp đá vẫn xếp khá gọn gàng, nghiêng đều từ tâm ra ngoài.
 
+
 <!-- auto-img -->
-<figure><img src="/images/con-mat-sahara-vong-tron-khong-lo-40-km-chi-nhin-ro-tu-ngoai-vu-tru/3.png" alt="Topographic map of the Richat Structure, Mauritania, Northwest Africa created using hillshaded 30 m SRTM data." loading="lazy" /><figcaption>Topographic map of the Richat Structure, Mauritania, Northwest Africa created using hillshaded 30 m SRTM data. <span class="credit">Ảnh: Diamonddavej / <a href="https://commons.wikimedia.org/wiki/File:Richat_Structure.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/con-mat-sahara-vong-tron-khong-lo-40-km-chi-nhin-ro-tu-ngoai-vu-tru/3.png" alt="Bản đồ địa hình cấu trúc Richat, cho thấy rõ các vòng đồng tâm" loading="lazy" /><figcaption>Bản đồ địa hình cấu trúc Richat, cho thấy rõ các vòng đồng tâm. <span class="credit">Ảnh: Diamonddavej / <a href="https://commons.wikimedia.org/wiki/File:Richat_Structure.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chiếc vòm bị cắt ngang

@@ -17,22 +17,15 @@ sources:
   - name: Wikipedia (English) – Parthenogenesis
     url: https://en.wikipedia.org/wiki/Parthenogenesis
 images:
-  - src: /images/rong-komodo-than-lan-lon-nhat-the-gioi-co-noc-doc-va-ham-rang-boc-sat/1.jpg
-    alt: Young Komodo Dragon feeding at a water buffalo corpse on Rinca
-    author: Mats Stafseng Einarsen
-    license: CC BY 2.5
-    licenseUrl: https://creativecommons.org/licenses/by/2.5
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Komodo_Dragon_Eating_Rinca.jpg
   - src: /images/rong-komodo-than-lan-lon-nhat-the-gioi-co-noc-doc-va-ham-rang-boc-sat/2.jpg
-    alt: "The brute, Komodo Dragon in on Komodo NPLocation: Komodo National Park"
+    alt: Rồng Komodo đi dọc mép nước trong Vườn quốc gia Komodo, Indonesia
     author: "Flickr user: Jon Chia https://www.flickr.com/photos/jonwhchia/"
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Komodo_Dragon_2.jpg
   - src: /images/rong-komodo-than-lan-lon-nhat-the-gioi-co-noc-doc-va-ham-rang-boc-sat/3.jpg
-    alt: Dragon
+    alt: Rồng Komodo nằm nghỉ trên mặt đất
     author: Michael Day
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -48,8 +41,9 @@ Rồng Komodo thuộc họ **kỳ đà**, tức có họ hàng với kỳ đà �
 
 Chúng chỉ sống tự nhiên trên vài hòn đảo: **Komodo, Rinca, Flores** và vài đảo nhỏ lân cận. Khoa học phương Tây mới biết đến loài này từ khoảng năm **1910**, và nó được mô tả chính thức năm 1912.
 
+
 <!-- auto-img -->
-<figure><img src="/images/rong-komodo-than-lan-lon-nhat-the-gioi-co-noc-doc-va-ham-rang-boc-sat/2.jpg" alt="The brute, Komodo Dragon in on Komodo NPLocation: Komodo National Park" loading="lazy" /><figcaption>The brute, Komodo Dragon in on Komodo NPLocation: Komodo National Park. <span class="credit">Ảnh: Flickr user: Jon Chia https://www.flickr.com/photos/jonwhchia/ / <a href="https://commons.wikimedia.org/wiki/File:Komodo_Dragon_2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/rong-komodo-than-lan-lon-nhat-the-gioi-co-noc-doc-va-ham-rang-boc-sat/3.jpg" alt="Rồng Komodo nằm nghỉ trên mặt đất" loading="lazy" /><figcaption>Rồng Komodo nằm nghỉ trên mặt đất. <span class="credit">Ảnh: Michael Day / <a href="https://commons.wikimedia.org/wiki/File:Dragon_(8184720138).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ngửi bằng lưỡi
@@ -58,9 +52,6 @@ Rồng Komodo thè **chiếc lưỡi chẻ đôi** liên tục để thu các ph
 
 Nhờ gió thuận, chúng có thể phát hiện xác thối từ cách **vài kilômét, có khi tới hơn 9 km**. Dù trông nặng nề, chúng chạy nước rút được khoảng **20 km/giờ**. Chúng chủ yếu săn bằng cách **nằm phục**, chờ con mồi đi ngang rồi lao ra.
 
-<!-- auto-img -->
-<figure><img src="/images/rong-komodo-than-lan-lon-nhat-the-gioi-co-noc-doc-va-ham-rang-boc-sat/3.jpg" alt="Dragon" loading="lazy" /><figcaption>Dragon. <span class="credit">Ảnh: Michael Day / <a href="https://commons.wikimedia.org/wiki/File:Dragon_(8184720138).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Miệng bẩn hay nọc độc?
 

@@ -1,20 +1,28 @@
 ---
 title: "Con tàu ma Mary Celeste: 10 người biến mất, hàng hóa vẫn còn nguyên"
-description: "Tháng 12/1872, tàu Mary Celeste được tìm thấy trôi giữa Đại Tây Dương, còn đủ lương thực nhưng không một bóng người. Chuyện gì đã xảy ra?"
+description: Tháng 12/1872, tàu Mary Celeste được tìm thấy trôi giữa Đại Tây Dương, còn đủ lương thực nhưng không một bóng người. Chuyện gì đã xảy ra?
 date: 2027-01-03
 category: kham-pha
-imageQuery: "Mary Celeste"
+imageQuery: Mary Celeste (ship, 1861)
 tags:
-  - "lịch sử thế giới"
-  - "đại dương"
-  - "hóa học"
+  - lịch sử thế giới
+  - đại dương
+  - hóa học
 sources:
-  - name: "Wikipedia (English) – Mary Celeste"
-    url: "https://en.wikipedia.org/wiki/Mary_Celeste"
-  - name: "Wikipedia (English) – Benjamin Briggs"
-    url: "https://en.wikipedia.org/wiki/Benjamin_Briggs"
-  - name: "Wikipedia (English) – J. Habakuk Jephson's Statement"
-    url: "https://en.wikipedia.org/wiki/J._Habakuk_Jephson%27s_Statement"
+  - name: Wikipedia (English) – Mary Celeste
+    url: https://en.wikipedia.org/wiki/Mary_Celeste
+  - name: Wikipedia (English) – Benjamin Briggs
+    url: https://en.wikipedia.org/wiki/Benjamin_Briggs
+  - name: Wikipedia (English) – J. Habakuk Jephson's Statement
+    url: https://en.wikipedia.org/wiki/J._Habakuk_Jephson%27s_Statement
+images:
+  - src: /images/con-tau-ma-mary-celeste-10-nguoi-bien-mat-hang-hoa-van-con-nguyen/1.jpg
+    alt: Hộp bàn viết của thuyền trưởng Benjamin Briggs, thu lại từ tàu Mary Celeste năm 1872
+    author: Crawdad Blues
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Lap_desk_of_Captain_Benjamin_Briggs_from_the_Mary_Celeste_(PEM_M6557)_01.jpg
 ---
 
 Ngày **4 tháng 12 năm 1872**, thủy thủ tàu **Dei Gratia** nhìn thấy một con tàu buồm chạy chệch choạc giữa Đại Tây Dương, trong vùng biển giữa quần đảo Azores và Bồ Đào Nha. Họ gọi mà không ai đáp. Khi trèo lên boong, họ thấy cả con tàu **không còn một ai**.
