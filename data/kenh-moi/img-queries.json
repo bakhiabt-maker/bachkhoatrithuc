@@ -403,5 +403,184 @@
  "container-ship": [
   "container ship",
   "Panamax ship"
+ ],
+ "crossroads": [
+  "crossroads",
+  "road fork"
+ ],
+ "thinking-man": [
+  "thinking man",
+  "pensive"
+ ],
+ "wall-clock": [
+  "wall clock"
+ ],
+ "calendar2": [
+  "calendar page",
+  "wall calendar"
+ ],
+ "old-couple": [
+  "elderly couple",
+  "old couple"
+ ],
+ "phone-shop": [
+  "mobile phone shop",
+  "smartphone store"
+ ],
+ "computer-office": [
+  "office computer",
+  "computer workstation"
+ ],
+ "human-eye": [
+  "human eye",
+  "eye iris"
+ ],
+ "window-view": [
+  "window view mountains",
+  "view from window"
+ ],
+ "eye-exam": [
+  "eye examination",
+  "ophthalmology"
+ ],
+ "eye-drops": [
+  "eye drops"
+ ],
+ "laptop-user": [
+  "laptop user",
+  "woman laptop"
+ ],
+ "phone-call": [
+  "phone call",
+  "mobile phone talking"
+ ],
+ "smartphone2": [
+  "smartphone hand",
+  "smartphone screen"
+ ],
+ "police-vn": [
+  "Vietnam police",
+  "police officer"
+ ],
+ "gift-box": [
+  "gift box",
+  "present box"
+ ],
+ "sms": [
+  "text message",
+  "SMS phone"
+ ],
+ "keyboard2": [
+  "computer keyboard"
+ ],
+ "padlock": [
+  "padlock"
+ ],
+ "bank-card": [
+  "bank card",
+  "debit card"
+ ],
+ "video-call": [
+  "video call",
+  "videotelephony"
+ ],
+ "elderly-phone": [
+  "elderly mobile phone",
+  "senior smartphone"
+ ],
+ "cash-vnd": [
+  "Vietnamese dong",
+  "dong banknotes"
+ ],
+ "hacker": [
+  "hacker",
+  "cyber security"
+ ],
+ "bank-branch": [
+  "bank branch",
+  "bank building"
+ ],
+ "great-wall": [
+  "Great Wall of China",
+  "Mutianyu"
+ ],
+ "great-wall2": [
+  "Great Wall Badaling",
+  "Jinshanling"
+ ],
+ "yang-liwei": [
+  "Yang Liwei"
+ ],
+ "iss": [
+  "International Space Station"
+ ],
+ "earth-night": [
+  "Earth at night",
+  "city lights from space"
+ ],
+ "eiffel": [
+  "Eiffel Tower"
+ ],
+ "eiffel-build": [
+  "Eiffel Tower construction"
+ ],
+ "eiffel-detail": [
+  "Eiffel Tower ironwork",
+  "Eiffel Tower rivets"
+ ],
+ "eiffel-paint": [
+  "Eiffel Tower painting",
+  "Eiffel Tower painters"
+ ],
+ "eiffel-radio": [
+  "Eiffel Tower antenna",
+  "Eiffel Tower top"
+ ],
+ "titanic": [
+  "RMS Titanic",
+  "Titanic 1912"
+ ],
+ "titanic-port": [
+  "Titanic Southampton",
+  "Titanic departing"
+ ],
+ "iceberg": [
+  "iceberg"
+ ],
+ "titanic-lifeboat": [
+  "Titanic lifeboat"
+ ],
+ "carpathia": [
+  "RMS Carpathia"
+ ],
+ "titanic-wreck": [
+  "Titanic wreck",
+  "Titanic bow wreck"
+ ],
+ "titanic-news": [
+  "Titanic newspaper"
+ ],
+ "crows-nest": [
+  "crow's nest ship",
+  "Titanic lookout"
+ ],
+ "marconi": [
+  "Marconi wireless",
+  "radio telegraph"
+ ],
+ "ice-patrol": [
+  "International Ice Patrol"
+ ],
+ "titanic-plan": [
+  "Titanic plan",
+  "Titanic cutaway"
+ ],
+ "atlantic-night": [
+  "ocean night",
+  "North Atlantic"
+ ],
+ "titanic-stairs": [
+  "Titanic grand staircase",
+  "Olympic grand staircase"
  ]
 }
