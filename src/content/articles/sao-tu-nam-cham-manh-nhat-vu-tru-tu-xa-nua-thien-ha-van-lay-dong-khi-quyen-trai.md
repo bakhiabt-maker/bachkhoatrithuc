@@ -1,21 +1,43 @@
 ---
 title: "Sao từ: nam châm mạnh nhất vũ trụ, từ xa nửa thiên hà vẫn lay động khí quyển Trái Đất"
-description: "Sao từ (magnetar) có từ trường mạnh gấp hàng trăm nghìn tỷ lần Trái Đất. Vụ bùng phát năm 2004 của một sao từ đã tác động tới tầng điện ly."
+description: Sao từ (magnetar) có từ trường mạnh gấp hàng trăm nghìn tỷ lần Trái Đất. Vụ bùng phát năm 2004 của một sao từ đã tác động tới tầng điện ly.
 date: 2026-12-31
 category: vu-tru
-imageQuery: "Magnetar"
+imageQuery: Magnetar
 tags:
-  - "thiên văn"
-  - "từ trường"
-  - "vật lý"
-  - "kỷ lục"
+  - thiên văn
+  - từ trường
+  - vật lý
+  - kỷ lục
 sources:
-  - name: "Wikipedia (English) – Magnetar"
-    url: "https://en.wikipedia.org/wiki/Magnetar"
-  - name: "Wikipedia (English) – SGR 1806-20"
-    url: "https://en.wikipedia.org/wiki/SGR_1806-20"
-  - name: "Wikipedia (English) – Fast radio burst"
-    url: "https://en.wikipedia.org/wiki/Fast_radio_burst"
+  - name: Wikipedia (English) – Magnetar
+    url: https://en.wikipedia.org/wiki/Magnetar
+  - name: Wikipedia (English) – SGR 1806-20
+    url: https://en.wikipedia.org/wiki/SGR_1806-20
+  - name: Wikipedia (English) – Fast radio burst
+    url: https://en.wikipedia.org/wiki/Fast_radio_burst
+images:
+  - src: /images/sao-tu-nam-cham-manh-nhat-vu-tru-tu-xa-nua-thien-ha-van-lay-dong-khi-quyen-trai/1.jpg
+    alt: A Magnetar Loses Mass (Artist's Concept)
+    author: NASA/JPL-Caltech
+    license: Public domain (NASA)
+    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
+    source: NASA Image Library
+    sourceUrl: https://images.nasa.gov/details/PIA26274
+  - src: /images/sao-tu-nam-cham-manh-nhat-vu-tru-tu-xa-nua-thien-ha-van-lay-dong-khi-quyen-trai/2.jpg
+    alt: Different Types of Neutron Stars (Illustration)
+    author: NASA/JPL-Caltech
+    license: Public domain (NASA)
+    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
+    source: NASA Image Library
+    sourceUrl: https://images.nasa.gov/details/PIA23863
+  - src: /images/sao-tu-nam-cham-manh-nhat-vu-tru-tu-xa-nua-thien-ha-van-lay-dong-khi-quyen-trai/3.jpg
+    alt: Pulsar Artist Concept
+    author: NASA/JPL-Caltech
+    license: Public domain (NASA)
+    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
+    source: NASA Image Library
+    sourceUrl: https://images.nasa.gov/details/PIA21085
 ---
 
 Ngày **27 tháng 12 năm 2004**, hàng loạt vệ tinh cùng lúc bị "lóa mắt" bởi một chớp tia gamma dữ dội. Trong khoảng 0,2 giây, nguồn phát ấy rực rỡ hơn cả trăng tròn, chỉ có điều mắt người không thấy được tia gamma. Thủ phạm nằm cách chúng ta hàng chục nghìn năm ánh sáng: một **sao từ**, tiếng Anh là *magnetar*.
@@ -31,11 +53,19 @@ Hãy so sánh theo đơn vị gauss:
 - Máy chụp MRI ở bệnh viện: khoảng **15.000–30.000 gauss**.
 - Sao từ: khoảng **10¹⁴–10¹⁵ gauss**, tức hàng trăm nghìn tỷ đến một triệu tỷ gauss.
 
+<!-- auto-img -->
+<figure><img src="/images/sao-tu-nam-cham-manh-nhat-vu-tru-tu-xa-nua-thien-ha-van-lay-dong-khi-quyen-trai/2.jpg" alt="Different Types of Neutron Stars (Illustration)" loading="lazy" /><figcaption>Different Types of Neutron Stars (Illustration). <span class="credit">Ảnh: NASA/JPL-Caltech / <a href="https://images.nasa.gov/details/PIA23863" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Nếu đến gần thì sao?
 
 Ở khoảng cách chừng **1.000 km**, từ trường của sao từ đủ mạnh để **làm biến dạng nguyên tử**. Các đám mây electron vốn gần tròn sẽ bị kéo thành hình dài như chiếc kim. Khi đó các liên kết hóa học quen thuộc không còn tồn tại, và mọi cơ thể sống sẽ tan rã.
 
 May mắn là sao từ gần nhất mà ta biết cũng cách Trái Đất hàng nghìn năm ánh sáng. Ở khoảng cách đó, chúng hoàn toàn không đe dọa chúng ta.
+
+<!-- auto-img -->
+<figure><img src="/images/sao-tu-nam-cham-manh-nhat-vu-tru-tu-xa-nua-thien-ha-van-lay-dong-khi-quyen-trai/3.jpg" alt="Pulsar Artist Concept" loading="lazy" /><figcaption>Pulsar Artist Concept. <span class="credit">Ảnh: NASA/JPL-Caltech / <a href="https://images.nasa.gov/details/PIA21085" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Vì sao từ trường mạnh đến thế?
 

@@ -1,21 +1,42 @@
 ---
 title: "Heli siêu chảy: chất lỏng biết bò lên thành cốc và chảy không ma sát"
-description: "Dưới khoảng −271°C, heli lỏng bỗng chảy không ma sát, tự bò ra khỏi cốc và phun thành vòi. Đây là lượng tử ở kích cỡ mắt thường thấy được."
+description: Dưới khoảng −271°C, heli lỏng bỗng chảy không ma sát, tự bò ra khỏi cốc và phun thành vòi. Đây là lượng tử ở kích cỡ mắt thường thấy được.
 date: 2027-01-04
 category: khoa-hoc
-imageQuery: "Superfluid helium"
+imageQuery: Superfluid helium
 tags:
-  - "vật lý"
-  - "hóa học"
-  - "nhiệt độ"
-  - "thí nghiệm"
+  - vật lý
+  - hóa học
+  - nhiệt độ
+  - thí nghiệm
 sources:
-  - name: "Wikipedia (English) – Superfluid helium-4"
-    url: "https://en.wikipedia.org/wiki/Superfluid_helium-4"
-  - name: "Wikipedia (English) – Superfluidity"
-    url: "https://en.wikipedia.org/wiki/Superfluidity"
-  - name: "Wikipedia (English) – Rollin film"
-    url: "https://en.wikipedia.org/wiki/Rollin_film"
+  - name: Wikipedia (English) – Superfluid helium-4
+    url: https://en.wikipedia.org/wiki/Superfluid_helium-4
+  - name: Wikipedia (English) – Superfluidity
+    url: https://en.wikipedia.org/wiki/Superfluidity
+  - name: Wikipedia (English) – Rollin film
+    url: https://en.wikipedia.org/wiki/Rollin_film
+images:
+  - src: /images/heli-sieu-chay-chat-long-biet-bo-len-thanh-coc-va-chay-khong-ma-sat/1.jpg
+    alt: The liquid helium is in the superfluid phase.
+    author: I, AlfredLeitner, took this photograph as part of my movie "Liquid Helium,Superf
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Liquid_helium_Rollin_film.jpg
+  - src: /images/heli-sieu-chay-chat-long-biet-bo-len-thanh-coc-va-chay-khong-ma-sat/2.jpg
+    alt: Image of a helium filled discharge tube shaped like the element’s atomic symbol .
+    author: User:Pslawinski
+    license: CC BY-SA 2.5
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.5
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:HeTube.jpg
+  - src: /images/heli-sieu-chay-chat-long-biet-bo-len-thanh-coc-va-chay-khong-ma-sat/3.jpg
+    alt: Map showing the worldwide distribution of countries with recognized helium deposits, the color intensity of these countries on the mao is fu
+    author: Gaiamente (license CC 4.0 at bottom of blog)
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Gaiamente_paesi_produttori_del_gas_elio.jpg
 ---
 
 Rót một ít chất lỏng vào chiếc cốc treo lơ lửng. Vài phút sau, bạn thấy nó tự bò lên thành cốc, vượt qua miệng, chảy xuống bên ngoài rồi nhỏ giọt cho tới khi cốc cạn. Nghe như phép thuật, nhưng đó là điều **heli siêu chảy** thực sự làm được.
@@ -26,6 +47,10 @@ Rót một ít chất lỏng vào chiếc cốc treo lơ lửng. Vài phút sau,
 
 Khi hạ xuống khoảng **−271°C** (2,17 K), điều kỳ lạ xảy ra. Heli đang sôi sùng sục bỗng **im phăng phắc**. Mốc nhiệt độ này được gọi là **điểm lambda**, vì đồ thị nhiệt dung ở đó giống chữ λ của Hy Lạp. Qua mốc ấy, heli trở thành **chất siêu chảy**.
 
+<!-- auto-img -->
+<figure><img src="/images/heli-sieu-chay-chat-long-biet-bo-len-thanh-coc-va-chay-khong-ma-sat/2.jpg" alt="Image of a helium filled discharge tube shaped like the element’s atomic symbol ." loading="lazy" /><figcaption>Image of a helium filled discharge tube shaped like the element’s atomic symbol. <span class="credit">Ảnh: User:Pslawinski / <a href="https://commons.wikimedia.org/wiki/File:HeTube.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5" rel="nofollow noopener" target="_blank">CC BY-SA 2.5</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Ba điều chất lỏng thường không làm được
 
 **Chảy không ma sát.** Mật ong đặc, nước loãng hơn, nhưng chất lỏng nào cũng có độ nhớt. Phần siêu chảy của heli thì có độ nhớt **bằng không**. Nó lọt qua những khe hẹp đến mức heli lỏng bình thường không thể qua được. Một bình tưởng như kín có thể đột nhiên bị rò khi heli chuyển sang siêu chảy.
@@ -33,6 +58,10 @@ Khi hạ xuống khoảng **−271°C** (2,17 K), điều kỳ lạ xảy ra. He
 **Bò lên thành cốc.** Nhiều chất lỏng tạo màng mỏng dính vào thành bình, nhưng độ nhớt giữ màng ấy lại. Với heli siêu chảy thì không có gì cản, nên lớp màng chỉ dày khoảng **30 nanomet** cứ thế chảy qua miệng cốc xuống chỗ thấp hơn. Nó hoạt động như một **ống xi phông** vô hình, gọi là **màng Rollin**.
 
 **Tự phun thành vòi.** Khi chiếu ánh sáng làm ấm nhẹ một ống chứa bột mịn cắm trong heli siêu chảy, chất lỏng dồn về phía nóng và **phun lên thành vòi**. Hiệu ứng này được phát hiện năm **1938**.
+
+<!-- auto-img -->
+<figure><img src="/images/heli-sieu-chay-chat-long-biet-bo-len-thanh-coc-va-chay-khong-ma-sat/3.jpg" alt="Map showing the worldwide distribution of countries with recognized helium deposits, the color intensity of these countries on the mao is fu" loading="lazy" /><figcaption>Map showing the worldwide distribution of countries with recognized helium deposits, the color intensity of these countries on the mao is fu. <span class="credit">Ảnh: Gaiamente (license CC 4.0 at bottom of blog) / <a href="https://commons.wikimedia.org/wiki/File:Gaiamente_paesi_produttori_del_gas_elio.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Dẫn nhiệt tốt khác thường
 

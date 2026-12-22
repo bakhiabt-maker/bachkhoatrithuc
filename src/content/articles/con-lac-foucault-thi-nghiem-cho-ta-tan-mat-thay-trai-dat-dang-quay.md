@@ -1,21 +1,43 @@
 ---
 title: "Con lắc Foucault: thí nghiệm cho ta tận mắt thấy Trái Đất đang quay"
-description: "Năm 1851, Léon Foucault treo quả nặng 28 kg dưới mái vòm điện Panthéon ở Paris và mời mọi người đến xem Trái Đất quay."
+description: Năm 1851, Léon Foucault treo quả nặng 28 kg dưới mái vòm điện Panthéon ở Paris và mời mọi người đến xem Trái Đất quay.
 date: 2027-01-02
 category: khoa-hoc
-imageQuery: "Foucault pendulum"
+imageQuery: Foucault pendulum
 tags:
-  - "vật lý"
-  - "thí nghiệm"
-  - "thiên văn"
-  - "phát minh"
+  - vật lý
+  - thí nghiệm
+  - thiên văn
+  - phát minh
 sources:
-  - name: "Wikipedia (English) – Foucault pendulum"
-    url: "https://en.wikipedia.org/wiki/Foucault_pendulum"
-  - name: "Wikipedia (English) – Léon Foucault"
-    url: "https://en.wikipedia.org/wiki/L%C3%A9on_Foucault"
-  - name: "Wikipedia (English) – Coriolis force"
-    url: "https://en.wikipedia.org/wiki/Coriolis_force"
+  - name: Wikipedia (English) – Foucault pendulum
+    url: https://en.wikipedia.org/wiki/Foucault_pendulum
+  - name: Wikipedia (English) – Léon Foucault
+    url: https://en.wikipedia.org/wiki/L%C3%A9on_Foucault
+  - name: Wikipedia (English) – Coriolis force
+    url: https://en.wikipedia.org/wiki/Coriolis_force
+images:
+  - src: /images/con-lac-foucault-thi-nghiem-cho-ta-tan-mat-thay-trai-dat-dang-quay/1.jpg
+    alt: The Foucault pendulum inside the Saint Isaac's Cathedral , Leningrad, USSR, nowadays St.
+    author: This photo is a scanned Reversal film (Slide) .
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Saint_Isaac%27s_Cathedral_-_Foucault_pendulum_in_1984.jpg
+  - src: /images/con-lac-foucault-thi-nghiem-cho-ta-tan-mat-thay-trai-dat-dang-quay/2.jpg
+    alt: Top assembly of foucault pendulum in the stairwell of the Development Office Building (DEV) at the University of Texas at Austin.
+    author: Spheroidite
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Foucault_pendulum_utexas_top.jpg
+  - src: /images/con-lac-foucault-thi-nghiem-cho-ta-tan-mat-thay-trai-dat-dang-quay/3.jpg
+    alt: Foucault pendulum in Osaka University
+    author: Tengo las llaves
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Foucault_pendulum_in_Osaka_University,_03.jpg
 ---
 
 Ai cũng biết Trái Đất quay, nhưng ta không hề cảm thấy điều đó. Có cách nào nhìn thấy nó quay mà không cần ngước lên bầu trời? Năm **1851**, nhà vật lý người Pháp **Léon Foucault** đã làm được, chỉ với một sợi dây và một quả nặng.
@@ -28,6 +50,10 @@ Foucault thử nghiệm đầu tiên trong tầng hầm nhà mình vào tháng 1
 
 Đám đông im lặng theo dõi. Sau mỗi lượt, vệt cát lại lệch đi một chút. Mặt phẳng dao động của con lắc đang **từ từ xoay**, khoảng **11 độ mỗi giờ**, dù không ai đẩy nó sang bên.
 
+<!-- auto-img -->
+<figure><img src="/images/con-lac-foucault-thi-nghiem-cho-ta-tan-mat-thay-trai-dat-dang-quay/2.jpg" alt="Top assembly of foucault pendulum in the stairwell of the Development Office Building (DEV) at the University of Texas at Austin." loading="lazy" /><figcaption>Top assembly of foucault pendulum in the stairwell of the Development Office Building (DEV) at the University of Texas at Austin. <span class="credit">Ảnh: Spheroidite / <a href="https://commons.wikimedia.org/wiki/File:Foucault_pendulum_utexas_top.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Con lắc không xoay, sàn nhà mới xoay
 
 Khi đung đưa, con lắc có xu hướng giữ nguyên **mặt phẳng dao động**. Không có lực nào đẩy ngang thì nó không tự đổi hướng.
@@ -35,6 +61,10 @@ Khi đung đưa, con lắc có xu hướng giữ nguyên **mặt phẳng dao đ�
 Hãy tưởng tượng bạn đặt con lắc ngay trên **Bắc Cực**. Con lắc cứ đung đưa theo một mặt phẳng cố định so với các vì sao, còn mặt đất bên dưới quay trọn một vòng trong gần 24 giờ. Người đứng trên băng sẽ tưởng con lắc xoay, trong khi chính họ mới là người đang quay.
 
 Năm **2001**, một nhóm nhà khoa học trú đông tại **Nam Cực** đã treo con lắc dài 33 mét trong cầu thang của trạm nghiên cứu và xác nhận: mặt phẳng dao động quay hết một vòng trong khoảng **24 giờ**.
+
+<!-- auto-img -->
+<figure><img src="/images/con-lac-foucault-thi-nghiem-cho-ta-tan-mat-thay-trai-dat-dang-quay/3.jpg" alt="Foucault pendulum in Osaka University" loading="lazy" /><figcaption>Foucault pendulum in Osaka University. <span class="credit">Ảnh: Tengo las llaves / <a href="https://commons.wikimedia.org/wiki/File:Foucault_pendulum_in_Osaka_University,_03.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Tùy nơi mà nhanh hay chậm
 

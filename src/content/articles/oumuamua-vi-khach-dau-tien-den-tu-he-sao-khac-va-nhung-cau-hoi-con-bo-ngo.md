@@ -1,23 +1,31 @@
 ---
 title: "ʻOumuamua: vị khách đầu tiên đến từ hệ sao khác và những câu hỏi còn bỏ ngỏ"
-description: "Tháng 10/2017, một vật thể lạ lao qua Hệ Mặt Trời rồi đi mãi. Đó là vị khách liên sao đầu tiên từng được con người phát hiện."
+description: Tháng 10/2017, một vật thể lạ lao qua Hệ Mặt Trời rồi đi mãi. Đó là vị khách liên sao đầu tiên từng được con người phát hiện.
 date: 2027-01-03
 category: vu-tru
-imageQuery: "Oumuamua"
+imageQuery: Oumuamua
 tags:
-  - "thiên văn"
-  - "Hệ Mặt Trời"
-  - "sao chổi"
-  - "kỷ lục"
+  - thiên văn
+  - Hệ Mặt Trời
+  - sao chổi
+  - kỷ lục
 sources:
-  - name: "Wikipedia (English) – 1I/ʻOumuamua"
-    url: "https://en.wikipedia.org/wiki/1I/%CA%BBOumuamua"
-  - name: "Wikipedia (English) – Interstellar object"
-    url: "https://en.wikipedia.org/wiki/Interstellar_object"
-  - name: "Wikipedia (English) – 2I/Borisov"
-    url: "https://en.wikipedia.org/wiki/2I/Borisov"
-  - name: "Wikipedia (English) – 3I/ATLAS"
-    url: "https://en.wikipedia.org/wiki/3I/ATLAS"
+  - name: Wikipedia (English) – 1I/ʻOumuamua
+    url: https://en.wikipedia.org/wiki/1I/%CA%BBOumuamua
+  - name: Wikipedia (English) – Interstellar object
+    url: https://en.wikipedia.org/wiki/Interstellar_object
+  - name: Wikipedia (English) – 2I/Borisov
+    url: https://en.wikipedia.org/wiki/2I/Borisov
+  - name: Wikipedia (English) – 3I/ATLAS
+    url: https://en.wikipedia.org/wiki/3I/ATLAS
+images:
+  - src: /images/oumuamua-vi-khach-dau-tien-den-tu-he-sao-khac-va-nhung-cau-hoi-con-bo-ngo/1.jpg
+    alt: "'Oumuamua Races Toward Outskirts of Solar System (Artist's Concept)"
+    author: NASA/ESA/STScI
+    license: Public domain (NASA)
+    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
+    source: NASA Image Library
+    sourceUrl: https://images.nasa.gov/details/PIA22357
 ---
 
 Ngày **19 tháng 10 năm 2017**, kính thiên văn **Pan-STARRS 1** ở Hawaii ghi được một chấm sáng mờ đang chạy nhanh khác thường. Khi tính quỹ đạo, các nhà thiên văn nhận ra điều chưa từng thấy: vật thể này **không thuộc về Hệ Mặt Trời**.
