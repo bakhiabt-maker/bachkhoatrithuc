@@ -17,26 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Bloop
 images:
   - src: /images/point-nemo-noi-co-doc-nhat-dai-duong-gan-phi-hanh-gia-hon-gan-con-nguoi/1.jpg
-    alt: Motu Nui, with the smaller Motu Iti and the sea stack of Motu Kao Kao, taken from Orongo on the Rano Kau volcano on Easter Island
+    alt: Motu Nui (đảo lớn nhất trong ảnh), một trong ba mảnh đất gần Point Nemo nhất
     author: TravelingOtter
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Motu_Nui_Islet_-_Easter_Island_(5956399066).jpg
   - src: /images/point-nemo-noi-co-doc-nhat-dai-duong-gan-phi-hanh-gia-hon-gan-con-nguoi/2.jpg
-    alt: "This is a photo of a national monument in Chile:"
+    alt: Đảo Motu Nui giữa Thái Bình Dương, nhìn từ đảo Phục Sinh
     author: Gonzalezavila
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Vista_Motu_Nui,_Motu_Iti_y_Motu_Kau_Kau_desde_Orongo.JPG
-  - src: /images/point-nemo-noi-co-doc-nhat-dai-duong-gan-phi-hanh-gia-hon-gan-con-nguoi/3.jpg
-    alt: Motu islets (Motu Nui, Motu Iti, and Motu Kao Kao).
-    author: LBM1948
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Motu_Nui_1.jpg
 ---
 
 Nếu muốn trốn khỏi tất cả mọi người trên Trái Đất, bạn nên đi đâu? Câu trả lời của địa lý học là một điểm không có gì ngoài nước, nằm giữa Nam Thái Bình Dương, mang tên **Point Nemo** (điểm Nemo).
@@ -52,8 +45,9 @@ Point Nemo nằm ở khoảng **48°52,6′ vĩ Nam, 123°23,6′ kinh Tây**. T
 Để dễ hình dung, khoảng cách ấy dài hơn quãng đường bộ từ Hà Nội vào Cà Mau. Đi về hướng nào bạn cũng phải vượt chừng đó mới chạm được đất, mà đó lại là những hòn đảo không có người ở.
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/point-nemo-noi-co-doc-nhat-dai-duong-gan-phi-hanh-gia-hon-gan-con-nguoi/2.jpg" alt="This is a photo of a national monument in Chile:" loading="lazy" /><figcaption>This is a photo of a national monument in Chile:. <span class="credit">Ảnh: Gonzalezavila / <a href="https://commons.wikimedia.org/wiki/File:Vista_Motu_Nui,_Motu_Iti_y_Motu_Kau_Kau_desde_Orongo.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/point-nemo-noi-co-doc-nhat-dai-duong-gan-phi-hanh-gia-hon-gan-con-nguoi/2.jpg" alt="Đảo Motu Nui giữa Thái Bình Dương, nhìn từ đảo Phục Sinh" loading="lazy" /><figcaption>Đảo Motu Nui giữa Thái Bình Dương, nhìn từ đảo Phục Sinh. <span class="credit">Ảnh: Gonzalezavila / <a href="https://commons.wikimedia.org/wiki/File:Vista_Motu_Nui,_Motu_Iti_y_Motu_Kau_Kau_desde_Orongo.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Người tìm ra nó chưa từng đến đó
@@ -63,9 +57,6 @@ Point Nemo không do một nhà thám hiểm phát hiện. Năm **1992**, kỹ s
 Cái tên lấy từ **thuyền trưởng Nemo** trong tiểu thuyết *Hai vạn dặm dưới đáy biển* của Jules Verne. Trong tiếng Latinh, *nemo* có nghĩa là "**không ai cả**", rất hợp với một nơi chẳng có ai.
 
 
-<!-- auto-img -->
-<figure><img src="/images/point-nemo-noi-co-doc-nhat-dai-duong-gan-phi-hanh-gia-hon-gan-con-nguoi/3.jpg" alt="Motu islets (Motu Nui, Motu Iti, and Motu Kao Kao)." loading="lazy" /><figcaption>Motu islets (Motu Nui, Motu Iti, and Motu Kao Kao). <span class="credit">Ảnh: LBM1948 / <a href="https://commons.wikimedia.org/wiki/File:Motu_Nui_1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Hàng xóm gần nhất ở trên trời
 

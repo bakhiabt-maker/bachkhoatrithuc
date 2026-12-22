@@ -18,26 +18,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Alcohol_intoxication
 images:
   - src: /images/vi-sao-uong-ruou-bia-hom-sau-lai-nhuc-dau-non-nao-meo-nao-that-meo-nao-sai/1.jpg
-    alt: Multiple crystal wine glass array
+    alt: Những hàng ly rượu vang úp ngược trên quầy
     author: Jorge Royan
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Amsterdam_-_Glass_array_-_0429.jpg
   - src: /images/vi-sao-uong-ruou-bia-hom-sau-lai-nhuc-dau-non-nao-meo-nao-that-meo-nao-sai/2.jpg
-    alt: Diese Weingläser mit geschliffenem Dekor stammen aus dem zweiten Drittel des 20.
+    alt: Ba chiếc ly pha lê uống rượu vang
     author: Medvedev
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Stemmed_Glass_with_Cut_Decoration_02.jpg
-  - src: /images/vi-sao-uong-ruou-bia-hom-sau-lai-nhuc-dau-non-nao-meo-nao-that-meo-nao-sai/3.jpg
-    alt: Cava, Penedes, art, Celler
-    author: Àngela Llop
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Ampolles_de_cava_rosat,_Vilarnau..jpg
 ---
 
 Sau một bữa tiệc tất niên vui vẻ, nhiều người thức dậy với cái đầu nặng trịch, miệng khô khốc, bụng cồn cào và chỉ muốn nằm im. Cảm giác đó gọi là **nôn nao sau khi uống rượu** (tiếng Anh là *hangover*). Điều gì đã xảy ra trong cơ thể?
@@ -48,8 +41,9 @@ Nghe có vẻ ngược đời, nhưng cơn nôn nao **nặng nhất khi nồng �
 
 Các dấu hiệu hay gặp là nhức đầu, khát, mệt mỏi, buồn nôn, chóng mặt, nhạy cảm với ánh sáng và tiếng ồn, cáu gắt, khó tập trung.
 
+
 <!-- auto-img -->
-<figure><img src="/images/vi-sao-uong-ruou-bia-hom-sau-lai-nhuc-dau-non-nao-meo-nao-that-meo-nao-sai/2.jpg" alt="Diese Weingläser mit geschliffenem Dekor stammen aus dem zweiten Drittel des 20." loading="lazy" /><figcaption>Diese Weingläser mit geschliffenem Dekor stammen aus dem zweiten Drittel des 20. <span class="credit">Ảnh: Medvedev / <a href="https://commons.wikimedia.org/wiki/File:Stemmed_Glass_with_Cut_Decoration_02.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/vi-sao-uong-ruou-bia-hom-sau-lai-nhuc-dau-non-nao-meo-nao-that-meo-nao-sai/2.jpg" alt="Ba chiếc ly pha lê uống rượu vang" loading="lazy" /><figcaption>Ba chiếc ly pha lê uống rượu vang. <span class="credit">Ảnh: Medvedev / <a href="https://commons.wikimedia.org/wiki/File:Stemmed_Glass_with_Cut_Decoration_02.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nhiều nguyên nhân cùng lúc
@@ -62,9 +56,6 @@ Khoa học chưa hiểu hết về nôn nao, nhưng có vài yếu tố chính:
 - **Kích ứng dạ dày:** Rượu làm dạ dày tiết nhiều axit, gây cồn cào và buồn nôn.
 - **Phản ứng viêm:** Hệ miễn dịch bị kích thích, tạo cảm giác uể oải giống khi sắp ốm.
 
-<!-- auto-img -->
-<figure><img src="/images/vi-sao-uong-ruou-bia-hom-sau-lai-nhuc-dau-non-nao-meo-nao-that-meo-nao-sai/3.jpg" alt="Cava, Penedes, art, Celler" loading="lazy" /><figcaption>Cava, Penedes, art, Celler. <span class="credit">Ảnh: Àngela Llop / <a href="https://commons.wikimedia.org/wiki/File:Ampolles_de_cava_rosat,_Vilarnau..jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao có người đỏ mặt, có người không?
 
