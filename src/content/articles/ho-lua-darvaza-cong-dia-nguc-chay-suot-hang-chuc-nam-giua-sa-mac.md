@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/George_Kourounis
 images:
   - src: /images/ho-lua-darvaza-cong-dia-nguc-chay-suot-hang-chuc-nam-giua-sa-mac/1.jpg
-    alt: The Door to Hell , a burning natural gas field in Derweze, Turkmenistan.
+    alt: Hố lửa Darvaza rực cháy lúc chạng vạng ở sa mạc Karakum, Turkmenistan
     author: Tormod Sandtorv
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Darvasa_gas_crater_panorama.jpg
   - src: /images/ho-lua-darvaza-cong-dia-nguc-chay-suot-hang-chuc-nam-giua-sa-mac/2.jpg
-    alt: Darvaza gas crater, Jähennem derwezesi, Door to Hell, Gates of Hell, Derweze, Turkmenistan, a gas crater burning since 1971
+    alt: Những ngọn lửa khí đốt cháy dưới vách hố Darvaza
     author: Benjamin Goetzinger
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Darvaza_gas_crater,_J%C3%A4hennem_derwezesi,_Door_to_Hell,_Gates_of_Hell,_Derweze,_Turkmenistan.jpg
   - src: /images/ho-lua-darvaza-cong-dia-nguc-chay-suot-hang-chuc-nam-giua-sa-mac/3.jpg
-    alt: Helvetesporten, Derwezekratern 2015.
+    alt: Hố Darvaza nhìn từ xa giữa sa mạc, bên cạnh là các lều trại của du khách
     author: Bjørn Christian Tørrissen
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -47,8 +47,9 @@ Hố nằm gần làng **Derweze**, cách thủ đô Ashgabat khoảng **260 km*
 
 Turkmenistan là một trong những quốc gia có trữ lượng khí đốt lớn nhất thế giới, và vùng Karakum nằm trên nhiều mỏ khí. Vì vậy, các hố sụt có khí thoát ra ở đây không phải chuyện hiếm. Nhưng Darvaza là hố duy nhất cháy dữ dội và lâu đến vậy.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ho-lua-darvaza-cong-dia-nguc-chay-suot-hang-chuc-nam-giua-sa-mac/2.jpg" alt="Darvaza gas crater, Jähennem derwezesi, Door to Hell, Gates of Hell, Derweze, Turkmenistan, a gas crater burning since 1971" loading="lazy" /><figcaption>Darvaza gas crater, Jähennem derwezesi, Door to Hell, Gates of Hell, Derweze, Turkmenistan, a gas crater burning since 1971. <span class="credit">Ảnh: Benjamin Goetzinger / <a href="https://commons.wikimedia.org/wiki/File:Darvaza_gas_crater,_J%C3%A4hennem_derwezesi,_Door_to_Hell,_Gates_of_Hell,_Derweze,_Turkmenistan.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/ho-lua-darvaza-cong-dia-nguc-chay-suot-hang-chuc-nam-giua-sa-mac/2.jpg" alt="Những ngọn lửa khí đốt cháy dưới vách hố Darvaza" loading="lazy" /><figcaption>Những ngọn lửa khí đốt cháy dưới vách hố Darvaza. <span class="credit">Ảnh: Benjamin Goetzinger / <a href="https://commons.wikimedia.org/wiki/File:Darvaza_gas_crater,_J%C3%A4hennem_derwezesi,_Door_to_Hell,_Gates_of_Hell,_Derweze,_Turkmenistan.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nguồn gốc vẫn còn bí ẩn
@@ -57,8 +58,9 @@ Câu chuyện phổ biến nhất kể rằng năm **1971**, các kỹ sư Liên
 
 Tuy nhiên, không có tài liệu chính thức nào xác nhận câu chuyện này. Một số nhà địa chất Turkmenistan cho rằng hố sụt xuất hiện từ **những năm 1960** và chỉ bị đốt vào **những năm 1980**. Đến nay, thời điểm và lý do chính xác khiến hố bốc cháy vẫn là một câu hỏi mở.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ho-lua-darvaza-cong-dia-nguc-chay-suot-hang-chuc-nam-giua-sa-mac/3.jpg" alt="Helvetesporten, Derwezekratern 2015." loading="lazy" /><figcaption>Helvetesporten, Derwezekratern 2015. <span class="credit">Ảnh: Bjørn Christian Tørrissen / <a href="https://commons.wikimedia.org/wiki/File:Derweze_-Surroundings-_Darvaza_gas_crater_-_2015.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/ho-lua-darvaza-cong-dia-nguc-chay-suot-hang-chuc-nam-giua-sa-mac/3.jpg" alt="Hố Darvaza nhìn từ xa giữa sa mạc, bên cạnh là các lều trại của du khách" loading="lazy" /><figcaption>Hố Darvaza nhìn từ xa giữa sa mạc, bên cạnh là các lều trại của du khách. <span class="credit">Ảnh: Bjørn Christian Tørrissen / <a href="https://commons.wikimedia.org/wiki/File:Derweze_-Surroundings-_Darvaza_gas_crater_-_2015.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Người đầu tiên xuống đáy hố
