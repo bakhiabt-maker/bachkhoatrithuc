@@ -1,20 +1,42 @@
 ---
 title: "Point Nemo: nơi cô độc nhất đại dương, gần phi hành gia hơn gần con người"
-description: "Point Nemo cách mảnh đất gần nhất khoảng 2.688 km. Có lúc người ở gần nơi này nhất lại là phi hành gia bay ngang phía trên."
+description: Point Nemo cách mảnh đất gần nhất khoảng 2.688 km. Có lúc người ở gần nơi này nhất lại là phi hành gia bay ngang phía trên.
 date: 2026-12-31
 category: kham-pha
-imageQuery: "Pacific Ocean"
+imageQuery: Pacific Ocean
 tags:
-  - "đại dương"
-  - "kỷ lục"
-  - "định hướng"
+  - đại dương
+  - kỷ lục
+  - định hướng
 sources:
-  - name: "Wikipedia (English) – Pole of inaccessibility"
-    url: "https://en.wikipedia.org/wiki/Pole_of_inaccessibility"
-  - name: "Wikipedia (English) – Spacecraft cemetery"
-    url: "https://en.wikipedia.org/wiki/Spacecraft_cemetery"
-  - name: "Wikipedia (English) – Bloop"
-    url: "https://en.wikipedia.org/wiki/Bloop"
+  - name: Wikipedia (English) – Pole of inaccessibility
+    url: https://en.wikipedia.org/wiki/Pole_of_inaccessibility
+  - name: Wikipedia (English) – Spacecraft cemetery
+    url: https://en.wikipedia.org/wiki/Spacecraft_cemetery
+  - name: Wikipedia (English) – Bloop
+    url: https://en.wikipedia.org/wiki/Bloop
+images:
+  - src: /images/point-nemo-noi-co-doc-nhat-dai-duong-gan-phi-hanh-gia-hon-gan-con-nguoi/1.jpg
+    alt: DSC_2035
+    author: Bill Abbott
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Someone%27s_home_w_runway..._(7996410284).jpg
+  - src: /images/point-nemo-noi-co-doc-nhat-dai-duong-gan-phi-hanh-gia-hon-gan-con-nguoi/2.jpg
+    alt: Globe with 12:00 displayed in the middle of the Pacific ocean
+    author: Alan Myers from London Town, United Kingdom
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:12_00_az_(5367501395).jpg
+  - src: /images/point-nemo-noi-co-doc-nhat-dai-duong-gan-phi-hanh-gia-hon-gan-con-nguoi/3.jpg
+    alt: Leaving Jaco Beach
+    author: micah420
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Costa_Rica_May_2016_IMG_20160505_172821785.jpg
 ---
 
 Nếu muốn trốn khỏi tất cả mọi người trên Trái Đất, bạn nên đi đâu? Câu trả lời của địa lý học là một điểm không có gì ngoài nước, nằm giữa Nam Thái Bình Dương, mang tên **Point Nemo** (điểm Nemo).
@@ -29,11 +51,19 @@ Point Nemo nằm ở khoảng **48°52,6′ vĩ Nam, 123°23,6′ kinh Tây**. T
 
 Để dễ hình dung, khoảng cách ấy dài hơn quãng đường bộ từ Hà Nội vào Cà Mau. Đi về hướng nào bạn cũng phải vượt chừng đó mới chạm được đất, mà đó lại là những hòn đảo không có người ở.
 
+<!-- auto-img -->
+<figure><img src="/images/point-nemo-noi-co-doc-nhat-dai-duong-gan-phi-hanh-gia-hon-gan-con-nguoi/2.jpg" alt="Globe with 12:00 displayed in the middle of the Pacific ocean" loading="lazy" /><figcaption>Globe with 12:00 displayed in the middle of the Pacific ocean. <span class="credit">Ảnh: Alan Myers from London Town, United Kingdom / <a href="https://commons.wikimedia.org/wiki/File:12_00_az_(5367501395).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Người tìm ra nó chưa từng đến đó
 
 Point Nemo không do một nhà thám hiểm phát hiện. Năm **1992**, kỹ sư trắc địa người Canada gốc Croatia **Hrvoje Lukatela** đã tìm ra nó bằng **máy tính**. Ông viết chương trình tính điểm cách đều những bờ biển xa nhất, có xét đến hình dạng hơi dẹt của Trái Đất.
 
 Cái tên lấy từ **thuyền trưởng Nemo** trong tiểu thuyết *Hai vạn dặm dưới đáy biển* của Jules Verne. Trong tiếng Latinh, *nemo* có nghĩa là "**không ai cả**", rất hợp với một nơi chẳng có ai.
+
+<!-- auto-img -->
+<figure><img src="/images/point-nemo-noi-co-doc-nhat-dai-duong-gan-phi-hanh-gia-hon-gan-con-nguoi/3.jpg" alt="Leaving Jaco Beach" loading="lazy" /><figcaption>Leaving Jaco Beach. <span class="credit">Ảnh: micah420 / <a href="https://commons.wikimedia.org/wiki/File:Costa_Rica_May_2016_IMG_20160505_172821785.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Hàng xóm gần nhất ở trên trời
 

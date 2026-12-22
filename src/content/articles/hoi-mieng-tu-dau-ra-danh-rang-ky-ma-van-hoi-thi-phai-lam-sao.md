@@ -1,21 +1,42 @@
 ---
-title: "Hôi miệng từ đâu ra? Đánh răng kỹ mà vẫn hôi thì phải làm sao?"
-description: "Khoảng 80–90% trường hợp hôi miệng bắt nguồn ngay trong khoang miệng, nhất là mặt lưỡi. Biết đúng nguyên nhân sẽ dễ xử lý hơn nhiều."
+title: Hôi miệng từ đâu ra? Đánh răng kỹ mà vẫn hôi thì phải làm sao?
+description: Khoảng 80–90% trường hợp hôi miệng bắt nguồn ngay trong khoang miệng, nhất là mặt lưỡi. Biết đúng nguyên nhân sẽ dễ xử lý hơn nhiều.
 date: 2027-01-02
 category: suc-khoe
-imageQuery: "Tongue cleaners"
+imageQuery: Tongue cleaners
 tags:
-  - "cơ thể người"
-  - "vi khuẩn"
-  - "sức khỏe"
-  - "hỏi đáp vì sao"
+  - cơ thể người
+  - vi khuẩn
+  - sức khỏe
+  - hỏi đáp vì sao
 sources:
-  - name: "Wikipedia (English) – Bad breath"
-    url: "https://en.wikipedia.org/wiki/Bad_breath"
-  - name: "Wikipedia (English) – Tongue cleaner"
-    url: "https://en.wikipedia.org/wiki/Tongue_cleaner"
-  - name: "Wikipedia (English) – Volatile sulfur compounds"
-    url: "https://en.wikipedia.org/wiki/Volatile_sulfur_compounds"
+  - name: Wikipedia (English) – Bad breath
+    url: https://en.wikipedia.org/wiki/Bad_breath
+  - name: Wikipedia (English) – Tongue cleaner
+    url: https://en.wikipedia.org/wiki/Tongue_cleaner
+  - name: Wikipedia (English) – Volatile sulfur compounds
+    url: https://en.wikipedia.org/wiki/Volatile_sulfur_compounds
+images:
+  - src: /images/hoi-mieng-tu-dau-ra-danh-rang-ky-ma-van-hoi-thi-phai-lam-sao/1.jpg
+    alt: Tongue scrapers were used to remove the furry deposits on the tongue.
+    author: Không rõ
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Silver_tongue_scraper,_Europe,_1701-1900_Wellcome_L0058749.jpg
+  - src: /images/hoi-mieng-tu-dau-ra-danh-rang-ky-ma-van-hoi-thi-phai-lam-sao/2.jpg
+    alt: Example of a Tongue Cleaner
+    author: Enva
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Wooshy_tongue_cleaner.jpg
+  - src: /images/hoi-mieng-tu-dau-ra-danh-rang-ky-ma-van-hoi-thi-phai-lam-sao/3.jpg
+    alt: Tongue cleaner
+    author: Mattes
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Tongue_cleaner.JPG
 ---
 
 Hôi miệng là chuyện khiến nhiều người mất tự tin mà lại ngại hỏi. Điều đáng mừng là phần lớn trường hợp không phải do bệnh nặng và có thể cải thiện ngay tại nhà, miễn là tìm đúng chỗ phát sinh.
@@ -29,11 +50,19 @@ Trong miệng có hàng trăm loài vi khuẩn. Những loài **không cần oxy
 - **Hydro sulfua**, có mùi trứng thối.
 - **Methyl mercaptan**, có mùi như bắp cải thối.
 
+<!-- auto-img -->
+<figure><img src="/images/hoi-mieng-tu-dau-ra-danh-rang-ky-ma-van-hoi-thi-phai-lam-sao/2.jpg" alt="Example of a Tongue Cleaner" loading="lazy" /><figcaption>Example of a Tongue Cleaner. <span class="credit">Ảnh: Enva / <a href="https://commons.wikimedia.org/wiki/File:Wooshy_tongue_cleaner.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Lưỡi là nơi bị bỏ quên
 
 Đánh răng rất kỹ mà vẫn hôi? Hãy nhìn **mặt lưỡi**, nhất là phần phía sau. Bề mặt lưỡi có vô số gai nhỏ như tấm thảm, giữ lại vụn thức ăn và vi khuẩn thành một lớp trắng hoặc vàng. Trong một nghiên cứu trên 2.000 bệnh nhân ở Bỉ, riêng **lớp phủ trên lưỡi** đã giải thích khoảng **43%** số ca.
 
 Các nguyên nhân tại chỗ khác gồm **viêm nướu, viêm nha chu, sâu răng**, thức ăn giắt kẽ, răng giả không được vệ sinh, và **sỏi amiđan**, những cục trắng nhỏ có mùi rất nặng nằm trong khe amiđan.
+
+<!-- auto-img -->
+<figure><img src="/images/hoi-mieng-tu-dau-ra-danh-rang-ky-ma-van-hoi-thi-phai-lam-sao/3.jpg" alt="Tongue cleaner" loading="lazy" /><figcaption>Tongue cleaner. <span class="credit">Ảnh: Mattes / <a href="https://commons.wikimedia.org/wiki/File:Tongue_cleaner.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Vì sao sáng dậy ai cũng hôi?
 

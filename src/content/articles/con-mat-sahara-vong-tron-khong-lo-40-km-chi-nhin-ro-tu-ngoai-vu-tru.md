@@ -1,21 +1,42 @@
 ---
 title: "Con mắt Sahara: vòng tròn khổng lồ 40 km chỉ nhìn rõ từ ngoài vũ trụ"
-description: "Cấu trúc Richat ở Mauritania giống con mắt giữa sa mạc. Nó không phải hố thiên thạch, mà là một vòm đá bị bào mòn suốt hàng chục triệu năm."
+description: Cấu trúc Richat ở Mauritania giống con mắt giữa sa mạc. Nó không phải hố thiên thạch, mà là một vòm đá bị bào mòn suốt hàng chục triệu năm.
 date: 2027-01-02
 category: trai-dat
-imageQuery: "Richat Structure"
+imageQuery: Richat Structure
 tags:
-  - "địa chất"
-  - "sa mạc"
-  - "khảo cổ"
-  - "kỷ lục"
+  - địa chất
+  - sa mạc
+  - khảo cổ
+  - kỷ lục
 sources:
-  - name: "Wikipedia (English) – Richat Structure"
-    url: "https://en.wikipedia.org/wiki/Richat_Structure"
-  - name: "Wikipedia (English) – Ouadane"
-    url: "https://en.wikipedia.org/wiki/Ouadane"
-  - name: "Wikipedia (English) – Acheulean"
-    url: "https://en.wikipedia.org/wiki/Acheulean"
+  - name: Wikipedia (English) – Richat Structure
+    url: https://en.wikipedia.org/wiki/Richat_Structure
+  - name: Wikipedia (English) – Ouadane
+    url: https://en.wikipedia.org/wiki/Ouadane
+  - name: Wikipedia (English) – Acheulean
+    url: https://en.wikipedia.org/wiki/Acheulean
+images:
+  - src: /images/con-mat-sahara-vong-tron-khong-lo-40-km-chi-nhin-ro-tu-ngoai-vu-tru/1.jpg
+    alt: "PIA04963: Richat Structure, Mauritania - This prominent circular feature, known as the Richat Structure, in the Sahara desert of Mauritania"
+    author: NASA/JPL/NIMA
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Richat_Structure_-_SRTM.jpg
+  - src: /images/con-mat-sahara-vong-tron-khong-lo-40-km-chi-nhin-ro-tu-ngoai-vu-tru/2.jpg
+    alt: Guelb er Richât, Mauritania
+    author: Clemens Schmillen
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:RichatStructure.jpg
+  - src: /images/con-mat-sahara-vong-tron-khong-lo-40-km-chi-nhin-ro-tu-ngoai-vu-tru/3.png
+    alt: Topographic map of the Richat Structure, Mauritania, Northwest Africa created using hillshaded 30 m SRTM data.
+    author: Diamonddavej
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Richat_Structure.png
 ---
 
 Nhìn từ trạm vũ trụ, giữa sa mạc Sahara mênh mông hiện lên một "con mắt" xanh xám với nhiều vòng tròn lồng vào nhau, như đang nhìn thẳng lên trời. Đó là **cấu trúc Richat** ở **Mauritania**, thường được gọi là **Con mắt Sahara**.
@@ -26,11 +47,19 @@ Cấu trúc này rộng khoảng **40 km**, gần bằng quãng đường từ t
 
 Từ khi con người bay vào vũ trụ, Richat trở thành **cột mốc quen thuộc của phi hành gia**, vì nó nổi bật hẳn giữa vùng cát đơn điệu.
 
+<!-- auto-img -->
+<figure><img src="/images/con-mat-sahara-vong-tron-khong-lo-40-km-chi-nhin-ro-tu-ngoai-vu-tru/2.jpg" alt="Guelb er Richât, Mauritania" loading="lazy" /><figcaption>Guelb er Richât, Mauritania. <span class="credit">Ảnh: Clemens Schmillen / <a href="https://commons.wikimedia.org/wiki/File:RichatStructure.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Không phải hố thiên thạch
 
 Với hình dáng ấy, ban đầu các nhà khoa học nghĩ ngay tới một **hố va chạm thiên thạch**. Nhưng khi khảo sát kỹ, họ không tìm thấy bằng chứng cần có, như những tinh thể thạch anh bị biến dạng do cú sốc hay lớp đá nóng chảy vì va chạm.
 
 Trung tâm của hố thiên thạch thường là nơi đất đá bị xáo trộn dữ dội. Ở Richat thì các lớp đá vẫn xếp khá gọn gàng, nghiêng đều từ tâm ra ngoài.
+
+<!-- auto-img -->
+<figure><img src="/images/con-mat-sahara-vong-tron-khong-lo-40-km-chi-nhin-ro-tu-ngoai-vu-tru/3.png" alt="Topographic map of the Richat Structure, Mauritania, Northwest Africa created using hillshaded 30 m SRTM data." loading="lazy" /><figcaption>Topographic map of the Richat Structure, Mauritania, Northwest Africa created using hillshaded 30 m SRTM data. <span class="credit">Ảnh: Diamonddavej / <a href="https://commons.wikimedia.org/wiki/File:Richat_Structure.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Chiếc vòm bị cắt ngang
 
