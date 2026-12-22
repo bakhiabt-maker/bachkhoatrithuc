@@ -152,6 +152,107 @@ add(id="mm-l1223", ch="mo-mang", kind="long", date="2026-12-23", time="21:00", s
  ("2016", "Năm 2016, Panama mở thêm các âu tàu mới lớn hơn, có bể chứa để tái sử dụng một phần nước, cho những tàu container khổng lồ đi qua.", "Năm hai nghìn không trăm mười sáu, Pa-na-ma mở thêm các âu tàu mới lớn hơn, có bể chứa để tái sử dụng một phần nước, cho những tàu công-te-nơ khổng lồ đi qua."),
  ("BÀI HỌC", "Bài học từ Panama: người Pháp thua vì muỗi và vì một thiết kế không hợp địa hình. Hiểu đúng vấn đề quan trọng không kém sức người. Bạn muốn Mở Mang kể về công trình nào tiếp theo? Hãy để lại bình luận nhé.", "Bài học từ Pa-na-ma: người Pháp thua vì muỗi và vì một thiết kế không hợp địa hình. Hiểu đúng vấn đề quan trọng không kém sức người. Bạn muốn Mở Mang kể về công trình nào tiếp theo? Hãy để lại bình luận nhé."),
  ])
+add(id="hd-s1224", ch="hieu-doi", kind="short", date="2026-12-24", time="06:30", slug="quy-tac-10-10-10",
+ hook="Phân vân khó quyết?\nThử 10-10-10",
+ ytitle="Phân vân không biết chọn gì? Hỏi 3 câu này là ra 🤔 #shorts",
+ ydesc="Quy tắc 10-10-10: mình sẽ thấy thế nào sau 10 phút, 10 tháng và 10 năm? Cách đơn giản để tách cảm xúc nhất thời khỏi hệ quả lâu dài.\nNguồn tham khảo: Suzy Welch, 10-10-10: A Life-Transforming Idea (2009).",
+ items=[
+ ("10-10-10", "Phân vân trước một quyết định? Hãy thử quy tắc 10-10-10 của nhà báo Mỹ Suzy Welch.", "Phân vân trước một quyết định? Hãy thử quy tắc mười, mười, mười của nhà báo Mỹ Xu-di Oen-sơ."),
+ ("10 PHÚT", "Câu hỏi thứ nhất: 10 phút nữa, mình sẽ cảm thấy thế nào về lựa chọn này?", "Câu hỏi thứ nhất: mười phút nữa, mình sẽ cảm thấy thế nào về lựa chọn này?"),
+ ("10 THÁNG", "Câu thứ hai: 10 tháng nữa, chuyện này còn quan trọng không?", "Câu thứ hai: mười tháng nữa, chuyện này còn quan trọng không?"),
+ ("10 NĂM", "Câu thứ ba: 10 năm nữa, mình có tiếc vì đã làm, hay tiếc vì đã không làm?", "Câu thứ ba: mười năm nữa, mình có tiếc vì đã làm, hay tiếc vì đã không làm?"),
+ ("VÍ DỤ", "Mua điện thoại mới bằng trả góp: 10 phút thì vui, 10 tháng có khi vẫn đang trả nợ, 10 năm thì chẳng ai nhớ.", "Ví dụ mua điện thoại mới bằng trả góp: mười phút thì vui, mười tháng có khi vẫn đang trả nợ, mười năm thì chẳng ai nhớ."),
+ ("TỈNH TÁO", "Ba câu hỏi giúp tách cảm xúc nhất thời khỏi hệ quả lâu dài, để quyết định tỉnh táo hơn.", None),
+ ])
+
+add(id="hd-s1225", ch="hieu-doi", kind="short", date="2026-12-25", time="06:30", slug="quy-tac-20-20-20",
+ hook="Mỏi mắt vì màn hình?\nThử 20-20-20",
+ ytitle="Nhìn màn hình cả ngày mà mắt không mỏi: mẹo 20-20-20 👀 #shorts",
+ ydesc="Cứ 20 phút nhìn màn hình, hãy nhìn xa khoảng 6 mét trong 20 giây. Nhớ chớp mắt thường xuyên.\nNguồn tham khảo: American Academy of Ophthalmology, Computers, Digital Devices and Eye Strain.",
+ items=[
+ ("20-20-20", "Nhìn màn hình cả ngày mà mắt mỏi, khô, nhức? Thử quy tắc 20-20-20 mà bác sĩ nhãn khoa hay khuyên.", "Nhìn màn hình cả ngày mà mắt mỏi, khô, nhức? Thử quy tắc hai mươi, hai mươi, hai mươi mà bác sĩ nhãn khoa hay khuyên."),
+ ("20 PHÚT", "Cứ mỗi 20 phút nhìn màn hình máy tính hay điện thoại...", "Cứ mỗi hai mươi phút nhìn màn hình máy tính hay điện thoại..."),
+ ("6 MÉT", "...hãy nhìn một vật ở xa khoảng 6 mét...", "...hãy nhìn một vật ở xa khoảng sáu mét..."),
+ ("20 GIÂY", "...trong ít nhất 20 giây. Cơ điều tiết của mắt nhờ đó được thả lỏng.", "...trong ít nhất hai mươi giây. Cơ điều tiết của mắt nhờ đó được thả lỏng."),
+ ("CHỚP MẮT", "Khi chăm chú nhìn màn hình, ta chớp mắt ít hơn hẳn nên mắt dễ khô. Hãy nhớ chớp mắt chủ động.", None),
+ ("ĐI KHÁM", "Nếu mỏi mắt kéo dài, nhìn mờ hoặc đau đầu thường xuyên, hãy đi khám mắt sớm.", None),
+ ])
+
+add(id="hd-l1225", ch="hieu-doi", kind="long", date="2026-12-25", time="20:00", slug="7-dau-hieu-lua-dao",
+ hook="7 dấu hiệu lừa đảo\nqua điện thoại và mạng",
+ ytitle="7 dấu hiệu lừa đảo qua điện thoại ai cũng phải biết (kẻo mất tiền) | Hiểu Đời",
+ ydesc="Giả danh công an, trúng thưởng phải đóng phí, link lạ, hỏi mã OTP, người quen vay tiền gấp, việc nhẹ lương cao, cài ứng dụng lạ: 7 dấu hiệu để nhận ra lừa đảo và cách xử lý khi lỡ bị lừa.\n\nNguồn tham khảo: khuyến cáo của Bộ Công an và Ngân hàng Nhà nước Việt Nam về phòng chống lừa đảo trực tuyến.",
+ items=[
+ ("LỪA ĐẢO", "Mỗi năm có rất nhiều người mất tiền vì những cuộc gọi và tin nhắn lừa đảo. Kịch bản thay đổi liên tục, nhưng dấu hiệu thì cứ lặp lại. Hôm nay Hiểu Đời điểm 7 dấu hiệu để bạn nhận ra ngay.", "Mỗi năm có rất nhiều người mất tiền vì những cuộc gọi và tin nhắn lừa đảo. Kịch bản thay đổi liên tục, nhưng dấu hiệu thì cứ lặp lại. Hôm nay Hiểu Đời điểm bảy dấu hiệu để bạn nhận ra ngay."),
+ ("DẤU HIỆU 1", "Gọi điện xưng là công an, viện kiểm sát hay tòa án, báo bạn liên quan tới một vụ án và yêu cầu chuyển tiền để xác minh.", "Dấu hiệu một: gọi điện xưng là công an, viện kiểm sát hay tòa án, báo bạn liên quan tới một vụ án và yêu cầu chuyển tiền để xác minh."),
+ ("ÁP LỰC", "Họ dọa bắt, dọa phạt và bắt bạn giữ bí mật. Cơ quan chức năng không làm việc và không yêu cầu chuyển tiền qua điện thoại như vậy.", None),
+ ("DẤU HIỆU 2", "Tin nhắn báo bạn trúng thưởng hay được tặng quà, nhưng phải đóng phí hoặc thuế trước mới nhận được.", "Dấu hiệu hai: tin nhắn báo bạn trúng thưởng hay được tặng quà, nhưng phải đóng phí hoặc thuế trước mới nhận được."),
+ ("DẤU HIỆU 3", "Đường link lạ gửi qua tin nhắn: báo khóa tài khoản ngân hàng, mời cập nhật thông tin, hay hứa hoàn tiền.", "Dấu hiệu ba: đường link lạ gửi qua tin nhắn, báo khóa tài khoản ngân hàng, mời cập nhật thông tin, hay hứa hoàn tiền."),
+ ("TRANG GIẢ", "Trang giả thường có địa chỉ gần giống trang thật, chỉ sai một chữ hoặc thêm dấu gạch ngang. Nhập mật khẩu vào đó là mất tài khoản.", None),
+ ("DẤU HIỆU 4", "Hỏi mã OTP. Ngân hàng không bao giờ hỏi mã OTP qua điện thoại, tin nhắn hay mạng xã hội.", "Dấu hiệu bốn: hỏi mã Ô Tê Pê. Ngân hàng không bao giờ hỏi mã Ô Tê Pê qua điện thoại, tin nhắn hay mạng xã hội."),
+ ("OTP", "Mã OTP là chìa khóa cuối cùng. Ai có nó là có thể rút tiền khỏi tài khoản của bạn.", "Mã Ô Tê Pê là chìa khóa cuối cùng. Ai có nó là có thể rút tiền khỏi tài khoản của bạn."),
+ ("DẤU HIỆU 5", "Người quen nhắn tin vay tiền gấp nhưng không chịu gọi điện, hoặc gọi video rất mờ và rất ngắn. Tài khoản của họ có thể đã bị chiếm.", "Dấu hiệu năm: người quen nhắn tin vay tiền gấp nhưng không chịu gọi điện, hoặc gọi video rất mờ và rất ngắn. Tài khoản của họ có thể đã bị chiếm."),
+ ("GỌI LẠI", "Hãy gọi lại cho người đó bằng số điện thoại bạn đã lưu từ trước để hỏi cho chắc.", None),
+ ("DẤU HIỆU 6", "Việc nhẹ lương cao: thả tim video, đánh giá sản phẩm cũng được trả tiền, rồi được mời nạp tiền để làm nhiệm vụ lớn hơn.", "Dấu hiệu sáu: việc nhẹ lương cao. Thả tim video, đánh giá sản phẩm cũng được trả tiền, rồi được mời nạp tiền để làm nhiệm vụ lớn hơn."),
+ ("BẪY NẠP TIỀN", "Lần đầu họ trả vài chục nghìn để bạn tin. Sau đó số tiền phải nạp tăng dần, và đến lúc muốn rút thì không rút ra được nữa.", None),
+ ("DẤU HIỆU 7", "Yêu cầu cài ứng dụng lạ hoặc bật chia sẻ màn hình để hướng dẫn thủ tục. Ứng dụng đó có thể điều khiển điện thoại của bạn.", "Dấu hiệu bảy: yêu cầu cài ứng dụng lạ hoặc bật chia sẻ màn hình để hướng dẫn thủ tục. Ứng dụng đó có thể điều khiển điện thoại của bạn."),
+ ("4 KHÔNG", "Nhớ 4 không: không chuyển tiền cho người lạ, không bấm link lạ, không đọc mã OTP, không cài ứng dụng ngoài kho chính thức.", "Hãy nhớ bốn không: không chuyển tiền cho người lạ, không bấm link lạ, không đọc mã Ô Tê Pê, không cài ứng dụng ngoài kho chính thức."),
+ ("DỪNG LẠI", "Khi nghi ngờ, hãy cúp máy, hỏi người thân, hoặc gọi tổng đài chính thức in ở mặt sau thẻ ngân hàng.", None),
+ ("LỠ BỊ LỪA", "Nếu lỡ chuyển tiền, hãy gọi ngay ngân hàng để yêu cầu tạm khóa và tra soát giao dịch, rồi trình báo cơ quan công an gần nhất.", None),
+ ("CHIA SẺ", "Người lớn tuổi thường là mục tiêu của kẻ gian. Hãy chia sẻ video này cho bố mẹ, ông bà. Bạn từng gặp kiểu lừa đảo nào? Kể trong phần bình luận để mọi người cùng cảnh giác nhé.", None),
+ ])
+
+add(id="mm-s1224", ch="mo-mang", kind="short", date="2026-12-24", time="09:00", slug="truong-thanh-tu-vu-tru",
+ hook="Nhìn thấy Trường Thành\ntừ vũ trụ?",
+ ytitle="Vạn Lý Trường Thành nhìn thấy từ vũ trụ? Sự thật bất ngờ 🚀 #shorts",
+ ydesc="Trường Thành rất dài nhưng chỉ rộng vài mét và cùng màu với đất đá xung quanh, nên gần như không thể thấy bằng mắt thường từ quỹ đạo.\nNguồn tham khảo: NASA Earth Observatory; Cục Quản lý Di sản Văn hóa Quốc gia Trung Quốc (khảo sát 2012).",
+ items=[
+ ("TỪ VŨ TRỤ?", "Người ta hay nói Vạn Lý Trường Thành là công trình nhìn thấy được từ vũ trụ bằng mắt thường. Sự thật thì sao?", None),
+ ("RẤT HẸP", "Tường thành dài hàng nghìn cây số, nhưng bề rộng phần lớn chỉ vài mét, hẹp hơn nhiều so với một con đường cao tốc.", None),
+ ("CÙNG MÀU", "Nó lại được xây bằng đất đá có màu gần giống núi đồi xung quanh, nên rất khó phân biệt từ trên cao.", None),
+ ("2003", "Năm 2003, phi hành gia Trung Quốc đầu tiên Dương Lợi Vĩ nói ông không nhìn thấy Trường Thành từ quỹ đạo.", "Năm hai nghìn không trăm lẻ ba, phi hành gia Trung Quốc đầu tiên Dương Lợi Vĩ nói ông không nhìn thấy Trường Thành từ quỹ đạo."),
+ ("400 KM", "Từ trạm vũ trụ quốc tế, cao khoảng 400 km, thứ dễ thấy hơn là đèn thành phố về đêm và các sân bay lớn.", "Từ trạm vũ trụ quốc tế, ở độ cao khoảng bốn trăm cây số, thứ dễ thấy hơn là ánh đèn thành phố về đêm và những sân bay lớn."),
+ ("21.196 KM", "Đó chỉ là chuyện hoang đường. Nhưng tính cả các nhánh, Trường Thành dài hơn 21 nghìn km, đủ là kỳ quan rồi.", "Vậy đó chỉ là chuyện hoang đường. Nhưng tính cả các nhánh, Trường Thành dài hơn hai mươi mốt nghìn cây số, đủ là một kỳ quan rồi."),
+ ])
+
+add(id="mm-s1225", ch="mo-mang", kind="short", date="2026-12-25", time="09:00", slug="thap-eiffel-cao-them",
+ hook="Tháp Eiffel\ncao thêm vào mùa hè?",
+ ytitle="Tháp Eiffel tự cao thêm vào mùa hè: chuyện thật 100% 🗼 #shorts",
+ ydesc="Sắt nở ra khi nóng nên tháp Eiffel có thể cao thêm khoảng 15 cm vào ngày hè nóng nhất, và đỉnh tháp còn nghiêng nhẹ tránh nắng.\nNguồn tham khảo: Société d'Exploitation de la Tour Eiffel (toureiffel.paris).",
+ items=[
+ ("+15 CM", "Tháp Eiffel có thể cao thêm khoảng 15 xăng ti mét vào những ngày hè nóng nhất.", "Tháp Ép-phen có thể cao thêm khoảng mười lăm xăng ti mét vào những ngày hè nóng nhất."),
+ ("SẮT NỞ", "Lý do rất đơn giản: tháp làm bằng sắt, mà sắt nở ra khi nóng và co lại khi lạnh.", None),
+ ("18.000", "Tháp được ghép từ hơn 18 nghìn chi tiết sắt, nối với nhau bằng khoảng 2,5 triệu đinh tán.", "Tháp được ghép từ hơn mười tám nghìn chi tiết sắt, nối với nhau bằng khoảng hai triệu rưỡi đinh tán."),
+ ("NGHIÊNG NHẸ", "Khi nắng chiếu một phía, phía đó nở nhiều hơn, làm đỉnh tháp nghiêng nhẹ ra xa mặt trời vài xăng ti mét.", None),
+ ("60 TẤN SƠN", "Để chống gỉ, tháp được sơn lại khoảng 7 năm một lần, mỗi lần tốn khoảng 60 tấn sơn.", "Để chống gỉ, tháp được sơn lại khoảng bảy năm một lần, mỗi lần tốn khoảng sáu mươi tấn sơn."),
+ ("20 NĂM", "Tháp xây năm 1889 chỉ được phép đứng 20 năm. Nó thoát bị tháo dỡ nhờ hữu ích làm cột ăng ten vô tuyến.", "Thú vị hơn: tháp xây năm một nghìn tám trăm tám mươi chín chỉ được cấp phép đứng hai mươi năm. Nó thoát bị tháo dỡ nhờ hữu ích làm cột ăng ten vô tuyến."),
+ ])
+
+add(id="mm-l1225", ch="mo-mang", kind="long", date="2026-12-25", time="21:00", slug="titanic-chuoi-sai-lam",
+ hook="Titanic\nchuỗi sai lầm dẫn tới thảm họa",
+ ytitle="Titanic không chìm vì một tảng băng: chuỗi sai lầm ít ai kể | Mở Mang",
+ ydesc="Cảnh báo băng bị bỏ qua, tàu chạy gần hết tốc độ, thiếu ống nhòm, thiếu xuồng cứu sinh: câu chuyện về chuỗi sai lầm khiến con tàu không thể chìm nằm dưới đáy Đại Tây Dương, và những luật an toàn ra đời sau đó.\n\nNguồn tham khảo: Encyclopaedia Britannica; NOAA (Titanic wreck site); Walter Lord, A Night to Remember (1955).",
+ items=[
+ ("14/4/1912", "Đêm 14 tháng 4 năm 1912, con tàu được gọi là gần như không thể chìm đâm vào một tảng băng trôi. Chưa đầy ba tiếng sau, nó nằm dưới đáy Đại Tây Dương. Hôm nay Mở Mang kể về chuỗi sai lầm dẫn tới thảm họa.", "Đêm mười bốn tháng tư năm một nghìn chín trăm mười hai, con tàu được gọi là gần như không thể chìm đâm vào một tảng băng trôi. Chưa đầy ba tiếng sau, nó nằm dưới đáy Đại Tây Dương. Hôm nay Mở Mang kể về chuỗi sai lầm dẫn tới thảm họa."),
+ ("LỚN NHẤT", "Titanic dài gần 270 mét, là con tàu lớn nhất thế giới vào lúc hạ thủy.", "Tai-ta-nic dài gần hai trăm bảy mươi mét, là con tàu lớn nhất thế giới vào lúc hạ thủy."),
+ ("16 KHOANG", "Thân tàu chia thành 16 khoang kín nước. Nếu ngập 4 khoang đầu, tàu vẫn nổi. Vì thế báo chí gọi nó là gần như không thể chìm.", "Thân tàu chia thành mười sáu khoang kín nước. Nếu ngập bốn khoang đầu, tàu vẫn nổi. Vì thế báo chí gọi nó là gần như không thể chìm."),
+ ("CẢNH BÁO", "Trong ngày hôm đó, tàu nhận được nhiều bức điện báo có băng trôi phía trước. Không phải bức nào cũng tới được đài chỉ huy.", None),
+ ("TỐC ĐỘ", "Dù vậy, Titanic vẫn chạy gần hết tốc độ, khoảng 22 hải lý một giờ, ngay trong vùng có băng.", "Dù vậy, Tai-ta-nic vẫn chạy gần hết tốc độ, khoảng hai mươi hai hải lý một giờ, ngay trong vùng có băng."),
+ ("ỐNG NHÒM", "Theo nhiều tài liệu, hai người canh gác trên cột buồm không có ống nhòm, vì chìa khóa tủ cất ống nhòm bị một sĩ quan mang theo khi rời tàu.", None),
+ ("BIỂN LẶNG", "Đêm đó không trăng, biển lặng như gương. Không có sóng vỗ vào chân tảng băng nên càng khó phát hiện.", None),
+ ("23:40", "Lúc 11 giờ 40 phút đêm, người canh gác hét lên có băng phía trước. Tàu bẻ lái nhưng đã quá muộn.", "Lúc mười một giờ bốn mươi phút đêm, người canh gác hét lên có băng phía trước. Tàu bẻ lái nhưng đã quá muộn."),
+ ("5 KHOANG", "Tảng băng cào dọc mạn phải, làm thủng 5 đến 6 khoang ở mũi tàu, nhiều hơn mức con tàu chịu được.", "Tảng băng cào dọc mạn phải, làm thủng năm đến sáu khoang ở mũi tàu, nhiều hơn mức con tàu chịu được."),
+ ("VÁCH NGĂN", "Các vách ngăn không kéo lên tới boong trên cùng. Mũi tàu chìm xuống, nước tràn qua đỉnh vách sang khoang kế tiếp, giống như nước tràn khay đá.", None),
+ ("20 XUỒNG", "Tàu chở khoảng 2.200 người, nhưng chỉ có 20 xuồng cứu sinh, đủ cho khoảng 1.178 người. Luật thời đó vẫn cho phép như vậy.", "Tàu chở khoảng hai nghìn hai trăm người, nhưng chỉ có hai mươi xuồng cứu sinh, đủ cho khoảng một nghìn một trăm bảy mươi tám người. Luật thời đó vẫn cho phép như vậy."),
+ ("XUỒNG VƠI", "Tệ hơn, nhiều xuồng được hạ xuống khi còn vơi người, vì lúc đầu hành khách chưa tin con tàu sẽ chìm.", None),
+ ("CARPATHIA", "Tàu Carpathia ở cách hơn 100 cây số nhận được tín hiệu cầu cứu và lao tới, nhưng đến nơi thì Titanic đã chìm.", "Tàu Các-pát-thi-a ở cách hơn một trăm cây số nhận được tín hiệu cầu cứu và lao tới, nhưng đến nơi thì Tai-ta-nic đã chìm."),
+ ("1.500", "Hơn 1.500 người thiệt mạng trong làn nước lạnh khoảng âm 2 độ C.", "Hơn một nghìn năm trăm người thiệt mạng trong làn nước lạnh khoảng âm hai độ xê."),
+ ("SOLAS", "Sau thảm họa, năm 1914 công ước quốc tế về an toàn sinh mạng trên biển ra đời: tàu phải có đủ xuồng cho mọi người và trực vô tuyến suốt ngày đêm.", "Sau thảm họa, năm một nghìn chín trăm mười bốn công ước quốc tế về an toàn sinh mạng trên biển ra đời: tàu phải có đủ xuồng cho mọi người và trực vô tuyến suốt ngày đêm."),
+ ("TUẦN TRA BĂNG", "Lực lượng tuần tra băng quốc tế cũng được lập ra để theo dõi băng trôi ở Bắc Đại Tây Dương, và vẫn hoạt động cho tới hôm nay.", None),
+ ("1985", "Năm 1985, xác tàu được tìm thấy ở độ sâu khoảng 3.800 mét, gãy làm hai phần.", "Năm một nghìn chín trăm tám mươi lăm, xác tàu được tìm thấy ở độ sâu khoảng ba nghìn tám trăm mét, gãy làm hai phần."),
+ ("BÀI HỌC", "Bài học từ Titanic: thảm họa hiếm khi do một lỗi duy nhất, mà do nhiều sai lầm nhỏ cộng lại với sự tự tin thái quá. Bạn muốn Mở Mang kể về sự kiện nào tiếp theo? Hãy để lại bình luận nhé.", "Bài học từ Tai-ta-nic: thảm họa hiếm khi do một lỗi duy nhất, mà do nhiều sai lầm nhỏ cộng lại với sự tự tin thái quá. Bạn muốn Mở Mang kể về sự kiện nào tiếp theo? Hãy để lại bình luận nhé."),
+ ])
+
 BY_ID = {v["id"]: v for v in V}
 # Ảnh thật cho từng cảnh (khóa ảnh trong media/kenh-moi/img, "_1" = ảnh chọn); phần tử đầu = thẻ tiêu đề
 IMGS = {
@@ -169,6 +270,12 @@ IMGS = {
  "hd-l1223": ["supermarket_1", "supermarket_1", "supermarket_3", "mall_1", "kahneman_1", "newsstand_2", "newsstand_3", "ariely_1",
               "cinema_1", "popcorn_2", "buffet_1", "mall_3", "cash_1", "hourglass_3", "red-envelope_1", "thaler_1", "credit-card_1",
               "hourglass_1", "piggybank_1", "piggybank_1"],
+ "hd-s1224": ["crossroads_3", "thinking-man_1", "stopwatch_1", "calendar2_3", "sunrise_1", "thinking-man_3", "sunrise_2", "crossroads_3"],
+ "hd-s1225": ["laptop-user_2", "human-eye_1", "stopwatch_1", "window-view_3", "stopwatch_2", "human-eye_2", "eye-exam_1", "eye-drops_1"],
+ "hd-l1225": ["smartphone2_1", "phone-call_2", "police-vn_2", "phone-call_3", "sms_1", "sms_3", "keyboard2_2", "smartphone2_2", "bank-card_2", "keyboard2_3", "smartphone2_1", "gift-box_2", "bank-card_3", "elderly-phone_1", "padlock_2", "padlock_1", "bank-branch_2", "elderly-phone_3", "smartphone2_2"],
+ "mm-s1224": ["great-wall_1", "great-wall_1", "great-wall_2", "great-wall2_3", "yang-liwei_3", "iss_2", "great-wall2_2", "great-wall_3"],
+ "mm-s1225": ["eiffel_1", "eiffel_1", "eiffel-detail_2", "eiffel-build_1", "eiffel_2", "eiffel-detail_3", "eiffel-radio_2", "eiffel_3"],
+ "mm-l1225": ["titanic-port_1", "titanic-port_1", "titanic_1", "titanic-plan_1", "marconi_2", "titanic-port_3", "crows-nest_1", "iceberg_3", "iceberg_1", "titanic-plan_2", "titanic-stairs_1", "titanic-lifeboat_1", "titanic-lifeboat_3", "carpathia_1", "titanic-news_2", "titanic-news_3", "ice-patrol_1", "titanic-wreck_1", "iceberg_2", "titanic_2"],
 }
 
 # Ảnh bìa (thumbnail) + khung hình đầu: ảnh thật sáng, chữ to, giật tít vừa phải
@@ -192,4 +299,10 @@ THUMB2 = {  # ảnh bìa kiểu 2 (user 22/12: đẹp, giật tít, gây tò mò
  'hd-l1223':('hieu-doi',dict(bg='supermarket_1',big='5',side=['CÁI BẪY','MOI TIỀN'],lines=['BẠN DÍNH MẤY CÁI?'],hl=0,vlines=['5 CÁI BẪY','MOI TIỀN BẠN','BẠN DÍNH MẤY CÁI?'],vhl=2,insets=['credit-card_1'],ring_inset=True,sticker='MỖI\nNGÀY')),
  'mm-s1223':('mo-mang',dict(bg='venice-flood_2',focus=(.5,.6),lines=['CẢ THÀNH PHỐ','ĐỨNG TRÊN','CỌC GỖ?'],hl=2,circle=(.80,.80,.15),sticker='HÀNG\nTRIỆU CỌC')),
  'mm-l1223':('mo-mang',dict(bg='panama-canal_3',lines=['HƠN 25.000','NGƯỜI BỎ MẠNG','VÌ CON KÊNH NÀY'],hl=1,insets=['mosquito_1','canal-construction_2'],ring_inset=True,sticker='CHUYỆN\nCÓ THẬT')),
+ 'hd-s1224':('hieu-doi',dict(bg='crossroads_3',lines=['PHÂN VÂN?','HỎI 3 CÂU','LÀ RA NGAY'],hl=1,insets=['thinking-man_1'],ring_inset=True,sticker='MẸO\n10-10-10')),
+ 'hd-s1225':('hieu-doi',dict(bg='laptop-user_2',lines=['MẮT MỎI','VÌ MÀN HÌNH?','LÀM NGAY CÁI NÀY'],hl=2,insets=['human-eye_1'],ring_inset=True,sticker='CHỈ\n20 GIÂY')),
+ 'hd-l1225':('hieu-doi',dict(bg='smartphone2_1',big='7',side=['DẤU HIỆU','LỪA ĐẢO'],lines=['NGHE LÀ CÚP MÁY!'],hl=0,vlines=['7 DẤU HIỆU','LỪA ĐẢO','NGHE LÀ CÚP MÁY!'],vhl=2,insets=['sms_3'],ring_inset=True,sticker='KẺO\nMẤT TIỀN')),
+ 'mm-s1224':('mo-mang',dict(bg='great-wall_1',lines=['THẤY TỪ','VŨ TRỤ?','SỰ THẬT LÀ...'],hl=1,insets=['iss_1'],ring_inset=True,sticker='BẤT\nNGỜ')),
+ 'mm-s1225':('mo-mang',dict(bg='eiffel_1',lines=['THÁP EIFFEL','TỰ CAO THÊM','15 CM?'],hl=2,insets=['eiffel-detail_2'],ring_inset=True,sticker='CHUYỆN\nTHẬT')),
+ 'mm-l1225':('mo-mang',dict(bg='titanic-port_1',lines=['KHÔNG PHẢI','TẢNG BĂNG','ĐÃ GIẾT TITANIC'],hl=1,insets=['iceberg_2','crows-nest_1'],ring_inset=True,sticker='ÍT AI\nBIẾT')),
 }
