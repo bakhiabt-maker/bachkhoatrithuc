@@ -3,7 +3,7 @@ title: "Hôi miệng từ đâu ra? Đánh răng kỹ mà vẫn hôi thì phải
 description: "Khoảng 80–90% trường hợp hôi miệng bắt nguồn ngay trong khoang miệng, nhất là mặt lưỡi. Biết đúng nguyên nhân sẽ dễ xử lý hơn nhiều."
 date: 2027-01-02
 category: suc-khoe
-imageQuery: "Tongue cleaner"
+imageQuery: "Tongue cleaners"
 tags:
   - "cơ thể người"
   - "vi khuẩn"

@@ -3,7 +3,7 @@ title: "Mười ngày biến mất năm 1582 và chuyện vì sao năm mới b�
 description: "Năm 1582, người dân nhiều nước châu Âu đi ngủ ngày 4/10 và thức dậy vào ngày 15/10. Đó là cái giá để lịch khớp lại với Mặt Trời."
 date: 2027-01-01
 category: lich-su
-imageQuery: "Gregorian calendar 1582"
+imageQuery: "Gregorian calendar"
 tags:
   - "lịch sử thế giới"
   - "lịch"

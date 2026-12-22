@@ -3,7 +3,7 @@ title: "Mực điện tử: vì sao màn hình máy đọc sách trông như gi�
 description: "Máy đọc sách không phát sáng như điện thoại mà di chuyển các hạt mực đen trắng thật. Nhờ vậy, giữ nguyên một trang gần như không tốn điện."
 date: 2027-01-03
 category: cong-nghe
-imageQuery: "Electronic paper display"
+imageQuery: "Electronic paper"
 tags:
   - "phát minh"
   - "thị giác"

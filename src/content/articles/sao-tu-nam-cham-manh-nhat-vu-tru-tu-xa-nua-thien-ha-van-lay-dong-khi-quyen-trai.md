@@ -18,21 +18,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Fast_radio_burst
 images:
   - src: /images/sao-tu-nam-cham-manh-nhat-vu-tru-tu-xa-nua-thien-ha-van-lay-dong-khi-quyen-trai/1.jpg
-    alt: A Magnetar Loses Mass (Artist's Concept)
+    alt: Tranh minh họa một sao từ phun vật chất ra không gian dọc theo các đường sức từ
     author: NASA/JPL-Caltech
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
     source: NASA Image Library
     sourceUrl: https://images.nasa.gov/details/PIA26274
-  - src: /images/sao-tu-nam-cham-manh-nhat-vu-tru-tu-xa-nua-thien-ha-van-lay-dong-khi-quyen-trai/2.jpg
-    alt: Different Types of Neutron Stars (Illustration)
-    author: NASA/JPL-Caltech
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/PIA23863
   - src: /images/sao-tu-nam-cham-manh-nhat-vu-tru-tu-xa-nua-thien-ha-van-lay-dong-khi-quyen-trai/3.jpg
-    alt: Pulsar Artist Concept
+    alt: Tranh minh họa sao xung, một loại sao neutron khác, phát ra hai chùm bức xạ
     author: NASA/JPL-Caltech
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
@@ -53,8 +46,9 @@ Hãy so sánh theo đơn vị gauss:
 - Máy chụp MRI ở bệnh viện: khoảng **15.000–30.000 gauss**.
 - Sao từ: khoảng **10¹⁴–10¹⁵ gauss**, tức hàng trăm nghìn tỷ đến một triệu tỷ gauss.
 
+
 <!-- auto-img -->
-<figure><img src="/images/sao-tu-nam-cham-manh-nhat-vu-tru-tu-xa-nua-thien-ha-van-lay-dong-khi-quyen-trai/2.jpg" alt="Different Types of Neutron Stars (Illustration)" loading="lazy" /><figcaption>Different Types of Neutron Stars (Illustration). <span class="credit">Ảnh: NASA/JPL-Caltech / <a href="https://images.nasa.gov/details/PIA23863" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
+<figure><img src="/images/sao-tu-nam-cham-manh-nhat-vu-tru-tu-xa-nua-thien-ha-van-lay-dong-khi-quyen-trai/3.jpg" alt="Tranh minh họa sao xung, một loại sao neutron khác, phát ra hai chùm bức xạ" loading="lazy" /><figcaption>Tranh minh họa sao xung, một loại sao neutron khác, phát ra hai chùm bức xạ. <span class="credit">Ảnh: NASA/JPL-Caltech / <a href="https://images.nasa.gov/details/PIA21085" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nếu đến gần thì sao?
@@ -63,9 +57,6 @@ Hãy so sánh theo đơn vị gauss:
 
 May mắn là sao từ gần nhất mà ta biết cũng cách Trái Đất hàng nghìn năm ánh sáng. Ở khoảng cách đó, chúng hoàn toàn không đe dọa chúng ta.
 
-<!-- auto-img -->
-<figure><img src="/images/sao-tu-nam-cham-manh-nhat-vu-tru-tu-xa-nua-thien-ha-van-lay-dong-khi-quyen-trai/3.jpg" alt="Pulsar Artist Concept" loading="lazy" /><figcaption>Pulsar Artist Concept. <span class="credit">Ảnh: NASA/JPL-Caltech / <a href="https://images.nasa.gov/details/PIA21085" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao từ trường mạnh đến thế?
 

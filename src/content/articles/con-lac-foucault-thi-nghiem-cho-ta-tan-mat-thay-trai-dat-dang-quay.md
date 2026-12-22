@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Coriolis_force
 images:
   - src: /images/con-lac-foucault-thi-nghiem-cho-ta-tan-mat-thay-trai-dat-dang-quay/1.jpg
-    alt: The Foucault pendulum inside the Saint Isaac's Cathedral , Leningrad, USSR, nowadays St.
+    alt: Con lắc Foucault từng đặt trong Nhà thờ chính tòa Thánh Isaac ở Leningrad (nay là Saint Petersburg)
     author: This photo is a scanned Reversal film (Slide) .
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Saint_Isaac%27s_Cathedral_-_Foucault_pendulum_in_1984.jpg
   - src: /images/con-lac-foucault-thi-nghiem-cho-ta-tan-mat-thay-trai-dat-dang-quay/2.jpg
-    alt: Top assembly of foucault pendulum in the stairwell of the Development Office Building (DEV) at the University of Texas at Austin.
+    alt: Bộ phận treo phía trên của một con lắc Foucault ở Đại học Texas, Mỹ
     author: Spheroidite
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Foucault_pendulum_utexas_top.jpg
   - src: /images/con-lac-foucault-thi-nghiem-cho-ta-tan-mat-thay-trai-dat-dang-quay/3.jpg
-    alt: Foucault pendulum in Osaka University
+    alt: Con lắc Foucault ở Đại học Osaka, Nhật Bản, nhìn từ trên xuống
     author: Tengo las llaves
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -50,8 +50,9 @@ Foucault thử nghiệm đầu tiên trong tầng hầm nhà mình vào tháng 1
 
 Đám đông im lặng theo dõi. Sau mỗi lượt, vệt cát lại lệch đi một chút. Mặt phẳng dao động của con lắc đang **từ từ xoay**, khoảng **11 độ mỗi giờ**, dù không ai đẩy nó sang bên.
 
+
 <!-- auto-img -->
-<figure><img src="/images/con-lac-foucault-thi-nghiem-cho-ta-tan-mat-thay-trai-dat-dang-quay/2.jpg" alt="Top assembly of foucault pendulum in the stairwell of the Development Office Building (DEV) at the University of Texas at Austin." loading="lazy" /><figcaption>Top assembly of foucault pendulum in the stairwell of the Development Office Building (DEV) at the University of Texas at Austin. <span class="credit">Ảnh: Spheroidite / <a href="https://commons.wikimedia.org/wiki/File:Foucault_pendulum_utexas_top.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/con-lac-foucault-thi-nghiem-cho-ta-tan-mat-thay-trai-dat-dang-quay/2.jpg" alt="Bộ phận treo phía trên của một con lắc Foucault ở Đại học Texas, Mỹ" loading="lazy" /><figcaption>Bộ phận treo phía trên của một con lắc Foucault ở Đại học Texas, Mỹ. <span class="credit">Ảnh: Spheroidite / <a href="https://commons.wikimedia.org/wiki/File:Foucault_pendulum_utexas_top.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Con lắc không xoay, sàn nhà mới xoay
@@ -62,8 +63,9 @@ Hãy tưởng tượng bạn đặt con lắc ngay trên **Bắc Cực**. Con l�
 
 Năm **2001**, một nhóm nhà khoa học trú đông tại **Nam Cực** đã treo con lắc dài 33 mét trong cầu thang của trạm nghiên cứu và xác nhận: mặt phẳng dao động quay hết một vòng trong khoảng **24 giờ**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/con-lac-foucault-thi-nghiem-cho-ta-tan-mat-thay-trai-dat-dang-quay/3.jpg" alt="Foucault pendulum in Osaka University" loading="lazy" /><figcaption>Foucault pendulum in Osaka University. <span class="credit">Ảnh: Tengo las llaves / <a href="https://commons.wikimedia.org/wiki/File:Foucault_pendulum_in_Osaka_University,_03.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/con-lac-foucault-thi-nghiem-cho-ta-tan-mat-thay-trai-dat-dang-quay/3.jpg" alt="Con lắc Foucault ở Đại học Osaka, Nhật Bản, nhìn từ trên xuống" loading="lazy" /><figcaption>Con lắc Foucault ở Đại học Osaka, Nhật Bản, nhìn từ trên xuống. <span class="credit">Ảnh: Tengo las llaves / <a href="https://commons.wikimedia.org/wiki/File:Foucault_pendulum_in_Osaka_University,_03.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tùy nơi mà nhanh hay chậm

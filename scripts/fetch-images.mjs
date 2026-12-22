@@ -70,12 +70,19 @@ async function getJSON(url) {
 }
 
 export async function searchCommons(query, want) {
-  const u = new URL('https://commons.wikimedia.org/w/api.php');
-  Object.entries({
-    action: 'query', format: 'json', generator: 'search', gsrsearch: `${query} filetype:bitmap`,
-    gsrnamespace: '6', gsrlimit: '30', prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: '1280',
-  }).forEach(([k, v]) => u.searchParams.set(k, v));
-  const data = FIXTURE ? JSON.parse(readFileSync(FIXTURE, 'utf8')) : await getJSON(u);
+  const ask = (gen) => {
+    const u = new URL('https://commons.wikimedia.org/w/api.php');
+    Object.entries({ action: 'query', format: 'json', ...gen, prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: '1280' })
+      .forEach(([k, v]) => u.searchParams.set(k, v));
+    return getJSON(u);
+  };
+  let data = FIXTURE ? JSON.parse(readFileSync(FIXTURE, 'utf8'))
+    : await ask({ generator: 'search', gsrsearch: `${query} filetype:bitmap`, gsrnamespace: '6', gsrlimit: '30' });
+  // Máy tìm kiếm của Commons hay báo quá tải (cirrussearch-too-busy-error): khi đó lấy ảnh từ thể loại trùng tên từ khóa
+  if (!FIXTURE && data?.error) {
+    console.log(`… Commons báo lỗi tìm kiếm (${data.error.code}), thử thể loại "${query}"`);
+    data = await ask({ generator: 'categorymembers', gcmtitle: `Category:${query}`, gcmtype: 'file', gcmlimit: '50' });
+  }
   const pages = Object.values(data?.query?.pages ?? {}).sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
   const out = [];
   for (const p of pages) {

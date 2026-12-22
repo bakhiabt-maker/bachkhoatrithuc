@@ -3,7 +3,7 @@ title: "Point Nemo: nơi cô độc nhất đại dương, gần phi hành gia h
 description: "Point Nemo cách mảnh đất gần nhất khoảng 2.688 km. Có lúc người ở gần nơi này nhất lại là phi hành gia bay ngang phía trên."
 date: 2026-12-31
 category: kham-pha
-imageQuery: "South Pacific Ocean"
+imageQuery: "Pacific Ocean"
 tags:
   - "đại dương"
   - "kỷ lục"

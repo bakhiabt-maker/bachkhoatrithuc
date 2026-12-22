@@ -3,7 +3,7 @@ title: "Con tàu ma Mary Celeste: 10 người biến mất, hàng hóa vẫn cò
 description: "Tháng 12/1872, tàu Mary Celeste được tìm thấy trôi giữa Đại Tây Dương, còn đủ lương thực nhưng không một bóng người. Chuyện gì đã xảy ra?"
 date: 2027-01-03
 category: kham-pha
-imageQuery: "Mary Celeste ship"
+imageQuery: "Mary Celeste"
 tags:
   - "lịch sử thế giới"
   - "đại dương"

@@ -3,7 +3,7 @@ title: "Khóa kéo ra đời thế nào và vì sao hai hàng răng nhỏ lại 
 description: "Từ một chiếc khóa giày hay bung năm 1893, phải mất hơn 20 năm khóa kéo mới dùng tốt. Bí mật nằm ở những chiếc răng lệch nhau nửa nhịp."
 date: 2027-01-01
 category: cong-nghe
-imageQuery: "Zipper"
+imageQuery: "Zippers"
 tags:
   - "phát minh"
   - "hỏi đáp vì sao"

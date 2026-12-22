@@ -18,25 +18,18 @@ sources:
     url: https://en.wikipedia.org/wiki/Rollin_film
 images:
   - src: /images/heli-sieu-chay-chat-long-biet-bo-len-thanh-coc-va-chay-khong-ma-sat/1.jpg
-    alt: The liquid helium is in the superfluid phase.
+    alt: Heli siêu chảy bò qua thành cốc rồi nhỏ giọt xuống từ đáy
     author: I, AlfredLeitner, took this photograph as part of my movie "Liquid Helium,Superf
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Liquid_helium_Rollin_film.jpg
   - src: /images/heli-sieu-chay-chat-long-biet-bo-len-thanh-coc-va-chay-khong-ma-sat/2.jpg
-    alt: Image of a helium filled discharge tube shaped like the element’s atomic symbol .
+    alt: Ống phóng điện chứa khí heli uốn thành ký hiệu nguyên tố He
     author: User:Pslawinski
     license: CC BY-SA 2.5
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.5
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:HeTube.jpg
-  - src: /images/heli-sieu-chay-chat-long-biet-bo-len-thanh-coc-va-chay-khong-ma-sat/3.jpg
-    alt: Map showing the worldwide distribution of countries with recognized helium deposits, the color intensity of these countries on the mao is fu
-    author: Gaiamente (license CC 4.0 at bottom of blog)
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Gaiamente_paesi_produttori_del_gas_elio.jpg
 ---
 
 Rót một ít chất lỏng vào chiếc cốc treo lơ lửng. Vài phút sau, bạn thấy nó tự bò lên thành cốc, vượt qua miệng, chảy xuống bên ngoài rồi nhỏ giọt cho tới khi cốc cạn. Nghe như phép thuật, nhưng đó là điều **heli siêu chảy** thực sự làm được.
@@ -47,8 +40,9 @@ Rót một ít chất lỏng vào chiếc cốc treo lơ lửng. Vài phút sau,
 
 Khi hạ xuống khoảng **−271°C** (2,17 K), điều kỳ lạ xảy ra. Heli đang sôi sùng sục bỗng **im phăng phắc**. Mốc nhiệt độ này được gọi là **điểm lambda**, vì đồ thị nhiệt dung ở đó giống chữ λ của Hy Lạp. Qua mốc ấy, heli trở thành **chất siêu chảy**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/heli-sieu-chay-chat-long-biet-bo-len-thanh-coc-va-chay-khong-ma-sat/2.jpg" alt="Image of a helium filled discharge tube shaped like the element’s atomic symbol ." loading="lazy" /><figcaption>Image of a helium filled discharge tube shaped like the element’s atomic symbol. <span class="credit">Ảnh: User:Pslawinski / <a href="https://commons.wikimedia.org/wiki/File:HeTube.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5" rel="nofollow noopener" target="_blank">CC BY-SA 2.5</a></span></figcaption></figure>
+<figure><img src="/images/heli-sieu-chay-chat-long-biet-bo-len-thanh-coc-va-chay-khong-ma-sat/2.jpg" alt="Ống phóng điện chứa khí heli uốn thành ký hiệu nguyên tố He" loading="lazy" /><figcaption>Ống phóng điện chứa khí heli uốn thành ký hiệu nguyên tố He. <span class="credit">Ảnh: User:Pslawinski / <a href="https://commons.wikimedia.org/wiki/File:HeTube.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5" rel="nofollow noopener" target="_blank">CC BY-SA 2.5</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ba điều chất lỏng thường không làm được
@@ -59,9 +53,6 @@ Khi hạ xuống khoảng **−271°C** (2,17 K), điều kỳ lạ xảy ra. He
 
 **Tự phun thành vòi.** Khi chiếu ánh sáng làm ấm nhẹ một ống chứa bột mịn cắm trong heli siêu chảy, chất lỏng dồn về phía nóng và **phun lên thành vòi**. Hiệu ứng này được phát hiện năm **1938**.
 
-<!-- auto-img -->
-<figure><img src="/images/heli-sieu-chay-chat-long-biet-bo-len-thanh-coc-va-chay-khong-ma-sat/3.jpg" alt="Map showing the worldwide distribution of countries with recognized helium deposits, the color intensity of these countries on the mao is fu" loading="lazy" /><figcaption>Map showing the worldwide distribution of countries with recognized helium deposits, the color intensity of these countries on the mao is fu. <span class="credit">Ảnh: Gaiamente (license CC 4.0 at bottom of blog) / <a href="https://commons.wikimedia.org/wiki/File:Gaiamente_paesi_produttori_del_gas_elio.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Dẫn nhiệt tốt khác thường
 

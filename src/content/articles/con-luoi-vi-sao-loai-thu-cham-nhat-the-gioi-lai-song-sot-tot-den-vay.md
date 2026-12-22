@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Brown-throated_sloth
 images:
   - src: /images/con-luoi-vi-sao-loai-thu-cham-nhat-the-gioi-lai-song-sot-tot-den-vay/1.jpg
-    alt: Three-toed-sloth, picture taken in the Cahuita National Park in the southeast of Costa Rica
+    alt: Con lười ba ngón trong Vườn quốc gia Cahuita, Costa Rica, với bộ móng dài
     author: Christian Mehlführer, User:Chmehl
     license: CC BY 2.5
     licenseUrl: https://creativecommons.org/licenses/by/2.5
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:MC_Drei-Finger-Faultier.jpg
   - src: /images/con-luoi-vi-sao-loai-thu-cham-nhat-the-gioi-lai-song-sot-tot-den-vay/2.jpg
-    alt: Brown-throated sloth ( Bradypus variegatus ) female, Soberania National Park, Panama
+    alt: Lười họng nâu cái ở Vườn quốc gia Soberania, Panama
     author: Charles J. Sharp
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Brown-throated_sloth_(Bradypus_variegatus)_female.jpg
   - src: /images/con-luoi-vi-sao-loai-thu-cham-nhat-the-gioi-lai-song-sot-tot-den-vay/3.jpeg
-    alt: Bradypus variegatus in Puntarenas, Costa Rica
+    alt: Lười họng nâu ở Puntarenas, Costa Rica
     author: amantedarmanin
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
@@ -47,8 +47,9 @@ Ngày nay có **bảy loài** lười, chia thành hai nhóm: **lười hai ngó
 
 Họ hàng cổ xưa của chúng còn ấn tượng hơn: **lười đất khổng lồ Megatherium** có thể to bằng con voi và đi trên mặt đất, chỉ tuyệt chủng cách đây khoảng 10.000 năm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/con-luoi-vi-sao-loai-thu-cham-nhat-the-gioi-lai-song-sot-tot-den-vay/2.jpg" alt="Brown-throated sloth ( Bradypus variegatus ) female, Soberania National Park, Panama" loading="lazy" /><figcaption>Brown-throated sloth ( Bradypus variegatus ) female, Soberania National Park, Panama. <span class="credit">Ảnh: Charles J. Sharp / <a href="https://commons.wikimedia.org/wiki/File:Brown-throated_sloth_(Bradypus_variegatus)_female.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/con-luoi-vi-sao-loai-thu-cham-nhat-the-gioi-lai-song-sot-tot-den-vay/2.jpg" alt="Lười họng nâu cái ở Vườn quốc gia Soberania, Panama" loading="lazy" /><figcaption>Lười họng nâu cái ở Vườn quốc gia Soberania, Panama. <span class="credit">Ảnh: Charles J. Sharp / <a href="https://commons.wikimedia.org/wiki/File:Brown-throated_sloth_(Bradypus_variegatus)_female.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chậm vì thức ăn quá nghèo
@@ -57,8 +58,9 @@ Lười ăn chủ yếu **lá cây**, thứ ít năng lượng, nhiều xơ và 
 
 Ít năng lượng nạp vào thì phải tiêu thật ít. Lười có **tốc độ trao đổi chất thuộc hàng thấp nhất** trong các loài thú, ít cơ bắp và thân nhiệt thay đổi theo môi trường nhiều hơn các loài thú khác. Trên cây, chúng di chuyển chỉ khoảng vài mét mỗi phút.
 
+
 <!-- auto-img -->
-<figure><img src="/images/con-luoi-vi-sao-loai-thu-cham-nhat-the-gioi-lai-song-sot-tot-den-vay/3.jpeg" alt="Bradypus variegatus in Puntarenas, Costa Rica" loading="lazy" /><figcaption>Bradypus variegatus in Puntarenas, Costa Rica. <span class="credit">Ảnh: amantedarmanin / <a href="https://commons.wikimedia.org/wiki/File:Bradypus_variegatus_-_amantedarmanin_-_41347109.jpeg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/con-luoi-vi-sao-loai-thu-cham-nhat-the-gioi-lai-song-sot-tot-den-vay/3.jpeg" alt="Lười họng nâu ở Puntarenas, Costa Rica" loading="lazy" /><figcaption>Lười họng nâu ở Puntarenas, Costa Rica. <span class="credit">Ảnh: amantedarmanin / <a href="https://commons.wikimedia.org/wiki/File:Bradypus_variegatus_-_amantedarmanin_-_41347109.jpeg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chậm để không bị nhìn thấy

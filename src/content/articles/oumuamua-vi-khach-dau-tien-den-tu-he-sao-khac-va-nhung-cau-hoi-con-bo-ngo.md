@@ -20,7 +20,7 @@ sources:
     url: https://en.wikipedia.org/wiki/3I/ATLAS
 images:
   - src: /images/oumuamua-vi-khach-dau-tien-den-tu-he-sao-khac-va-nhung-cau-hoi-con-bo-ngo/1.jpg
-    alt: "'Oumuamua Races Toward Outskirts of Solar System (Artist's Concept)"
+    alt: Tranh minh họa ʻOumuamua đang rời xa về phía rìa Hệ Mặt Trời
     author: NASA/ESA/STScI
     license: Public domain (NASA)
     licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
