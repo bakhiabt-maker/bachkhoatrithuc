@@ -307,8 +307,61 @@ add(id="mct-s1225", ch="mot-chut-tri-thuc", kind="short", date="2026-12-25", tim
  ("BIỂN CHẾT", "Biển Chết còn mặn gần gấp 10 lần biển thường, mặn tới mức người nằm nổi lềnh bềnh.", "Biển Chết còn mặn gần gấp mười lần biển thường, mặn tới mức người nằm nổi lềnh bềnh."),
  ])
 
+add(id="hd-s1226", ch="hieu-doi", kind="short", date="2026-12-26", time="06:30", slug="ma-tran-eisenhower",
+ hook="Việc gấp hay\nviệc quan trọng?",
+ ytitle="Bận cả ngày mà chẳng xong việc gì? Thử ma trận 4 ô này 📋 #shorts",
+ ydesc="Ma trận Eisenhower chia việc theo hai câu hỏi: có gấp không, có quan trọng không. Bốn ô, bốn cách xử lý.\nNguồn tham khảo: Stephen Covey, 7 Thói quen của người thành đạt (1989).",
+ items=[
+  ("BẬN MÀ KHÔNG XONG", "Bận rộn cả ngày mà việc lớn vẫn nằm yên? Có thể bạn đang để việc gấp lấn hết việc quan trọng.", None),
+  ("4 Ô", "Hãy hỏi 2 câu: việc này có gấp không, có quan trọng không? Từ đó chia mọi việc vào 4 ô.", "Hãy hỏi hai câu: việc này có gấp không, có quan trọng không? Từ đó chia mọi việc vào bốn ô."),
+  ("GẤP + QUAN TRỌNG", "Ô 1: vừa gấp vừa quan trọng, như hạn nộp hôm nay. Làm ngay.", "Ô một: vừa gấp vừa quan trọng, như hạn nộp hôm nay. Làm ngay."),
+  ("QUAN TRỌNG", "Ô 2: quan trọng nhưng chưa gấp, như học thêm, sức khỏe. Hẹn giờ cố định để làm. Đây là ô hay bị bỏ quên nhất.", "Ô hai: quan trọng nhưng chưa gấp, như học thêm, sức khỏe. Hẹn giờ cố định để làm. Đây là ô hay bị bỏ quên nhất."),
+  ("GẤP, KHÔNG QUAN TRỌNG", "Ô 3: gấp nhưng không quan trọng, như nhiều tin nhắn, cuộc gọi. Làm nhanh hoặc nhờ người khác.", "Ô ba: gấp nhưng không quan trọng, như nhiều tin nhắn, cuộc gọi. Làm nhanh hoặc nhờ người khác."),
+  ("BỎ BỚT", "Ô 4: không gấp, không quan trọng, như lướt mạng vô định. Cắt bớt để dành thời gian cho ô 2.", "Ô bốn: không gấp, không quan trọng, như lướt mạng vô định. Cắt bớt để dành thời gian cho ô hai."),
+ ])
+
+add(id="dtv-s1226", ch="doi-co-gi-hay", kind="short", date="2026-12-26", time="07:30", slug="vi-sao-ngap-lay",
+ hook="Vì sao thấy người\nkhác ngáp là ngáp theo?",
+ ytitle="Vì sao thấy người khác ngáp là mình ngáp theo? 🥱 #shorts",
+ ydesc="Ngáp lây là hiện tượng có thật ở người và cả một số loài vật. Khoa học vẫn đang tranh luận về lý do.\nNguồn tham khảo: Robert Provine, Yawning (American Scientist, 2005); Gallup, Frontiers in Neuroscience (2014).",
+ items=[
+  ("NGÁP LÂY", "Bạn đang xem video này mà thấy muốn ngáp? Ngáp lây là có thật, và rất nhiều người bị.", None),
+  ("CHỈ CẦN NGHĨ", "Không cần thấy ai ngáp. Chỉ đọc hay nghe về ngáp cũng đủ khiến nhiều người ngáp theo.", None),
+  ("TRẺ NHỎ", "Trẻ sơ sinh vẫn ngáp, nhưng ngáp lây thường chỉ xuất hiện khi trẻ lớn hơn, khoảng 4 tuổi trở lên.", "Trẻ sơ sinh vẫn ngáp, nhưng ngáp lây thường chỉ xuất hiện khi trẻ lớn hơn, khoảng bốn tuổi trở lên."),
+  ("CẢ LOÀI VẬT", "Tinh tinh, chó cũng có thể ngáp lây. Chó còn ngáp theo chủ nhiều hơn ngáp theo người lạ.", None),
+  ("VÌ SAO?", "Một giả thuyết cho rằng ngáp lây giúp cả nhóm đồng bộ trạng thái: cùng tỉnh táo hoặc cùng nghỉ ngơi.", None),
+  ("CÒN TRANH LUẬN", "Giả thuyết khác nối ngáp lây với sự đồng cảm, nhưng kết quả nghiên cứu chưa thống nhất. Bạn có vừa ngáp không?", None),
+ ])
+
+add(id="mct-s1226", ch="mot-chut-tri-thuc", kind="short", date="2026-12-26", time="08:00", slug="la-cay-doi-mau",
+ hook="Vì sao lá cây\nđổi màu vào thu?",
+ ytitle="Lá cây không tự đổi màu: màu vàng đã nằm sẵn trong lá 🍁 #shorts",
+ ydesc="Vì sao lá xanh lại thành vàng, đỏ vào mùa thu? Bí mật nằm ở các sắc tố trong lá.\nNguồn tham khảo: USDA Forest Service, Why Leaves Change Color.",
+ items=[
+  ("LÁ XANH", "Lá có màu xanh vì chứa rất nhiều diệp lục, chất giúp cây dùng ánh nắng để tạo ra thức ăn.", None),
+  ("MÀU VÀNG CÓ SẴN", "Bất ngờ là màu vàng, cam đã nằm sẵn trong lá suốt mùa hè, chỉ bị màu xanh của diệp lục che lấp.", None),
+  ("NGÀY NGẮN LẠI", "Sang thu, ngày ngắn và trời lạnh hơn. Cây ngừng làm mới diệp lục, màu xanh nhạt dần.", None),
+  ("LỘ MÀU VÀNG", "Khi màu xanh rút đi, màu vàng và cam bấy lâu bị che giấu mới hiện ra.", None),
+  ("MÀU ĐỎ MỚI TẠO", "Còn màu đỏ, tím ở lá phong thì khác: cây mới tạo ra chúng vào mùa thu, nhờ đường còn đọng trong lá.", None),
+  ("ĐẸP NHẤT KHI", "Ngày nắng ấm, đêm se lạnh mà không đóng băng thường cho sắc đỏ rực rỡ nhất.", None),
+ ])
+
+add(id="mm-s1226", ch="mo-mang", kind="short", date="2026-12-26", time="09:00", slug="kim-tu-thap-cao-nhat",
+ hook="Công trình cao nhất\nthế giới gần 4.000 năm",
+ ytitle="Kim tự tháp giữ kỷ lục cao nhất thế giới gần 4.000 năm 🔺 #shorts",
+ ydesc="Đại kim tự tháp Giza cao khoảng 146 mét khi mới xây, và giữ kỷ lục công trình cao nhất do con người làm ra trong khoảng 3.800 năm.\nNguồn tham khảo: Britannica, Pyramids of Giza; UNESCO, Memphis and its Necropolis.",
+ items=[
+  ("KỶ LỤC 3.800 NĂM", "Có một công trình giữ ngôi cao nhất thế giới trong khoảng 3.800 năm: Đại kim tự tháp Giza ở Ai Cập.", "Có một công trình giữ ngôi cao nhất thế giới trong khoảng ba nghìn tám trăm năm: Đại kim tự tháp Gi da ở Ai Cập."),
+  ("146 MÉT", "Xây khoảng năm 2560 trước Công nguyên cho pharaoh Khufu, tháp cao khoảng 146 mét khi mới hoàn thành.", "Xây khoảng năm hai nghìn năm trăm sáu mươi trước Công nguyên cho pha ra ông Khu phu, tháp cao khoảng một trăm bốn mươi sáu mét khi mới hoàn thành."),
+  ("2,3 TRIỆU KHỐI ĐÁ", "Người ta ước tính tháp dùng khoảng 2,3 triệu khối đá, trung bình mỗi khối nặng hơn 2 tấn.", "Người ta ước tính tháp dùng khoảng hai phẩy ba triệu khối đá, trung bình mỗi khối nặng hơn hai tấn."),
+  ("BỊ VƯỢT", "Mãi đến khoảng năm 1311, ngọn tháp của nhà thờ chính tòa Lincoln ở Anh mới vượt qua chiều cao này.", "Mãi đến khoảng năm một nghìn ba trăm mười một, ngọn tháp của nhà thờ chính tòa Lin côn ở Anh mới vượt qua chiều cao này."),
+  ("THẤP ĐI", "Ngày nay tháp chỉ còn khoảng 138 mét, vì lớp đá vỏ ngoài và phần chóp đã mất theo thời gian.", "Ngày nay tháp chỉ còn khoảng một trăm ba mươi tám mét, vì lớp đá vỏ ngoài và phần chóp đã mất theo thời gian."),
+  ("KỲ QUAN CÒN LẠI", "Đây là kỳ quan duy nhất trong bảy kỳ quan thế giới cổ đại vẫn còn đứng vững đến hôm nay.", None),
+ ])
+
 BY_ID = {v["id"]: v for v in V}
 # Ảnh thật cho từng cảnh (khóa ảnh trong media/kenh-moi/img, "_1" = ảnh chọn); phần tử đầu = thẻ tiêu đề
+
 IMGS = {
  "hd-s1221": ["stopwatch_1", "stopwatch_1", "todo_1", "dishes_3", "shoes2_2", "reading2_2", "jogging_2", "shoes2_2"],
  "hd-s1222": ["wallet_1", "wallet_1", "vendor2_2", "coffee2_1", "piggybank_1", "warren_2", "calc2_1", "piggybank_1"],
@@ -334,6 +387,10 @@ IMGS = {
  "dtv-s1225": ["cat-box_3", "cat-box_1", "cat-shelter_3", "cat-sleep_2", "cat-box_2", "kanizsa_1", "cat-sleep_3", "cat-box_3"],
  "mct-s1224": ["blue-sky_1", "prism_3", "blue-sky_3", "prism_1", "violet_1", "sunset_3", "mars-sunset_2", "blue-sky_1"],
  "mct-s1225": ["ocean_2", "rain_2", "river_2", "salt-pan_1", "sea-salt_1", "salt-pan_2", "salt-pan_3", "ocean_3"],
+ "hd-s1226": ["calendar2_1", "desk-work_2", "todo_1", "eisenhower_1", "notebook_1", "phone-call_1", "smartphone2_1", "calendar2_1"],
+ "dtv-s1226": ["yawn-lion_3", "yawn-lion_1", "reading_1", "sleep_1", "yawn-lion_2", "meeting_1", "brain-mri_2", "yawn-lion_3"],
+ "mct-s1226": ["autumn-leaves_2", "autumn-leaves_1", "autumn-leaves_3", "sunset_2", "autumn-leaves_2", "maple-leaf_2", "maple-leaf_1", "autumn-leaves_1"],
+ "mm-s1226": ["giza_1", "giza_3", "sphinx_2", "sphinx_1", "giza_2", "sphinx_3", "giza_1", "sphinx_2"],
 }
 
 # Ảnh bìa (thumbnail) + khung hình đầu: ảnh thật sáng, chữ to, giật tít vừa phải
@@ -367,4 +424,8 @@ THUMB2 = {  # ảnh bìa kiểu 2 (user 22/12: đẹp, giật tít, gây tò mò
  'dtv-s1225':('doi-co-gi-hay',dict(bg='cat-box_3',lines=['THẤY HỘP','LÀ CHUI VÀO?','KHOA HỌC NÓI GÌ'],hl=1,insets=['kanizsa_1'],ring_inset=True,sticker='BẤT\nNGỜ')),
  'mct-s1224':('mot-chut-tri-thuc',dict(bg='blue-sky_1',lines=['TRỜI XANH','SAO KHÔNG','MÀU TÍM?'],hl=2,insets=['prism_3'],ring_inset=True,sticker='AI CŨNG\nTỪNG HỎI')),
  'mct-s1225':('mot-chut-tri-thuc',dict(bg='ocean_2',lines=['SÔNG THÌ NGỌT','SAO BIỂN','LẠI MẶN?'],hl=2,insets=['salt-pan_2'],ring_inset=True,sticker='GIẢI\nĐÁP')),
+ 'hd-s1226':('hieu-doi',dict(bg='calendar2_1',focus=(.5,.75),lines=['BẬN CẢ NGÀY','MÀ KHÔNG XONG?','THỬ 4 Ô NÀY'],hl=2,insets=['eisenhower_1'],ring_inset=True,sticker='DỄ\nÁP DỤNG')),
+ 'dtv-s1226':('doi-co-gi-hay',dict(bg='yawn-lion_3',lines=['BẠN SẮP','NGÁP RỒI','ĐÚNG KHÔNG?'],hl=2,insets=['yawn-lion_1'],ring_inset=True,sticker='THỬ\nXEM')),
+ 'mct-s1226':('mot-chut-tri-thuc',dict(bg='autumn-leaves_1',lines=['MÀU VÀNG','ĐÃ TRỐN TRONG LÁ','CẢ MÙA HÈ?'],hl=1,insets=['maple-leaf_1'],ring_inset=True,sticker='SỰ\nTHẬT')),
+ 'mm-s1226':('mo-mang',dict(bg='giza_1',lines=['GIỮ KỶ LỤC','CAO NHẤT','3.800 NĂM!'],hl=2,insets=['sphinx_3'],ring_inset=True,sticker='KỲ QUAN\nCÒN LẠI')),
 }
