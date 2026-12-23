@@ -17,19 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Impact_events_on_Jupiter
 images:
   - src: /images/shoemaker-levy-9-sao-choi-vo-vun-dam-vao-sao-moc-truoc-mat-ca-the-gioi/1.jpg
-    alt: Artist's impression of the Comet Shoemaker-Levy 9 in its 2004 collision approach with Jupiter .
+    alt: Tranh minh họa sao chổi Shoemaker–Levy 9 lao về phía Sao Mộc
     author: Don Davis
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Comet_Shoemaker-Levy_9_approaching_Jupiter.jpg
   - src: /images/shoemaker-levy-9-sao-choi-vo-vun-dam-vao-sao-moc-truoc-mat-ca-the-gioi/2.jpg
-    alt: A NASA Hubble Space Telescope image of approximately 20 objects that comprise comet P/Shoemaker-Levy 9, giving it the resemblance of a "stri
+    alt: Chuỗi mảnh vỡ của sao chổi nhìn từ mặt đất và từ kính Hubble
     author: Dr. H. A. Weaver and T. E. Smith, STScI NASA
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Comet_P-Shoemaker-Levy_9-_The_%22String_of_Pearls%22_Comet_(1993-22-116).jpg
   - src: /images/shoemaker-levy-9-sao-choi-vo-vun-dam-vao-sao-moc-truoc-mat-ca-the-gioi/3.jpg
-    alt: This is an enlargement of a NASA Hubble Space Telescope image of the "brightest nucleus" in a string of approximately 20 objects that compri
+    alt: Ảnh Hubble phóng to vùng quanh mảnh sáng nhất của sao chổi
     author: Dr. H. A. Weaver and T. E. Smith, STScI NASA
     license: Public domain
     source: Wikimedia Commons
@@ -44,8 +44,9 @@ Va chạm giữa các thiên thể thường được kể ở thì quá khứ: 
 
 Những ảnh chụp rõ hơn cho thấy đó là **cả một chuỗi mảnh vỡ** nối nhau thành hàng, được ví như "chuỗi ngọc trai". Đây là sao chổi thứ chín có quỹ đạo ngắn mà nhóm này tìm được, nên nó mang tên Shoemaker–Levy 9.
 
+
 <!-- auto-img -->
-<figure><img src="/images/shoemaker-levy-9-sao-choi-vo-vun-dam-vao-sao-moc-truoc-mat-ca-the-gioi/2.jpg" alt="A NASA Hubble Space Telescope image of approximately 20 objects that comprise comet P/Shoemaker-Levy 9, giving it the resemblance of a &quot;stri" loading="lazy" /><figcaption>A NASA Hubble Space Telescope image of approximately 20 objects that comprise comet P/Shoemaker-Levy 9, giving it the resemblance of a &quot;stri. <span class="credit">Ảnh: Dr. H. A. Weaver and T. E. Smith, STScI NASA / <a href="https://commons.wikimedia.org/wiki/File:Comet_P-Shoemaker-Levy_9-_The_%22String_of_Pearls%22_Comet_(1993-22-116).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/shoemaker-levy-9-sao-choi-vo-vun-dam-vao-sao-moc-truoc-mat-ca-the-gioi/2.jpg" alt="Chuỗi mảnh vỡ của sao chổi nhìn từ mặt đất và từ kính Hubble" loading="lazy" /><figcaption>Chuỗi mảnh vỡ của sao chổi nhìn từ mặt đất và từ kính Hubble. <span class="credit">Ảnh: Dr. H. A. Weaver and T. E. Smith, STScI NASA / <a href="https://commons.wikimedia.org/wiki/File:Comet_P-Shoemaker-Levy_9-_The_%22String_of_Pearls%22_Comet_(1993-22-116).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ai đã làm nó vỡ?
@@ -57,8 +58,9 @@ Tính ngược quỹ đạo, các nhà khoa học phát hiện hai điều bất
 
 Quan trọng hơn, quỹ đạo cho thấy lần quay lại tiếp theo cũng là lần cuối cùng. Các mảnh sẽ đâm thẳng vào Sao Mộc.
 
+
 <!-- auto-img -->
-<figure><img src="/images/shoemaker-levy-9-sao-choi-vo-vun-dam-vao-sao-moc-truoc-mat-ca-the-gioi/3.jpg" alt="This is an enlargement of a NASA Hubble Space Telescope image of the &quot;brightest nucleus&quot; in a string of approximately 20 objects that compri" loading="lazy" /><figcaption>This is an enlargement of a NASA Hubble Space Telescope image of the &quot;brightest nucleus&quot; in a string of approximately 20 objects that compri. <span class="credit">Ảnh: Dr. H. A. Weaver and T. E. Smith, STScI NASA / <a href="https://commons.wikimedia.org/wiki/File:Close-Up_of_Bright_Nucleus_in_Comet_P-Shoemaker-Levy_9_(1993-22-117).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/shoemaker-levy-9-sao-choi-vo-vun-dam-vao-sao-moc-truoc-mat-ca-the-gioi/3.jpg" alt="Ảnh Hubble phóng to vùng quanh mảnh sáng nhất của sao chổi" loading="lazy" /><figcaption>Ảnh Hubble phóng to vùng quanh mảnh sáng nhất của sao chổi. <span class="credit">Ảnh: Dr. H. A. Weaver and T. E. Smith, STScI NASA / <a href="https://commons.wikimedia.org/wiki/File:Close-Up_of_Bright_Nucleus_in_Comet_P-Shoemaker-Levy_9_(1993-22-117).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Sáu ngày bắn phá

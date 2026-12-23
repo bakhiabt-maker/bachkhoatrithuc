@@ -17,18 +17,11 @@ sources:
     url: https://en.wikipedia.org/wiki/Residual_stress
 images:
   - src: /images/giot-nuoc-mat-rupert-thuy-tinh-dap-bua-khong-vo-nhung-be-duoi-la-no-tung/1.jpg
-    alt: Michael Grogan, 1/27/06.
+    alt: Ba giọt nước mắt Rupert với phần đầu tròn và chiếc đuôi mảnh
     author: Mg3kc at English Wikipedia
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Prince_Ruperts_drops.jpg
-  - src: /images/giot-nuoc-mat-rupert-thuy-tinh-dap-bua-khong-vo-nhung-be-duoi-la-no-tung/2.jpg
-    alt: “Despair”, from Raw Emotions series, 2012, Zoja Trofimiuk mixed media, glass, sandblasted, diamond cut, glued, bronze, cire perdue cast, gra
-    author: Glass artist
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Zoja_Trofimiuk,_Despair,_jpg.jpg
 ---
 
 Nhỏ một giọt thủy tinh nóng chảy vào xô nước lạnh, bạn sẽ được một vật trông như con nòng nọc: cái đầu tròn và chiếc đuôi dài, mảnh như sợi chỉ. Đặt đầu tròn lên đe rồi lấy **búa đập**, nó trơ trơ. Nhưng chỉ cần **bẻ nhẹ chóp đuôi**, cả giọt lập tức nổ tung thành bột.
@@ -43,9 +36,6 @@ Câu chuyện kể rằng nhà vua thích đùa bằng cách đặt đầu giọ
 
 Nhà khoa học **Robert Hooke** đã đoán khá đúng hướng: bí mật nằm ở cách giọt thủy tinh **nguội đi**.
 
-<!-- auto-img -->
-<figure><img src="/images/giot-nuoc-mat-rupert-thuy-tinh-dap-bua-khong-vo-nhung-be-duoi-la-no-tung/2.jpg" alt="“Despair”, from Raw Emotions series, 2012, Zoja Trofimiuk mixed media, glass, sandblasted, diamond cut, glued, bronze, cire perdue cast, gra" loading="lazy" /><figcaption>“Despair”, from Raw Emotions series, 2012, Zoja Trofimiuk mixed media, glass, sandblasted, diamond cut, glued, bronze, cire perdue cast, gra. <span class="credit">Ảnh: Glass artist / <a href="https://commons.wikimedia.org/wiki/File:Zoja_Trofimiuk,_Despair,_jpg.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vỏ nén, ruột kéo
 
