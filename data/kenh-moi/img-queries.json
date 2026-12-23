@@ -80,8 +80,8 @@
   "clock face"
  ],
  "eisenhower": [
-  "Dwight D. Eisenhower official photo",
-  "Eisenhower portrait"
+  "Dwight Eisenhower portrait",
+  "Eisenhower official photo"
  ],
  "firstaid": [
   "first aid kit",
@@ -678,5 +678,62 @@
  "dead-sea": [
   "Dead Sea floating",
   "Dead Sea salt"
+ ],
+ "todo-list": [
+  "to-do list notebook",
+  "checklist paper"
+ ],
+ "desk-work": [
+  "office desk work",
+  "working at desk"
+ ],
+ "phone-notif": [
+  "smartphone notification",
+  "smartphone screen"
+ ],
+ "yawn": [
+  "yawning man",
+  "yawning woman"
+ ],
+ "yawn-dog": [
+  "yawning dog"
+ ],
+ "yawn-lion": [
+  "yawning lion",
+  "yawning cat"
+ ],
+ "brain-mri": [
+  "brain MRI",
+  "human brain scan"
+ ],
+ "autumn-leaves": [
+  "autumn leaves",
+  "fall foliage"
+ ],
+ "maple-leaf": [
+  "red maple leaf",
+  "autumn maple"
+ ],
+ "green-leaf": [
+  "green leaf macro",
+  "leaf chloroplast"
+ ],
+ "yellow-leaf": [
+  "yellow leaf autumn",
+  "ginkgo autumn"
+ ],
+ "giza": [
+  "Great Pyramid of Giza",
+  "Giza pyramids"
+ ],
+ "pyramid-blocks": [
+  "Great Pyramid limestone blocks",
+  "pyramid stones close"
+ ],
+ "lincoln-cathedral": [
+  "Lincoln Cathedral"
+ ],
+ "sphinx": [
+  "Great Sphinx of Giza"
  ]
 }
