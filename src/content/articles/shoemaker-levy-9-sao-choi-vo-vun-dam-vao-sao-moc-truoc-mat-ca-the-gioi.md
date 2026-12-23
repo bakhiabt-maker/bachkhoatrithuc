@@ -15,6 +15,25 @@ sources:
     url: https://en.wikipedia.org/wiki/Jupiter
   - name: Wikipedia (English) – Impact events on Jupiter
     url: https://en.wikipedia.org/wiki/Impact_events_on_Jupiter
+images:
+  - src: /images/shoemaker-levy-9-sao-choi-vo-vun-dam-vao-sao-moc-truoc-mat-ca-the-gioi/1.jpg
+    alt: Artist's impression of the Comet Shoemaker-Levy 9 in its 2004 collision approach with Jupiter .
+    author: Don Davis
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Comet_Shoemaker-Levy_9_approaching_Jupiter.jpg
+  - src: /images/shoemaker-levy-9-sao-choi-vo-vun-dam-vao-sao-moc-truoc-mat-ca-the-gioi/2.jpg
+    alt: A NASA Hubble Space Telescope image of approximately 20 objects that comprise comet P/Shoemaker-Levy 9, giving it the resemblance of a "stri
+    author: Dr. H. A. Weaver and T. E. Smith, STScI NASA
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Comet_P-Shoemaker-Levy_9-_The_%22String_of_Pearls%22_Comet_(1993-22-116).jpg
+  - src: /images/shoemaker-levy-9-sao-choi-vo-vun-dam-vao-sao-moc-truoc-mat-ca-the-gioi/3.jpg
+    alt: This is an enlargement of a NASA Hubble Space Telescope image of the "brightest nucleus" in a string of approximately 20 objects that compri
+    author: Dr. H. A. Weaver and T. E. Smith, STScI NASA
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Close-Up_of_Bright_Nucleus_in_Comet_P-Shoemaker-Levy_9_(1993-22-117).jpg
 ---
 
 Va chạm giữa các thiên thể thường được kể ở thì quá khứ: hố thiên thạch hàng triệu năm tuổi, loài khủng long đã biến mất. Nhưng vào tháng 7 năm **1994**, lần đầu tiên trong lịch sử, các nhà thiên văn được xem một vụ va chạm lớn **ngay khi nó đang diễn ra**, lại còn biết trước ngày giờ hơn một năm.
@@ -25,6 +44,10 @@ Va chạm giữa các thiên thể thường được kể ở thì quá khứ: 
 
 Những ảnh chụp rõ hơn cho thấy đó là **cả một chuỗi mảnh vỡ** nối nhau thành hàng, được ví như "chuỗi ngọc trai". Đây là sao chổi thứ chín có quỹ đạo ngắn mà nhóm này tìm được, nên nó mang tên Shoemaker–Levy 9.
 
+<!-- auto-img -->
+<figure><img src="/images/shoemaker-levy-9-sao-choi-vo-vun-dam-vao-sao-moc-truoc-mat-ca-the-gioi/2.jpg" alt="A NASA Hubble Space Telescope image of approximately 20 objects that comprise comet P/Shoemaker-Levy 9, giving it the resemblance of a &quot;stri" loading="lazy" /><figcaption>A NASA Hubble Space Telescope image of approximately 20 objects that comprise comet P/Shoemaker-Levy 9, giving it the resemblance of a &quot;stri. <span class="credit">Ảnh: Dr. H. A. Weaver and T. E. Smith, STScI NASA / <a href="https://commons.wikimedia.org/wiki/File:Comet_P-Shoemaker-Levy_9-_The_%22String_of_Pearls%22_Comet_(1993-22-116).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Ai đã làm nó vỡ?
 
 Tính ngược quỹ đạo, các nhà khoa học phát hiện hai điều bất ngờ:
@@ -33,6 +56,10 @@ Tính ngược quỹ đạo, các nhà khoa học phát hiện hai điều bất
 - Tháng 7 năm **1992**, nó bay sượt qua Sao Mộc ở khoảng cách rất gần. Lực hấp dẫn kéo phía gần mạnh hơn phía xa, và chênh lệch ấy đủ để **xé rời** khối băng đá vốn lỏng lẻo.
 
 Quan trọng hơn, quỹ đạo cho thấy lần quay lại tiếp theo cũng là lần cuối cùng. Các mảnh sẽ đâm thẳng vào Sao Mộc.
+
+<!-- auto-img -->
+<figure><img src="/images/shoemaker-levy-9-sao-choi-vo-vun-dam-vao-sao-moc-truoc-mat-ca-the-gioi/3.jpg" alt="This is an enlargement of a NASA Hubble Space Telescope image of the &quot;brightest nucleus&quot; in a string of approximately 20 objects that compri" loading="lazy" /><figcaption>This is an enlargement of a NASA Hubble Space Telescope image of the &quot;brightest nucleus&quot; in a string of approximately 20 objects that compri. <span class="credit">Ảnh: Dr. H. A. Weaver and T. E. Smith, STScI NASA / <a href="https://commons.wikimedia.org/wiki/File:Close-Up_of_Bright_Nucleus_in_Comet_P-Shoemaker-Levy_9_(1993-22-117).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Sáu ngày bắn phá
 

@@ -16,6 +16,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Sulfur
   - name: Wikipedia (English) – Volcanogenic lake
     url: https://en.wikipedia.org/wiki/Volcanogenic_lake
+images:
+  - src: /images/kawah-ijen-ngon-nui-lua-indonesia-chay-lua-xanh-giua-dem/1.jpg
+    alt: The blue sulfur flames in the Ijen Caldera.
+    author: Seshadri.K.S
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Blue_Sulfur_Flames.JPG
+  - src: /images/kawah-ijen-ngon-nui-lua-indonesia-chay-lua-xanh-giua-dem/2.jpeg
+    alt: "500px provided description: Sulfur Miners work during the night at Kawah Ijen Volcano."
+    author: Pablo Guerrero
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Sulfur_Mine_At_Kawah_Ijen_Volcano_(184770899).jpeg
+  - src: /images/kawah-ijen-ngon-nui-lua-indonesia-chay-lua-xanh-giua-dem/3.jpg
+    alt: Mount Ijen - the blue fire of Mt.
+    author: Thomas Fuhrmann
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:The_blue_fire_of_Kawah_Ijen_1.jpg
 ---
 
 Khoảng hai giờ sáng, trên sườn một ngọn núi ở cực đông đảo **Java**, Indonesia, từng đoàn người đeo đèn pin và mặt nạ lần theo lối đá xuống miệng núi lửa. Họ dậy sớm để xem một cảnh chỉ hiện ra trong bóng tối: những ngọn **lửa màu xanh dương** liếm trên vách đá, đôi khi chảy xuống như dung nham.
@@ -33,6 +55,10 @@ Một phần khí nguội đi thành **lưu huỳnh lỏng**, vừa cháy vừa 
 Màu xanh này không phải vì lửa nóng hơn lửa đỏ. Nó đến từ các phân tử sinh ra khi lưu huỳnh cháy, vốn phát sáng ở vùng xanh và tím.
 
 
+<!-- auto-img -->
+<figure><img src="/images/kawah-ijen-ngon-nui-lua-indonesia-chay-lua-xanh-giua-dem/2.jpeg" alt="500px provided description: Sulfur Miners work during the night at Kawah Ijen Volcano." loading="lazy" /><figcaption>500px provided description: Sulfur Miners work during the night at Kawah Ijen Volcano. <span class="credit">Ảnh: Pablo Guerrero / <a href="https://commons.wikimedia.org/wiki/File:Sulfur_Mine_At_Kawah_Ijen_Volcano_(184770899).jpeg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Hồ nước đẹp mà không ai dám bơi
 
 Khi trời sáng, dưới đáy miệng núi hiện ra một hồ màu **ngọc lam** rộng gần 1 km. Đây được xem là **hồ axit mạnh lớn nhất thế giới**. Khí núi lửa hòa vào nước tạo thành axit clohydric và axit sunfuric, khiến độ pH chỉ khoảng **0,5 hoặc thấp hơn**, tương đương axit trong bình ắc quy.
@@ -41,6 +67,10 @@ Màu ngọc lam là nhờ các kim loại hòa tan và những hạt lưu huỳn
 
 Nước hồ rò rỉ ra sông **Banyupahit**, tên có nghĩa là "nước đắng". Con sông này mang axit và kim loại xuống hạ lưu, ảnh hưởng tới ruộng đồng và nguồn nước của người dân.
 
+
+<!-- auto-img -->
+<figure><img src="/images/kawah-ijen-ngon-nui-lua-indonesia-chay-lua-xanh-giua-dem/3.jpg" alt="Mount Ijen - the blue fire of Mt." loading="lazy" /><figcaption>Mount Ijen - the blue fire of Mt. <span class="credit">Ảnh: Thomas Fuhrmann / <a href="https://commons.wikimedia.org/wiki/File:The_blue_fire_of_Kawah_Ijen_1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Những người gánh "vàng của quỷ"
 

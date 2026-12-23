@@ -15,6 +15,25 @@ sources:
     url: https://en.wikipedia.org/wiki/STS-61
   - name: Wikipedia (English) – Corrective Optics Space Telescope Axial Replacement
     url: https://en.wikipedia.org/wiki/Corrective_Optics_Space_Telescope_Axial_Replacement
+images:
+  - src: /images/kinh-hubble-tung-bi-can-thi-chiec-guong-mai-sai-mong-hon-soi-toc-50-lan/1.jpg
+    alt: Astronaut F. Story Musgrave, anchored on the end of the Remote Manipulator System (RMS) arm, prepares to be elevated to the top of the Hubbl
+    author: NASA
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Hubble_First_Servicing_EVA_-_GPN-2000-001085.jpg
+  - src: /images/kinh-hubble-tung-bi-can-thi-chiec-guong-mai-sai-mong-hon-soi-toc-50-lan/2.jpg
+    alt: "Shuttle STS-61 onboard view: Hubble Space Telescope (HST) repair."
+    author: NASA
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Repair-hubble-3-shuttle-closeup.jpg
+  - src: /images/kinh-hubble-tung-bi-can-thi-chiec-guong-mai-sai-mong-hon-soi-toc-50-lan/3.jpg
+    alt: This STS-61 onboard photo depicts Astronaut and mission specialist Kathryn Thornton performing the 2nd extra-vehicular activity (EVA) of the
+    author: NASA
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Kathryn_Thornton_replacing_the_solar_arrays_of_the_Hubble_space_telescope_during_the_STS-61_mission_9400261.jpg
 ---
 
 Ngày 24 tháng 4 năm **1990**, tàu con thoi Discovery đưa **kính viễn vọng không gian Hubble** lên quỹ đạo. Thế giới háo hức chờ những bức ảnh sắc nét nhất từng có. Vài tuần sau, ảnh gửi về, và các nhà khoa học lặng người: những ngôi sao **bị nhòe**, quanh mỗi ngôi có một quầng mờ.
@@ -28,6 +47,10 @@ Trái tim của Hubble là tấm gương chính đường kính **2,4 m**. Nó �
 Tấm gương rất nhẵn, nhưng **sai hình dạng**. Phần rìa bị mài phẳng quá khoảng **2,2 micromet**, mỏng hơn sợi tóc chừng 50 lần. Vậy là đủ để ánh sáng từ rìa và từ tâm gương hội tụ ở hai điểm khác nhau. Lỗi này gọi là **cầu sai**.
 
 
+<!-- auto-img -->
+<figure><img src="/images/kinh-hubble-tung-bi-can-thi-chiec-guong-mai-sai-mong-hon-soi-toc-50-lan/2.jpg" alt="Shuttle STS-61 onboard view: Hubble Space Telescope (HST) repair." loading="lazy" /><figcaption>Shuttle STS-61 onboard view: Hubble Space Telescope (HST) repair. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:Repair-hubble-3-shuttle-closeup.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vì sao không ai phát hiện trước khi phóng?
 
 Cuộc điều tra tìm ra nguyên nhân ở một **dụng cụ kiểm tra** dùng trong lúc mài. Một thấu kính trong đó bị đặt lệch **1,3 mm**. Người thợ mài gương vô cùng chính xác, nhưng chính xác theo một cái thước sai.
@@ -36,6 +59,10 @@ Cuộc điều tra tìm ra nguyên nhân ở một **dụng cụ kiểm tra** d�
 
 Hubble trở thành đề tài châm biếm trên truyền hình Mỹ. Dù vậy, nó vẫn làm được một số việc khoa học, nhờ các nhà nghiên cứu dùng máy tính xử lý bớt độ nhòe.
 
+
+<!-- auto-img -->
+<figure><img src="/images/kinh-hubble-tung-bi-can-thi-chiec-guong-mai-sai-mong-hon-soi-toc-50-lan/3.jpg" alt="This STS-61 onboard photo depicts Astronaut and mission specialist Kathryn Thornton performing the 2nd extra-vehicular activity (EVA) of the" loading="lazy" /><figcaption>This STS-61 onboard photo depicts Astronaut and mission specialist Kathryn Thornton performing the 2nd extra-vehicular activity (EVA) of the. <span class="credit">Ảnh: NASA / <a href="https://commons.wikimedia.org/wiki/File:Kathryn_Thornton_replacing_the_solar_arrays_of_the_Hubble_space_telescope_during_the_STS-61_mission_9400261.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Đeo kính cho kính viễn vọng
 

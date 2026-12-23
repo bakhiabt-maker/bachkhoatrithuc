@@ -15,6 +15,28 @@ sources:
     url: https://en.wikipedia.org/wiki/Taj_Mahal
   - name: Wikipedia (English) – Mumtaz Mahal
     url: https://en.wikipedia.org/wiki/Mumtaz_Mahal
+images:
+  - src: /images/taj-mahal-lang-mo-trang-doi-mau-theo-anh-sang-xay-hon-20-nam-vi-mot-nguoi-vo/1.jpg
+    alt: Taj in repair
+    author: NikhilVaishali
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Beauty_of_love.jpg
+  - src: /images/taj-mahal-lang-mo-trang-doi-mau-theo-anh-sang-xay-hon-20-nam-vi-mot-nguoi-vo/2.jpg
+    alt: The Taj Mahal through the beautiful flowers
+    author: Prateek1961
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:A_view_from_down_to_the_earth.jpg
+  - src: /images/taj-mahal-lang-mo-trang-doi-mau-theo-anh-sang-xay-hon-20-nam-vi-mot-nguoi-vo/3.jpg
+    alt: Taj from a bullseye
+    author: Faraz Sharique Ali
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Bullseye_taj.jpg
 ---
 
 Bên bờ sông **Yamuna** ở thành phố Agra, Ấn Độ, có một tòa nhà trông hồng nhạt lúc bình minh, trắng rực giữa trưa và ánh vàng dưới trăng. Nhiều người tới thăm cứ ngỡ đó là cung điện. Thật ra **Taj Mahal** là một lăng mộ.
@@ -26,12 +48,20 @@ Năm **1631**, hoàng hậu **Mumtaz Mahal** qua đời khi sinh người con th
 Ông quyết định xây cho bà một nơi an nghỉ xứng đáng. Công trình khởi công khoảng năm **1632**. Lăng chính hoàn thành khoảng năm 1648, còn cả khu vườn và các nhà phụ xong vào khoảng năm **1653**, tức hơn 20 năm.
 
 
+<!-- auto-img -->
+<figure><img src="/images/taj-mahal-lang-mo-trang-doi-mau-theo-anh-sang-xay-hon-20-nam-vi-mot-nguoi-vo/2.jpg" alt="The Taj Mahal through the beautiful flowers" loading="lazy" /><figcaption>The Taj Mahal through the beautiful flowers. <span class="credit">Ảnh: Prateek1961 / <a href="https://commons.wikimedia.org/wiki/File:A_view_from_down_to_the_earth.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Hai mươi nghìn người và một nghìn con voi
 
 Khoảng **20.000 người** đã tham gia: thợ đá, thợ khảm, thư pháp gia, thợ làm vườn đến từ Ấn Độ, Ba Tư và Trung Á. Kiến trúc sư trưởng thường được cho là **Ustad Ahmad Lahori**. Tương truyền hơn **1.000 con voi** được dùng để chở vật liệu.
 
 Đá cẩm thạch trắng lấy từ **Makrana**, cách đó vài trăm km. Trên nền đá là những bông hoa **khảm bằng đá quý và đá bán quý**: ngọc bích, lam ngọc, mã não, ngọc lưu ly từ tận Afghanistan. Có bông hoa bé bằng lòng bàn tay mà ghép từ hàng chục mảnh đá.
 
+
+<!-- auto-img -->
+<figure><img src="/images/taj-mahal-lang-mo-trang-doi-mau-theo-anh-sang-xay-hon-20-nam-vi-mot-nguoi-vo/3.jpg" alt="Taj from a bullseye" loading="lazy" /><figcaption>Taj from a bullseye. <span class="credit">Ảnh: Faraz Sharique Ali / <a href="https://commons.wikimedia.org/wiki/File:Bullseye_taj.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Những mẹo nhỏ đánh lừa thị giác
 
