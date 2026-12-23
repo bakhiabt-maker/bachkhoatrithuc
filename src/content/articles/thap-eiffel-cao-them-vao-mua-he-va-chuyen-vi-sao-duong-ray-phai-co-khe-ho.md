@@ -17,7 +17,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Expansion_joint
 images:
   - src: /images/thap-eiffel-cao-them-vao-mua-he-va-chuyen-vi-sao-duong-ray-phai-co-khe-ho/1.jpg
-    alt: Two-storey lift climbing one of the Eiffel Tower's legs.
+    alt: Thang máy hai tầng đi lên theo chân tháp Eiffel
     author: Kelisi
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0

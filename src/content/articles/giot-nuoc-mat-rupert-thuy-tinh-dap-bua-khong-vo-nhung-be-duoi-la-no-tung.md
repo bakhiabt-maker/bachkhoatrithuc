@@ -1,20 +1,20 @@
 ---
 title: "Giọt nước mắt Rupert: thủy tinh đập búa không vỡ nhưng bẻ đuôi là nổ tung"
-description: "Nhỏ thủy tinh nóng chảy vào nước lạnh sẽ được một giọt chịu nổi búa đập, nhưng bẻ gãy chiếc đuôi mảnh thì cả giọt nổ thành bột. Vì sao?"
+description: Nhỏ thủy tinh nóng chảy vào nước lạnh sẽ được một giọt chịu nổi búa đập, nhưng bẻ gãy chiếc đuôi mảnh thì cả giọt nổ thành bột. Vì sao?
 date: 2027-01-09
 category: khoa-hoc
-imageQuery: "Prince Rupert's drops"
+imageQuery: Prince Rupert's Drop
 tags:
-  - "vật lý"
-  - "hỏi đáp vì sao"
-  - "lịch sử thế giới"
+  - vật lý
+  - hỏi đáp vì sao
+  - lịch sử thế giới
 sources:
-  - name: "Wikipedia (English) – Prince Rupert's drop"
-    url: "https://en.wikipedia.org/wiki/Prince_Rupert%27s_drop"
-  - name: "Wikipedia (English) – Tempered glass"
-    url: "https://en.wikipedia.org/wiki/Tempered_glass"
-  - name: "Wikipedia (English) – Residual stress"
-    url: "https://en.wikipedia.org/wiki/Residual_stress"
+  - name: Wikipedia (English) – Prince Rupert's drop
+    url: https://en.wikipedia.org/wiki/Prince_Rupert%27s_drop
+  - name: Wikipedia (English) – Tempered glass
+    url: https://en.wikipedia.org/wiki/Tempered_glass
+  - name: Wikipedia (English) – Residual stress
+    url: https://en.wikipedia.org/wiki/Residual_stress
 ---
 
 Nhỏ một giọt thủy tinh nóng chảy vào xô nước lạnh, bạn sẽ được một vật trông như con nòng nọc: cái đầu tròn và chiếc đuôi dài, mảnh như sợi chỉ. Đặt đầu tròn lên đe rồi lấy **búa đập**, nó trơ trơ. Nhưng chỉ cần **bẻ nhẹ chóp đuôi**, cả giọt lập tức nổ tung thành bột.

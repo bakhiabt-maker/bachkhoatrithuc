@@ -1,20 +1,20 @@
 ---
 title: "Shoemaker–Levy 9: sao chổi vỡ vụn đâm vào Sao Mộc trước mắt cả thế giới"
-description: "Tháng 7 năm 1994, hơn 20 mảnh sao chổi lần lượt lao vào Sao Mộc, để lại những vết sẹo đen lớn cỡ Trái Đất. Loài người lần đầu được xem trực tiếp."
+description: Tháng 7 năm 1994, hơn 20 mảnh sao chổi lần lượt lao vào Sao Mộc, để lại những vết sẹo đen lớn cỡ Trái Đất. Loài người lần đầu được xem trực tiếp.
 date: 2027-01-05
 category: vu-tru
-imageQuery: "Comet Shoemaker–Levy 9"
+imageQuery: Comet Shoemaker-Levy 9
 tags:
-  - "Hệ Mặt Trời"
-  - "lịch sử thế giới"
-  - "kỷ lục"
+  - Hệ Mặt Trời
+  - lịch sử thế giới
+  - kỷ lục
 sources:
-  - name: "Wikipedia (English) – Comet Shoemaker–Levy 9"
-    url: "https://en.wikipedia.org/wiki/Comet_Shoemaker%E2%80%93Levy_9"
-  - name: "Wikipedia (English) – Jupiter"
-    url: "https://en.wikipedia.org/wiki/Jupiter"
-  - name: "Wikipedia (English) – Impact events on Jupiter"
-    url: "https://en.wikipedia.org/wiki/Impact_events_on_Jupiter"
+  - name: Wikipedia (English) – Comet Shoemaker–Levy 9
+    url: https://en.wikipedia.org/wiki/Comet_Shoemaker%E2%80%93Levy_9
+  - name: Wikipedia (English) – Jupiter
+    url: https://en.wikipedia.org/wiki/Jupiter
+  - name: Wikipedia (English) – Impact events on Jupiter
+    url: https://en.wikipedia.org/wiki/Impact_events_on_Jupiter
 ---
 
 Va chạm giữa các thiên thể thường được kể ở thì quá khứ: hố thiên thạch hàng triệu năm tuổi, loài khủng long đã biến mất. Nhưng vào tháng 7 năm **1994**, lần đầu tiên trong lịch sử, các nhà thiên văn được xem một vụ va chạm lớn **ngay khi nó đang diễn ra**, lại còn biết trước ngày giờ hơn một năm.

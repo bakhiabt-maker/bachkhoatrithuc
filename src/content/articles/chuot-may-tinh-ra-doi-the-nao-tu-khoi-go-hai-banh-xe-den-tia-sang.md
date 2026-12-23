@@ -16,21 +16,14 @@ sources:
   - name: Wikipedia (English) – The Mother of All Demos
     url: https://en.wikipedia.org/wiki/The_Mother_of_All_Demos
 images:
-  - src: /images/chuot-may-tinh-ra-doi-the-nao-tu-khoi-go-hai-banh-xe-den-tia-sang/1.jpg
-    alt: Computer mouse caught in a mouse trap
-    author: Karen Rustad
-    license: CC BY-SA 2.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Computer_mouse_trap.jpg
   - src: /images/chuot-may-tinh-ra-doi-the-nao-tu-khoi-go-hai-banh-xe-den-tia-sang/2.jpg
-    alt: Semi-inside view of computer ball mouse (with open coordinate couplers), user view orientarion
+    alt: "Bên trong một con chuột bi: hai trục nhỏ áp vào viên bi để đo từng hướng"
     author: Grain
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Ball_Mouse_semi-inside_view.jpg
   - src: /images/chuot-may-tinh-ra-doi-the-nao-tu-khoi-go-hai-banh-xe-den-tia-sang/3.jpg
-    alt: "2008 Taipei IT Month: Elecom EGG Optical Mouse."
+    alt: Một con chuột quang có hình quả trứng
     author: Rico Shen
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -46,17 +39,15 @@ Có lẽ bạn đã chạm vào nó hàng nghìn lần mà chẳng nghĩ ngợi 
 
 Muốn chỉ thì cần một công cụ. Nhóm của ông thử đủ loại: **bút sáng**, cần điều khiển, thậm chí một thiết bị điều khiển bằng **đầu gối**. Năm **1964**, kỹ sư **Bill English** chế tạo mẫu thử theo phác thảo của Engelbart. Khi so tài, khối gỗ có bánh xe này giúp người dùng chọn đúng mục tiêu nhanh hơn hầu hết các đối thủ.
 
+
 <!-- auto-img -->
-<figure><img src="/images/chuot-may-tinh-ra-doi-the-nao-tu-khoi-go-hai-banh-xe-den-tia-sang/2.jpg" alt="Semi-inside view of computer ball mouse (with open coordinate couplers), user view orientarion" loading="lazy" /><figcaption>Semi-inside view of computer ball mouse (with open coordinate couplers), user view orientarion. <span class="credit">Ảnh: Grain / <a href="https://commons.wikimedia.org/wiki/File:Ball_Mouse_semi-inside_view.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/chuot-may-tinh-ra-doi-the-nao-tu-khoi-go-hai-banh-xe-den-tia-sang/3.jpg" alt="Một con chuột quang có hình quả trứng" loading="lazy" /><figcaption>Một con chuột quang có hình quả trứng. <span class="credit">Ảnh: Rico Shen / <a href="https://commons.wikimedia.org/wiki/File:2008_Taipei_IT_Month_Day9_Elecom_Optical_EGG_Mouse_in_Orange.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao gọi là "chuột"?
 
 Sợi dây ở phía sau trông như cái đuôi, thế là ai đó trong phòng thí nghiệm gọi nó là *mouse*. Chính Engelbart sau này nói ông không nhớ ai đặt tên. Nhóm từng nghĩ sẽ có tên nghiêm túc hơn khi ra thị trường, nhưng cái tên vui ấy cứ thế ở lại. Hồ sơ bằng sáng chế thì dùng một cụm khô khan: "**bộ chỉ vị trí X-Y cho hệ thống hiển thị**".
 
-<!-- auto-img -->
-<figure><img src="/images/chuot-may-tinh-ra-doi-the-nao-tu-khoi-go-hai-banh-xe-den-tia-sang/3.jpg" alt="2008 Taipei IT Month: Elecom EGG Optical Mouse." loading="lazy" /><figcaption>2008 Taipei IT Month: Elecom EGG Optical Mouse. <span class="credit">Ảnh: Rico Shen / <a href="https://commons.wikimedia.org/wiki/File:2008_Taipei_IT_Month_Day9_Elecom_Optical_EGG_Mouse_in_Orange.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Buổi trình diễn huyền thoại
 

@@ -17,20 +17,14 @@ sources:
     url: https://en.wikipedia.org/wiki/Beaver_dam
 images:
   - src: /images/hai-ly-ky-su-xay-dap-co-chiec-rang-mau-cam-va-con-dap-dai-hon-800-m/1.jpg
-    alt: Beaver dams, Whitefish Channel, St.
+    alt: Đập hải ly bằng cành cây chắn ngang vùng nước ngập
     author: Fungus Guy
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Beaver_dams,_Whitefish_Channel.JPG
-  - src: /images/hai-ly-ky-su-xay-dap-co-chiec-rang-mau-cam-va-con-dap-dai-hon-800-m/2.jpg
-    alt: "Title: The \"Beaver Dam Lake\" -- Pennsylvania's Grand Canyon Subjects: Lakes & ponds Places: Pennsylvania > Pine Creek Gorge Notes: Title fro"
-    author: '"Tichnor Quality Views," Reg. U. S. Pat. Off. Made Only by Tichnor Bros., Inc., '
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:The_Beaver_Dam_Lake_--_Pennsylvania%27s_Grand_Canyon_(79739).jpg
   - src: /images/hai-ly-ky-su-xay-dap-co-chiec-rang-mau-cam-va-con-dap-dai-hon-800-m/3.jpg
-    alt: "Керженский заповедник: Находится в 50 км на северо-восток от г."
+    alt: Một con đập hải ly trong rừng ở Nga
     author: Levashkin
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -52,8 +46,9 @@ Cơ thể chúng sinh ra để sống dưới nước:
 - Có thể nín thở tới khoảng **15 phút**.
 - **Đuôi dẹt** phủ vảy dùng làm bánh lái, làm chân chống khi ngồi và làm kho dự trữ mỡ. Khi có nguy hiểm, hải ly đập đuôi xuống nước tạo tiếng nổ to để báo cho cả nhà.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hai-ly-ky-su-xay-dap-co-chiec-rang-mau-cam-va-con-dap-dai-hon-800-m/2.jpg" alt="Title: The &quot;Beaver Dam Lake&quot; -- Pennsylvania's Grand Canyon Subjects: Lakes &amp; ponds Places: Pennsylvania &gt; Pine Creek Gorge Notes: Title fro" loading="lazy" /><figcaption>Title: The &quot;Beaver Dam Lake&quot; -- Pennsylvania's Grand Canyon Subjects: Lakes &amp; ponds Places: Pennsylvania &gt; Pine Creek Gorge Notes: Title fro. <span class="credit">Ảnh: &quot;Tichnor Quality Views,&quot; Reg. U. S. Pat. Off. Made Only by Tichnor Bros., Inc.,  / <a href="https://commons.wikimedia.org/wiki/File:The_Beaver_Dam_Lake_--_Pennsylvania%27s_Grand_Canyon_(79739).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/hai-ly-ky-su-xay-dap-co-chiec-rang-mau-cam-va-con-dap-dai-hon-800-m/3.jpg" alt="Một con đập hải ly trong rừng ở Nga" loading="lazy" /><figcaption>Một con đập hải ly trong rừng ở Nga. <span class="credit">Ảnh: Levashkin / <a href="https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%B1%D1%80%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%82%D0%B8%D0%BD%D0%B0_%D0%B2_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B5.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Hàm răng màu cam
@@ -62,9 +57,6 @@ Răng cửa của hải ly **mọc dài suốt đời**. Mặt trước có lớ
 
 Với bộ răng ấy, một con hải ly có thể hạ một cây nhỏ thân cỡ 15 cm trong **chưa đầy một giờ**.
 
-<!-- auto-img -->
-<figure><img src="/images/hai-ly-ky-su-xay-dap-co-chiec-rang-mau-cam-va-con-dap-dai-hon-800-m/3.jpg" alt="Керженский заповедник: Находится в 50 км на северо-восток от г." loading="lazy" /><figcaption>Керженский заповедник: Находится в 50 км на северо-восток от г. <span class="credit">Ảnh: Levashkin / <a href="https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%B1%D1%80%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%82%D0%B8%D0%BD%D0%B0_%D0%B2_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B5.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao phải xây đập?
 

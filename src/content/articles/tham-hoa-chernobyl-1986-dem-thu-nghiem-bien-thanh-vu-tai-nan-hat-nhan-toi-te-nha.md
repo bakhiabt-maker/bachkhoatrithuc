@@ -16,21 +16,8 @@ sources:
   - name: Wikipedia (English) – Chernobyl New Safe Confinement
     url: https://en.wikipedia.org/wiki/Chernobyl_New_Safe_Confinement
 images:
-  - src: /images/tham-hoa-chernobyl-1986-dem-thu-nghiem-bien-thanh-vu-tai-nan-hat-nhan-toi-te-nha/1.png
-    alt: The critical differences in the RBMK reactor compared to a LWR (Light Water Reactor) that directly contributed to the Chernobyl disaster.
-    author: Tungsten
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Chernobyl-LWR-comparison.PNG
-  - src: /images/tham-hoa-chernobyl-1986-dem-thu-nghiem-bien-thanh-vu-tai-nan-hat-nhan-toi-te-nha/2.jpg
-    alt: In april 2008 CRDP organised a press-trip for international journalists.
-    author: Didoundp
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Chernobyl-journalists.JPG
   - src: /images/tham-hoa-chernobyl-1986-dem-thu-nghiem-bien-thanh-vu-tai-nan-hat-nhan-toi-te-nha/3.jpg
-    alt: Chernobyl NPP Units 1 to 4 and the Substation Complex – view from track to Semichody Station
+    alt: Toàn cảnh nhà máy điện hạt nhân Chernobyl với bốn tổ máy
     author: Andrzej Karoń from Olkusz, Poland
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -46,9 +33,6 @@ Lò phản ứng luôn cần nước làm mát, kể cả khi mất điện. Má
 
 Cuộc thử bị hoãn nhiều giờ vì lưới điện cần thêm điện, nên rơi vào tay **ca đêm** ít được chuẩn bị. Công suất lò tụt xuống quá thấp. Để kéo nó lên, nhân viên rút gần hết các **thanh điều khiển**, bộ phận dùng để kìm hãm phản ứng.
 
-<!-- auto-img -->
-<figure><img src="/images/tham-hoa-chernobyl-1986-dem-thu-nghiem-bien-thanh-vu-tai-nan-hat-nhan-toi-te-nha/2.jpg" alt="In april 2008 CRDP organised a press-trip for international journalists." loading="lazy" /><figcaption>In april 2008 CRDP organised a press-trip for international journalists. <span class="credit">Ảnh: Didoundp / <a href="https://commons.wikimedia.org/wiki/File:Chernobyl-journalists.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Khi chiếc phanh trở thành chân ga
 
@@ -59,9 +43,6 @@ Lò kiểu **RBMK** của Chernobyl có hai điểm yếu chết người mà ng
 
 Khi nút dừng khẩn cấp được bấm, công suất không giảm mà **tăng vọt lên gấp nhiều lần** mức thiết kế. Hơi nước nổ tung, hất văng nắp lò nặng khoảng 1.000 tấn. Một vụ nổ thứ hai diễn ra vài giây sau. Than chì nóng bốc cháy và đưa bụi phóng xạ lên cao suốt khoảng **10 ngày**.
 
-<!-- auto-img -->
-<figure><img src="/images/tham-hoa-chernobyl-1986-dem-thu-nghiem-bien-thanh-vu-tai-nan-hat-nhan-toi-te-nha/3.jpg" alt="Chernobyl NPP Units 1 to 4 and the Substation Complex – view from track to Semichody Station" loading="lazy" /><figcaption>Chernobyl NPP Units 1 to 4 and the Substation Complex – view from track to Semichody Station. <span class="credit">Ảnh: Andrzej Karoń from Olkusz, Poland / <a href="https://commons.wikimedia.org/wiki/File:Chernobyl_NPP_01-2009.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Những người đến đầu tiên
 

@@ -15,25 +15,12 @@ sources:
   - name: Wikipedia (English) – Cataract surgery
     url: https://en.wikipedia.org/wiki/Cataract_surgery
 images:
-  - src: /images/duc-thuy-tinh-the-vi-sao-mat-nguoi-gia-mo-nhu-nhin-qua-suong-va-chua-the-nao/1.jpg
-    alt: Slit-lamp photographs of three-year-old patient with nephropathic cystenosis before (left) and after (right) cysteamine eyedrop therapy.
-    author: "Credit: NIH Clinical Center Location: National Institutes of Health, Bethesda, M"
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Nephropathic_cystenosis_NHGRI-79209.jpg
   - src: /images/duc-thuy-tinh-the-vi-sao-mat-nguoi-gia-mo-nhu-nhin-qua-suong-va-chua-the-nao/2.jpg
-    alt: Capt. Luanne Danes uses a light to check the anterior segment of Master Sgt.
+    alt: Khám mắt bằng đèn khe, cách bác sĩ kiểm tra thủy tinh thể
     author: U.S. Air Force photo/Staff Sgt. Christopher Boitz
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Eielson_eye_exam.JPG
-  - src: /images/duc-thuy-tinh-the-vi-sao-mat-nguoi-gia-mo-nhu-nhin-qua-suong-va-chua-the-nao/3.jpg
-    alt: The corneal epithelium, stroma, and endothelium of a 24 year old female.
-    author: Eric Wiessner
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Optic_section_24yo_F_AntSeg0207.jpg
 ---
 
 Nhiều người lớn tuổi than rằng mắt mình "có màn sương", đọc báo phải ra tận cửa sổ, ban đêm sợ đèn xe chói lóa. Rất thường gặp, thủ phạm là **đục thủy tinh thể**, dân gian hay gọi là **cườm khô** hoặc cườm đá. Đây là nguyên nhân gây mù hàng đầu thế giới, nhưng cũng là một trong những nguyên nhân **dễ chữa nhất**.
@@ -44,9 +31,6 @@ Phía sau con ngươi có một thấu kính trong suốt, dày khoảng 4 mm, g
 
 Thủy tinh thể trong suốt nhờ các **protein tên là crystallin** xếp rất đều đặn. Điều đặc biệt là các tế bào ở phần lõi gần như **không được thay mới** trong suốt cuộc đời. Protein bạn có từ lúc mới sinh vẫn nằm ở đó khi bạn 70 tuổi.
 
-<!-- auto-img -->
-<figure><img src="/images/duc-thuy-tinh-the-vi-sao-mat-nguoi-gia-mo-nhu-nhin-qua-suong-va-chua-the-nao/2.jpg" alt="Capt. Luanne Danes uses a light to check the anterior segment of Master Sgt." loading="lazy" /><figcaption>Capt. Luanne Danes uses a light to check the anterior segment of Master Sgt. <span class="credit">Ảnh: U.S. Air Force photo/Staff Sgt. Christopher Boitz / <a href="https://commons.wikimedia.org/wiki/File:Eielson_eye_exam.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao nó bị đục?
 
@@ -62,9 +46,6 @@ Tuổi tác là yếu tố chính, nhưng những điều sau khiến đục s�
 
 Trẻ sơ sinh cũng có thể bị đục thủy tinh thể bẩm sinh. Nếu thấy con ngươi của bé có đốm trắng, cha mẹ cần đưa đi khám ngay.
 
-<!-- auto-img -->
-<figure><img src="/images/duc-thuy-tinh-the-vi-sao-mat-nguoi-gia-mo-nhu-nhin-qua-suong-va-chua-the-nao/3.jpg" alt="The corneal epithelium, stroma, and endothelium of a 24 year old female." loading="lazy" /><figcaption>The corneal epithelium, stroma, and endothelium of a 24 year old female. <span class="credit">Ảnh: Eric Wiessner / <a href="https://commons.wikimedia.org/wiki/File:Optic_section_24yo_F_AntSeg0207.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Dấu hiệu nhận biết
 

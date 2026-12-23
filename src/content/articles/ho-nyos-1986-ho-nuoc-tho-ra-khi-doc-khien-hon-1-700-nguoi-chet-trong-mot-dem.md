@@ -18,7 +18,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Limnic_eruption
 images:
   - src: /images/ho-nyos-1986-ho-nuoc-tho-ra-khi-doc-khien-hon-1-700-nguoi-chet-trong-mot-dem/1.jpg
-    alt: Artificial carbon dioxide vent in Lake Nyos, Cameroon.
+    alt: Cột nước phun lên từ ống xả khí CO₂ ở hồ Nyos, Cameroon
     author: "Photographer: Bill Evans, USGS"
     license: Public domain
     source: Wikimedia Commons

@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Monarch_Butterfly_Biosphere_Reserve
 images:
   - src: /images/buom-vua-bay-gan-5-000-km-toi-khu-rung-ma-no-chua-tung-thay/1.jpg
-    alt: Monarch butterfly
+    alt: Bướm vua hút mật trên hoa lạc tiên
     author: Thomas Bresson
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Danaus_plexippus_(7).jpg
   - src: /images/buom-vua-bay-gan-5-000-km-toi-khu-rung-ma-no-chua-tung-thay/2.jpg
-    alt: Monarch butterfly caterpillar in Green-Wood Cemetery
+    alt: Sâu bướm vua với các sọc vàng, đen, trắng cảnh báo có độc
     author: Rhododendrites
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Monarch_caterpillar_(23229).jpg
   - src: /images/buom-vua-bay-gan-5-000-km-toi-khu-rung-ma-no-chua-tung-thay/3.jpg
-    alt: Monarch butterfly ( Danaus plexippus ) in Brooklyn Botanic Garden
+    alt: Bướm vua uống mật hoa để nạp năng lượng
     author: Rhododendrites
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -51,8 +51,9 @@ Vào mùa hè, bướm vua trưởng thành chỉ sống khoảng **2–6 tuần
 
 Ngày ngắn lại và trời mát hơn khiến siêu thế hệ này tạm **ngừng sinh sản**. Năng lượng được dồn vào mỡ dự trữ, và chúng sống tới **7–8 tháng**, gấp nhiều lần cha mẹ mình. Chính những con bướm này bay toàn bộ quãng đường về phương nam, ngủ đông rồi mở đầu chuyến trở lại.
 
+
 <!-- auto-img -->
-<figure><img src="/images/buom-vua-bay-gan-5-000-km-toi-khu-rung-ma-no-chua-tung-thay/2.jpg" alt="Monarch butterfly caterpillar in Green-Wood Cemetery" loading="lazy" /><figcaption>Monarch butterfly caterpillar in Green-Wood Cemetery. <span class="credit">Ảnh: Rhododendrites / <a href="https://commons.wikimedia.org/wiki/File:Monarch_caterpillar_(23229).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/buom-vua-bay-gan-5-000-km-toi-khu-rung-ma-no-chua-tung-thay/2.jpg" alt="Sâu bướm vua với các sọc vàng, đen, trắng cảnh báo có độc" loading="lazy" /><figcaption>Sâu bướm vua với các sọc vàng, đen, trắng cảnh báo có độc. <span class="credit">Ảnh: Rhododendrites / <a href="https://commons.wikimedia.org/wiki/File:Monarch_caterpillar_(23229).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chiếc la bàn nằm ở râu
@@ -63,8 +64,9 @@ Năm **2009**, các nhà khoa học phát hiện chiếc **đồng hồ sinh h�
 
 Vào ngày nhiều mây, có bằng chứng cho thấy chúng còn cảm nhận được **độ nghiêng của từ trường Trái Đất**. Dù vậy, cách chúng dừng lại đúng vài khu rừng nhỏ vẫn là câu hỏi chưa có lời giải trọn vẹn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/buom-vua-bay-gan-5-000-km-toi-khu-rung-ma-no-chua-tung-thay/3.jpg" alt="Monarch butterfly ( Danaus plexippus ) in Brooklyn Botanic Garden" loading="lazy" /><figcaption>Monarch butterfly ( Danaus plexippus ) in Brooklyn Botanic Garden. <span class="credit">Ảnh: Rhododendrites / <a href="https://commons.wikimedia.org/wiki/File:Monarch_butterfly_in_BBG_(84685).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/buom-vua-bay-gan-5-000-km-toi-khu-rung-ma-no-chua-tung-thay/3.jpg" alt="Bướm vua uống mật hoa để nạp năng lượng" loading="lazy" /><figcaption>Bướm vua uống mật hoa để nạp năng lượng. <span class="credit">Ảnh: Rhododendrites / <a href="https://commons.wikimedia.org/wiki/File:Monarch_butterfly_in_BBG_(84685).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bay thật tiết kiệm

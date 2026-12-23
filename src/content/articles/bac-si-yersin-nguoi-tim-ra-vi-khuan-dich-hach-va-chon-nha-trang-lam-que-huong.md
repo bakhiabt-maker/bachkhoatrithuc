@@ -17,20 +17,13 @@ sources:
     url: https://en.wikipedia.org/wiki/Yersinia_pestis
 images:
   - src: /images/bac-si-yersin-nguoi-tim-ra-vi-khuan-dich-hach-va-chon-nha-trang-lam-que-huong/1.jpg
-    alt: Dr. Yersin's house in Nhatrang in about 1900s.
+    alt: Ngôi nhà của bác sĩ Yersin ở Nha Trang vào khoảng đầu thế kỷ 20
     author: Grabrielle M. Vassal
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Yersin_House.jpg
-  - src: /images/bac-si-yersin-nguoi-tim-ra-vi-khuan-dich-hach-va-chon-nha-trang-lam-que-huong/2.jpg
-    alt: zh:上環 香港醫學博物館
-    author: KwanShanYuet
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:HK_Sheung_Wan_bust_Dr_Alexandre_Emile_Jean_Yersin_%E9%A6%99%E6%B8%AF%E9%86%AB%E5%AD%B8%E5%8D%9A%E7%89%A9%E9%A4%A8_Hong_Kong_Museum_of_Medical_Sciences_outdoor_garden_visitor_Oct-2010.JPG
   - src: /images/bac-si-yersin-nguoi-tim-ra-vi-khuan-dich-hach-va-chon-nha-trang-lam-que-huong/3.jpg
-    alt: Yersin University of Da Lat
+    alt: Trường Đại học Yersin ở Đà Lạt, ngôi trường mang tên ông
     author: Diane Selwyn
     license: Public domain
     source: Wikimedia Commons
@@ -45,8 +38,9 @@ images:
 
 Tương lai rộng mở, nhưng ông chán cuộc sống thành phố và mê biển. Năm **1890**, ông xin làm **bác sĩ trên tàu thủy** chạy tuyến Đông Dương. Từ boong tàu, ông nhìn thấy vịnh Nha Trang và đem lòng yêu mến nơi này.
 
+
 <!-- auto-img -->
-<figure><img src="/images/bac-si-yersin-nguoi-tim-ra-vi-khuan-dich-hach-va-chon-nha-trang-lam-que-huong/2.jpg" alt="zh:上環 香港醫學博物館" loading="lazy" /><figcaption>zh:上環 香港醫學博物館. <span class="credit">Ảnh: KwanShanYuet / <a href="https://commons.wikimedia.org/wiki/File:HK_Sheung_Wan_bust_Dr_Alexandre_Emile_Jean_Yersin_%E9%A6%99%E6%B8%AF%E9%86%AB%E5%AD%B8%E5%8D%9A%E7%89%A9%E9%A4%A8_Hong_Kong_Museum_of_Medical_Sciences_outdoor_garden_visitor_Oct-2010.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/bac-si-yersin-nguoi-tim-ra-vi-khuan-dich-hach-va-chon-nha-trang-lam-que-huong/3.jpg" alt="Trường Đại học Yersin ở Đà Lạt, ngôi trường mang tên ông" loading="lazy" /><figcaption>Trường Đại học Yersin ở Đà Lạt, ngôi trường mang tên ông. <span class="credit">Ảnh: Diane Selwyn / <a href="https://commons.wikimedia.org/wiki/File:Yersin_University_of_Da_Lat_02.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nhà thám hiểm trên cao nguyên
@@ -55,9 +49,6 @@ Từ năm 1892 đến 1894, Yersin thực hiện nhiều chuyến đi bộ xuyê
 
 Ngày 21 tháng 6 năm **1893**, ông đặt chân tới cao nguyên **Lang Biang**, một vùng đồi cỏ mát lạnh ở độ cao khoảng 1.500 m, nơi các cộng đồng bản địa sinh sống từ lâu. Vài năm sau, khi Toàn quyền Paul Doumer muốn tìm nơi nghỉ dưỡng, ông đã giới thiệu cao nguyên này. Đó là khởi đầu của thành phố **Đà Lạt**.
 
-<!-- auto-img -->
-<figure><img src="/images/bac-si-yersin-nguoi-tim-ra-vi-khuan-dich-hach-va-chon-nha-trang-lam-que-huong/3.jpg" alt="Yersin University of Da Lat" loading="lazy" /><figcaption>Yersin University of Da Lat. <span class="credit">Ảnh: Diane Selwyn / <a href="https://commons.wikimedia.org/wiki/File:Yersin_University_of_Da_Lat_02.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Căn lều tre ở Hồng Kông
 

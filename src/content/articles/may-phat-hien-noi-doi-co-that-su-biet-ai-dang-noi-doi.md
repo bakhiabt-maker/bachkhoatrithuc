@@ -17,19 +17,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Lie_detection
 images:
   - src: /images/may-phat-hien-noi-doi-co-that-su-biet-ai-dang-noi-doi/1.jpg
-    alt: "Современный компьютерный полиграф ЭПОС-7: сенсорный блок с ПК"
+    alt: Một máy polygraph hiện đại nối với máy tính xách tay
     author: DENKernel
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Polygraph1.jpg
   - src: /images/may-phat-hien-noi-doi-co-that-su-biet-ai-dang-noi-doi/2.png
-    alt: "Полиграмма: фон — реакция — фон"
+    alt: Các đường ghi nhịp thở, độ dẫn điện của da và mạch trên màn hình polygraph
     author: DENker
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Polygram1.png
   - src: /images/may-phat-hien-noi-doi-co-that-su-biet-ai-dang-noi-doi/3.jpg
-    alt: Тестирование с использование полиграфа, специализированное кресло, прибор Lafayette LX 5000
+    alt: Ghế chuyên dụng và các dây đo dùng khi kiểm tra polygraph
     author: Служба Безопасности Немесида
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
@@ -49,8 +49,9 @@ Tên khoa học của máy là **polygraph**, nghĩa là "ghi nhiều thứ". N�
 
 Tất cả đều do **hệ thần kinh tự chủ** điều khiển, tức là phần ta khó ra lệnh trực tiếp. Lập luận của người dùng máy là: nói dối gây lo lắng, lo lắng làm các chỉ số thay đổi.
 
+
 <!-- auto-img -->
-<figure><img src="/images/may-phat-hien-noi-doi-co-that-su-biet-ai-dang-noi-doi/2.png" alt="Полиграмма: фон — реакция — фон" loading="lazy" /><figcaption>Полиграмма: фон — реакция — фон. <span class="credit">Ảnh: DENker / <a href="https://commons.wikimedia.org/wiki/File:Polygram1.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/may-phat-hien-noi-doi-co-that-su-biet-ai-dang-noi-doi/2.png" alt="Các đường ghi nhịp thở, độ dẫn điện của da và mạch trên màn hình polygraph" loading="lazy" /><figcaption>Các đường ghi nhịp thở, độ dẫn điện của da và mạch trên màn hình polygraph. <span class="credit">Ảnh: DENker / <a href="https://commons.wikimedia.org/wiki/File:Polygram1.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ra đời ở một đồn cảnh sát
@@ -61,8 +62,9 @@ Năm **1921**, **John Larson**, một cảnh sát ở Berkeley (California) có 
 
 Một người khác góp phần làm nên tiếng tăm cho ý tưởng này là nhà tâm lý học **William Marston**. Ông cũng là người sáng tạo nhân vật truyện tranh **Wonder Woman**, nữ siêu anh hùng có sợi dây thừng buộc ai cũng phải nói thật.
 
+
 <!-- auto-img -->
-<figure><img src="/images/may-phat-hien-noi-doi-co-that-su-biet-ai-dang-noi-doi/3.jpg" alt="Тестирование с использование полиграфа, специализированное кресло, прибор Lafayette LX 5000" loading="lazy" /><figcaption>Тестирование с использование полиграфа, специализированное кресло, прибор Lafayette LX 5000. <span class="credit">Ảnh: Служба Безопасности Немесида / <a href="https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BD%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B8%D0%B3%D1%80%D0%B0%D1%84%D0%B5.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/may-phat-hien-noi-doi-co-that-su-biet-ai-dang-noi-doi/3.jpg" alt="Ghế chuyên dụng và các dây đo dùng khi kiểm tra polygraph" loading="lazy" /><figcaption>Ghế chuyên dụng và các dây đo dùng khi kiểm tra polygraph. <span class="credit">Ảnh: Служба Безопасности Немесида / <a href="https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BD%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B8%D0%B3%D1%80%D0%B0%D1%84%D0%B5.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Bài kiểm tra diễn ra thế nào?
