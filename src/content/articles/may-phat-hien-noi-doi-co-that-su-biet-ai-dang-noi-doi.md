@@ -1,20 +1,40 @@
 ---
-title: "Máy phát hiện nói dối có thật sự biết ai đang nói dối?"
-description: "Máy \"phát hiện nói dối\" chỉ đo nhịp tim, huyết áp, hơi thở và mồ hôi. Vì sao nhiều tòa án không tin nó, và người thật thà vẫn có thể trượt?"
+title: Máy phát hiện nói dối có thật sự biết ai đang nói dối?
+description: Máy "phát hiện nói dối" chỉ đo nhịp tim, huyết áp, hơi thở và mồ hôi. Vì sao nhiều tòa án không tin nó, và người thật thà vẫn có thể trượt?
 date: 2027-01-06
 category: cong-nghe
-imageQuery: "Polygraphs"
+imageQuery: Polygraphs
 tags:
-  - "phát minh"
-  - "não bộ"
-  - "hỏi đáp vì sao"
+  - phát minh
+  - não bộ
+  - hỏi đáp vì sao
 sources:
-  - name: "Wikipedia (English) – Polygraph"
-    url: "https://en.wikipedia.org/wiki/Polygraph"
-  - name: "Wikipedia (English) – John Augustus Larson"
-    url: "https://en.wikipedia.org/wiki/John_Augustus_Larson"
-  - name: "Wikipedia (English) – Lie detection"
-    url: "https://en.wikipedia.org/wiki/Lie_detection"
+  - name: Wikipedia (English) – Polygraph
+    url: https://en.wikipedia.org/wiki/Polygraph
+  - name: Wikipedia (English) – John Augustus Larson
+    url: https://en.wikipedia.org/wiki/John_Augustus_Larson
+  - name: Wikipedia (English) – Lie detection
+    url: https://en.wikipedia.org/wiki/Lie_detection
+images:
+  - src: /images/may-phat-hien-noi-doi-co-that-su-biet-ai-dang-noi-doi/1.jpg
+    alt: "Современный компьютерный полиграф ЭПОС-7: сенсорный блок с ПК"
+    author: DENKernel
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Polygraph1.jpg
+  - src: /images/may-phat-hien-noi-doi-co-that-su-biet-ai-dang-noi-doi/2.png
+    alt: "Полиграмма: фон — реакция — фон"
+    author: DENker
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Polygram1.png
+  - src: /images/may-phat-hien-noi-doi-co-that-su-biet-ai-dang-noi-doi/3.jpg
+    alt: Тестирование с использование полиграфа, специализированное кресло, прибор Lafayette LX 5000
+    author: Служба Безопасности Немесида
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BD%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B8%D0%B3%D1%80%D0%B0%D1%84%D0%B5.JPG
 ---
 
 Trong phim, nghi phạm ngồi trên ghế, dây nhợ quấn quanh người, kim vẽ những đường ngoằn ngoèo. Anh ta trả lời một câu, kim giật mạnh, và thế là lộ tẩy. Ngoài đời, **chiếc máy này không hề biết bạn nói dối**. Nó chỉ biết cơ thể bạn đang hồi hộp.
@@ -29,6 +49,10 @@ Tên khoa học của máy là **polygraph**, nghĩa là "ghi nhiều thứ". N�
 
 Tất cả đều do **hệ thần kinh tự chủ** điều khiển, tức là phần ta khó ra lệnh trực tiếp. Lập luận của người dùng máy là: nói dối gây lo lắng, lo lắng làm các chỉ số thay đổi.
 
+<!-- auto-img -->
+<figure><img src="/images/may-phat-hien-noi-doi-co-that-su-biet-ai-dang-noi-doi/2.png" alt="Полиграмма: фон — реакция — фон" loading="lazy" /><figcaption>Полиграмма: фон — реакция — фон. <span class="credit">Ảnh: DENker / <a href="https://commons.wikimedia.org/wiki/File:Polygram1.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Ra đời ở một đồn cảnh sát
 
 Năm **1921**, **John Larson**, một cảnh sát ở Berkeley (California) có bằng tiến sĩ sinh lý học, đã ghép các thiết bị đo huyết áp và nhịp thở thành một máy ghi liên tục. Người cộng sự trẻ **Leonarde Keeler** sau đó cải tiến và thương mại hóa nó.
@@ -36,6 +60,10 @@ Năm **1921**, **John Larson**, một cảnh sát ở Berkeley (California) có 
 Điều ít người biết là về sau chính Larson lại thất vọng với cách người ta dùng phát minh của mình, thậm chí ví nó như một con quái vật Frankenstein.
 
 Một người khác góp phần làm nên tiếng tăm cho ý tưởng này là nhà tâm lý học **William Marston**. Ông cũng là người sáng tạo nhân vật truyện tranh **Wonder Woman**, nữ siêu anh hùng có sợi dây thừng buộc ai cũng phải nói thật.
+
+<!-- auto-img -->
+<figure><img src="/images/may-phat-hien-noi-doi-co-that-su-biet-ai-dang-noi-doi/3.jpg" alt="Тестирование с использование полиграфа, специализированное кресло, прибор Lafayette LX 5000" loading="lazy" /><figcaption>Тестирование с использование полиграфа, специализированное кресло, прибор Lafayette LX 5000. <span class="credit">Ảnh: Служба Безопасности Немесида / <a href="https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BD%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B8%D0%B3%D1%80%D0%B0%D1%84%D0%B5.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Bài kiểm tra diễn ra thế nào?
 

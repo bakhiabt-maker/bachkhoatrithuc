@@ -1,20 +1,28 @@
 ---
-title: "Tháp Eiffel cao thêm vào mùa hè và chuyện vì sao đường ray phải có khe hở"
+title: Tháp Eiffel cao thêm vào mùa hè và chuyện vì sao đường ray phải có khe hở
 description: "Nóng lên thì nở ra: hiện tượng đơn giản ấy khiến tháp Eiffel cao thêm nhiều cm, dây điện võng xuống và đường ray có thể cong queo."
 date: 2027-01-07
 category: khoa-hoc
-imageQuery: "Eiffel Tower"
+imageQuery: Eiffel Tower
 tags:
-  - "vật lý"
-  - "hỏi đáp vì sao"
-  - "thời tiết"
+  - vật lý
+  - hỏi đáp vì sao
+  - thời tiết
 sources:
-  - name: "Wikipedia (English) – Thermal expansion"
-    url: "https://en.wikipedia.org/wiki/Thermal_expansion"
-  - name: "Wikipedia (English) – Eiffel Tower"
-    url: "https://en.wikipedia.org/wiki/Eiffel_Tower"
-  - name: "Wikipedia (English) – Expansion joint"
-    url: "https://en.wikipedia.org/wiki/Expansion_joint"
+  - name: Wikipedia (English) – Thermal expansion
+    url: https://en.wikipedia.org/wiki/Thermal_expansion
+  - name: Wikipedia (English) – Eiffel Tower
+    url: https://en.wikipedia.org/wiki/Eiffel_Tower
+  - name: Wikipedia (English) – Expansion joint
+    url: https://en.wikipedia.org/wiki/Expansion_joint
+images:
+  - src: /images/thap-eiffel-cao-them-vao-mua-he-va-chuyen-vi-sao-duong-ray-phai-co-khe-ho/1.jpg
+    alt: Two-storey lift climbing one of the Eiffel Tower's legs.
+    author: Kelisi
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:EiffelLifts.jpg
 ---
 
 Nếu đo tháp **Eiffel** vào một ngày hè nắng gắt rồi đo lại giữa mùa đông, bạn sẽ thấy hai con số khác nhau. Tòa tháp cao 330 m ở Paris có thể **chênh nhau tới khoảng 15 cm** giữa lúc nóng nhất và lạnh nhất. Không ai xây thêm gì cả. Chỉ là thép đã **nở ra vì nhiệt**.

@@ -1,20 +1,42 @@
 ---
 title: "Taj Mahal: lăng mộ trắng đổi màu theo ánh sáng, xây hơn 20 năm vì một người vợ"
-description: "Hoàng đế Shah Jahan huy động khoảng 20.000 người xây Taj Mahal để tưởng nhớ hoàng hậu. Vì sao bốn ngọn tháp nghiêng ra ngoài?"
+description: Hoàng đế Shah Jahan huy động khoảng 20.000 người xây Taj Mahal để tưởng nhớ hoàng hậu. Vì sao bốn ngọn tháp nghiêng ra ngoài?
 date: 2027-01-05
 category: kham-pha
-imageQuery: "Taj Mahal"
+imageQuery: Taj Mahal
 tags:
-  - "lịch sử thế giới"
-  - "khảo cổ"
-  - "kỷ lục"
+  - lịch sử thế giới
+  - khảo cổ
+  - kỷ lục
 sources:
-  - name: "Wikipedia – Taj Mahal"
-    url: "https://vi.wikipedia.org/wiki/Taj_Mahal"
-  - name: "Wikipedia (English) – Taj Mahal"
-    url: "https://en.wikipedia.org/wiki/Taj_Mahal"
-  - name: "Wikipedia (English) – Mumtaz Mahal"
-    url: "https://en.wikipedia.org/wiki/Mumtaz_Mahal"
+  - name: Wikipedia – Taj Mahal
+    url: https://vi.wikipedia.org/wiki/Taj_Mahal
+  - name: Wikipedia (English) – Taj Mahal
+    url: https://en.wikipedia.org/wiki/Taj_Mahal
+  - name: Wikipedia (English) – Mumtaz Mahal
+    url: https://en.wikipedia.org/wiki/Mumtaz_Mahal
+images:
+  - src: /images/taj-mahal-lang-mo-trang-doi-mau-theo-anh-sang-xay-hon-20-nam-vi-mot-nguoi-vo/1.jpg
+    alt: This is a photo of ASI monument number
+    author: Anupamg
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Taj_015.jpg
+  - src: /images/taj-mahal-lang-mo-trang-doi-mau-theo-anh-sang-xay-hon-20-nam-vi-mot-nguoi-vo/2.jpg
+    alt: just names
+    author: ashish kumar
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:History_written.JPG
+  - src: /images/taj-mahal-lang-mo-trang-doi-mau-theo-anh-sang-xay-hon-20-nam-vi-mot-nguoi-vo/3.jpg
+    alt: Taj and Tree
+    author: michael clarke stuff
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Taj_and_Tree_(2290342893).jpg
 ---
 
 Bên bờ sông **Yamuna** ở thành phố Agra, Ấn Độ, có một tòa nhà trông hồng nhạt lúc bình minh, trắng rực giữa trưa và ánh vàng dưới trăng. Nhiều người tới thăm cứ ngỡ đó là cung điện. Thật ra **Taj Mahal** là một lăng mộ.
@@ -25,11 +47,19 @@ Năm **1631**, hoàng hậu **Mumtaz Mahal** qua đời khi sinh người con th
 
 Ông quyết định xây cho bà một nơi an nghỉ xứng đáng. Công trình khởi công khoảng năm **1632**. Lăng chính hoàn thành khoảng năm 1648, còn cả khu vườn và các nhà phụ xong vào khoảng năm **1653**, tức hơn 20 năm.
 
+<!-- auto-img -->
+<figure><img src="/images/taj-mahal-lang-mo-trang-doi-mau-theo-anh-sang-xay-hon-20-nam-vi-mot-nguoi-vo/2.jpg" alt="just names" loading="lazy" /><figcaption>just names. <span class="credit">Ảnh: ashish kumar / <a href="https://commons.wikimedia.org/wiki/File:History_written.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Hai mươi nghìn người và một nghìn con voi
 
 Khoảng **20.000 người** đã tham gia: thợ đá, thợ khảm, thư pháp gia, thợ làm vườn đến từ Ấn Độ, Ba Tư và Trung Á. Kiến trúc sư trưởng thường được cho là **Ustad Ahmad Lahori**. Tương truyền hơn **1.000 con voi** được dùng để chở vật liệu.
 
 Đá cẩm thạch trắng lấy từ **Makrana**, cách đó vài trăm km. Trên nền đá là những bông hoa **khảm bằng đá quý và đá bán quý**: ngọc bích, lam ngọc, mã não, ngọc lưu ly từ tận Afghanistan. Có bông hoa bé bằng lòng bàn tay mà ghép từ hàng chục mảnh đá.
+
+<!-- auto-img -->
+<figure><img src="/images/taj-mahal-lang-mo-trang-doi-mau-theo-anh-sang-xay-hon-20-nam-vi-mot-nguoi-vo/3.jpg" alt="Taj and Tree" loading="lazy" /><figcaption>Taj and Tree. <span class="credit">Ảnh: michael clarke stuff / <a href="https://commons.wikimedia.org/wiki/File:Taj_and_Tree_(2290342893).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Những mẹo nhỏ đánh lừa thị giác
 

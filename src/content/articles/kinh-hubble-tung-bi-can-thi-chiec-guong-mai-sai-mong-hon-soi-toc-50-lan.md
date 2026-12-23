@@ -1,20 +1,39 @@
 ---
-title: "Kính Hubble từng bị \"cận thị\": chiếc gương mài sai mỏng hơn sợi tóc 50 lần"
-description: "Phóng lên năm 1990, kính Hubble gửi về những bức ảnh nhòe. Các phi hành gia đã \"đeo kính\" cho nó giữa không gian như thế nào?"
+title: 'Kính Hubble từng bị "cận thị": chiếc gương mài sai mỏng hơn sợi tóc 50 lần'
+description: Phóng lên năm 1990, kính Hubble gửi về những bức ảnh nhòe. Các phi hành gia đã "đeo kính" cho nó giữa không gian như thế nào?
 date: 2027-01-07
 category: vu-tru
-imageQuery: "Hubble Space Telescope"
+imageQuery: Hubble Space Telescope
 tags:
-  - "phát minh"
-  - "vật lý"
-  - "lịch sử thế giới"
+  - phát minh
+  - vật lý
+  - lịch sử thế giới
 sources:
-  - name: "Wikipedia (English) – Hubble Space Telescope"
-    url: "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
-  - name: "Wikipedia (English) – STS-61"
-    url: "https://en.wikipedia.org/wiki/STS-61"
-  - name: "Wikipedia (English) – Corrective Optics Space Telescope Axial Replacement"
-    url: "https://en.wikipedia.org/wiki/Corrective_Optics_Space_Telescope_Axial_Replacement"
+  - name: Wikipedia (English) – Hubble Space Telescope
+    url: https://en.wikipedia.org/wiki/Hubble_Space_Telescope
+  - name: Wikipedia (English) – STS-61
+    url: https://en.wikipedia.org/wiki/STS-61
+  - name: Wikipedia (English) – Corrective Optics Space Telescope Axial Replacement
+    url: https://en.wikipedia.org/wiki/Corrective_Optics_Space_Telescope_Axial_Replacement
+images:
+  - src: /images/kinh-hubble-tung-bi-can-thi-chiec-guong-mai-sai-mong-hon-soi-toc-50-lan/1.jpg
+    alt: June 11, 2015 15-121 http://www.nasa.gov/press-release/nasa-s-hubble-telescope-detects-sunscreen-layer-on-distant-planet NASA’s Hubble Teles
+    author: NASA/Goddard
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:15-121a-HubbleDetectsStratosphereOnWASP33b-20150611.jpg
+  - src: /images/kinh-hubble-tung-bi-can-thi-chiec-guong-mai-sai-mong-hon-soi-toc-50-lan/2.jpg
+    alt: Water is a hot topic in the study of exoplanets, including "hot Jupiters," whose masses are similar to that of Jupiter, but which are much c
+    author: NASA Hubble Space Telescope
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Cloudy_Days_on_Exoplanets_May_Hide_Atmospheric_Water_(27415470133).jpg
+  - src: /images/kinh-hubble-tung-bi-can-thi-chiec-guong-mai-sai-mong-hon-soi-toc-50-lan/3.jpg
+    alt: "Scope and content: The original finding aid described this as: 2001."
+    author: Unknown author Unknown author or not provided
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:ADVANCED_CAMERA_FOR_SURVEYS._HUBBLE_SPACE_TELESCOPE._BETTER_THAN_EVER.._-_NARA_-_17393835.jpg
 ---
 
 Ngày 24 tháng 4 năm **1990**, tàu con thoi Discovery đưa **kính viễn vọng không gian Hubble** lên quỹ đạo. Thế giới háo hức chờ những bức ảnh sắc nét nhất từng có. Vài tuần sau, ảnh gửi về, và các nhà khoa học lặng người: những ngôi sao **bị nhòe**, quanh mỗi ngôi có một quầng mờ.
@@ -27,6 +46,10 @@ Trái tim của Hubble là tấm gương chính đường kính **2,4 m**. Nó �
 
 Tấm gương rất nhẵn, nhưng **sai hình dạng**. Phần rìa bị mài phẳng quá khoảng **2,2 micromet**, mỏng hơn sợi tóc chừng 50 lần. Vậy là đủ để ánh sáng từ rìa và từ tâm gương hội tụ ở hai điểm khác nhau. Lỗi này gọi là **cầu sai**.
 
+<!-- auto-img -->
+<figure><img src="/images/kinh-hubble-tung-bi-can-thi-chiec-guong-mai-sai-mong-hon-soi-toc-50-lan/2.jpg" alt="Water is a hot topic in the study of exoplanets, including &quot;hot Jupiters,&quot; whose masses are similar to that of Jupiter, but which are much c" loading="lazy" /><figcaption>Water is a hot topic in the study of exoplanets, including &quot;hot Jupiters,&quot; whose masses are similar to that of Jupiter, but which are much c. <span class="credit">Ảnh: NASA Hubble Space Telescope / <a href="https://commons.wikimedia.org/wiki/File:Cloudy_Days_on_Exoplanets_May_Hide_Atmospheric_Water_(27415470133).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vì sao không ai phát hiện trước khi phóng?
 
 Cuộc điều tra tìm ra nguyên nhân ở một **dụng cụ kiểm tra** dùng trong lúc mài. Một thấu kính trong đó bị đặt lệch **1,3 mm**. Người thợ mài gương vô cùng chính xác, nhưng chính xác theo một cái thước sai.
@@ -34,6 +57,10 @@ Cuộc điều tra tìm ra nguyên nhân ở một **dụng cụ kiểm tra** d�
 Đáng tiếc hơn, hai dụng cụ kiểm tra khác từng cho thấy gương có vấn đề. Kết quả đó bị bỏ qua, vì người ta tin dụng cụ chính tốt hơn. NASA cũng không tiến hành bài kiểm tra tổng thể trước khi phóng do lo tốn kém.
 
 Hubble trở thành đề tài châm biếm trên truyền hình Mỹ. Dù vậy, nó vẫn làm được một số việc khoa học, nhờ các nhà nghiên cứu dùng máy tính xử lý bớt độ nhòe.
+
+<!-- auto-img -->
+<figure><img src="/images/kinh-hubble-tung-bi-can-thi-chiec-guong-mai-sai-mong-hon-soi-toc-50-lan/3.jpg" alt="Scope and content: The original finding aid described this as: 2001." loading="lazy" /><figcaption>Scope and content: The original finding aid described this as: 2001. <span class="credit">Ảnh: Unknown author Unknown author or not provided / <a href="https://commons.wikimedia.org/wiki/File:ADVANCED_CAMERA_FOR_SURVEYS._HUBBLE_SPACE_TELESCOPE._BETTER_THAN_EVER.._-_NARA_-_17393835.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Đeo kính cho kính viễn vọng
 

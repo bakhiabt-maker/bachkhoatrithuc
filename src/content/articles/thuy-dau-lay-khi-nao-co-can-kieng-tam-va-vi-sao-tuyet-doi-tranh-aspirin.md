@@ -1,20 +1,41 @@
 ---
 title: "Thủy đậu: lây khi nào, có cần kiêng tắm và vì sao tuyệt đối tránh aspirin"
-description: "Thủy đậu lây từ trước khi nổi bóng nước. Kiêng tắm, kiêng gió có đúng không, chăm sóc thế nào để ít sẹo và khi nào phải vào viện?"
+description: Thủy đậu lây từ trước khi nổi bóng nước. Kiêng tắm, kiêng gió có đúng không, chăm sóc thế nào để ít sẹo và khi nào phải vào viện?
 date: 2027-01-08
 category: suc-khoe
-imageQuery: "Chickenpox"
+imageQuery: Chickenpox
 tags:
-  - "cơ thể người"
-  - "sơ cứu"
-  - "hỏi đáp vì sao"
+  - cơ thể người
+  - sơ cứu
+  - hỏi đáp vì sao
 sources:
-  - name: "Wikipedia – Thủy đậu"
-    url: "https://vi.wikipedia.org/wiki/Th%E1%BB%A7y_%C4%91%E1%BA%ADu"
-  - name: "Wikipedia (English) – Chickenpox"
-    url: "https://en.wikipedia.org/wiki/Chickenpox"
-  - name: "Wikipedia (English) – Varicella vaccine"
-    url: "https://en.wikipedia.org/wiki/Varicella_vaccine"
+  - name: Wikipedia – Thủy đậu
+    url: https://vi.wikipedia.org/wiki/Th%E1%BB%A7y_%C4%91%E1%BA%ADu
+  - name: Wikipedia (English) – Chickenpox
+    url: https://en.wikipedia.org/wiki/Chickenpox
+  - name: Wikipedia (English) – Varicella vaccine
+    url: https://en.wikipedia.org/wiki/Varicella_vaccine
+images:
+  - src: /images/thuy-dau-lay-khi-nao-co-can-kieng-tam-va-vi-sao-tuyet-doi-tranh-aspirin/1.jpg
+    alt: Chickenpox (Varicella disease) blister.
+    author: No machine-readable author provided. Zeimusu assumed (based on copyright claims)
+    license: CC BY-SA 3.0
+    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Chickenpox_blister_2006.01.06.jpg
+  - src: /images/thuy-dau-lay-khi-nao-co-can-kieng-tam-va-vi-sao-tuyet-doi-tranh-aspirin/2.jpg
+    alt: Various viruses from the Herpesviridae family seen using an electron microscope Amongst these members is varicella-zoster (Chickenpox), and
+    author: "Photo Credit: Content Providers: CDC/ E. L. Palmer"
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Herpesviridae_EM_PHIL_2171_lores.jpg
+  - src: /images/thuy-dau-lay-khi-nao-co-can-kieng-tam-va-vi-sao-tuyet-doi-tranh-aspirin/3.jpg
+    alt: person with windpocken (varizella) Chickenpox
+    author: No machine-readable author provided. Hannofichtner assumed (based on copyright c
+    license: CC BY-SA 3.0
+    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Adult_back_with_chickenpox.jpg
 ---
 
 **Thủy đậu**, nhiều nơi gọi là **trái rạ** hay phỏng dạ, thường rộ lên ở Việt Nam vào khoảng cuối đông và mùa xuân. Bệnh do virus **varicella-zoster** gây ra và lây rất mạnh: trong một nhà có người mắc, khoảng **9 trên 10** người chưa có miễn dịch sẽ bị lây.
@@ -25,11 +46,19 @@ Virus phát tán qua **không khí**, giọt bắn khi ho và qua dịch trong b
 
 Sau khi tiếp xúc, bệnh ủ khoảng **10–21 ngày**. Vì vậy, bạn cùng lớp của con bị thủy đậu tuần này thì hai đến ba tuần nữa vẫn phải để ý.
 
+<!-- auto-img -->
+<figure><img src="/images/thuy-dau-lay-khi-nao-co-can-kieng-tam-va-vi-sao-tuyet-doi-tranh-aspirin/2.jpg" alt="Various viruses from the Herpesviridae family seen using an electron microscope Amongst these members is varicella-zoster (Chickenpox), and" loading="lazy" /><figcaption>Various viruses from the Herpesviridae family seen using an electron microscope Amongst these members is varicella-zoster (Chickenpox), and. <span class="credit">Ảnh: Photo Credit: Content Providers: CDC/ E. L. Palmer / <a href="https://commons.wikimedia.org/wiki/File:Herpesviridae_EM_PHIL_2171_lores.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Diễn biến thường gặp
 
 Ban đầu là sốt nhẹ, mệt mỏi, chán ăn. Tiếp theo xuất hiện những chấm đỏ ngứa, nhanh chóng phồng thành **bóng nước trong**, rồi đục, vỡ và đóng vảy.
 
 Đặc điểm dễ nhận ra là các nốt mọc **thành nhiều đợt**, nên trên cùng một vùng da có đủ loại: chấm đỏ mới, bóng nước, vảy khô. Nốt thường nhiều ở thân mình, mặt, da đầu, có khi cả trong miệng.
+
+<!-- auto-img -->
+<figure><img src="/images/thuy-dau-lay-khi-nao-co-can-kieng-tam-va-vi-sao-tuyet-doi-tranh-aspirin/3.jpg" alt="person with windpocken (varizella) Chickenpox" loading="lazy" /><figcaption>person with windpocken (varizella) Chickenpox. <span class="credit">Ảnh: No machine-readable author provided. Hannofichtner assumed (based on copyright c / <a href="https://commons.wikimedia.org/wiki/File:Adult_back_with_chickenpox.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Có phải kiêng tắm, kiêng gió?
 

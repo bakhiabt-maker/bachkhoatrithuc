@@ -1,21 +1,28 @@
 ---
-title: "Hồ Nyos 1986: hồ nước \"thở\" ra khí độc khiến hơn 1.700 người chết trong một đêm"
-description: "Đêm 21/8/1986, một hồ nước yên bình ở Cameroon phun ra đám mây CO₂ khổng lồ. Vì sao hồ có thể \"nổ\" như chai nước ngọt bị lắc?"
+title: 'Hồ Nyos 1986: hồ nước "thở" ra khí độc khiến hơn 1.700 người chết trong một đêm'
+description: Đêm 21/8/1986, một hồ nước yên bình ở Cameroon phun ra đám mây CO₂ khổng lồ. Vì sao hồ có thể "nổ" như chai nước ngọt bị lắc?
 date: 2027-01-06
 category: trai-dat
-imageQuery: "Lake Nyos"
+imageQuery: Lake Nyos
 tags:
-  - "địa chất"
-  - "núi lửa"
-  - "lịch sử thế giới"
-  - "hóa học"
+  - địa chất
+  - núi lửa
+  - lịch sử thế giới
+  - hóa học
 sources:
-  - name: "Wikipedia (English) – Lake Nyos disaster"
-    url: "https://en.wikipedia.org/wiki/Lake_Nyos_disaster"
-  - name: "Wikipedia (English) – Lake Nyos"
-    url: "https://en.wikipedia.org/wiki/Lake_Nyos"
-  - name: "Wikipedia (English) – Limnic eruption"
-    url: "https://en.wikipedia.org/wiki/Limnic_eruption"
+  - name: Wikipedia (English) – Lake Nyos disaster
+    url: https://en.wikipedia.org/wiki/Lake_Nyos_disaster
+  - name: Wikipedia (English) – Lake Nyos
+    url: https://en.wikipedia.org/wiki/Lake_Nyos
+  - name: Wikipedia (English) – Limnic eruption
+    url: https://en.wikipedia.org/wiki/Limnic_eruption
+images:
+  - src: /images/ho-nyos-1986-ho-nuoc-tho-ra-khi-doc-khien-hon-1-700-nguoi-chet-trong-mot-dem/1.jpg
+    alt: Artificial carbon dioxide vent in Lake Nyos, Cameroon.
+    author: "Photographer: Bill Evans, USGS"
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg
 ---
 
 Sáng ngày 22 tháng 8 năm **1986**, một số người ở vùng cao nguyên tây bắc **Cameroon** tỉnh dậy trong im lặng lạ thường. Không tiếng gà gáy, không tiếng côn trùng. Quanh họ, người thân, gia súc, chim chóc đều đã chết. Nhà cửa thì vẫn nguyên vẹn.
