@@ -359,10 +359,66 @@ add(id="mm-s1226", ch="mo-mang", kind="short", date="2026-12-26", time="09:00", 
   ("KỲ QUAN CÒN LẠI", "Đây là kỳ quan duy nhất trong bảy kỳ quan thế giới cổ đại vẫn còn đứng vững đến hôm nay.", None),
  ])
 
+add(id="hd-s1227", ch="hieu-doi", kind="short", date="2026-12-27", time="06:30", slug="ca-phe-va-giac-ngu",
+ hook="Cà phê buổi chiều\nlấy mất giấc ngủ?",
+ ytitle="Uống cà phê lúc 3 giờ chiều, tối vẫn khó ngủ? Đây là lý do ☕ #shorts",
+ ydesc="Caffeine cần khoảng 5 giờ để cơ thể đào thải một nửa, nên ly cà phê buổi chiều vẫn còn tác dụng lúc bạn lên giường.\nNguồn tham khảo: Drake và cộng sự, Journal of Clinical Sleep Medicine (2013); FDA, Spilling the Beans: How Much Caffeine Is Too Much?",
+ items=[
+  ("5 GIỜ", "Caffeine cần trung bình khoảng 5 giờ để cơ thể đào thải được một nửa, có người nhanh hơn, có người chậm hơn.", "Ca phê in cần trung bình khoảng năm giờ để cơ thể đào thải được một nửa, có người nhanh hơn, có người chậm hơn."),
+  ("CÒN MỘT NỬA", "Uống ly cà phê lúc 3 giờ chiều, thì 8 giờ tối trong người bạn vẫn còn khoảng một nửa lượng caffeine đó.", "Uống ly cà phê lúc ba giờ chiều, thì tám giờ tối trong người bạn vẫn còn khoảng một nửa lượng ca phê in đó."),
+  ("MẤT 1 GIỜ NGỦ", "Một nghiên cứu năm 2013 cho thấy uống caffeine 6 tiếng trước khi ngủ vẫn làm giảm hơn 1 giờ ngủ mỗi đêm.", "Một nghiên cứu năm hai nghìn không trăm mười ba cho thấy uống ca phê in sáu tiếng trước khi ngủ vẫn làm giảm hơn một giờ ngủ mỗi đêm."),
+  ("KHÔNG HAY BIẾT", "Điều đáng nói là nhiều người trong nghiên cứu không nhận ra giấc ngủ của mình đã bị ảnh hưởng.", "Điều đáng nói là nhiều người trong nghiên cứu không nhận ra giấc ngủ của mình đã bị ảnh hưởng."),
+  ("400 MG", "Cơ quan FDA của Mỹ khuyên người lớn khỏe mạnh không quá khoảng 400 mg caffeine mỗi ngày, tầm 4 ly cà phê pha.", "Cơ quan ép đê a của Mỹ khuyên người lớn khỏe mạnh không quá khoảng bốn trăm mi li gam ca phê in mỗi ngày, tầm bốn ly cà phê pha."),
+  ("MẸO NHỎ", "Muốn ngủ ngon, hãy uống ly cà phê cuối cùng trước khoảng 2 giờ chiều.", "Muốn ngủ ngon, hãy uống ly cà phê cuối cùng trước khoảng hai giờ chiều."),
+ ])
+
+add(id="dtv-s1227", ch="doi-co-gi-hay", kind="short", date="2026-12-27", time="07:30", slug="ba-loai-nuoc-mat",
+ hook="Nước mắt\ncó tới 3 loại",
+ ytitle="Bạn có biết nước mắt có tới 3 loại khác nhau? 😢 #shorts",
+ ydesc="Nước mắt nền, nước mắt phản xạ và nước mắt cảm xúc: ba loại nước mắt với ba việc khác nhau.\nNguồn tham khảo: American Academy of Ophthalmology, Facts About Tears; Ad Vingerhoets, Why Only Humans Weep (2013).",
+ items=[
+  ("3 LOẠI", "Mắt bạn tiết ra 3 loại nước mắt khác nhau, và mỗi loại làm một việc riêng.", "Mắt bạn tiết ra ba loại nước mắt khác nhau, và mỗi loại làm một việc riêng."),
+  ("NƯỚC MẮT NỀN", "Loại thứ nhất luôn có trên mắt, giữ cho giác mạc ẩm và sạch. Mỗi lần chớp mắt là một lần tráng lại.", "Loại thứ nhất luôn có trên mắt, giữ cho giác mạc ẩm và sạch. Mỗi lần chớp mắt là một lần tráng lại."),
+  ("NƯỚC MẮT PHẢN XẠ", "Loại thứ hai trào ra khi có bụi, khói hay hơi hành bay vào, để rửa trôi thứ gây kích ứng.", "Loại thứ hai trào ra khi có bụi, khói hay hơi hành bay vào, để rửa trôi thứ gây kích ứng."),
+  ("NƯỚC MẮT CẢM XÚC", "Loại thứ ba chảy ra khi ta buồn, xúc động hay cười quá nhiều. Nó có nhiều protein hơn hai loại kia.", "Loại thứ ba chảy ra khi ta buồn, xúc động hay cười quá nhiều. Nó có nhiều prô tê in hơn hai loại kia."),
+  ("CHỈ CON NGƯỜI", "Theo các nhà khoa học, con người là loài duy nhất được biết là khóc ra nước mắt vì cảm xúc.", "Theo các nhà khoa học, con người là loài duy nhất được biết là khóc ra nước mắt vì cảm xúc."),
+  ("MỘT LỜI NHẮN", "Khóc cho người xung quanh biết ta đang cần được giúp đỡ và an ủi. Vì vậy, khóc không có gì đáng xấu hổ.", "Khóc cho người xung quanh biết ta đang cần được giúp đỡ và an ủi. Vì vậy, khóc không có gì đáng xấu hổ."),
+ ])
+
+add(id="mct-s1227", ch="mot-chut-tri-thuc", kind="short", date="2026-12-27", time="08:00", slug="vi-sao-co-cau-vong",
+ hook="Muốn thấy cầu vồng\nphải quay lưng về mặt trời",
+ ytitle="Vì sao muốn thấy cầu vồng phải quay lưng về mặt trời? 🌈 #shorts",
+ ydesc="Cầu vồng sinh ra khi ánh nắng đi vào giọt mưa, bị bẻ cong, phản xạ rồi tách thành bảy màu.\nNguồn tham khảo: NOAA SciJinks, What Causes a Rainbow?; Met Office, How is a rainbow formed?",
+ items=[
+  ("QUAY LƯNG", "Muốn thấy cầu vồng, bạn phải đứng quay lưng về phía mặt trời, còn phía trước là mưa.", "Muốn thấy cầu vồng, bạn phải đứng quay lưng về phía mặt trời, còn phía trước là mưa."),
+  ("GIỌT MƯA", "Mỗi giọt mưa giống một lăng kính nhỏ. Ánh nắng đi vào giọt nước thì bị bẻ cong.", "Mỗi giọt mưa giống một lăng kính nhỏ. Ánh nắng đi vào giọt nước thì bị bẻ cong."),
+  ("TÁCH MÀU", "Mỗi màu bị bẻ cong một chút khác nhau, nên ánh sáng trắng tách ra thành dải màu từ đỏ đến tím.", "Mỗi màu bị bẻ cong một chút khác nhau, nên ánh sáng trắng tách ra thành dải màu từ đỏ đến tím."),
+  ("DỘI NGƯỢC", "Ánh sáng phản xạ ở mặt sau giọt nước rồi đi ngược ra, hướng về phía người đứng xem.", "Ánh sáng phản xạ ở mặt sau giọt nước rồi đi ngược ra, hướng về phía người đứng xem."),
+  ("GÓC 42 ĐỘ", "Màu đỏ đến mắt ta theo góc khoảng 42 độ, nên cầu vồng luôn có dạng một vòng cung tròn.", "Màu đỏ đến mắt ta theo góc khoảng bốn mươi hai độ, nên cầu vồng luôn có dạng một vòng cung tròn."),
+  ("CẦU VỒNG ĐÔI", "Đôi khi có thêm vòng thứ hai mờ hơn ở phía ngoài, và các màu của nó xếp ngược lại.", "Đôi khi có thêm vòng thứ hai mờ hơn ở phía ngoài, và các màu của nó xếp ngược lại."),
+ ])
+
+add(id="mm-s1227", ch="mo-mang", kind="short", date="2026-12-27", time="09:00", slug="bien-chet-khong-chim",
+ hook="Biển mà\nkhông ai chìm được",
+ ytitle="Biển Chết: nơi bạn nằm nổi mà không cần biết bơi 🌊 #shorts",
+ ydesc="Biển Chết mặn gần gấp 10 lần nước biển thường, đến mức người nằm trên mặt nước cũng tự nổi.\nNguồn tham khảo: Britannica, Dead Sea; NASA Earth Observatory, The Dead Sea Is Dying.",
+ items=[
+  ("KHÔNG THỂ CHÌM", "Ở Biển Chết, bạn có thể nằm ngửa đọc báo trên mặt nước mà không cần biết bơi.", "Ở Biển Chết, bạn có thể nằm ngửa đọc báo trên mặt nước mà không cần biết bơi."),
+  ("MẶN GẤP 10 LẦN", "Nước ở đây mặn khoảng 34%, gần gấp 10 lần nước biển thường. Nước càng mặn thì càng đẩy vật nổi lên.", "Nước ở đây mặn khoảng ba mươi bốn phần trăm, gần gấp mười lần nước biển thường. Nước càng mặn thì càng đẩy vật nổi lên."),
+  ("THẤP NHẤT", "Mặt hồ nằm thấp hơn mực nước biển hơn 430 mét, là nơi thấp nhất trên đất liền của Trái Đất.", "Mặt hồ nằm thấp hơn mực nước biển hơn bốn trăm ba mươi mét, là nơi thấp nhất trên đất liền của Trái Đất."),
+  ("KHÔNG CÓ CÁ", "Nước quá mặn nên cá và rong biển không sống được. Chỉ có vài loài vi khuẩn chịu mặn.", "Nước quá mặn nên cá và rong biển không sống được. Chỉ có vài loài vi khuẩn chịu mặn."),
+  ("ĐANG CẠN DẦN", "Mỗi năm mặt nước hạ xuống khoảng 1 mét, vì nước sông Jordan đổ vào bị lấy bớt và vì khai thác muối.", "Mỗi năm mặt nước hạ xuống khoảng một mét, vì nước sông Gioóc đan đổ vào bị lấy bớt và vì khai thác muối."),
+  ("THẬT RA LÀ HỒ", "Dù tên là biển, Biển Chết thật ra là một hồ nước mặn, không nối với đại dương nào.", None),
+ ])
+
 BY_ID = {v["id"]: v for v in V}
 # Ảnh thật cho từng cảnh (khóa ảnh trong media/kenh-moi/img, "_1" = ảnh chọn); phần tử đầu = thẻ tiêu đề
 
 IMGS = {
+ "hd-s1227": ["coffee_2", "coffee2_1", "wall-clock_1", "sleep_1", "sleep2_2", "coffee_1", "coffee_3", "coffee_2"],
+ "dtv-s1227": ["human-eye_1", "human-eye_2", "eye-drops_1", "onion-cut_1", "tears_2", "human-eye_1", "conversation_1", "human-eye_2"],
+ "mct-s1227": ["rainbow_3", "rainbow_1", "rain_2", "prism_1", "rain_3", "rainbow_3", "rainbow_2", "rainbow_1"],
+ "mm-s1227": ["dead-sea_2", "dead-sea_2", "salt-pan_3", "dead-sea_1", "sea-salt_1", "dead-sea_3", "sea-salt_2", "dead-sea_2"],
  "hd-s1221": ["stopwatch_1", "stopwatch_1", "todo_1", "dishes_3", "shoes2_2", "reading2_2", "jogging_2", "shoes2_2"],
  "hd-s1222": ["wallet_1", "wallet_1", "vendor2_2", "coffee2_1", "piggybank_1", "warren_2", "calc2_1", "piggybank_1"],
  "hd-l1221": ["classroom_3", "classroom_3", "wallet_1", "notebook_3", "piggybank_1", "listening_2", "listening_3", "handshake_1",
@@ -410,6 +466,10 @@ THUMB = {
 
 
 THUMB2 = {  # ảnh bìa kiểu 2 (user 22/12: đẹp, giật tít, gây tò mò): id -> (kênh, spec thumb2.make)
+ 'hd-s1227':('hieu-doi',dict(bg='coffee_2',lines=['LY CÀ PHÊ 3H CHIỀU','VẪN CÒN TRONG NGƯỜI','LÚC 8H TỐI?'],hl=2,insets=['wall-clock_1'],ring_inset=True,sticker='MẤT\nNGỦ?')),
+ 'dtv-s1227':('doi-co-gi-hay',dict(bg='human-eye_1',lines=['NƯỚC MẮT','CÓ TỚI','3 LOẠI?'],hl=2,insets=['tears_2'],ring_inset=True,sticker='ÍT AI\nBIẾT')),
+ 'mct-s1227':('mot-chut-tri-thuc',dict(bg='rainbow_1',focus=(.35,.45),lines=['MUỐN THẤY CẦU VỒNG','PHẢI QUAY LƯNG','VỀ MẶT TRỜI?'],hl=1,insets=['rain_2'],ring_inset=True,sticker='SỰ\nTHẬT')),
+ 'mm-s1227':('mo-mang',dict(bg='dead-sea_2',lines=['BIỂN MÀ','KHÔNG AI','CHÌM ĐƯỢC!'],hl=2,insets=['dead-sea_3'],ring_inset=True,sticker='MẶN\nX10')),
  'hd-s1223':('hieu-doi',dict(bg='piggybank_1',focus=(.5,.6),lines=['TIỀN GẤP ĐÔI','CHỈ NHỜ','SỐ 72?'],hl=2,insets=['coins-stack_3'],ring_inset=True,sticker='SIÊU\nDỄ')),
  'hd-l1223':('hieu-doi',dict(bg='supermarket_1',big='5',side=['CÁI BẪY','MOI TIỀN'],lines=['BẠN DÍNH MẤY CÁI?'],hl=0,vlines=['5 CÁI BẪY','MOI TIỀN BẠN','BẠN DÍNH MẤY CÁI?'],vhl=2,insets=['credit-card_1'],ring_inset=True,sticker='MỖI\nNGÀY')),
  'mm-s1223':('mo-mang',dict(bg='venice-flood_2',focus=(.5,.6),lines=['CẢ THÀNH PHỐ','ĐỨNG TRÊN','CỌC GỖ?'],hl=2,circle=(.80,.80,.15),sticker='HÀNG\nTRIỆU CỌC')),
