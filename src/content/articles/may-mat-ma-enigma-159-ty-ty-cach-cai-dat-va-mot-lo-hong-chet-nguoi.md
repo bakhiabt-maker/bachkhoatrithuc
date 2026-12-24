@@ -18,26 +18,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Cryptanalysis_of_the_Enigma
 images:
   - src: /images/may-mat-ma-enigma-159-ty-ty-cach-cai-dat-va-mot-lo-hong-chet-nguoi/1.jpg
-    alt: This is an original photo of the CMoA Enigma Exhibit taken by the Operations Manager, Elaine Pelaia.
+    alt: Một chiếc máy Enigma trưng bày trong bảo tàng
     author: CMoAGeorgia
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:CMoA_Enigma_Machine_Exhibit_in_Georgia.JPG
   - src: /images/may-mat-ma-enigma-159-ty-ty-cach-cai-dat-va-mot-lo-hong-chet-nguoi/2.jpg
-    alt: Enigma wczoraj i dziś.
+    alt: Máy Enigma tại triển lãm về các nhà mật mã Ba Lan
     author: EnigmaSOI1993
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Enigma_wczoraj_i_dzi%C5%9B.jpg
-  - src: /images/may-mat-ma-enigma-159-ty-ty-cach-cai-dat-va-mot-lo-hong-chet-nguoi/3.png
-    alt: Dr Mark Baldwin holds a talk on the Enigma machine in the Computer History Museum Slovenia
-    author: Računalniški muzej, Ljubljana
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:DrEnigma_at_Racunalniski_muzej.png
 ---
 
 Trông nó giống một chiếc máy chữ đặt trong hộp gỗ. Gõ chữ A, một bóng đèn sáng lên ở chữ Q. Gõ chữ A lần nữa, lần này lại là chữ M. **Enigma** là cỗ máy mà quân đội Đức tin tưởng để giữ bí mật trong Thế chiến II, và việc phá được nó đã góp phần khai sinh ngành máy tính.
@@ -50,8 +43,9 @@ Kỹ sư Đức **Arthur Scherbius** xin cấp bằng sáng chế cho cỗ máy 
 - **Bộ phản xạ**: đẩy dòng điện quay ngược qua các rôto theo đường khác. Nhờ vậy, cùng một cách cài đặt dùng được cho cả mã hóa lẫn giải mã.
 - **Bảng cắm dây** phía trước: hoán đổi thêm từng cặp chữ cái.
 
+
 <!-- auto-img -->
-<figure><img src="/images/may-mat-ma-enigma-159-ty-ty-cach-cai-dat-va-mot-lo-hong-chet-nguoi/2.jpg" alt="Enigma wczoraj i dziś." loading="lazy" /><figcaption>Enigma wczoraj i dziś. <span class="credit">Ảnh: EnigmaSOI1993 / <a href="https://commons.wikimedia.org/wiki/File:Enigma_wczoraj_i_dzi%C5%9B.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/may-mat-ma-enigma-159-ty-ty-cach-cai-dat-va-mot-lo-hong-chet-nguoi/2.jpg" alt="Máy Enigma tại triển lãm về các nhà mật mã Ba Lan" loading="lazy" /><figcaption>Máy Enigma tại triển lãm về các nhà mật mã Ba Lan. <span class="credit">Ảnh: EnigmaSOI1993 / <a href="https://commons.wikimedia.org/wiki/File:Enigma_wczoraj_i_dzi%C5%9B.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## 159 tỷ tỷ khả năng
@@ -60,9 +54,6 @@ Với bản lục quân, người dùng chọn 3 trong 5 rôto và xếp thứ t
 
 Nhân tất cả lại, ta được khoảng **159 tỷ tỷ** cách cài đặt (159 kèm 18 số 0). Thử mỗi giây một cách thì cả tuổi của vũ trụ cũng không đủ. Hơn nữa, cài đặt được **đổi mỗi ngày**.
 
-<!-- auto-img -->
-<figure><img src="/images/may-mat-ma-enigma-159-ty-ty-cach-cai-dat-va-mot-lo-hong-chet-nguoi/3.png" alt="Dr Mark Baldwin holds a talk on the Enigma machine in the Computer History Museum Slovenia" loading="lazy" /><figcaption>Dr Mark Baldwin holds a talk on the Enigma machine in the Computer History Museum Slovenia. <span class="credit">Ảnh: Računalniški muzej, Ljubljana / <a href="https://commons.wikimedia.org/wiki/File:DrEnigma_at_Racunalniski_muzej.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Người Ba Lan đi trước
 

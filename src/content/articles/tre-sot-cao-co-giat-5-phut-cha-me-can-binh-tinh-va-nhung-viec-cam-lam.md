@@ -1,20 +1,20 @@
 ---
 title: "Trẻ sốt cao co giật: 5 phút cha mẹ cần bình tĩnh và những việc cấm làm"
-description: "Co giật do sốt gặp ở 2–5% trẻ nhỏ, trông rất đáng sợ nhưng phần lớn tự hết. Nhét thìa vào miệng hay chà chanh mới là điều gây nguy hiểm."
+description: Co giật do sốt gặp ở 2–5% trẻ nhỏ, trông rất đáng sợ nhưng phần lớn tự hết. Nhét thìa vào miệng hay vắt chanh mới là điều gây nguy hiểm.
 date: 2027-01-14
 category: suc-khoe
-imageQuery: "Clinical thermometers"
+imageQuery: Medical thermometers
 tags:
-  - "sơ cứu"
-  - "cơ thể người"
-  - "não bộ"
+  - sơ cứu
+  - cơ thể người
+  - não bộ
 sources:
-  - name: "Wikipedia (English) – Febrile seizure"
-    url: "https://en.wikipedia.org/wiki/Febrile_seizure"
-  - name: "MSD Manuals – Co giật do sốt"
-    url: "https://www.msdmanuals.com/vi/professional/khoa-nhi/rối-loạn-thần-kinh-ở-trẻ-em/co-giật-do-sốt"
-  - name: "Wikipedia (English) – Seizure"
-    url: "https://en.wikipedia.org/wiki/Seizure"
+  - name: Wikipedia (English) – Febrile seizure
+    url: https://en.wikipedia.org/wiki/Febrile_seizure
+  - name: MSD Manuals – Co giật do sốt
+    url: https://www.msdmanuals.com/vi/professional/khoa-nhi/rối-loạn-thần-kinh-ở-trẻ-em/co-giật-do-sốt
+  - name: Wikipedia (English) – Seizure
+    url: https://en.wikipedia.org/wiki/Seizure
 ---
 
 Bé đang sốt thì bỗng trợn mắt, người cứng đờ rồi giật liên hồi, gọi không đáp. Với cha mẹ, đó là những phút dài nhất đời. Hoảng loạn, nhiều người vội **nhét thìa vào miệng** con, vắt chanh, hoặc ôm con chạy ra đường. Đây lại chính là những việc dễ gây hại nhất.

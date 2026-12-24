@@ -17,21 +17,21 @@ sources:
     url: https://vi.wikipedia.org/wiki/Surtsey
 images:
   - src: /images/surtsey-hon-dao-sinh-ra-nam-1963-va-moi-nguoi-bi-cam-dat-chan-len/1.jpg
-    alt: Island of Surtsey in 2014 photographed from the boat.
+    alt: Đảo Surtsey nhìn từ thuyền năm 2014
     author: Brian Gratwicke
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Surtsey_by_Brian_Gratwicke.jpg
   - src: /images/surtsey-hon-dao-sinh-ra-nam-1963-va-moi-nguoi-bi-cam-dat-chan-len/2.jpg
-    alt: île de Surtsey
+    alt: Vách đá và sườn núi lửa trên đảo Surtsey
     author: CanonS2
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Surtsey_Island1.jpg
   - src: /images/surtsey-hon-dao-sinh-ra-nam-1963-va-moi-nguoi-bi-cam-dat-chan-len/3.jpg
-    alt: The youngest island in the world.
+    alt: Đảo Surtsey nhìn từ trên cao
     author: Bruce McAdam from Reykjavik, Iceland
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
@@ -49,8 +49,9 @@ Chỉ sau một đêm, một gò đất đen nhô khỏi mặt biển. Người 
 
 Tro xốp rất dễ bị sóng cuốn trôi. Đảo sống sót nhờ từ năm 1964, miệng phun được bao kín khỏi nước biển. Dung nham chảy tràn êm hơn và đông thành **lớp áo giáp đá** cứng. Vụ phun kéo dài tới tận **5/6/1967**, khi đảo đạt diện tích lớn nhất khoảng **2,7 km²**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/surtsey-hon-dao-sinh-ra-nam-1963-va-moi-nguoi-bi-cam-dat-chan-len/2.jpg" alt="île de Surtsey" loading="lazy" /><figcaption>île de Surtsey. <span class="credit">Ảnh: CanonS2 / <a href="https://commons.wikimedia.org/wiki/File:Surtsey_Island1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/surtsey-hon-dao-sinh-ra-nam-1963-va-moi-nguoi-bi-cam-dat-chan-len/2.jpg" alt="Vách đá và sườn núi lửa trên đảo Surtsey" loading="lazy" /><figcaption>Vách đá và sườn núi lửa trên đảo Surtsey. <span class="credit">Ảnh: CanonS2 / <a href="https://commons.wikimedia.org/wiki/File:Surtsey_Island1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Không ai được lên đảo
@@ -59,8 +60,9 @@ Các nhà khoa học nhận ra một cơ hội hiếm có: một mảnh đất *
 
 Đảo được bảo vệ từ năm **1965**, khi núi lửa còn đang phun. Tới nay, chỉ một số ít nhà nghiên cứu được phép lên, và họ phải **kiểm tra quần áo, giày dép** để không mang theo hạt giống. Năm **2008**, UNESCO công nhận Surtsey là Di sản Thế giới.
 
+
 <!-- auto-img -->
-<figure><img src="/images/surtsey-hon-dao-sinh-ra-nam-1963-va-moi-nguoi-bi-cam-dat-chan-len/3.jpg" alt="The youngest island in the world." loading="lazy" /><figcaption>The youngest island in the world. <span class="credit">Ảnh: Bruce McAdam from Reykjavik, Iceland / <a href="https://commons.wikimedia.org/wiki/File:Surtsey_from_air_by_Bruce_McAdam.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<figure><img src="/images/surtsey-hon-dao-sinh-ra-nam-1963-va-moi-nguoi-bi-cam-dat-chan-len/3.jpg" alt="Đảo Surtsey nhìn từ trên cao" loading="lazy" /><figcaption>Đảo Surtsey nhìn từ trên cao. <span class="credit">Ảnh: Bruce McAdam from Reykjavik, Iceland / <a href="https://commons.wikimedia.org/wiki/File:Surtsey_from_air_by_Bruce_McAdam.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Cây cà chua bí ẩn

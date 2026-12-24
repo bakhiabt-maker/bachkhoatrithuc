@@ -3,7 +3,7 @@ title: 'Parker Solar Probe: con tàu "chạm" vào Mặt Trời mà không tan c
 description: Bay cách Mặt Trời 6,1 triệu km với tốc độ 692.000 km/h, tàu Parker chịu nóng gần 1.000 °C. Bên trong, thiết bị vẫn mát như trong phòng.
 date: 2027-01-12
 category: vu-tru
-imageQuery: Parker Solar Probe
+imageQuery: Parker Solar Probe spacecraft
 tags:
   - Hệ Mặt Trời
   - kỷ lục
@@ -15,26 +15,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Stellar_corona
   - name: Wikipedia (English) – Solar wind
     url: https://en.wikipedia.org/wiki/Solar_wind
-images:
-  - src: /images/parker-solar-probe-con-tau-cham-vao-mat-troi-ma-khong-tan-chay/1.jpg
-    alt: On March 25, 2018, scientists and members of the Parker Solar Probe team invited their families and friends to see the spacecraft at NASA's
-    author: NASA Goddard Space Flight Center
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Parker_Solar_Probe_Families_and_Friends_Day.jpg
-  - src: /images/parker-solar-probe-con-tau-cham-vao-mat-troi-ma-khong-tan-chay/2.jpg
-    alt: In the Kennedy Space Center’s Press Site auditorium, on Friday, July 20, 2018, agency and mission leaders speak to members of the media duri
-    author: Frank Michaux
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:KSC-201807020-PH_FWM01_0077_(41726438300).jpg
-  - src: /images/parker-solar-probe-con-tau-cham-vao-mat-troi-ma-khong-tan-chay/3.jpg
-    alt: "Puzzle #2 on Dec. 18, 2024"
-    author: "NASA's Scientific Visualization Studio - eMITS/Lacey Young, eMITS/Beth Anthony, "
-    license: Public domain
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:NASA%27s_-3point8_Challenge_(SVS14736_-_2).jpg
 ---
 
 Đêm Giáng sinh năm **2024**, khi nhiều người đang quây quần bên bàn tiệc, một con tàu cỡ chiếc ô tô nhỏ lao qua bầu khí quyển của Mặt Trời. Nó ở cách bề mặt ngôi sao chỉ **6,1 triệu km**, gần hơn bất cứ thứ gì con người từng chế tạo.
@@ -45,9 +25,6 @@ Trái Đất cách Mặt Trời khoảng 150 triệu km. Nếu thu nhỏ quãng 
 
 Lúc ấy nó bay với tốc độ **692.000 km/h**, tức khoảng **192 km mỗi giây**. Với tốc độ này, đi từ Hà Nội tới TP.HCM chỉ mất chừng **6 giây**. Đây là vật thể nhanh nhất con người từng tạo ra. Tốc độ ấy không đến từ động cơ mà từ **lực hấp dẫn của chính Mặt Trời** kéo con tàu rơi về phía mình.
 
-<!-- auto-img -->
-<figure><img src="/images/parker-solar-probe-con-tau-cham-vao-mat-troi-ma-khong-tan-chay/2.jpg" alt="In the Kennedy Space Center’s Press Site auditorium, on Friday, July 20, 2018, agency and mission leaders speak to members of the media duri" loading="lazy" /><figcaption>In the Kennedy Space Center’s Press Site auditorium, on Friday, July 20, 2018, agency and mission leaders speak to members of the media duri. <span class="credit">Ảnh: Frank Michaux / <a href="https://commons.wikimedia.org/wiki/File:KSC-201807020-PH_FWM01_0077_(41726438300).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vì sao không tan chảy?
 
@@ -57,9 +34,6 @@ Bí quyết thứ hai là sự khác nhau giữa **nhiệt độ** và **nhiệt
 
 Bạn có thể tưởng tượng việc thò tay vào lò nướng 200 °C trong một giây: không sao cả. Nhưng nhúng tay vào nồi nước 100 °C thì bỏng ngay, vì nước đặc hơn không khí nhiều.
 
-<!-- auto-img -->
-<figure><img src="/images/parker-solar-probe-con-tau-cham-vao-mat-troi-ma-khong-tan-chay/3.jpg" alt="Puzzle #2 on Dec. 18, 2024" loading="lazy" /><figcaption>Puzzle #2 on Dec. 18, 2024. <span class="credit">Ảnh: NASA's Scientific Visualization Studio - eMITS/Lacey Young, eMITS/Beth Anthony,  / <a href="https://commons.wikimedia.org/wiki/File:NASA%27s_-3point8_Challenge_(SVS14736_-_2).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Tự lái, tự cứu
 

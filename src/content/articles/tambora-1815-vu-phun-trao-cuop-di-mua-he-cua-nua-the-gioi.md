@@ -18,21 +18,21 @@ sources:
     url: https://vi.wikipedia.org/wiki/N%C3%BAi_Tambora
 images:
   - src: /images/tambora-1815-vu-phun-trao-cuop-di-mua-he-cua-nua-the-gioi/1.jpg
-    alt: Tambora crater rim.
+    alt: Vành miệng núi lửa Tambora
     author: Paul Hessels
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Tambora_crater_rim_3.jpg
   - src: /images/tambora-1815-vu-phun-trao-cuop-di-mua-he-cua-nua-the-gioi/2.jpg
-    alt: Blick vom Ostrand in westlicher Richtung (GRV 2015)
+    alt: Miệng hõm khổng lồ của Tambora nhìn từ bờ phía đông
     author: Georesearch Volcanedo BLN
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Blick_OstrandIMG_6537.jpg
   - src: /images/tambora-1815-vu-phun-trao-cuop-di-mua-he-cua-nua-the-gioi/3.jpg
-    alt: Salah satu jalur pendakian Taman Nasional Gunung Tambora.
+    alt: Đường lên núi trong Vườn quốc gia Tambora
     author: Lil.ulil
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -48,8 +48,9 @@ Chiều **5/4/1815**, những tiếng nổ vang tới tận đảo Java. Các s�
 
 Đỉnh điểm đến vào tối **10/4**. Người sống sót kể lại rằng **ba cột lửa** vọt lên rồi hòa vào nhau, biến cả ngọn núi thành một khối lửa lỏng. Tro và khí bốc lên cao hơn **40 km**. Tiếng nổ được nghe thấy trên đảo Sumatra, cách khoảng **2.600 km**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tambora-1815-vu-phun-trao-cuop-di-mua-he-cua-nua-the-gioi/2.jpg" alt="Blick vom Ostrand in westlicher Richtung (GRV 2015)" loading="lazy" /><figcaption>Blick vom Ostrand in westlicher Richtung (GRV 2015). <span class="credit">Ảnh: Georesearch Volcanedo BLN / <a href="https://commons.wikimedia.org/wiki/File:Blick_OstrandIMG_6537.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/tambora-1815-vu-phun-trao-cuop-di-mua-he-cua-nua-the-gioi/2.jpg" alt="Miệng hõm khổng lồ của Tambora nhìn từ bờ phía đông" loading="lazy" /><figcaption>Miệng hõm khổng lồ của Tambora nhìn từ bờ phía đông. <span class="credit">Ảnh: Georesearch Volcanedo BLN / <a href="https://commons.wikimedia.org/wiki/File:Blick_OstrandIMG_6537.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ngọn núi mất một phần ba chiều cao
@@ -60,8 +61,9 @@ Trước vụ phun, Tambora cao khoảng **4.300 m**. Sau đó nó chỉ còn h�
 
 Vì sao ít người biết Tambora? Một lý do là thời đó **chưa có điện báo**. Tin tức đi bằng thuyền buồm mất nhiều tháng. Tới thời Krakatoa, điện báo đã đưa tin khắp thế giới chỉ sau vài giờ.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tambora-1815-vu-phun-trao-cuop-di-mua-he-cua-nua-the-gioi/3.jpg" alt="Salah satu jalur pendakian Taman Nasional Gunung Tambora." loading="lazy" /><figcaption>Salah satu jalur pendakian Taman Nasional Gunung Tambora. <span class="credit">Ảnh: Lil.ulil / <a href="https://commons.wikimedia.org/wiki/File:Pendakian_Taman_Nasional_Gunung_Tambora.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/tambora-1815-vu-phun-trao-cuop-di-mua-he-cua-nua-the-gioi/3.jpg" alt="Đường lên núi trong Vườn quốc gia Tambora" loading="lazy" /><figcaption>Đường lên núi trong Vườn quốc gia Tambora. <span class="credit">Ảnh: Lil.ulil / <a href="https://commons.wikimedia.org/wiki/File:Pendakian_Taman_Nasional_Gunung_Tambora.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Những con số đau lòng

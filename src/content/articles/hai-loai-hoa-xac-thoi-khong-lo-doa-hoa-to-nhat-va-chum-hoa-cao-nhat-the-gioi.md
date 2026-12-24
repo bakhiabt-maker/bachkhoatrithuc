@@ -18,21 +18,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Rafflesia
 images:
   - src: /images/hai-loai-hoa-xac-thoi-khong-lo-doa-hoa-to-nhat-va-chum-hoa-cao-nhat-the-gioi/1.jpg
-    alt: Remote measuring of the temperature of a blooming Amorphophallus titanium at University of Warsaw Botanic Garden 2021-06-14
+    alt: Camera nhiệt cho thấy cột hoa titan arum nóng hơn hẳn xung quanh
     author: Olaf
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Measuring_temperature_of_a_blooming_Amorphophallus_titanum_3.jpg
   - src: /images/hai-loai-hoa-xac-thoi-khong-lo-doa-hoa-to-nhat-va-chum-hoa-cao-nhat-the-gioi/2.jpg
-    alt: Amorphophallus titanum at University of Warsaw Botanic Garden 2021-06-14
+    alt: Tấm mo tím sẫm như chiếc váy xếp của titan arum ở Vườn bách thảo Warsaw
     author: Olaf
     license: CC0
     licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Amorphophallus_titanum_at_University_of_Warsaw_Botanic_Garden_10.jpg
   - src: /images/hai-loai-hoa-xac-thoi-khong-lo-doa-hoa-to-nhat-va-chum-hoa-cao-nhat-the-gioi/3.jpg
-    alt: Corpse Flower (Amorphophallus Titanum) in full bloom at Edmonton's Muttart Conservatory, April 7, 2015.
+    alt: Titan arum nở rộ tại nhà kính Muttart ở Edmonton, Canada
     author: Richard J. Rehman
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -50,8 +50,9 @@ Kỳ lạ là cây này **không có lá, không có thân, không có rễ** đ
 
 Người ta chỉ nhìn thấy nó khi nụ hoa phá vỏ dây leo trồi ra. Nụ lớn dần suốt nhiều tháng, to như bắp cải, rồi nở trong khoảng **một tuần** và thối rữa.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hai-loai-hoa-xac-thoi-khong-lo-doa-hoa-to-nhat-va-chum-hoa-cao-nhat-the-gioi/2.jpg" alt="Amorphophallus titanum at University of Warsaw Botanic Garden 2021-06-14" loading="lazy" /><figcaption>Amorphophallus titanum at University of Warsaw Botanic Garden 2021-06-14. <span class="credit">Ảnh: Olaf / <a href="https://commons.wikimedia.org/wiki/File:Amorphophallus_titanum_at_University_of_Warsaw_Botanic_Garden_10.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<figure><img src="/images/hai-loai-hoa-xac-thoi-khong-lo-doa-hoa-to-nhat-va-chum-hoa-cao-nhat-the-gioi/2.jpg" alt="Tấm mo tím sẫm như chiếc váy xếp của titan arum ở Vườn bách thảo Warsaw" loading="lazy" /><figcaption>Tấm mo tím sẫm như chiếc váy xếp của titan arum ở Vườn bách thảo Warsaw. <span class="credit">Ảnh: Olaf / <a href="https://commons.wikimedia.org/wiki/File:Amorphophallus_titanum_at_University_of_Warsaw_Botanic_Garden_10.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Titan arum: cụm hoa cao nhất
@@ -62,8 +63,9 @@ Cụm hoa cao nhất được Guinness ghi nhận là **3,1 m**, nở năm 2010.
 
 Cây có thể mất **7–10 năm** mới nở lần đầu, và mỗi lần chỉ kéo dài **một đến hai ngày**. Phần lớn thời gian còn lại, nó chỉ mọc một chiếc lá duy nhất, to như một cái cây nhỏ, để tích trữ năng lượng vào củ.
 
+
 <!-- auto-img -->
-<figure><img src="/images/hai-loai-hoa-xac-thoi-khong-lo-doa-hoa-to-nhat-va-chum-hoa-cao-nhat-the-gioi/3.jpg" alt="Corpse Flower (Amorphophallus Titanum) in full bloom at Edmonton's Muttart Conservatory, April 7, 2015." loading="lazy" /><figcaption>Corpse Flower (Amorphophallus Titanum) in full bloom at Edmonton's Muttart Conservatory, April 7, 2015. <span class="credit">Ảnh: Richard J. Rehman / <a href="https://commons.wikimedia.org/wiki/File:Corpse_Flower_(Amorphophallus_Titanum)_2_of_5.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<figure><img src="/images/hai-loai-hoa-xac-thoi-khong-lo-doa-hoa-to-nhat-va-chum-hoa-cao-nhat-the-gioi/3.jpg" alt="Titan arum nở rộ tại nhà kính Muttart ở Edmonton, Canada" loading="lazy" /><figcaption>Titan arum nở rộ tại nhà kính Muttart ở Edmonton, Canada. <span class="credit">Ảnh: Richard J. Rehman / <a href="https://commons.wikimedia.org/wiki/File:Corpse_Flower_(Amorphophallus_Titanum)_2_of_5.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao lại chọn mùi xác thối?

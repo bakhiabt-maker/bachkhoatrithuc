@@ -17,21 +17,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Roche_limit
 images:
   - src: /images/triton-mat-trang-bay-nguoc-cua-sao-hai-vuong-va-so-phan-bi-xe-nat/1.jpg
-    alt: Triton is the largest moon of Neptune.
+    alt: Triton (phải) đặt cạnh Mặt Trăng của Trái Đất để so kích thước
     author: Lunar and Planetary Institute from Houston, TX, USA
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Triton_and_the_Earth%27s_Moon_(4078509700).jpg
   - src: /images/triton-mat-trang-bay-nguoc-cua-sao-hai-vuong-va-so-phan-bi-xe-nat/2.jpg
-    alt: An annotated geographical map of Triton
+    alt: Bản đồ tên các vùng trên Triton, ghép từ ảnh tàu Voyager 2
     author: Michael T. Bland, U.S. Geological Survey (USGS)
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Triton_Nomenclature_Image.jpg
   - src: /images/triton-mat-trang-bay-nguoc-cua-sao-hai-vuong-va-so-phan-bi-xe-nat/3.jpg
-    alt: During its flyby of the Neptune system, the Voyager 2 spacecraft discovered a “geyser-like” eruption on the large moon Triton.
+    alt: Cột phun trên Triton cao gần bằng đỉnh Everest và bị thổi dạt xa khoảng 100 km
     author: Lunar and Planetary Institute from Houston, TX, USA
     license: CC BY 2.0
     licenseUrl: https://creativecommons.org/licenses/by/2.0
@@ -49,8 +49,9 @@ Một mặt trăng khó có thể tự hình thành theo chiều ngược. Vì t
 
 Một giả thuyết được ưa chuộng cho rằng Triton từng có **bạn đồng hành**. Khi cặp đôi bay ngang Sao Hải Vương, một thành viên bị hất văng đi, mang theo phần năng lượng thừa. Thành viên còn lại mắc kẹt mãi mãi.
 
+
 <!-- auto-img -->
-<figure><img src="/images/triton-mat-trang-bay-nguoc-cua-sao-hai-vuong-va-so-phan-bi-xe-nat/2.jpg" alt="An annotated geographical map of Triton" loading="lazy" /><figcaption>An annotated geographical map of Triton. <span class="credit">Ảnh: Michael T. Bland, U.S. Geological Survey (USGS) / <a href="https://commons.wikimedia.org/wiki/File:Triton_Nomenclature_Image.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/triton-mat-trang-bay-nguoc-cua-sao-hai-vuong-va-so-phan-bi-xe-nat/2.jpg" alt="Bản đồ tên các vùng trên Triton, ghép từ ảnh tàu Voyager 2" loading="lazy" /><figcaption>Bản đồ tên các vùng trên Triton, ghép từ ảnh tàu Voyager 2. <span class="credit">Ảnh: Michael T. Bland, U.S. Geological Survey (USGS) / <a href="https://commons.wikimedia.org/wiki/File:Triton_Nomenclature_Image.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vị khách phá tan gia đình cũ
@@ -61,8 +62,9 @@ Triton rộng khoảng **2.700 km**, nhỏ hơn Mặt Trăng của chúng ta m�
 
 Lúc mới bị bắt, quỹ đạo của Triton rất dẹt. Lực thủy triều bóp nắn nó liên tục và sinh nhiệt, có thể đủ để làm **tan chảy phần bên trong** trong một thời gian dài. Ngày nay quỹ đạo ấy gần như tròn hoàn hảo, mỗi vòng mất chưa đầy **6 ngày**.
 
+
 <!-- auto-img -->
-<figure><img src="/images/triton-mat-trang-bay-nguoc-cua-sao-hai-vuong-va-so-phan-bi-xe-nat/3.jpg" alt="During its flyby of the Neptune system, the Voyager 2 spacecraft discovered a “geyser-like” eruption on the large moon Triton." loading="lazy" /><figcaption>During its flyby of the Neptune system, the Voyager 2 spacecraft discovered a “geyser-like” eruption on the large moon Triton. <span class="credit">Ảnh: Lunar and Planetary Institute from Houston, TX, USA / <a href="https://commons.wikimedia.org/wiki/File:Geyser_on_Triton_(4078509628).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<figure><img src="/images/triton-mat-trang-bay-nguoc-cua-sao-hai-vuong-va-so-phan-bi-xe-nat/3.jpg" alt="Cột phun trên Triton cao gần bằng đỉnh Everest và bị thổi dạt xa khoảng 100 km" loading="lazy" /><figcaption>Cột phun trên Triton cao gần bằng đỉnh Everest và bị thổi dạt xa khoảng 100 km. <span class="credit">Ảnh: Lunar and Planetary Institute from Houston, TX, USA / <a href="https://commons.wikimedia.org/wiki/File:Geyser_on_Triton_(4078509628).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Mạch phun ở nơi lạnh -235 °C

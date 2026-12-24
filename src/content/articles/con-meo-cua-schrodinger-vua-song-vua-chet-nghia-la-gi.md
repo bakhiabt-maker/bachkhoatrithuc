@@ -16,19 +16,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Quantum_superposition
 images:
   - src: /images/con-meo-cua-schrodinger-vua-song-vua-chet-nghia-la-gi/1.jpg
-    alt: A group of scientists participated in the 7th Solvay Conference, Bruxelles (October 1933).
+    alt: Hội nghị Solvay năm 1933 ở Brussels, nơi Schrödinger cùng dự với nhiều nhà vật lý hàng đầu
     author: Benjamin Couprie
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Solvay1933Large.jpg
   - src: /images/con-meo-cua-schrodinger-vua-song-vua-chet-nghia-la-gi/2.jpg
-    alt: 1927 Solvay Conference on Quantum Mechanics.
+    alt: Hội nghị Solvay năm 1927 về cơ học lượng tử, có mặt Einstein, Bohr và Schrödinger
     author: Benjamin Couprie
     license: Public domain
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Solvay_conference_1927_Version2.jpg
   - src: /images/con-meo-cua-schrodinger-vua-song-vua-chet-nghia-la-gi/3.jpg
-    alt: Photo of Paul Dirac, Sheila Tinney, and others at DIAS in 1942 First row from left:Sheila Tinney, Pádraig de Brún, Paul Dirac, Éamon de Vale
+    alt: Các nhà khoa học tại Viện Nghiên cứu Cao cấp Dublin (Ireland) năm 1942, nơi Schrödinger làm việc
     author: Cecil Keaveney, former Registrar of Dublin Institute for Advanced Studies
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0
@@ -49,8 +49,9 @@ Một con mèo bị nhốt trong hộp kín, và cho tới khi có người mở
 
 Nếu nguyên tử phân rã, búa đập vỡ lọ, mèo chết. Nếu không, mèo vẫn sống.
 
+
 <!-- auto-img -->
-<figure><img src="/images/con-meo-cua-schrodinger-vua-song-vua-chet-nghia-la-gi/2.jpg" alt="1927 Solvay Conference on Quantum Mechanics." loading="lazy" /><figcaption>1927 Solvay Conference on Quantum Mechanics. <span class="credit">Ảnh: Benjamin Couprie / <a href="https://commons.wikimedia.org/wiki/File:Solvay_conference_1927_Version2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<figure><img src="/images/con-meo-cua-schrodinger-vua-song-vua-chet-nghia-la-gi/2.jpg" alt="Hội nghị Solvay năm 1927 về cơ học lượng tử, có mặt Einstein, Bohr và Schrödinger" loading="lazy" /><figcaption>Hội nghị Solvay năm 1927 về cơ học lượng tử, có mặt Einstein, Bohr và Schrödinger. <span class="credit">Ảnh: Benjamin Couprie / <a href="https://commons.wikimedia.org/wiki/File:Solvay_conference_1927_Version2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Chuyện lạ ở thế giới nguyên tử
@@ -61,8 +62,9 @@ Theo cơ học lượng tử, trước khi bị đo, một nguyên tử có th�
 
 Số phận con mèo bị buộc chặt vào nguyên tử. Vậy nếu nguyên tử chồng chập, chẳng lẽ con mèo cũng thế?
 
+
 <!-- auto-img -->
-<figure><img src="/images/con-meo-cua-schrodinger-vua-song-vua-chet-nghia-la-gi/3.jpg" alt="Photo of Paul Dirac, Sheila Tinney, and others at DIAS in 1942 First row from left:Sheila Tinney, Pádraig de Brún, Paul Dirac, Éamon de Vale" loading="lazy" /><figcaption>Photo of Paul Dirac, Sheila Tinney, and others at DIAS in 1942 First row from left:Sheila Tinney, Pádraig de Brún, Paul Dirac, Éamon de Vale. <span class="credit">Ảnh: Cecil Keaveney, former Registrar of Dublin Institute for Advanced Studies / <a href="https://commons.wikimedia.org/wiki/File:DIAS_1942_photo.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<figure><img src="/images/con-meo-cua-schrodinger-vua-song-vua-chet-nghia-la-gi/3.jpg" alt="Các nhà khoa học tại Viện Nghiên cứu Cao cấp Dublin (Ireland) năm 1942, nơi Schrödinger làm việc" loading="lazy" /><figcaption>Các nhà khoa học tại Viện Nghiên cứu Cao cấp Dublin (Ireland) năm 1942, nơi Schrödinger làm việc. <span class="credit">Ảnh: Cecil Keaveney, former Registrar of Dublin Institute for Advanced Studies / <a href="https://commons.wikimedia.org/wiki/File:DIAS_1942_photo.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Ý định thật của Schrödinger

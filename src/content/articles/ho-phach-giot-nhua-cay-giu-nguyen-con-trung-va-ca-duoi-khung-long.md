@@ -18,26 +18,19 @@ sources:
     url: https://en.wikipedia.org/wiki/Ancient_DNA
 images:
   - src: /images/ho-phach-giot-nhua-cay-giu-nguyen-con-trung-va-ca-duoi-khung-long/1.jpg
-    alt: A Mosquito and a fly in Baltic amber necklace are between 40 and 60 million years old.
+    alt: Muỗi và ruồi nằm trong chuỗi hổ phách Baltic hàng chục triệu năm tuổi
     author: Brocken Inaglory
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Insects_in_amber_necklace.jpg
   - src: /images/ho-phach-giot-nhua-cay-giu-nguyen-con-trung-va-ca-duoi-khung-long/2.jpg
-    alt: Baltic Amber necklace with insects inclusions
+    alt: Côn trùng nhỏ bị nhốt trong những viên hổ phách Baltic
     author: Brocken Inaglory
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Baltic_Amber_necklace_with_insects_inclusions.jpg
-  - src: /images/ho-phach-giot-nhua-cay-giu-nguyen-con-trung-va-ca-duoi-khung-long/3.jpg
-    alt: Amber-banded clubskimmer ( Brechmorhoga rapax ), Chocó, Colombia
-    author: Charles J. Sharp
-    license: CC BY-SA 4.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Amber-banded_clubskimmer_(Brechmorhoga_rapax)_Choco_2.jpg
 ---
 
 Một con kiến đang bò trên thân cây thì mắc phải giọt nhựa dính. Nó giãy giụa, giọt nhựa tiếp theo phủ kín. **Hàng chục triệu năm** sau, có người cầm viên hổ phách lên soi và thấy con kiến ấy vẫn còn nguyên từng chiếc râu.
@@ -50,8 +43,9 @@ Khi nhựa bị chôn trong trầm tích, các chất dễ bay hơi thoát dần
 
 Phần lớn hổ phách trang sức đến từ vùng **biển Baltic**, tuổi khoảng **40 triệu năm** hoặc hơn.
 
+
 <!-- auto-img -->
-<figure><img src="/images/ho-phach-giot-nhua-cay-giu-nguyen-con-trung-va-ca-duoi-khung-long/2.jpg" alt="Baltic Amber necklace with insects inclusions" loading="lazy" /><figcaption>Baltic Amber necklace with insects inclusions. <span class="credit">Ảnh: Brocken Inaglory / <a href="https://commons.wikimedia.org/wiki/File:Baltic_Amber_necklace_with_insects_inclusions.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<figure><img src="/images/ho-phach-giot-nhua-cay-giu-nguyen-con-trung-va-ca-duoi-khung-long/2.jpg" alt="Côn trùng nhỏ bị nhốt trong những viên hổ phách Baltic" loading="lazy" /><figcaption>Côn trùng nhỏ bị nhốt trong những viên hổ phách Baltic. <span class="credit">Ảnh: Brocken Inaglory / <a href="https://commons.wikimedia.org/wiki/File:Baltic_Amber_necklace_with_insects_inclusions.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Nhẹ tới mức nổi trên nước biển
@@ -60,9 +54,6 @@ Hổ phách chỉ nặng hơn nước ngọt một chút, nên chìm trong nư�
 
 Hổ phách còn **cháy được**, tỏa mùi nhựa thông. Khi cọ vào vải, nó hút được lông tơ và vụn giấy. Người Hy Lạp gọi nó là ***elektron***, và chính từ này đã sinh ra chữ **"electron"** và "điện" trong nhiều ngôn ngữ phương Tây.
 
-<!-- auto-img -->
-<figure><img src="/images/ho-phach-giot-nhua-cay-giu-nguyen-con-trung-va-ca-duoi-khung-long/3.jpg" alt="Amber-banded clubskimmer ( Brechmorhoga rapax ), Chocó, Colombia" loading="lazy" /><figcaption>Amber-banded clubskimmer ( Brechmorhoga rapax ), Chocó, Colombia. <span class="credit">Ảnh: Charles J. Sharp / <a href="https://commons.wikimedia.org/wiki/File:Amber-banded_clubskimmer_(Brechmorhoga_rapax)_Choco_2.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Chiếc hộp thời gian
 

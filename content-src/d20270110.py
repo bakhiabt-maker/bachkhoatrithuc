@@ -704,7 +704,7 @@ Từ năm 2019, Liên Hợp Quốc lấy ngày **4/1**, sinh nhật ông, làm *
 '''),
 
 dict(c='suc-khoe', t='Trẻ sốt cao co giật: 5 phút cha mẹ cần bình tĩnh và những việc cấm làm', img='Clinical thermometers',
-d='Co giật do sốt gặp ở 2–5% trẻ nhỏ, trông rất đáng sợ nhưng phần lớn tự hết. Nhét thìa vào miệng hay chà chanh mới là điều gây nguy hiểm.',
+d='Co giật do sốt gặp ở 2–5% trẻ nhỏ, trông rất đáng sợ nhưng phần lớn tự hết. Nhét thìa vào miệng hay vắt chanh mới là điều gây nguy hiểm.',
 tags=['sơ cứu', 'cơ thể người', 'não bộ'], src=[E('Febrile_seizure'), ('MSD Manuals – Co giật do sốt', 'https://www.msdmanuals.com/vi/professional/khoa-nhi/rối-loạn-thần-kinh-ở-trẻ-em/co-giật-do-sốt'), E('Seizure')],
 b='''
 Bé đang sốt thì bỗng trợn mắt, người cứng đờ rồi giật liên hồi, gọi không đáp. Với cha mẹ, đó là những phút dài nhất đời. Hoảng loạn, nhiều người vội **nhét thìa vào miệng** con, vắt chanh, hoặc ôm con chạy ra đường. Đây lại chính là những việc dễ gây hại nhất.

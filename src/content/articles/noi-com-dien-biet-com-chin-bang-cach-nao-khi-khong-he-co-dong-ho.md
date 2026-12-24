@@ -17,26 +17,12 @@ sources:
     url: https://vi.wikipedia.org/wiki/N%E1%BB%93i_c%C6%A1m_%C4%91i%E1%BB%87n
 images:
   - src: /images/noi-com-dien-biet-com-chin-bang-cach-nao-khi-khong-he-co-dong-ho/1.jpg
-    alt: ​附有玻璃窗蓋的樂聲牌電飯煲。
+    alt: Nồi cơm điện kiểu cũ với một nút gạt duy nhất ở mặt trước
     author: Chong Fat
     license: CC BY-SA 3.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:HK_National_RiceCooker.JPG
-  - src: /images/noi-com-dien-biet-com-chin-bang-cach-nao-khi-khong-he-co-dong-ho/2.jpg
-    alt: ​Cuisintec 多用途電飯煲 cookware
-    author: Belchers Albert
-    license: CC BY-SA 3.0
-    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Cuisintec_%E5%A4%9A%E7%94%A8%E9%80%94_%E9%9B%BB%E9%A3%AF%E7%85%B2_Mini_Shabu_Shabu_Multi_cooker_Oct-2011_HK.jpg
-  - src: /images/noi-com-dien-biet-com-chin-bang-cach-nao-khi-khong-he-co-dong-ho/3.png
-    alt: Free picture about a funny face of the sick rice cooker.
-    author: epSos.de
-    license: CC BY 2.0
-    licenseUrl: https://creativecommons.org/licenses/by/2.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Funny_Rice_Cooker_Face_is_Sick_and_Puking.png
 ---
 
 Bạn vo gạo, đổ nước, gạt nút xuống rồi đi làm việc khác. Hai mươi phút sau, "tách" một tiếng, nút tự bật lên và cơm đã chín. Nấu một bát hay sáu bát, nồi vẫn ngắt đúng lúc. Chiếc nồi rẻ tiền ấy **không có đồng hồ, không có chip**. Vậy nó biết bằng cách nào?
@@ -49,9 +35,6 @@ Gạo hút nước, nước bốc hơi. Đến khi **cạn nước**, không cò
 
 Vậy nồi không cần đo thời gian. Nó chỉ cần nhận ra khoảnh khắc nhiệt độ vượt mốc 100 °C một chút.
 
-<!-- auto-img -->
-<figure><img src="/images/noi-com-dien-biet-com-chin-bang-cach-nao-khi-khong-he-co-dong-ho/2.jpg" alt="​Cuisintec 多用途電飯煲 cookware" loading="lazy" /><figcaption>​Cuisintec 多用途電飯煲 cookware. <span class="credit">Ảnh: Belchers Albert / <a href="https://commons.wikimedia.org/wiki/File:Cuisintec_%E5%A4%9A%E7%94%A8%E9%80%94_%E9%9B%BB%E9%A3%AF%E7%85%B2_Mini_Shabu_Shabu_Multi_cooker_Oct-2011_HK.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Miếng nam châm biết "quên"
 
@@ -68,9 +51,6 @@ Trình tự diễn ra như sau:
 
 Nồi chuyển sang chế độ hâm với công suất nhỏ. Khi nguội, hợp kim lấy lại từ tính, sẵn sàng cho lần sau. Nam châm không mòn, không cần pin, nên nhiều chiếc nồi chạy tốt hàng chục năm.
 
-<!-- auto-img -->
-<figure><img src="/images/noi-com-dien-biet-com-chin-bang-cach-nao-khi-khong-he-co-dong-ho/3.png" alt="Free picture about a funny face of the sick rice cooker." loading="lazy" /><figcaption>Free picture about a funny face of the sick rice cooker. <span class="credit">Ảnh: epSos.de / <a href="https://commons.wikimedia.org/wiki/File:Funny_Rice_Cooker_Face_is_Sick_and_Puking.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Vài điều được giải thích từ đây
 

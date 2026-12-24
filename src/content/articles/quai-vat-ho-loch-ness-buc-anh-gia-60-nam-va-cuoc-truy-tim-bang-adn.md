@@ -15,22 +15,15 @@ sources:
   - name: Wikipedia (English) – Environmental DNA
     url: https://en.wikipedia.org/wiki/Environmental_DNA
 images:
-  - src: /images/quai-vat-ho-loch-ness-buc-anh-gia-60-nam-va-cuoc-truy-tim-bang-adn/1.jpg
-    alt: Peugeot 304S Cabriolet.
-    author: User Robbie 1961 on en.wikipedia
-    license: CC BY-SA 3.0
-    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:304s_Cabriolet,_Loch_Ness.jpg
   - src: /images/quai-vat-ho-loch-ness-buc-anh-gia-60-nam-va-cuoc-truy-tim-bang-adn/2.jpg
-    alt: Bandera_d'Escòcia_al_llac_Ness
+    alt: Cờ Scotland bên bờ hồ Loch Ness
     author: Carlesmari
     license: CC BY 3.0
     licenseUrl: https://creativecommons.org/licenses/by/3.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Bandera_d%27Esc%C3%B2cia_al_llac_Ness.JPG
   - src: /images/quai-vat-ho-loch-ness-buc-anh-gia-60-nam-va-cuoc-truy-tim-bang-adn/3.jpg
-    alt: Borlum Bay, Loch Ness
+    alt: Vịnh Borlum ở đầu phía nam hồ Loch Ness
     author: Ian Stewart
     license: CC BY-SA 2.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
@@ -46,8 +39,9 @@ Giữa vùng cao nguyên Scotland có một hồ nước dài, hẹp và đen th
 
 Hồ nằm trên một **đứt gãy địa chất** lớn cắt ngang Scotland, được băng hà khoét sâu thêm.
 
+
 <!-- auto-img -->
-<figure><img src="/images/quai-vat-ho-loch-ness-buc-anh-gia-60-nam-va-cuoc-truy-tim-bang-adn/2.jpg" alt="Bandera_d'Escòcia_al_llac_Ness" loading="lazy" /><figcaption>Bandera_d'Escòcia_al_llac_Ness. <span class="credit">Ảnh: Carlesmari / <a href="https://commons.wikimedia.org/wiki/File:Bandera_d%27Esc%C3%B2cia_al_llac_Ness.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<figure><img src="/images/quai-vat-ho-loch-ness-buc-anh-gia-60-nam-va-cuoc-truy-tim-bang-adn/3.jpg" alt="Vịnh Borlum ở đầu phía nam hồ Loch Ness" loading="lazy" /><figcaption>Vịnh Borlum ở đầu phía nam hồ Loch Ness. <span class="credit">Ảnh: Ian Stewart / <a href="https://commons.wikimedia.org/wiki/File:Borlum_Bay,_Loch_Ness_-_geograph.org.uk_-_1779187.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Mùa xuân năm 1933
@@ -56,9 +50,6 @@ Có truyền thuyết kể rằng Thánh Columba gặp một "thủy quái" ở 
 
 Báo chí London lao vào cuộc. Tờ *Daily Mail* thuê thợ săn **Marmaduke Wetherell** đi tìm. Ông nhanh chóng tìm thấy những dấu chân khổng lồ, nhưng Bảo tàng Lịch sử Tự nhiên kết luận chúng được in bằng **một cái chân hà mã nhồi**, có lẽ là đế ô hoặc đồ trang trí.
 
-<!-- auto-img -->
-<figure><img src="/images/quai-vat-ho-loch-ness-buc-anh-gia-60-nam-va-cuoc-truy-tim-bang-adn/3.jpg" alt="Borlum Bay, Loch Ness" loading="lazy" /><figcaption>Borlum Bay, Loch Ness. <span class="credit">Ảnh: Ian Stewart / <a href="https://commons.wikimedia.org/wiki/File:Borlum_Bay,_Loch_Ness_-_geograph.org.uk_-_1779187.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Bức ảnh lừa cả thế giới
 
