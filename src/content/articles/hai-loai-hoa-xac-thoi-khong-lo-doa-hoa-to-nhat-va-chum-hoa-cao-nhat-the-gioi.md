@@ -1,21 +1,43 @@
 ---
-title: "Hai loài \"hoa xác thối\" khổng lồ: đóa hoa to nhất và chùm hoa cao nhất thế giới"
-description: "Rafflesia nở đóa hoa rộng hơn 1 m, còn titan arum vươn cao tới 3,1 m. Cả hai đều bốc mùi thịt thối và có lý do rất khôn ngoan để làm vậy."
+title: 'Hai loài "hoa xác thối" khổng lồ: đóa hoa to nhất và chùm hoa cao nhất thế giới'
+description: Rafflesia nở đóa hoa rộng hơn 1 m, còn titan arum vươn cao tới 3,1 m. Cả hai đều bốc mùi thịt thối và có lý do rất khôn ngoan để làm vậy.
 date: 2027-01-13
 category: sinh-hoc
-imageQuery: "Amorphophallus titanum"
+imageQuery: Amorphophallus titanum
 tags:
-  - "thực vật"
-  - "kỷ lục"
-  - "hỏi đáp vì sao"
-  - "côn trùng"
+  - thực vật
+  - kỷ lục
+  - hỏi đáp vì sao
+  - côn trùng
 sources:
-  - name: "Wikipedia (English) – Amorphophallus titanum"
-    url: "https://en.wikipedia.org/wiki/Amorphophallus_titanum"
-  - name: "Wikipedia (English) – Rafflesia arnoldii"
-    url: "https://en.wikipedia.org/wiki/Rafflesia_arnoldii"
-  - name: "Wikipedia (English) – Rafflesia"
-    url: "https://en.wikipedia.org/wiki/Rafflesia"
+  - name: Wikipedia (English) – Amorphophallus titanum
+    url: https://en.wikipedia.org/wiki/Amorphophallus_titanum
+  - name: Wikipedia (English) – Rafflesia arnoldii
+    url: https://en.wikipedia.org/wiki/Rafflesia_arnoldii
+  - name: Wikipedia (English) – Rafflesia
+    url: https://en.wikipedia.org/wiki/Rafflesia
+images:
+  - src: /images/hai-loai-hoa-xac-thoi-khong-lo-doa-hoa-to-nhat-va-chum-hoa-cao-nhat-the-gioi/1.jpg
+    alt: Remote measuring of the temperature of a blooming Amorphophallus titanium at University of Warsaw Botanic Garden 2021-06-14
+    author: Olaf
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Measuring_temperature_of_a_blooming_Amorphophallus_titanum_3.jpg
+  - src: /images/hai-loai-hoa-xac-thoi-khong-lo-doa-hoa-to-nhat-va-chum-hoa-cao-nhat-the-gioi/2.jpg
+    alt: Amorphophallus titanum at University of Warsaw Botanic Garden 2021-06-14
+    author: Olaf
+    license: CC0
+    licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Amorphophallus_titanum_at_University_of_Warsaw_Botanic_Garden_10.jpg
+  - src: /images/hai-loai-hoa-xac-thoi-khong-lo-doa-hoa-to-nhat-va-chum-hoa-cao-nhat-the-gioi/3.jpg
+    alt: Corpse Flower (Amorphophallus Titanum) in full bloom at Edmonton's Muttart Conservatory, April 7, 2015.
+    author: Richard J. Rehman
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Corpse_Flower_(Amorphophallus_Titanum)_2_of_5.jpg
 ---
 
 Mỗi khi một vườn thực vật thông báo "hoa xác thối sắp nở", hàng nghìn người lại xếp hàng để được… bịt mũi. Danh hiệu "hoa xác thối" thật ra thuộc về **hai loài khác hẳn nhau**, và cả hai đều quê ở rừng mưa **Sumatra**, Indonesia.
@@ -28,6 +50,10 @@ Kỳ lạ là cây này **không có lá, không có thân, không có rễ** đ
 
 Người ta chỉ nhìn thấy nó khi nụ hoa phá vỏ dây leo trồi ra. Nụ lớn dần suốt nhiều tháng, to như bắp cải, rồi nở trong khoảng **một tuần** và thối rữa.
 
+<!-- auto-img -->
+<figure><img src="/images/hai-loai-hoa-xac-thoi-khong-lo-doa-hoa-to-nhat-va-chum-hoa-cao-nhat-the-gioi/2.jpg" alt="Amorphophallus titanum at University of Warsaw Botanic Garden 2021-06-14" loading="lazy" /><figcaption>Amorphophallus titanum at University of Warsaw Botanic Garden 2021-06-14. <span class="credit">Ảnh: Olaf / <a href="https://commons.wikimedia.org/wiki/File:Amorphophallus_titanum_at_University_of_Warsaw_Botanic_Garden_10.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Titan arum: cụm hoa cao nhất
 
 ***Amorphophallus titanum***, hay titan arum, thuộc **họ Ráy**, là họ hàng với cây **khoai nưa** ở Việt Nam. Thứ trông như một bông hoa khổng lồ thật ra là **cụm hoa**: hàng trăm hoa nhỏ xíu giấu dưới đáy một cột cao, bao quanh là tấm mo màu tím sẫm như chiếc váy xếp.
@@ -35,6 +61,10 @@ Người ta chỉ nhìn thấy nó khi nụ hoa phá vỏ dây leo trồi ra. N�
 Cụm hoa cao nhất được Guinness ghi nhận là **3,1 m**, nở năm 2010. Dưới đất là một **củ** khổng lồ, thường nặng vài chục kilôgam, có củ vượt 100 kg.
 
 Cây có thể mất **7–10 năm** mới nở lần đầu, và mỗi lần chỉ kéo dài **một đến hai ngày**. Phần lớn thời gian còn lại, nó chỉ mọc một chiếc lá duy nhất, to như một cái cây nhỏ, để tích trữ năng lượng vào củ.
+
+<!-- auto-img -->
+<figure><img src="/images/hai-loai-hoa-xac-thoi-khong-lo-doa-hoa-to-nhat-va-chum-hoa-cao-nhat-the-gioi/3.jpg" alt="Corpse Flower (Amorphophallus Titanum) in full bloom at Edmonton's Muttart Conservatory, April 7, 2015." loading="lazy" /><figcaption>Corpse Flower (Amorphophallus Titanum) in full bloom at Edmonton's Muttart Conservatory, April 7, 2015. <span class="credit">Ảnh: Richard J. Rehman / <a href="https://commons.wikimedia.org/wiki/File:Corpse_Flower_(Amorphophallus_Titanum)_2_of_5.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Vì sao lại chọn mùi xác thối?
 

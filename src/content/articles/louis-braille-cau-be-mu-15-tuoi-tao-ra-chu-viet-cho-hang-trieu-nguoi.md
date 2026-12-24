@@ -1,19 +1,41 @@
 ---
 title: "Louis Braille: cậu bé mù 15 tuổi tạo ra chữ viết cho hàng triệu người"
-description: "Mù từ nhỏ vì tai nạn trong xưởng của cha, Louis Braille hoàn thiện bộ chữ sáu chấm nổi ở tuổi 15. Thế nhưng ngôi trường của ông từng cấm dùng nó."
+description: Mù từ nhỏ vì tai nạn trong xưởng của cha, Louis Braille hoàn thiện bộ chữ sáu chấm nổi ở tuổi 15. Thế nhưng ngôi trường của ông từng cấm dùng nó.
 date: 2027-01-14
 category: lich-su
-imageQuery: "Braille"
+imageQuery: Braille
 tags:
-  - "lịch sử thế giới"
-  - "phát minh"
+  - lịch sử thế giới
+  - phát minh
 sources:
-  - name: "Wikipedia (English) – Louis Braille"
-    url: "https://en.wikipedia.org/wiki/Louis_Braille"
-  - name: "Wikipedia (English) – Braille"
-    url: "https://en.wikipedia.org/wiki/Braille"
-  - name: "Wikipedia (English) – Charles Barbier"
-    url: "https://en.wikipedia.org/wiki/Charles_Barbier"
+  - name: Wikipedia (English) – Louis Braille
+    url: https://en.wikipedia.org/wiki/Louis_Braille
+  - name: Wikipedia (English) – Braille
+    url: https://en.wikipedia.org/wiki/Braille
+  - name: Wikipedia (English) – Charles Barbier
+    url: https://en.wikipedia.org/wiki/Charles_Barbier
+images:
+  - src: /images/louis-braille-cau-be-mu-15-tuoi-tao-ra-chu-viet-cho-hang-trieu-nguoi/1.jpg
+    alt: In braille geschreven tekst op de muur
+    author: Japiot
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Ere_wie_ere_toekomt.jpg
+  - src: /images/louis-braille-cau-be-mu-15-tuoi-tao-ra-chu-viet-cho-hang-trieu-nguoi/2.jpg
+    alt: Señalizaciones para todo público
+    author: Sebastian Torero
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Se%C3%B1alizaciones_en_los_Pantanos_de_Villa.jpg
+  - src: /images/louis-braille-cau-be-mu-15-tuoi-tao-ra-chu-viet-cho-hang-trieu-nguoi/3.jpg
+    alt: BraillePen 12 Touch in Deutsches Museum.
+    author: Tiia Monto
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:BraillePen_12_Touch.jpg
 ---
 
 Trên nút thang máy, vỏ hộp thuốc hay một số tờ tiền, bạn có thể sờ thấy những **chấm nổi** li ti. Chúng là chữ viết của người mù, được dùng khắp thế giới. Người tạo ra chúng khi ấy mới **15 tuổi**.
@@ -24,6 +46,10 @@ Trên nút thang máy, vỏ hộp thuốc hay một số tờ tiền, bạn có 
 
 Cha mẹ không giấu con ở nhà như nhiều gia đình thời đó. Họ làm gậy cho cậu tự đi lại, và cho cậu tới lớp học cùng trẻ sáng mắt. Cậu học giỏi tới mức năm **10 tuổi** được nhận vào Học viện Hoàng gia dành cho Trẻ mù ở **Paris**.
 
+<!-- auto-img -->
+<figure><img src="/images/louis-braille-cau-be-mu-15-tuoi-tao-ra-chu-viet-cho-hang-trieu-nguoi/2.jpg" alt="Señalizaciones para todo público" loading="lazy" /><figcaption>Señalizaciones para todo público. <span class="credit">Ảnh: Sebastian Torero / <a href="https://commons.wikimedia.org/wiki/File:Se%C3%B1alizaciones_en_los_Pantanos_de_Villa.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Những cuốn sách nặng như đá
 
 Trường có sách cho người mù, nhưng đó là **chữ cái thường được dập nổi** thật to. Đọc bằng ngón tay rất chậm, vì phải dò từng nét. Mỗi cuốn sách cồng kềnh và đắt đỏ, cả trường chỉ có ít cuốn. Tệ hơn, học sinh **không thể tự viết**.
@@ -31,6 +57,10 @@ Trường có sách cho người mù, nhưng đó là **chữ cái thường đ�
 Năm **1821**, một cựu sĩ quan tên **Charles Barbier** giới thiệu hệ thống "chữ viết ban đêm" gồm những chấm nổi. Người ta hay kể rằng nó dành cho binh lính đọc lệnh trong bóng tối.
 
 Ý tưởng rất hay, nhưng mỗi ký hiệu dùng tới **12 chấm**, quá to so với đầu ngón tay. Nó lại ghi theo âm chứ không theo chữ cái, không có dấu câu.
+
+<!-- auto-img -->
+<figure><img src="/images/louis-braille-cau-be-mu-15-tuoi-tao-ra-chu-viet-cho-hang-trieu-nguoi/3.jpg" alt="BraillePen 12 Touch in Deutsches Museum." loading="lazy" /><figcaption>BraillePen 12 Touch in Deutsches Museum. <span class="credit">Ảnh: Tiia Monto / <a href="https://commons.wikimedia.org/wiki/File:BraillePen_12_Touch.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Từ mười hai xuống sáu
 

@@ -1,20 +1,42 @@
 ---
 title: "Surtsey: hòn đảo sinh ra năm 1963 và mọi người bị cấm đặt chân lên"
-description: "Một sáng năm 1963, biển ngoài khơi Iceland bốc khói và một hòn đảo mới ra đời. Từ đó, nơi này thành phòng thí nghiệm về cách sự sống bắt đầu."
+description: Một sáng năm 1963, biển ngoài khơi Iceland bốc khói và một hòn đảo mới ra đời. Từ đó, nơi này thành phòng thí nghiệm về cách sự sống bắt đầu.
 date: 2027-01-13
 category: kham-pha
-imageQuery: "Surtsey"
+imageQuery: Surtsey
 tags:
-  - "núi lửa"
-  - "đại dương"
-  - "địa chất"
+  - núi lửa
+  - đại dương
+  - địa chất
 sources:
-  - name: "Wikipedia (English) – Surtsey"
-    url: "https://en.wikipedia.org/wiki/Surtsey"
-  - name: "Wikipedia (English) – Vestmannaeyjar"
-    url: "https://en.wikipedia.org/wiki/Vestmannaeyjar"
-  - name: "Wikipedia – Surtsey"
-    url: "https://vi.wikipedia.org/wiki/Surtsey"
+  - name: Wikipedia (English) – Surtsey
+    url: https://en.wikipedia.org/wiki/Surtsey
+  - name: Wikipedia (English) – Vestmannaeyjar
+    url: https://en.wikipedia.org/wiki/Vestmannaeyjar
+  - name: Wikipedia – Surtsey
+    url: https://vi.wikipedia.org/wiki/Surtsey
+images:
+  - src: /images/surtsey-hon-dao-sinh-ra-nam-1963-va-moi-nguoi-bi-cam-dat-chan-len/1.jpg
+    alt: Island of Surtsey in 2014 photographed from the boat.
+    author: Brian Gratwicke
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Surtsey_by_Brian_Gratwicke.jpg
+  - src: /images/surtsey-hon-dao-sinh-ra-nam-1963-va-moi-nguoi-bi-cam-dat-chan-len/2.jpg
+    alt: île de Surtsey
+    author: CanonS2
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Surtsey_Island1.jpg
+  - src: /images/surtsey-hon-dao-sinh-ra-nam-1963-va-moi-nguoi-bi-cam-dat-chan-len/3.jpg
+    alt: The youngest island in the world.
+    author: Bruce McAdam from Reykjavik, Iceland
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Surtsey_from_air_by_Bruce_McAdam.jpg
 ---
 
 Sáng **14/11/1963**, đầu bếp trên một tàu cá gần quần đảo Vestmannaeyjar, phía nam **Iceland**, thấy cột khói đen bốc lên từ biển. Thuyền trưởng tưởng có tàu cháy nên cho tàu chạy tới cứu. Đến nơi, họ gặp những cột tro bụi phụt lên khỏi mặt nước. Một **núi lửa** đang trồi lên từ đáy biển.
@@ -27,11 +49,19 @@ Chỉ sau một đêm, một gò đất đen nhô khỏi mặt biển. Người 
 
 Tro xốp rất dễ bị sóng cuốn trôi. Đảo sống sót nhờ từ năm 1964, miệng phun được bao kín khỏi nước biển. Dung nham chảy tràn êm hơn và đông thành **lớp áo giáp đá** cứng. Vụ phun kéo dài tới tận **5/6/1967**, khi đảo đạt diện tích lớn nhất khoảng **2,7 km²**.
 
+<!-- auto-img -->
+<figure><img src="/images/surtsey-hon-dao-sinh-ra-nam-1963-va-moi-nguoi-bi-cam-dat-chan-len/2.jpg" alt="île de Surtsey" loading="lazy" /><figcaption>île de Surtsey. <span class="credit">Ảnh: CanonS2 / <a href="https://commons.wikimedia.org/wiki/File:Surtsey_Island1.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Không ai được lên đảo
 
 Các nhà khoa học nhận ra một cơ hội hiếm có: một mảnh đất **hoàn toàn trống trơn**, chưa hề có sự sống. Nếu giữ được nó nguyên vẹn, ta sẽ xem được thiên nhiên bắt đầu từ con số không.
 
 Đảo được bảo vệ từ năm **1965**, khi núi lửa còn đang phun. Tới nay, chỉ một số ít nhà nghiên cứu được phép lên, và họ phải **kiểm tra quần áo, giày dép** để không mang theo hạt giống. Năm **2008**, UNESCO công nhận Surtsey là Di sản Thế giới.
+
+<!-- auto-img -->
+<figure><img src="/images/surtsey-hon-dao-sinh-ra-nam-1963-va-moi-nguoi-bi-cam-dat-chan-len/3.jpg" alt="The youngest island in the world." loading="lazy" /><figcaption>The youngest island in the world. <span class="credit">Ảnh: Bruce McAdam from Reykjavik, Iceland / <a href="https://commons.wikimedia.org/wiki/File:Surtsey_from_air_by_Bruce_McAdam.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Cây cà chua bí ẩn
 

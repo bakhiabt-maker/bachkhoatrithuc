@@ -1,19 +1,41 @@
 ---
 title: "Quái vật hồ Loch Ness: bức ảnh giả 60 năm và cuộc truy tìm bằng ADN"
-description: "Bức ảnh Nessie nổi tiếng nhất hóa ra là đồ chơi tàu ngầm gắn cổ giả. Năm 2019, các nhà khoa học đã xét nghiệm ADN cả hồ và tìm thấy một điều bất ngờ."
+description: Bức ảnh Nessie nổi tiếng nhất hóa ra là đồ chơi tàu ngầm gắn cổ giả. Năm 2019, các nhà khoa học đã xét nghiệm ADN cả hồ và tìm thấy một điều bất ngờ.
 date: 2027-01-11
 category: kham-pha
-imageQuery: "Loch Ness"
+imageQuery: Loch Ness
 tags:
-  - "hỏi đáp vì sao"
-  - "động vật"
+  - hỏi đáp vì sao
+  - động vật
 sources:
-  - name: "Wikipedia (English) – Loch Ness Monster"
-    url: "https://en.wikipedia.org/wiki/Loch_Ness_Monster"
-  - name: "Wikipedia (English) – Loch Ness"
-    url: "https://en.wikipedia.org/wiki/Loch_Ness"
-  - name: "Wikipedia (English) – Environmental DNA"
-    url: "https://en.wikipedia.org/wiki/Environmental_DNA"
+  - name: Wikipedia (English) – Loch Ness Monster
+    url: https://en.wikipedia.org/wiki/Loch_Ness_Monster
+  - name: Wikipedia (English) – Loch Ness
+    url: https://en.wikipedia.org/wiki/Loch_Ness
+  - name: Wikipedia (English) – Environmental DNA
+    url: https://en.wikipedia.org/wiki/Environmental_DNA
+images:
+  - src: /images/quai-vat-ho-loch-ness-buc-anh-gia-60-nam-va-cuoc-truy-tim-bang-adn/1.jpg
+    alt: Peugeot 304S Cabriolet.
+    author: User Robbie 1961 on en.wikipedia
+    license: CC BY-SA 3.0
+    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:304s_Cabriolet,_Loch_Ness.jpg
+  - src: /images/quai-vat-ho-loch-ness-buc-anh-gia-60-nam-va-cuoc-truy-tim-bang-adn/2.jpg
+    alt: Bandera_d'Escòcia_al_llac_Ness
+    author: Carlesmari
+    license: CC BY 3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Bandera_d%27Esc%C3%B2cia_al_llac_Ness.JPG
+  - src: /images/quai-vat-ho-loch-ness-buc-anh-gia-60-nam-va-cuoc-truy-tim-bang-adn/3.jpg
+    alt: Borlum Bay, Loch Ness
+    author: Ian Stewart
+    license: CC BY-SA 2.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Borlum_Bay,_Loch_Ness_-_geograph.org.uk_-_1779187.jpg
 ---
 
 Giữa vùng cao nguyên Scotland có một hồ nước dài, hẹp và đen thẫm. Hàng trăm nghìn du khách tới đây mỗi năm, nhiều người vẫn liếc xuống mặt nước với chút hy vọng. Họ tìm **Nessie**, sinh vật bí ẩn nổi tiếng nhất hành tinh.
@@ -24,11 +46,19 @@ Giữa vùng cao nguyên Scotland có một hồ nước dài, hẹp và đen th
 
 Hồ nằm trên một **đứt gãy địa chất** lớn cắt ngang Scotland, được băng hà khoét sâu thêm.
 
+<!-- auto-img -->
+<figure><img src="/images/quai-vat-ho-loch-ness-buc-anh-gia-60-nam-va-cuoc-truy-tim-bang-adn/2.jpg" alt="Bandera_d'Escòcia_al_llac_Ness" loading="lazy" /><figcaption>Bandera_d'Escòcia_al_llac_Ness. <span class="credit">Ảnh: Carlesmari / <a href="https://commons.wikimedia.org/wiki/File:Bandera_d%27Esc%C3%B2cia_al_llac_Ness.JPG" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Mùa xuân năm 1933
 
 Có truyền thuyết kể rằng Thánh Columba gặp một "thủy quái" ở sông Ness từ thế kỷ 6. Nhưng Nessie hiện đại thật ra ra đời năm **1933**. Tháng 5 năm đó, một tờ báo địa phương đăng chuyện hai vợ chồng thấy vật gì to như cá voi quẫy nước trong hồ. Một con đường mới ven hồ vừa hoàn thành, nên người qua lại ngắm hồ cũng đông hơn.
 
 Báo chí London lao vào cuộc. Tờ *Daily Mail* thuê thợ săn **Marmaduke Wetherell** đi tìm. Ông nhanh chóng tìm thấy những dấu chân khổng lồ, nhưng Bảo tàng Lịch sử Tự nhiên kết luận chúng được in bằng **một cái chân hà mã nhồi**, có lẽ là đế ô hoặc đồ trang trí.
+
+<!-- auto-img -->
+<figure><img src="/images/quai-vat-ho-loch-ness-buc-anh-gia-60-nam-va-cuoc-truy-tim-bang-adn/3.jpg" alt="Borlum Bay, Loch Ness" loading="lazy" /><figcaption>Borlum Bay, Loch Ness. <span class="credit">Ảnh: Ian Stewart / <a href="https://commons.wikimedia.org/wiki/File:Borlum_Bay,_Loch_Ness_-_geograph.org.uk_-_1779187.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Bức ảnh lừa cả thế giới
 

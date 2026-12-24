@@ -1,19 +1,40 @@
 ---
-title: "Trở mình là nhà cửa quay cuồng: chóng mặt do \"sỏi tai\" lạc chỗ"
-description: "Nằm xuống hay ngửa đầu là trời đất quay cuồng trong chưa đầy một phút? Có thể là chóng mặt tư thế lành tính, do những hạt tinh thể trong tai đi lạc."
+title: 'Trở mình là nhà cửa quay cuồng: chóng mặt do "sỏi tai" lạc chỗ'
+description: Nằm xuống hay ngửa đầu là trời đất quay cuồng trong chưa đầy một phút? Có thể là chóng mặt tư thế lành tính, do những hạt tinh thể trong tai đi lạc.
 date: 2027-01-12
 category: suc-khoe
-imageQuery: "Vestibular system"
+imageQuery: Vestibular system
 tags:
-  - "cơ thể người"
-  - "hỏi đáp vì sao"
+  - cơ thể người
+  - hỏi đáp vì sao
 sources:
-  - name: "Wikipedia (English) – Benign paroxysmal positional vertigo"
-    url: "https://en.wikipedia.org/wiki/Benign_paroxysmal_positional_vertigo"
-  - name: "Wikipedia (English) – Epley maneuver"
-    url: "https://en.wikipedia.org/wiki/Epley_maneuver"
-  - name: "Wikipedia (English) – Otolith"
-    url: "https://en.wikipedia.org/wiki/Otolith"
+  - name: Wikipedia (English) – Benign paroxysmal positional vertigo
+    url: https://en.wikipedia.org/wiki/Benign_paroxysmal_positional_vertigo
+  - name: Wikipedia (English) – Epley maneuver
+    url: https://en.wikipedia.org/wiki/Epley_maneuver
+  - name: Wikipedia (English) – Otolith
+    url: https://en.wikipedia.org/wiki/Otolith
+images:
+  - src: /images/tro-minh-la-nha-cua-quay-cuong-chong-mat-do-soi-tai-lac-cho/1.jpg
+    alt: a drawing of neural connections in one of the inner ear's vestibular organs
+    author: Ramon y Cajal (1852-1934) in a book published in Spain
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Vestibular_neural_connections.jpg
+  - src: /images/tro-minh-la-nha-cua-quay-cuong-chong-mat-do-soi-tai-lac-cho/2.png
+    alt: "Vestibular Modeling: The blue curve describes the deflection of the cupula as a response to a velocity step, modeled as a high-pass filter w"
+    author: Thomas.haslwanter
+    license: CC BY-SA 3.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Vestibular_StepResponse.png
+  - src: /images/tro-minh-la-nha-cua-quay-cuong-chong-mat-do-soi-tai-lac-cho/3.png
+    alt: A close-up of the cilia from hair cells being moved in the inner ear.
+    author: Cristiane Tilelli
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:C%C3%ADlios_inclinados_membrana_esticada_afrouxada.png
 ---
 
 Buổi sáng, bạn trở mình trên giường. Đột nhiên căn phòng **quay tít** như vòng đu quay. Bạn bám chặt lấy nệm, buồn nôn, tưởng mình bị đột quỵ. Rồi chưa đầy một phút sau, mọi thứ đứng yên trở lại.
@@ -31,6 +52,10 @@ Sâu trong tai có bộ phận giữ thăng bằng, gồm hai phần:
 
 Khi hạt lắng xuống, dịch ngừng chảy, cơn chóng mặt **tự hết**. Vì vậy mỗi cơn thường kéo dài **dưới một phút**.
 
+<!-- auto-img -->
+<figure><img src="/images/tro-minh-la-nha-cua-quay-cuong-chong-mat-do-soi-tai-lac-cho/2.png" alt="Vestibular Modeling: The blue curve describes the deflection of the cupula as a response to a velocity step, modeled as a high-pass filter w" loading="lazy" /><figcaption>Vestibular Modeling: The blue curve describes the deflection of the cupula as a response to a velocity step, modeled as a high-pass filter w. <span class="credit">Ảnh: Thomas.haslwanter / <a href="https://commons.wikimedia.org/wiki/File:Vestibular_StepResponse.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Dấu hiệu nhận biết
 
 - Cơn xuất hiện khi **nằm xuống, ngồi dậy, trở mình, ngửa đầu** lấy đồ trên cao hoặc cúi xuống.
@@ -39,6 +64,10 @@ Khi hạt lắng xuống, dịch ngừng chảy, cơn chóng mặt **tự hết*
 - **Không** ù tai hay giảm thính lực mới xuất hiện, **không** yếu tay chân.
 
 Nhiều người hay gọi chung mọi chứng chóng mặt là "rối loạn tiền đình". Thật ra đó là tên của cả một nhóm bệnh có nguyên nhân và cách chữa khác nhau.
+
+<!-- auto-img -->
+<figure><img src="/images/tro-minh-la-nha-cua-quay-cuong-chong-mat-do-soi-tai-lac-cho/3.png" alt="A close-up of the cilia from hair cells being moved in the inner ear." loading="lazy" /><figcaption>A close-up of the cilia from hair cells being moved in the inner ear. <span class="credit">Ảnh: Cristiane Tilelli / <a href="https://commons.wikimedia.org/wiki/File:C%C3%ADlios_inclinados_membrana_esticada_afrouxada.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Ai dễ bị?
 

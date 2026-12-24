@@ -1,21 +1,43 @@
 ---
 title: "Tambora 1815: vụ phun trào cướp đi mùa hè của nửa thế giới"
-description: "Vụ phun trào núi Tambora ở Indonesia là lớn nhất lịch sử ghi chép. Một năm sau, tuyết rơi giữa tháng Sáu ở Mỹ và châu Âu chìm trong nạn đói."
+description: Vụ phun trào núi Tambora ở Indonesia là lớn nhất lịch sử ghi chép. Một năm sau, tuyết rơi giữa tháng Sáu ở Mỹ và châu Âu chìm trong nạn đói.
 date: 2027-01-10
 category: lich-su
-imageQuery: "Mount Tambora"
+imageQuery: Mount Tambora
 tags:
-  - "núi lửa"
-  - "lịch sử thế giới"
-  - "thời tiết"
-  - "kỷ lục"
+  - núi lửa
+  - lịch sử thế giới
+  - thời tiết
+  - kỷ lục
 sources:
-  - name: "Wikipedia (English) – 1815 eruption of Mount Tambora"
-    url: "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora"
-  - name: "Wikipedia (English) – Year Without a Summer"
-    url: "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
-  - name: "Wikipedia – Núi Tambora"
-    url: "https://vi.wikipedia.org/wiki/N%C3%BAi_Tambora"
+  - name: Wikipedia (English) – 1815 eruption of Mount Tambora
+    url: https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora
+  - name: Wikipedia (English) – Year Without a Summer
+    url: https://en.wikipedia.org/wiki/Year_Without_a_Summer
+  - name: Wikipedia – Núi Tambora
+    url: https://vi.wikipedia.org/wiki/N%C3%BAi_Tambora
+images:
+  - src: /images/tambora-1815-vu-phun-trao-cuop-di-mua-he-cua-nua-the-gioi/1.jpg
+    alt: Tambora crater rim.
+    author: Paul Hessels
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Tambora_crater_rim_3.jpg
+  - src: /images/tambora-1815-vu-phun-trao-cuop-di-mua-he-cua-nua-the-gioi/2.jpg
+    alt: Blick vom Ostrand in westlicher Richtung (GRV 2015)
+    author: Georesearch Volcanedo BLN
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Blick_OstrandIMG_6537.jpg
+  - src: /images/tambora-1815-vu-phun-trao-cuop-di-mua-he-cua-nua-the-gioi/3.jpg
+    alt: Salah satu jalur pendakian Taman Nasional Gunung Tambora.
+    author: Lil.ulil
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Pendakian_Taman_Nasional_Gunung_Tambora.jpg
 ---
 
 Tháng **6/1816**, tuyết rơi ở vùng New England nước Mỹ. Sương giá giết chết cây ngô non. Ở châu Âu, mưa lạnh trút xuống không dứt, lúa mì thối ngoài đồng. Không ai hiểu chuyện gì đang xảy ra. Thủ phạm nằm cách đó nửa vòng Trái Đất: một ngọn núi trên đảo **Sumbawa**, Indonesia.
@@ -26,6 +48,10 @@ Chiều **5/4/1815**, những tiếng nổ vang tới tận đảo Java. Các s�
 
 Đỉnh điểm đến vào tối **10/4**. Người sống sót kể lại rằng **ba cột lửa** vọt lên rồi hòa vào nhau, biến cả ngọn núi thành một khối lửa lỏng. Tro và khí bốc lên cao hơn **40 km**. Tiếng nổ được nghe thấy trên đảo Sumatra, cách khoảng **2.600 km**.
 
+<!-- auto-img -->
+<figure><img src="/images/tambora-1815-vu-phun-trao-cuop-di-mua-he-cua-nua-the-gioi/2.jpg" alt="Blick vom Ostrand in westlicher Richtung (GRV 2015)" loading="lazy" /><figcaption>Blick vom Ostrand in westlicher Richtung (GRV 2015). <span class="credit">Ảnh: Georesearch Volcanedo BLN / <a href="https://commons.wikimedia.org/wiki/File:Blick_OstrandIMG_6537.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Ngọn núi mất một phần ba chiều cao
 
 Trước vụ phun, Tambora cao khoảng **4.300 m**. Sau đó nó chỉ còn hơn **2.850 m**, với một miệng hõm rộng chừng **6 km**. Lượng vật chất phun ra ước tính tương đương **37–45 km³ đá đặc**.
@@ -33,6 +59,10 @@ Trước vụ phun, Tambora cao khoảng **4.300 m**. Sau đó nó chỉ còn h�
 Đây là vụ phun trào gần nhất được xác nhận đạt **cấp 7** trên thang chỉ số nổ núi lửa (VEI). Nó mạnh hơn hẳn vụ Krakatoa năm 1883, dù Krakatoa nổi tiếng hơn nhiều.
 
 Vì sao ít người biết Tambora? Một lý do là thời đó **chưa có điện báo**. Tin tức đi bằng thuyền buồm mất nhiều tháng. Tới thời Krakatoa, điện báo đã đưa tin khắp thế giới chỉ sau vài giờ.
+
+<!-- auto-img -->
+<figure><img src="/images/tambora-1815-vu-phun-trao-cuop-di-mua-he-cua-nua-the-gioi/3.jpg" alt="Salah satu jalur pendakian Taman Nasional Gunung Tambora." loading="lazy" /><figcaption>Salah satu jalur pendakian Taman Nasional Gunung Tambora. <span class="credit">Ảnh: Lil.ulil / <a href="https://commons.wikimedia.org/wiki/File:Pendakian_Taman_Nasional_Gunung_Tambora.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Những con số đau lòng
 
