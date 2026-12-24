@@ -14,6 +14,20 @@ sources:
     url: https://en.wikipedia.org/wiki/Epley_maneuver
   - name: Wikipedia (English) – Otolith
     url: https://en.wikipedia.org/wiki/Otolith
+images:
+  - src: /images/tro-minh-la-nha-cua-quay-cuong-chong-mat-do-soi-tai-lac-cho/1.png
+    alt: Tai trong với ba ống bán khuyên (màu xanh) giúp cơ thể giữ thăng bằng
+    author: Courtesy of NIAID Ryan Kissinger
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Inner_Ear_(NIH_BioArt_256).png
+  - src: /images/tro-minh-la-nha-cua-quay-cuong-chong-mat-do-soi-tai-lac-cho/2.png
+    alt: Sỏi tai bị quán tính kéo lệch khi xe tăng tốc hoặc phanh, nhờ đó não biết ta đang chuyển động
+    author: Cristiane Tilelli
+    license: CC BY-SA 4.0
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:In%C3%A9rcia_nos_%C3%B3rg%C3%A3os_otol%C3%ADticos.png
 ---
 
 Buổi sáng, bạn trở mình trên giường. Đột nhiên căn phòng **quay tít** như vòng đu quay. Bạn bám chặt lấy nệm, buồn nôn, tưởng mình bị đột quỵ. Rồi chưa đầy một phút sau, mọi thứ đứng yên trở lại.
@@ -31,6 +45,10 @@ Sâu trong tai có bộ phận giữ thăng bằng, gồm hai phần:
 
 Khi hạt lắng xuống, dịch ngừng chảy, cơn chóng mặt **tự hết**. Vì vậy mỗi cơn thường kéo dài **dưới một phút**.
 
+
+<!-- auto-img -->
+<figure><img src="/images/tro-minh-la-nha-cua-quay-cuong-chong-mat-do-soi-tai-lac-cho/2.png" alt="Sỏi tai bị quán tính kéo lệch khi xe tăng tốc hoặc phanh, nhờ đó não biết ta đang chuyển động" loading="lazy" /><figcaption>Sỏi tai bị quán tính kéo lệch khi xe tăng tốc hoặc phanh, nhờ đó não biết ta đang chuyển động. <span class="credit">Ảnh: Cristiane Tilelli / <a href="https://commons.wikimedia.org/wiki/File:In%C3%A9rcia_nos_%C3%B3rg%C3%A3os_otol%C3%ADticos.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Dấu hiệu nhận biết
 

@@ -15,6 +15,28 @@ sources:
     url: https://vi.wikipedia.org/wiki/G%E1%BA%A5u_tr%E1%BA%AFng
   - name: Wikipedia (English) – Structural coloration
     url: https://en.wikipedia.org/wiki/Structural_coloration
+images:
+  - src: /images/gau-trang-bac-cuc-khong-he-trang-long-trong-suot-da-den-va-bo-ao-chong-bam-bang/1.jpg
+    alt: Gấu Bắc Cực trên băng biển gần Svalbard
+    author: Hannes Grobe/AWI
+    license: CC BY-SA 2.5
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.5
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:1991_polar-bear_hg.jpg
+  - src: /images/gau-trang-bac-cuc-khong-he-trang-long-trong-suot-da-den-va-bo-ao-chong-bam-bang/2.jpg
+    alt: Gấu Bắc Cực đang bơi, bộ lông ướt ngả vàng
+    author: Rob Oo
+    license: CC BY 3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Curious_(202284623).jpeg
+  - src: /images/gau-trang-bac-cuc-khong-he-trang-long-trong-suot-da-den-va-bo-ao-chong-bam-bang/3.jpg
+    alt: Ảnh xưa chụp gấu trắng bên mép băng ở Svalbard
+    author: National Library of Norway
+    license: No restrictions
+    licenseUrl: https://www.flickr.com/commons/usage/
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Isbj%C3%B8rn_-_Polar_bear_(21978470860).jpg
 ---
 
 Nhắc tới gấu Bắc Cực, ai cũng nghĩ tới một khối trắng muốt trên nền tuyết. Nhưng nếu nhổ một sợi lông của nó đặt dưới kính hiển vi, bạn sẽ không thấy chút sắc tố trắng nào. Sợi lông ấy **trong suốt**, còn lớp da bên dưới lại **màu đen**.
@@ -28,10 +50,18 @@ Tuyết, mây và bọt biển cũng trắng theo cách ấy. Từng tinh thể 
 Vì vậy màu lông gấu thay đổi theo ánh sáng: trắng tinh giữa trưa, ánh vàng cam lúc hoàng hôn. Gấu già hoặc gấu vừa ăn no mỡ hải cẩu thì **ngả vàng**, vì dầu mỡ bám vào lông.
 
 
+<!-- auto-img -->
+<figure><img src="/images/gau-trang-bac-cuc-khong-he-trang-long-trong-suot-da-den-va-bo-ao-chong-bam-bang/2.jpg" alt="Gấu Bắc Cực đang bơi, bộ lông ướt ngả vàng" loading="lazy" /><figcaption>Gấu Bắc Cực đang bơi, bộ lông ướt ngả vàng. <span class="credit">Ảnh: Rob Oo / <a href="https://commons.wikimedia.org/wiki/File:Curious_(202284623).jpeg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow noopener" target="_blank">CC BY 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Những con gấu màu xanh lá
 
 Cuối thập niên 1970, ba con gấu trắng ở vườn thú **San Diego** (Mỹ) dần chuyển sang **màu xanh lá**. Thủ phạm là **tảo**. Chúng chui vào khoang rỗng của những sợi lông bị mòn và sinh sôi trong khí hậu ấm. Gấu không bị bệnh, và màu xanh hết đi sau khi được xử lý bằng nước muối. Chuyện tương tự từng xảy ra ở vườn thú Singapore năm 2004.
 
+
+<!-- auto-img -->
+<figure><img src="/images/gau-trang-bac-cuc-khong-he-trang-long-trong-suot-da-den-va-bo-ao-chong-bam-bang/3.jpg" alt="Ảnh xưa chụp gấu trắng bên mép băng ở Svalbard" loading="lazy" /><figcaption>Ảnh xưa chụp gấu trắng bên mép băng ở Svalbard. <span class="credit">Ảnh: National Library of Norway / <a href="https://commons.wikimedia.org/wiki/File:Isbj%C3%B8rn_-_Polar_bear_(21978470860).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://www.flickr.com/commons/usage/" rel="nofollow noopener" target="_blank">No restrictions</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Huyền thoại "sợi cáp quang"
 

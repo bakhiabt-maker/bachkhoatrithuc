@@ -17,26 +17,23 @@ sources:
     url: https://en.wikipedia.org/wiki/Solar_wind
 images:
   - src: /images/parker-solar-probe-con-tau-cham-vao-mat-troi-ma-khong-tan-chay/1.jpg
-    alt: Parker Solar Probe Spacecraft Arrival, Offload and Transport
-    author: NASA/Ben Smegelsky
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/KSC-20180403-PH_JBS01_0045
-  - src: /images/parker-solar-probe-con-tau-cham-vao-mat-troi-ma-khong-tan-chay/2.jpg
-    alt: Parker Solar Probe Spacecraft Arrival, Offload and Transport
-    author: NASA/Ben Smegelsky
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/KSC-20180403-PH_JBS01_0008
+    alt: Tàu Parker Solar Probe được bọc trong mũi tên lửa trước ngày phóng
+    author: NASA/Johns Hopkins APL/Ed Whitman
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Parker_fairing.jpg
+  - src: /images/parker-solar-probe-con-tau-cham-vao-mat-troi-ma-khong-tan-chay/2.png
+    alt: Tranh minh họa tàu Parker bay qua chỗ từ trường gập ngược
+    author: NASA/Johns Hopkins APL/Ben Smith
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_PSP_and_magnetic_switchback.png
   - src: /images/parker-solar-probe-con-tau-cham-vao-mat-troi-ma-khong-tan-chay/3.jpg
-    alt: Parker Solar Probe Spacecraft Arrival, Offload and Transport
-    author: NASA/Ben Smegelsky
-    license: Public domain (NASA)
-    licenseUrl: https://www.nasa.gov/nasa-brand-center/images-and-media/
-    source: NASA Image Library
-    sourceUrl: https://images.nasa.gov/details/KSC-20180403-PH_JBS01_0051
+    alt: Nhà vật lý Eugene Parker, người dự đoán gió Mặt Trời
+    author: NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Joy Ng
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Eugene_Parker_2019.jpg
 ---
 
 Đêm Giáng sinh năm **2024**, khi nhiều người đang quây quần bên bàn tiệc, một con tàu cỡ chiếc ô tô nhỏ lao qua bầu khí quyển của Mặt Trời. Nó ở cách bề mặt ngôi sao chỉ **6,1 triệu km**, gần hơn bất cứ thứ gì con người từng chế tạo.
@@ -48,8 +45,9 @@ Trái Đất cách Mặt Trời khoảng 150 triệu km. Nếu thu nhỏ quãng 
 Lúc ấy nó bay với tốc độ **692.000 km/h**, tức khoảng **192 km mỗi giây**. Với tốc độ này, đi từ Hà Nội tới TP.HCM chỉ mất chừng **6 giây**. Đây là vật thể nhanh nhất con người từng tạo ra. Tốc độ ấy không đến từ động cơ mà từ **lực hấp dẫn của chính Mặt Trời** kéo con tàu rơi về phía mình.
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/parker-solar-probe-con-tau-cham-vao-mat-troi-ma-khong-tan-chay/2.jpg" alt="Parker Solar Probe Spacecraft Arrival, Offload and Transport" loading="lazy" /><figcaption>Parker Solar Probe Spacecraft Arrival, Offload and Transport. <span class="credit">Ảnh: NASA/Ben Smegelsky / <a href="https://images.nasa.gov/details/KSC-20180403-PH_JBS01_0008" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
+<figure><img src="/images/parker-solar-probe-con-tau-cham-vao-mat-troi-ma-khong-tan-chay/2.png" alt="Tranh minh họa tàu Parker bay qua chỗ từ trường gập ngược" loading="lazy" /><figcaption>Tranh minh họa tàu Parker bay qua chỗ từ trường gập ngược. <span class="credit">Ảnh: NASA/Johns Hopkins APL/Ben Smith / <a href="https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_PSP_and_magnetic_switchback.png" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Vì sao không tan chảy?
@@ -61,8 +59,9 @@ Bí quyết thứ hai là sự khác nhau giữa **nhiệt độ** và **nhiệt
 Bạn có thể tưởng tượng việc thò tay vào lò nướng 200 °C trong một giây: không sao cả. Nhưng nhúng tay vào nồi nước 100 °C thì bỏng ngay, vì nước đặc hơn không khí nhiều.
 
 
+
 <!-- auto-img -->
-<figure><img src="/images/parker-solar-probe-con-tau-cham-vao-mat-troi-ma-khong-tan-chay/3.jpg" alt="Parker Solar Probe Spacecraft Arrival, Offload and Transport" loading="lazy" /><figcaption>Parker Solar Probe Spacecraft Arrival, Offload and Transport. <span class="credit">Ảnh: NASA/Ben Smegelsky / <a href="https://images.nasa.gov/details/KSC-20180403-PH_JBS01_0051" rel="nofollow noopener" target="_blank">NASA Image Library</a>, <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" rel="nofollow noopener" target="_blank">Public domain (NASA)</a></span></figcaption></figure>
+<figure><img src="/images/parker-solar-probe-con-tau-cham-vao-mat-troi-ma-khong-tan-chay/3.jpg" alt="Nhà vật lý Eugene Parker, người dự đoán gió Mặt Trời" loading="lazy" /><figcaption>Nhà vật lý Eugene Parker, người dự đoán gió Mặt Trời. <span class="credit">Ảnh: NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Joy Ng / <a href="https://commons.wikimedia.org/wiki/File:Eugene_Parker_2019.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tự lái, tự cứu

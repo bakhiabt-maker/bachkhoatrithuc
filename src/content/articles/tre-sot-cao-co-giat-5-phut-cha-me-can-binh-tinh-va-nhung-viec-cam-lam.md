@@ -16,22 +16,15 @@ sources:
   - name: Wikipedia (English) – Seizure
     url: https://en.wikipedia.org/wiki/Seizure
 images:
-  - src: /images/tre-sot-cao-co-giat-5-phut-cha-me-can-binh-tinh-va-nhung-viec-cam-lam/1.jpg
-    alt: Thermometer of the type recommended by W.
-    author: Không rõ
-    license: CC BY 4.0
-    licenseUrl: https://creativecommons.org/licenses/by/4.0
-    source: Wikimedia Commons
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Thermometer_of_the_type_recommended_by_W._Aitkenanon._Wellcome_M0011464.jpg
   - src: /images/tre-sot-cao-co-giat-5-phut-cha-me-can-binh-tinh-va-nhung-viec-cam-lam/2.jpg
-    alt: "'Dr. Clifford Allbutt's short clinical thermometer (self-registering)'."
+    alt: Nhiệt kế y tế cỡ ngắn kiểu Allbutt, tổ tiên của nhiệt kế thủy ngân dùng trong gia đình
     author: Không rõ
     license: CC BY 4.0
     licenseUrl: https://creativecommons.org/licenses/by/4.0
     source: Wikimedia Commons
     sourceUrl: https://commons.wikimedia.org/wiki/File:Dr._Clifford_Allbutt%27s_thermometer_Wellcome_M0018985.jpg
   - src: /images/tre-sot-cao-co-giat-5-phut-cha-me-can-binh-tinh-va-nhung-viec-cam-lam/3.jpg
-    alt: Digital thermometer displaying 40.2 °C
+    alt: Nhiệt kế điện tử báo sốt cao 40,2 °C
     author: Jacek Halicki
     license: CC BY-SA 4.0
     licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
@@ -47,8 +40,9 @@ Bé đang sốt thì bỗng trợn mắt, người cứng đờ rồi giật li�
 
 Não trẻ nhỏ còn đang phát triển, nên dễ bị kích thích khi thân nhiệt tăng. Yếu tố **di truyền** cũng có vai trò: nếu cha mẹ hoặc anh chị từng bị, nguy cơ của bé cao hơn. Cơn hay xuất hiện trong **ngày đầu** của đợt sốt, có khi trước cả lúc gia đình biết bé sốt.
 
+
 <!-- auto-img -->
-<figure><img src="/images/tre-sot-cao-co-giat-5-phut-cha-me-can-binh-tinh-va-nhung-viec-cam-lam/2.jpg" alt="'Dr. Clifford Allbutt's short clinical thermometer (self-registering)'." loading="lazy" /><figcaption>'Dr. Clifford Allbutt's short clinical thermometer (self-registering)'. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:Dr._Clifford_Allbutt%27s_thermometer_Wellcome_M0018985.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<figure><img src="/images/tre-sot-cao-co-giat-5-phut-cha-me-can-binh-tinh-va-nhung-viec-cam-lam/3.jpg" alt="Nhiệt kế điện tử báo sốt cao 40,2 °C" loading="lazy" /><figcaption>Nhiệt kế điện tử báo sốt cao 40,2 °C. <span class="credit">Ảnh: Jacek Halicki / <a href="https://commons.wikimedia.org/wiki/File:Digital_thermometer_displaying_40.2_%C2%B0C.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
 <!-- /auto-img -->
 
 ## Tin đáng mừng
@@ -57,9 +51,6 @@ Phần lớn các cơn kéo dài **dưới 5 phút** và **tự hết**. Co gi�
 
 Khoảng **một phần ba** số trẻ sẽ bị lại ở một đợt sốt khác, nhất là những bé bị lần đầu khi còn rất nhỏ. Đa số hết hẳn khi lớn. Nguy cơ động kinh về sau chỉ **cao hơn một chút** so với trẻ khác.
 
-<!-- auto-img -->
-<figure><img src="/images/tre-sot-cao-co-giat-5-phut-cha-me-can-binh-tinh-va-nhung-viec-cam-lam/3.jpg" alt="Digital thermometer displaying 40.2 °C" loading="lazy" /><figcaption>Digital thermometer displaying 40.2 °C. <span class="credit">Ảnh: Jacek Halicki / <a href="https://commons.wikimedia.org/wiki/File:Digital_thermometer_displaying_40.2_%C2%B0C.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
-<!-- /auto-img -->
 
 ## Nên làm gì ngay lúc đó?
 

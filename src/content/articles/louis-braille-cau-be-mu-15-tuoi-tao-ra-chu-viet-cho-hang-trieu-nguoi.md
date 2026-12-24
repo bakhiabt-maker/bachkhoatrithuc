@@ -14,6 +14,27 @@ sources:
     url: https://en.wikipedia.org/wiki/Braille
   - name: Wikipedia (English) – Charles Barbier
     url: https://en.wikipedia.org/wiki/Charles_Barbier
+images:
+  - src: /images/louis-braille-cau-be-mu-15-tuoi-tao-ra-chu-viet-cho-hang-trieu-nguoi/1.jpg
+    alt: Đọc chữ nổi Braille bằng đầu ngón tay
+    author: https://www.flickr.com/photos/fotoblasete/ username:antonioxalonso
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:A_person_reading_a_braille_book.jpg
+  - src: /images/louis-braille-cau-be-mu-15-tuoi-tao-ra-chu-viet-cho-hang-trieu-nguoi/2.jpg
+    alt: Hai tay lướt trên trang sách chữ nổi
+    author: 總統府
+    license: CC BY 2.0
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:11.19_%E3%80%8C2016%E7%B8%BD%E7%B5%B1%E5%BA%9C%E9%9F%B3%E6%A8%82%E6%9C%83%E3%80%8D%E7%8F%BE%E5%A0%B4_(31072356766).jpg
+  - src: /images/louis-braille-cau-be-mu-15-tuoi-tao-ra-chu-viet-cho-hang-trieu-nguoi/3.jpg
+    alt: Charles Barbier, người nghĩ ra hệ chữ chấm nổi 12 chấm trước Braille
+    author: Esymington
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Charles_Barbier_1767_-_1841.jpg
 ---
 
 Trên nút thang máy, vỏ hộp thuốc hay một số tờ tiền, bạn có thể sờ thấy những **chấm nổi** li ti. Chúng là chữ viết của người mù, được dùng khắp thế giới. Người tạo ra chúng khi ấy mới **15 tuổi**.
@@ -25,6 +46,10 @@ Trên nút thang máy, vỏ hộp thuốc hay một số tờ tiền, bạn có 
 Cha mẹ không giấu con ở nhà như nhiều gia đình thời đó. Họ làm gậy cho cậu tự đi lại, và cho cậu tới lớp học cùng trẻ sáng mắt. Cậu học giỏi tới mức năm **10 tuổi** được nhận vào Học viện Hoàng gia dành cho Trẻ mù ở **Paris**.
 
 
+<!-- auto-img -->
+<figure><img src="/images/louis-braille-cau-be-mu-15-tuoi-tao-ra-chu-viet-cho-hang-trieu-nguoi/2.jpg" alt="Hai tay lướt trên trang sách chữ nổi" loading="lazy" /><figcaption>Hai tay lướt trên trang sách chữ nổi. <span class="credit">Ảnh: 總統府 / <a href="https://commons.wikimedia.org/wiki/File:11.19_%E3%80%8C2016%E7%B8%BD%E7%B5%B1%E5%BA%9C%E9%9F%B3%E6%A8%82%E6%9C%83%E3%80%8D%E7%8F%BE%E5%A0%B4_(31072356766).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Những cuốn sách nặng như đá
 
 Trường có sách cho người mù, nhưng đó là **chữ cái thường được dập nổi** thật to. Đọc bằng ngón tay rất chậm, vì phải dò từng nét. Mỗi cuốn sách cồng kềnh và đắt đỏ, cả trường chỉ có ít cuốn. Tệ hơn, học sinh **không thể tự viết**.
@@ -33,6 +58,10 @@ Năm **1821**, một cựu sĩ quan tên **Charles Barbier** giới thiệu hệ
 
 Ý tưởng rất hay, nhưng mỗi ký hiệu dùng tới **12 chấm**, quá to so với đầu ngón tay. Nó lại ghi theo âm chứ không theo chữ cái, không có dấu câu.
 
+
+<!-- auto-img -->
+<figure><img src="/images/louis-braille-cau-be-mu-15-tuoi-tao-ra-chu-viet-cho-hang-trieu-nguoi/3.jpg" alt="Charles Barbier, người nghĩ ra hệ chữ chấm nổi 12 chấm trước Braille" loading="lazy" /><figcaption>Charles Barbier, người nghĩ ra hệ chữ chấm nổi 12 chấm trước Braille. <span class="credit">Ảnh: Esymington / <a href="https://commons.wikimedia.org/wiki/File:Charles_Barbier_1767_-_1841.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Từ mười hai xuống sáu
 
