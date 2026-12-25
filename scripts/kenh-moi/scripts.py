@@ -411,6 +411,101 @@ add(id="mm-s1227", ch="mo-mang", kind="short", date="2026-12-27", time="09:00", 
   ("THẬT RA LÀ HỒ", "Dù tên là biển, Biển Chết thật ra là một hồ nước mặn, không nối với đại dương nào.", None),
  ])
 
+add(id="hd-s1228", ch="hieu-doi", kind="short", date="2026-12-28", time="06:30", slug="quy-tac-5-giay",
+ hook="Đếm 5-4-3-2-1\nlà hết chần chừ",
+ ytitle="Hay chần chừ, nằm nướng? Thử đếm ngược 5 giây xem sao ⏳ #shorts",
+ ydesc="Đếm ngược 5, 4, 3, 2, 1 rồi bắt đầu ngay, trước khi kịp tìm lý do để hoãn. Một mẹo nhỏ để bớt chần chừ với những việc nhỏ hằng ngày.\nNguồn tham khảo: Mel Robbins, The 5 Second Rule (2017).",
+ items=[
+  ("5 GIÂY", "Bạn hay nằm nướng, hay chần chừ trước một việc mình ngại làm? Thử quy tắc 5 giây.", "Bạn hay nằm nướng, hay chần chừ trước một việc mình ngại làm? Thử quy tắc năm giây."),
+  ("5-4-3-2-1", "Khi định làm một việc, hãy đếm ngược 5, 4, 3, 2, 1 rồi bắt đầu ngay, trước khi kịp tìm lý do để hoãn.", "Khi định làm một việc, hãy đếm ngược năm, bốn, ba, hai, một rồi bắt đầu ngay, trước khi kịp tìm lý do để hoãn."),
+  ("MEL ROBBINS", "Mẹo này được diễn giả người Mỹ Mel Robbins phổ biến trong cuốn sách năm 2017 của bà.", "Mẹo này được diễn giả người Mỹ Meo Rốp-bin phổ biến trong cuốn sách năm hai nghìn không trăm mười bảy của bà."),
+  ("CẮT DÒNG NGHĨ", "Đếm ngược kéo sự chú ý về một hành động cụ thể, thay vì để nỗi ngại tiếp tục lớn lên trong đầu.", None),
+  ("VIỆC NHỎ", "Mẹo hợp nhất với việc nhỏ: rời giường, đứng dậy đi tập, gọi cuộc điện thoại bạn đang ngại.", None),
+  ("THỬ NGAY", "Lần tới thấy mình chần chừ, hãy đếm 5, 4, 3, 2, 1 và đứng dậy. Chỉ cần bắt đầu, phần còn lại sẽ dễ hơn.", "Lần tới thấy mình chần chừ, hãy đếm năm, bốn, ba, hai, một và đứng dậy. Chỉ cần bắt đầu, phần còn lại sẽ dễ hơn."),
+ ])
+
+add(id="dtv-s1228", ch="doi-co-gi-hay", kind="short", date="2026-12-28", time="07:30", slug="vi-sao-meo-ngu-nhieu",
+ hook="Vì sao mèo\nngủ cả ngày?",
+ ytitle="Mèo ngủ tới 16 tiếng mỗi ngày: lười hay có lý do? 😴 #shorts",
+ ydesc="Mèo nhà ngủ trung bình 12 đến 16 tiếng mỗi ngày. Lý do nằm ở bản năng thợ săn của tổ tiên chúng.\nNguồn tham khảo: Cornell Feline Health Center; John Bradshaw, Cat Sense (2013).",
+ items=[
+  ("16 TIẾNG", "Mèo nhà ngủ trung bình 12 đến 16 tiếng mỗi ngày. Mèo con và mèo già còn ngủ nhiều hơn.", "Mèo nhà ngủ trung bình mười hai đến mười sáu tiếng mỗi ngày. Mèo con và mèo già còn ngủ nhiều hơn."),
+  ("THỢ SĂN", "Tổ tiên của mèo là thợ săn. Mỗi lần rình rồi lao tới vồ mồi là một cú bứt tốc rất tốn sức.", None),
+  ("TÍCH SỨC", "Ngủ nhiều giúp mèo để dành năng lượng cho những lúc cần săn mồi.", None),
+  ("NGỦ NÔNG", "Phần lớn thời gian mèo chỉ ngủ nông. Tai vẫn xoay theo tiếng động để tỉnh dậy ngay khi cần.", None),
+  ("CHẠNG VẠNG", "Mèo hoạt động mạnh nhất lúc chạng vạng và rạng sáng, nên ban ngày chúng hay ngủ bù.", None),
+  ("CHƠI CÙNG MÈO", "Mèo ở nhà buồn chán cũng ngủ nhiều hơn. Chơi đồ chơi giả làm con mồi giúp mèo vận động và vui hơn.", None),
+ ])
+
+add(id="mct-s1228", ch="mot-chut-tri-thuc", kind="short", date="2026-12-28", time="08:00", slug="vi-sao-hoang-hon-do",
+ hook="Vì sao hoàng hôn\nlại đỏ rực?",
+ ytitle="Trời trưa thì xanh, sao hoàng hôn lại đỏ rực? Trên Sao Hỏa còn ngược lại 🌅 #shorts",
+ ydesc="Lúc hoàng hôn, ánh nắng đi qua lớp không khí dày hơn, ánh sáng xanh bị tán xạ mất, chỉ còn đỏ và cam tới mắt ta.\nNguồn tham khảo: NASA Space Place, Why Is the Sky Blue?; NASA JPL, Curiosity sunset on Mars (2015).",
+ items=[
+  ("ĐỎ RỰC", "Buổi trưa bầu trời màu xanh, nhưng lúc hoàng hôn lại chuyển sang đỏ cam. Vì sao vậy?", None),
+  ("ĐƯỜNG DÀI HƠN", "Khi Mặt Trời xuống thấp, ánh nắng phải đi xuyên qua lớp không khí dày hơn nhiều so với buổi trưa.", None),
+  ("XANH BỊ LẠC", "Trên đường đi, ánh sáng xanh và tím bị các phân tử khí tán xạ ra mọi hướng, rồi mất dần.", None),
+  ("CÒN LẠI ĐỎ", "Phần tới được mắt ta chủ yếu là ánh sáng đỏ, cam và vàng.", None),
+  ("MÂY VÀ BỤI", "Mây, hơi nước và bụi trong không khí hắt lại ánh nắng ấy, làm hoàng hôn càng rực rỡ.", None),
+  ("SAO HỎA", "Còn trên Sao Hỏa thì ngược lại: bụi mịn ở đó làm cho hoàng hôn có màu xanh lam.", None),
+ ])
+
+add(id="mm-s1228", ch="mo-mang", kind="short", date="2026-12-28", time="09:00", slug="mui-tuong-nhan-su",
+ hook="Ai đã làm mất\nmũi tượng Nhân sư?",
+ ytitle="Ai đã làm mất mũi tượng Nhân sư? Không phải Napoléon đâu 🗿 #shorts",
+ ydesc="Nhiều người tin lính của Napoléon bắn mất mũi tượng Nhân sư, nhưng bản vẽ từ năm 1737 đã cho thấy tượng không còn mũi.\nNguồn tham khảo: Britannica, Great Sphinx; Mark Lehner, The Complete Pyramids (1997).",
+ items=[
+  ("MẤT MŨI", "Tượng Nhân sư ở Giza đã đứng đó hơn 4.500 năm, nhưng chiếc mũi của nó đã biến mất. Ai đã làm?", "Tượng Nhân sư ở Gi-da đã đứng đó hơn bốn nghìn năm trăm năm, nhưng chiếc mũi của nó đã biến mất. Ai đã làm?"),
+  ("73 MÉT", "Tượng đầu người mình sư tử này dài khoảng 73 mét, cao khoảng 20 mét, tạc ngay vào khối đá vôi tại chỗ.", "Tượng đầu người mình sư tử này dài khoảng bảy mươi ba mét, cao khoảng hai mươi mét, tạc ngay vào khối đá vôi tại chỗ."),
+  ("NAPOLÉON?", "Nhiều người đổ lỗi cho lính của Napoléon bắn đại bác vào tượng. Nhưng đó chỉ là truyền thuyết.", "Nhiều người đổ lỗi cho lính của Na-pô-lê-ông bắn đại bác vào tượng. Nhưng đó chỉ là truyền thuyết."),
+  ("BẢN VẼ 1737", "Bản vẽ của nhà thám hiểm Frederic Norden năm 1737 đã cho thấy tượng không còn mũi, khi Napoléon còn chưa ra đời.", "Bản vẽ của nhà thám hiểm Phrê-đơ-ríc Noóc-đen năm một nghìn bảy trăm ba mươi bảy đã cho thấy tượng không còn mũi, khi Na-pô-lê-ông còn chưa ra đời."),
+  ("NĂM 1378", "Sử gia Ai Cập al-Maqrizi ghi lại rằng vào năm 1378, một người đã cố ý đập phá khuôn mặt bức tượng.", "Sử gia Ai Cập An Ma-cri-di ghi lại rằng vào năm một nghìn ba trăm bảy mươi tám, một người đã cố ý đập phá khuôn mặt bức tượng."),
+  ("VẾT ĐỤC", "Các nhà khảo cổ còn thấy dấu vết dụng cụ ở sống mũi, nên mũi bị phá có chủ ý chứ không chỉ do gió cát bào mòn.", None),
+ ])
+
+add(id="hd-l1228", ch="hieu-doi", kind="long", date="2026-12-28", time="20:00", slug="so-cuu-ai-cung-nen-biet",
+ hook="6 tình huống sơ cứu\nai cũng nên biết",
+ ytitle="6 tình huống sơ cứu ai cũng nên biết: làm đúng có thể cứu một mạng người | Hiểu Đời",
+ ydesc="Hóc dị vật, ngừng tim, bỏng, vết cắt chảy máu, chảy máu cam, bong gân và dấu hiệu đột quỵ: những việc nên làm và không nên làm trong vài phút đầu.\n\nVideo chỉ mang tính tham khảo, không thay thế hướng dẫn của nhân viên y tế. Khi khẩn cấp, hãy gọi cấp cứu 115.\n\nNguồn tham khảo: Hội Chữ thập đỏ Mỹ (American Red Cross), hướng dẫn sơ cứu; Hội Tim mạch Hoa Kỳ (AHA), hướng dẫn hồi sức tim phổi; NHS (Anh), hướng dẫn sơ cứu bỏng và chảy máu cam.",
+ items=[
+  ("GỌI 115", "Chỉ vài phút đầu tiên có thể quyết định một mạng người. Hôm nay Hiểu Đời cùng bạn điểm qua 6 tình huống sơ cứu ai cũng nên biết. Việc đầu tiên luôn là: khi nặng, hãy gọi cấp cứu 115.", "Chỉ vài phút đầu tiên có thể quyết định một mạng người. Hôm nay Hiểu Đời cùng bạn điểm qua sáu tình huống sơ cứu ai cũng nên biết. Việc đầu tiên luôn là: khi nặng, hãy gọi cấp cứu một một năm."),
+  ("AN TOÀN TRƯỚC", "Trước khi lao vào giúp, hãy nhìn quanh xem có nguy hiểm không, như xe cộ, điện hay lửa. Người cứu cũng cần an toàn.", None),
+  ("HÓC DỊ VẬT", "Tình huống thứ nhất: hóc dị vật. Người bị hóc thường ôm lấy cổ, không nói được, không ho được, mặt tím dần.", None),
+  ("5 + 5", "Hội Chữ thập đỏ Mỹ hướng dẫn: vỗ mạnh 5 cái vào lưng, giữa hai bả vai, rồi ép bụng 5 lần từ phía sau. Lặp lại cho tới khi dị vật bật ra.", "Hội Chữ thập đỏ Mỹ hướng dẫn: vỗ mạnh năm cái vào lưng, giữa hai bả vai, rồi ép bụng năm lần từ phía sau. Lặp lại cho tới khi dị vật bật ra."),
+  ("NGỪNG TIM", "Tình huống thứ hai: người gục xuống, gọi không phản ứng, không thở hoặc thở ngáp cá. Hãy gọi 115 và ép tim ngay.", "Tình huống thứ hai: người gục xuống, gọi không phản ứng, không thở hoặc thở ngáp cá. Hãy gọi một một năm và ép tim ngay."),
+  ("100-120 LẦN/PHÚT", "Đặt hai bàn tay chồng lên nhau ở giữa ngực, ép sâu khoảng 5 cm, nhanh 100 đến 120 lần mỗi phút, liên tục cho tới khi có người tới hỗ trợ.", "Đặt hai bàn tay chồng lên nhau ở giữa ngực, ép sâu khoảng năm xăng ti mét, nhanh một trăm đến một trăm hai mươi lần mỗi phút, liên tục cho tới khi có người tới hỗ trợ."),
+  ("BỎNG", "Tình huống thứ ba: bỏng. Hãy xả vết bỏng dưới vòi nước mát khoảng 20 phút. Không dùng nước đá.", "Tình huống thứ ba: bỏng. Hãy xả vết bỏng dưới vòi nước mát khoảng hai mươi phút. Không dùng nước đá."),
+  ("ĐỪNG BÔI", "Đừng bôi kem đánh răng, nước mắm hay dầu mỡ lên vết bỏng, và đừng chọc vỡ bọng nước. Bỏng rộng hoặc bỏng sâu thì phải đi viện.", None),
+  ("VẾT CẮT", "Tình huống thứ tư: vết cắt chảy máu. Dùng khăn hoặc gạc sạch ấn chặt thẳng lên vết thương, giữ liên tục, đừng mở ra xem.", None),
+  ("CHẢY MÁU CAM", "Chảy máu cam thì ngồi thẳng, cúi người về phía trước, bóp chặt phần mềm của mũi khoảng 10 đến 15 phút. Đừng ngửa cổ ra sau.", "Chảy máu cam thì ngồi thẳng, cúi người về phía trước, bóp chặt phần mềm của mũi khoảng mười đến mười lăm phút. Đừng ngửa cổ ra sau."),
+  ("BONG GÂN", "Tình huống thứ năm: bong gân. Nghỉ ngơi, chườm lạnh bằng đá bọc trong khăn khoảng 15 đến 20 phút, băng ép nhẹ và kê cao chỗ đau.", "Tình huống thứ năm: bong gân. Nghỉ ngơi, chườm lạnh bằng đá bọc trong khăn khoảng mười lăm đến hai mươi phút, băng ép nhẹ và kê cao chỗ đau."),
+  ("ĐỘT QUỴ", "Tình huống thứ sáu: đột quỵ. Hãy nhớ ba dấu hiệu: mặt méo một bên, một tay yếu không giơ lên được, nói ngọng hoặc nói khó.", None),
+  ("TỪNG PHÚT", "Thấy một trong các dấu hiệu đó, hãy gọi cấp cứu ngay và ghi lại thời điểm bắt đầu. Với đột quỵ, được chữa càng sớm càng tốt.", None),
+  ("HỘP SƠ CỨU", "Mỗi nhà nên có một hộp sơ cứu: băng cuộn, gạc, băng dính, nước muối sinh lý và găng tay. Hãy để ở nơi cả nhà đều biết.", None),
+  ("HỌC MỘT BUỔI", "Cách tốt nhất là tham gia một lớp sơ cứu có thực hành. Bạn có từng phải sơ cứu cho ai chưa? Hãy kể trong phần bình luận nhé.", None),
+ ])
+
+add(id="mm-l1228", ch="mo-mang", kind="long", date="2026-12-28", time="21:00", slug="thap-eiffel-tung-bi-ghet",
+ hook="Tháp Eiffel\ntừng bị cả Paris ghét bỏ",
+ ytitle="Tháp Eiffel từng bị cả Paris ghét bỏ, suýt bị tháo dỡ: chuyện ít ai kể | Mở Mang",
+ ydesc="Từ một công trình tạm cho Hội chợ Triển lãm Thế giới 1889, bị giới nghệ sĩ phản đối và suýt bị tháo dỡ, tháp Eiffel đã được cứu nhờ khoa học và trở thành biểu tượng của nước Pháp.\n\nNguồn tham khảo: Société d'Exploitation de la Tour Eiffel (toureiffel.paris); Encyclopaedia Britannica, Eiffel Tower.",
+ items=[
+  ("1889", "Năm 1889, Paris dựng lên một tòa tháp sắt cao nhất thế giới. Nhưng ngay từ đầu, rất nhiều người Paris ghét nó. Hôm nay Mở Mang kể chuyện tháp Eiffel từng suýt bị tháo dỡ.", "Năm một nghìn tám trăm tám mươi chín, Pa-ri dựng lên một tòa tháp sắt cao nhất thế giới. Nhưng ngay từ đầu, rất nhiều người Pa-ri ghét nó. Hôm nay Mở Mang kể chuyện tháp Ép-phen từng suýt bị tháo dỡ."),
+  ("300 MÉT", "Khi khánh thành, tháp cao khoảng 300 mét và giữ danh hiệu công trình cao nhất thế giới suốt hơn 40 năm.", "Khi khánh thành, tháp cao khoảng ba trăm mét và giữ danh hiệu công trình cao nhất thế giới suốt hơn bốn mươi năm."),
+  ("HỘI CHỢ", "Tháp được xây cho Hội chợ Triển lãm Thế giới năm 1889, đúng dịp kỷ niệm 100 năm Cách mạng Pháp.", "Tháp được xây cho Hội chợ Triển lãm Thế giới năm một nghìn tám trăm tám mươi chín, đúng dịp kỷ niệm một trăm năm Cách mạng Pháp."),
+  ("GUSTAVE EIFFEL", "Công trình mang tên công ty của kỹ sư Gustave Eiffel, nhưng bản phác thảo đầu tiên là của hai kỹ sư trong công ty, Maurice Koechlin và Émile Nouguier.", "Công trình mang tên công ty của kỹ sư Gu-xta-vơ Ép-phen, nhưng bản phác thảo đầu tiên là của hai kỹ sư trong công ty, Mô-ri Kếch-lanh và Ê-min Nu-ghi-ê."),
+  ("2 NĂM 2 THÁNG", "Tháp được dựng xong chỉ trong 2 năm 2 tháng và 5 ngày, nhanh đến kinh ngạc vào thời đó.", "Tháp được dựng xong chỉ trong hai năm hai tháng và năm ngày, nhanh đến kinh ngạc vào thời đó."),
+  ("18.038 CHI TIẾT", "Toàn bộ tháp gồm 18.038 chi tiết bằng sắt, được nối với nhau bằng khoảng 2,5 triệu đinh tán.", "Toàn bộ tháp gồm mười tám nghìn không trăm ba mươi tám chi tiết bằng sắt, được nối với nhau bằng khoảng hai triệu rưỡi đinh tán."),
+  ("BỊ PHẢN ĐỐI", "Ngay khi khởi công năm 1887, một nhóm nghệ sĩ và nhà văn nổi tiếng đăng thư phản đối, gọi tòa tháp là vô dụng và quái dị.", "Ngay khi khởi công năm một nghìn tám trăm tám mươi bảy, một nhóm nghệ sĩ và nhà văn nổi tiếng đăng thư phản đối, gọi tòa tháp là vô dụng và quái dị."),
+  ("MAUPASSANT", "Nhà văn Guy de Maupassant là một trong những người ký tên. Tương truyền ông hay ăn trưa trên tháp, vì đó là chỗ duy nhất ở Paris không nhìn thấy nó.", "Nhà văn Ghi đơ Mô-pát-xăng là một trong những người ký tên. Tương truyền ông hay ăn trưa trên tháp, vì đó là chỗ duy nhất ở Pa-ri không nhìn thấy nó."),
+  ("CHỈ 20 NĂM", "Giấy phép ban đầu chỉ cho tháp đứng 20 năm. Theo kế hoạch, năm 1909 tháp sẽ bị tháo dỡ.", "Giấy phép ban đầu chỉ cho tháp đứng hai mươi năm. Theo kế hoạch, năm một nghìn chín trăm lẻ chín tháp sẽ bị tháo dỡ."),
+  ("CỨU BẰNG KHOA HỌC", "Eiffel biến tháp thành phòng thí nghiệm: đo thời tiết, thử nghiệm sức cản không khí, và quan trọng nhất là gắn ăng ten vô tuyến.", "Ép-phen biến tháp thành phòng thí nghiệm: đo thời tiết, thử nghiệm sức cản không khí, và quan trọng nhất là gắn ăng ten vô tuyến."),
+  ("ĂNG TEN", "Tháp trở thành trạm phát sóng vô tuyến quan trọng của quân đội Pháp. Nhờ vậy, nó được giữ lại.", None),
+  ("SƠN LẠI", "Để chống gỉ, tháp được sơn lại khoảng 7 năm một lần, mỗi lần tốn khoảng 60 tấn sơn.", "Để chống gỉ, tháp được sơn lại khoảng bảy năm một lần, mỗi lần tốn khoảng sáu mươi tấn sơn."),
+  ("NGUỒN CẢM HỨNG", "Từ chỗ bị chê bai, tháp dần trở thành cảm hứng cho nhiều họa sĩ. Họa sĩ Robert Delaunay đã vẽ nó hàng chục lần.", "Từ chỗ bị chê bai, tháp dần trở thành cảm hứng cho nhiều họa sĩ. Họa sĩ Rô-be Đờ-lô-nay đã vẽ nó hàng chục lần."),
+  ("BIỂU TƯỢNG", "Ngày nay, mỗi năm có khoảng 6 đến 7 triệu lượt khách lên tháp. Công trình từng bị ghét nhất Paris đã thành biểu tượng của cả nước Pháp. Bạn muốn Mở Mang kể về công trình nào tiếp theo? Hãy để lại bình luận nhé.", "Ngày nay, mỗi năm có khoảng sáu đến bảy triệu lượt khách lên tháp. Công trình từng bị ghét nhất Pa-ri đã thành biểu tượng của cả nước Pháp. Bạn muốn Mở Mang kể về công trình nào tiếp theo? Hãy để lại bình luận nhé."),
+ ])
+
 BY_ID = {v["id"]: v for v in V}
 # Ảnh thật cho từng cảnh (khóa ảnh trong media/kenh-moi/img, "_1" = ảnh chọn); phần tử đầu = thẻ tiêu đề
 
@@ -489,3 +584,20 @@ THUMB2 = {  # ảnh bìa kiểu 2 (user 22/12: đẹp, giật tít, gây tò mò
  'mct-s1226':('mot-chut-tri-thuc',dict(bg='autumn-leaves_1',lines=['MÀU VÀNG','ĐÃ TRỐN TRONG LÁ','CẢ MÙA HÈ?'],hl=1,insets=['maple-leaf_1'],ring_inset=True,sticker='SỰ\nTHẬT')),
  'mm-s1226':('mo-mang',dict(bg='giza_1',lines=['GIỮ KỶ LỤC','CAO NHẤT','3.800 NĂM!'],hl=2,insets=['sphinx_3'],ring_inset=True,sticker='KỲ QUAN\nCÒN LẠI')),
 }
+
+IMGS.update({
+ "hd-s1228": ["stopwatch_1", "sunrise_1", "stopwatch_2", "thinking-man_1", "hourglass_3", "jogging_2", "sunrise_3", "stopwatch_1"],
+ "dtv-s1228": ["cat-sleep_3", "cat-sleep_2", "cat-toy_1", "cat-sleep_1", "yawn-lion_3", "sunset_2", "cat-toy_1", "cat-sleep_3"],
+ "mct-s1228": ["sunset_3", "sunset_2", "sunrise_1", "blue-sky_3", "sunset_3", "sunrise_2", "mars-sunset_1", "sunset_2"],
+ "mm-s1228": ["sphinx_1", "sphinx_2", "giza_1", "giza_2", "sphinx_3", "giza_3", "sphinx_1", "sphinx_2"],
+ "hd-l1228": ["firstaid_1", "ambulance_3", "firstaid_2", "heimlich_1", "heimlich_2", "cpr_2", "cpr_1", "cooking_3", "cooking_2", "kitchen-knife_3", "firstaid_3", "jogging_2", "ambulance2_3", "clock_2", "firstaid2_1", "heimlich_3", "firstaid_1"],
+ "mm-l1228": ["eiffel_2", "eiffel_3", "eiffel_1", "eiffel-build_1", "eiffel-detail_1", "eiffel-build_2", "eiffel-detail_3", "eiffel-detail_2", "eiffel-build_3", "eiffel-radio_3", "eiffel-radio_1", "eiffel-radio_2", "eiffel-detail_2", "eiffel-paint_2", "eiffel_1", "eiffel_2"],
+})
+THUMB2.update({
+ 'hd-s1228':('hieu-doi',dict(bg='stopwatch_1',lines=['ĐẾM 5-4-3-2-1','LÀ HẾT','CHẦN CHỪ?'],hl=1,insets=['sunrise_1'],ring_inset=True,sticker='THỬ\nNGAY')),
+ 'dtv-s1228':('doi-co-gi-hay',dict(bg='cat-sleep_3',lines=['MÈO NGỦ','16 TIẾNG/NGÀY','LƯỜI HAY KHÔN?'],hl=1,insets=['cat-toy_1'],ring_inset=True,sticker='ÍT AI\nBIẾT')),
+ 'mct-s1228':('mot-chut-tri-thuc',dict(bg='sunset_3',lines=['HOÀNG HÔN ĐỎ','SAO HỎA','LẠI XANH?'],hl=2,insets=['mars-sunset_1'],ring_inset=True,sticker='SỰ\nTHẬT')),
+ 'mm-s1228':('mo-mang',dict(bg='sphinx_1',lines=['AI ĐÃ LÀM MẤT','MŨI TƯỢNG','NHÂN SƯ?'],hl=1,insets=['giza_2'],ring_inset=True,sticker='TIN\nĐỒN?')),
+ 'hd-l1228':('hieu-doi',dict(bg='cpr_2',big='6',side=['TÌNH HUỐNG','SƠ CỨU'],lines=['LÀM ĐÚNG CỨU 1 MẠNG!'],hl=0,vlines=['6 TÌNH HUỐNG','SƠ CỨU','AI CŨNG CẦN BIẾT'],vhl=2,insets=['heimlich_1'],ring_inset=True,sticker='LƯU\nLẠI')),
+ 'mm-l1228':('mo-mang',dict(bg='eiffel_2',lines=['TỪNG BỊ','CẢ PARIS GHÉT','SUÝT BỊ THÁO DỠ!'],hl=1,insets=['eiffel-build_1','eiffel-paint_2'],ring_inset=True,sticker='ÍT AI\nBIẾT')),
+})
