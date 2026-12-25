@@ -1,20 +1,39 @@
 ---
 title: "Bản thảo Voynich: cuốn sách 600 năm tuổi mà chưa ai trên đời đọc được"
-description: "Khoảng 240 trang chữ lạ, cây cỏ không có thật và những phụ nữ tắm trong ống nước. Cả chuyên gia phá mật mã thời chiến lẫn AI đều bó tay."
+description: Khoảng 240 trang chữ lạ, cây cỏ không có thật và những phụ nữ tắm trong ống nước. Cả chuyên gia phá mật mã thời chiến lẫn AI đều bó tay.
 date: 2027-01-19
 category: kham-pha
-imageQuery: "Voynich manuscript"
+imageQuery: Voynich manuscript
 tags:
-  - "khảo cổ"
-  - "lịch sử thế giới"
-  - "hỏi đáp vì sao"
+  - khảo cổ
+  - lịch sử thế giới
+  - hỏi đáp vì sao
 sources:
-  - name: "Wikipedia (English) – Voynich manuscript"
-    url: "https://en.wikipedia.org/wiki/Voynich_manuscript"
-  - name: "Wikipedia (English) – Wilfrid Voynich"
-    url: "https://en.wikipedia.org/wiki/Wilfrid_Voynich"
-  - name: "Wikipedia (English) – Beinecke Rare Book & Manuscript Library"
-    url: "https://en.wikipedia.org/wiki/Beinecke_Rare_Book_%26_Manuscript_Library"
+  - name: Wikipedia (English) – Voynich manuscript
+    url: https://en.wikipedia.org/wiki/Voynich_manuscript
+  - name: Wikipedia (English) – Wilfrid Voynich
+    url: https://en.wikipedia.org/wiki/Wilfrid_Voynich
+  - name: Wikipedia (English) – Beinecke Rare Book & Manuscript Library
+    url: https://en.wikipedia.org/wiki/Beinecke_Rare_Book_%26_Manuscript_Library
+images:
+  - src: /images/ban-thao-voynich-cuon-sach-600-nam-tuoi-ma-chua-ai-tren-doi-doc-duoc/1.jpg
+    alt: Trang gấp ba vẽ các biểu đồ thiên văn trong bản thảo Voynich
+    author: Không rõ
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:68r.jpg
+  - src: /images/ban-thao-voynich-cuon-sach-600-nam-tuoi-ma-chua-ai-tren-doi-doc-duoc/2.jpg
+    alt: Trang có hình những phụ nữ tắm trong bể nước xanh
+    author: Không rõ
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(149).jpg
+  - src: /images/ban-thao-voynich-cuon-sach-600-nam-tuoi-ma-chua-ai-tren-doi-doc-duoc/3.jpg
+    alt: Wilfrid Voynich giữa những cuốn sách trong tiệm ở Soho, London
+    author: Không rõ
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Micha%C5%82_Wojnicz_w%C5%9Br%C3%B3d_ksi%C4%85%C5%BCek_w_swoim_antykwariacie_na_Soho_Square.jpg
 ---
 
 Trong thư viện sách hiếm **Beinecke** của Đại học Yale (Mỹ) có một cuốn sách nhỏ mang ký hiệu **MS 408**. Nó dày khoảng **240 trang**, chữ viết nắn nót, hình vẽ đầy màu sắc. Chỉ có một vấn đề: **không ai trên thế giới đọc được** dù chỉ một câu.
@@ -24,6 +43,11 @@ Trong thư viện sách hiếm **Beinecke** của Đại học Yale (Mỹ) có m
 Năm **1912**, nhà buôn sách cổ người Ba Lan **Wilfrid Voynich** mua một số sách từ các tu sĩ dòng Tên ở gần Rome. Trong đó có cuốn sách lạ này, và về sau nó mang tên ông.
 
 Kẹp trong sách là một bức thư từ thế kỷ 17. Thư viết rằng cuốn sách từng được cho là thuộc về hoàng đế **Rudolf II** của Đế quốc La Mã Thần thánh, người đã trả **600 đồng ducat vàng** để có nó. Ông vua này nổi tiếng mê giả kim thuật và những món kỳ lạ.
+
+
+<!-- auto-img -->
+<figure><img src="/images/ban-thao-voynich-cuon-sach-600-nam-tuoi-ma-chua-ai-tren-doi-doc-duoc/2.jpg" alt="Trang có hình những phụ nữ tắm trong bể nước xanh" loading="lazy" /><figcaption>Trang có hình những phụ nữ tắm trong bể nước xanh. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(149).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Bên trong có gì?
 
@@ -36,6 +60,11 @@ Dựa theo hình vẽ, các nhà nghiên cứu tạm chia sách thành mấy ph�
 - **Công thức:** những đoạn văn ngắn, mỗi đoạn có một ngôi sao ở đầu dòng.
 
 Chữ được viết từ trái sang phải, dùng khoảng **20 đến 30 ký tự** không giống bảng chữ cái nào. Tay viết trôi chảy, gần như không có chỗ tẩy xóa.
+
+
+<!-- auto-img -->
+<figure><img src="/images/ban-thao-voynich-cuon-sach-600-nam-tuoi-ma-chua-ai-tren-doi-doc-duoc/3.jpg" alt="Wilfrid Voynich giữa những cuốn sách trong tiệm ở Soho, London" loading="lazy" /><figcaption>Wilfrid Voynich giữa những cuốn sách trong tiệm ở Soho, London. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:Micha%C5%82_Wojnicz_w%C5%9Br%C3%B3d_ksi%C4%85%C5%BCek_w_swoim_antykwariacie_na_Soho_Square.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Có phải trò lừa hiện đại?
 

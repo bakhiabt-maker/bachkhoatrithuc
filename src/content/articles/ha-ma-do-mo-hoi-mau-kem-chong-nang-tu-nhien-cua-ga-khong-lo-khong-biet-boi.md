@@ -1,20 +1,42 @@
 ---
-title: "Hà mã đổ \"mồ hôi máu\": kem chống nắng tự nhiên của gã khổng lồ không biết bơi"
-description: "Hà mã tiết ra chất lỏng chuyển đỏ như máu, vừa chống nắng vừa kháng khuẩn. Nó sống dưới nước cả ngày mà gần như không bơi được."
+title: 'Hà mã đổ "mồ hôi máu": kem chống nắng tự nhiên của gã khổng lồ không biết bơi'
+description: Hà mã tiết ra chất lỏng chuyển đỏ như máu, vừa chống nắng vừa kháng khuẩn. Nó sống dưới nước cả ngày mà gần như không bơi được.
 date: 2027-01-18
 category: sinh-hoc
-imageQuery: "Hippopotamus amphibius"
+imageQuery: Hippopotamus amphibius
 tags:
-  - "động vật"
-  - "hỏi đáp vì sao"
-  - "hóa học"
+  - động vật
+  - hỏi đáp vì sao
+  - hóa học
 sources:
-  - name: "Wikipedia (English) – Hippopotamus"
-    url: "https://en.wikipedia.org/wiki/Hippopotamus"
-  - name: "Wikipedia (English) – Hipposudoric acid"
-    url: "https://en.wikipedia.org/wiki/Hipposudoric_acid"
-  - name: "Wikipedia (English) – Whippomorpha"
-    url: "https://en.wikipedia.org/wiki/Whippomorpha"
+  - name: Wikipedia (English) – Hippopotamus
+    url: https://en.wikipedia.org/wiki/Hippopotamus
+  - name: Wikipedia (English) – Hipposudoric acid
+    url: https://en.wikipedia.org/wiki/Hipposudoric_acid
+  - name: Wikipedia (English) – Whippomorpha
+    url: https://en.wikipedia.org/wiki/Whippomorpha
+images:
+  - src: /images/ha-ma-do-mo-hoi-mau-kem-chong-nang-tu-nhien-cua-ga-khong-lo-khong-biet-boi/1.jpg
+    alt: Hà mã đứng ở vùng nước nông trong vườn quốc gia Saadani, Tanzania
+    author: Muhammad Mahdi Karim
+    license: CC BY-SA 4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  - src: /images/ha-ma-do-mo-hoi-mau-kem-chong-nang-tu-nhien-cua-ga-khong-lo-khong-biet-boi/2.jpg
+    alt: Hai con hà mã há miệng đánh nhau trong vũng nước
+    author: Cellulosefarmer
+    license: CC BY-SA 4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Hippo_Fight_July_2024.jpg
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  - src: /images/ha-ma-do-mo-hoi-mau-kem-chong-nang-tu-nhien-cua-ga-khong-lo-khong-biet-boi/3.jpg
+    alt: Hà mã ngâm mình, chỉ để lộ mắt, tai và mũi ở vườn quốc gia Murchison Falls, Uganda
+    author: Jedesto
+    license: CC BY-SA 4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Hippopotamus_amphibius_in_Murchison_Falls_National_Park.jpg
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
 ---
 
 Người Hy Lạp cổ kể rằng hà mã biết tự làm mình chảy máu để chữa bệnh. Họ không bịa hoàn toàn: khi lên bờ dưới nắng, da **hà mã** thật sự phủ một lớp chất lỏng **đỏ như máu**. Chỉ có điều đó không phải máu, và cũng không hẳn là mồ hôi.
@@ -32,11 +54,21 @@ Da hà mã dày nhưng gần như **không có lông**, lớp ngoài cùng lại
 
 Trên mạng hay có tin **sữa hà mã màu hồng**. Điều này sai. Sữa của chúng màu trắng hoặc hơi be.
 
+
+<!-- auto-img -->
+<figure><img src="/images/ha-ma-do-mo-hoi-mau-kem-chong-nang-tu-nhien-cua-ga-khong-lo-khong-biet-boi/2.jpg" alt="Hai con hà mã há miệng đánh nhau trong vũng nước" loading="lazy" /><figcaption>Hai con hà mã há miệng đánh nhau trong vũng nước. <span class="credit">Ảnh: Cellulosefarmer / <a href="https://commons.wikimedia.org/wiki/File:Hippo_Fight_July_2024.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Sống dưới nước nhưng không biết bơi
 
 Hà mã trưởng thành thường nặng khoảng **1,3 đến 1,8 tấn**, con đực to có thể hơn nữa. Cơ thể chúng đặc, chân ngắn, nên khó nổi. Chúng không bơi theo đúng nghĩa mà **đi và nhún nhảy trên đáy sông**, đẩy người lướt tới.
 
 Mắt, tai và lỗ mũi nằm trên đỉnh đầu, nên chúng có thể ngâm gần hết người mà vẫn quan sát. Khi lặn, mũi và tai tự đóng lại. Mỗi lần nín thở kéo dài khoảng **năm phút**. Hà mã ngủ dưới nước cũng tự trồi lên thở **mà không cần thức**.
+
+
+<!-- auto-img -->
+<figure><img src="/images/ha-ma-do-mo-hoi-mau-kem-chong-nang-tu-nhien-cua-ga-khong-lo-khong-biet-boi/3.jpg" alt="Hà mã ngâm mình, chỉ để lộ mắt, tai và mũi ở vườn quốc gia Murchison Falls, Uganda" loading="lazy" /><figcaption>Hà mã ngâm mình, chỉ để lộ mắt, tai và mũi ở vườn quốc gia Murchison Falls, Uganda. <span class="credit">Ảnh: Jedesto / <a href="https://commons.wikimedia.org/wiki/File:Hippopotamus_amphibius_in_Murchison_Falls_National_Park.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Gã nặng ký biết "bay"
 

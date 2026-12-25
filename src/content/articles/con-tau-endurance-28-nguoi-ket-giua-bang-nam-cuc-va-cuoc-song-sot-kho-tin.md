@@ -1,20 +1,40 @@
 ---
 title: "Con tàu Endurance: 28 người kẹt giữa băng Nam Cực và cuộc sống sót khó tin"
-description: "Tàu bị băng nghiền nát năm 1915, cả 28 người trôi dạt trên biển băng. Shackleton vượt 1.300 km bằng xuồng nhỏ để cầu cứu và không ai bỏ mạng."
+description: Tàu bị băng nghiền nát năm 1915, cả 28 người trôi dạt trên biển băng. Shackleton vượt 1.300 km bằng xuồng nhỏ để cầu cứu và không ai bỏ mạng.
 date: 2027-01-16
 category: kham-pha
-imageQuery: "Imperial Trans-Antarctic Expedition"
+imageQuery: Imperial Trans-Antarctic Expedition
 tags:
-  - "lịch sử thế giới"
-  - "đại dương"
-  - "kỷ lục"
+  - lịch sử thế giới
+  - đại dương
+  - kỷ lục
 sources:
-  - name: "Wikipedia (English) – Endurance (1912 ship)"
-    url: "https://en.wikipedia.org/wiki/Endurance_(1912_ship)"
-  - name: "Wikipedia (English) – Imperial Trans-Antarctic Expedition"
-    url: "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition"
-  - name: "Wikipedia (English) – Voyage of the James Caird"
-    url: "https://en.wikipedia.org/wiki/Voyage_of_the_James_Caird"
+  - name: Wikipedia (English) – Endurance (1912 ship)
+    url: https://en.wikipedia.org/wiki/Endurance_(1912_ship)
+  - name: Wikipedia (English) – Imperial Trans-Antarctic Expedition
+    url: https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition
+  - name: Wikipedia (English) – Voyage of the James Caird
+    url: https://en.wikipedia.org/wiki/Voyage_of_the_James_Caird
+images:
+  - src: /images/con-tau-endurance-28-nguoi-ket-giua-bang-nam-cuc-va-cuoc-song-sot-kho-tin/1.jpg
+    alt: Tàu Endurance bị vây giữa băng biển Weddell, ảnh của Frank Hurley
+    author: Frank Hurley
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Endurance_trapped_in_pack_ice.jpg
+  - src: /images/con-tau-endurance-28-nguoi-ket-giua-bang-nam-cuc-va-cuoc-song-sot-kho-tin/2.jpg
+    alt: Endurance nghiêng hẳn sang trái vì băng ép, cuối tháng 10/1915
+    author: National Maritime Museum from Greenwich, United Kingdom
+    license: No restrictions
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Endurance_heeled_to_port_by_the_ice_(4793353650).jpg
+    licenseUrl: https://www.flickr.com/commons/usage/
+  - src: /images/con-tau-endurance-28-nguoi-ket-giua-bang-nam-cuc-va-cuoc-song-sot-kho-tin/3.jpg
+    alt: Nhóm người ở lại đảo Voi chờ cứu hộ năm 1916
+    author: Frank Hurley
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Elephant_island_party.jpg
 ---
 
 Tháng **12/1914**, tàu **Endurance** rời đảo Nam Georgia, tiến về phía Nam Cực. Nhà thám hiểm **Ernest Shackleton** muốn dẫn đoàn đi bộ xuyên lục địa băng, việc chưa ai từng làm. Ông không bao giờ đặt chân lên điểm xuất phát. Thay vào đó, ông để lại một trong những câu chuyện sinh tồn phi thường nhất lịch sử.
@@ -27,11 +47,21 @@ Con tàu trôi theo băng suốt **mười tháng**. Mọi người đá bóng, 
 
 Nhiếp ảnh gia **Frank Hurley** lội xuống khoang ngập nước lạnh buốt để cứu những tấm phim kính. Vì không thể mang hết, ông và Shackleton chọn lấy khoảng 120 tấm, số còn lại đập bỏ. Nhờ đó ngày nay ta còn được xem ảnh con tàu giữa băng.
 
+
+<!-- auto-img -->
+<figure><img src="/images/con-tau-endurance-28-nguoi-ket-giua-bang-nam-cuc-va-cuoc-song-sot-kho-tin/2.jpg" alt="Endurance nghiêng hẳn sang trái vì băng ép, cuối tháng 10/1915" loading="lazy" /><figcaption>Endurance nghiêng hẳn sang trái vì băng ép, cuối tháng 10/1915. <span class="credit">Ảnh: National Maritime Museum from Greenwich, United Kingdom / <a href="https://commons.wikimedia.org/wiki/File:Endurance_heeled_to_port_by_the_ice_(4793353650).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://www.flickr.com/commons/usage/" rel="nofollow noopener" target="_blank">No restrictions</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Năm tháng trên tảng băng trôi
 
 Cả **28 người** dựng lều trên băng và sống bằng thịt hải cẩu, chim cánh cụt. Tháng **4/1916**, tảng băng vỡ ra. Họ lên ba chiếc xuồng cứu sinh, chèo nhiều ngày trong sóng lạnh và tới được **đảo Voi**.
 
 Đó là lần đầu họ đứng trên đất liền sau hơn **16 tháng**. Nhưng đảo Voi hoang vắng và nằm xa mọi tuyến tàu. Chờ ở đó thì không ai tới cứu.
+
+
+<!-- auto-img -->
+<figure><img src="/images/con-tau-endurance-28-nguoi-ket-giua-bang-nam-cuc-va-cuoc-song-sot-kho-tin/3.jpg" alt="Nhóm người ở lại đảo Voi chờ cứu hộ năm 1916" loading="lazy" /><figcaption>Nhóm người ở lại đảo Voi chờ cứu hộ năm 1916. <span class="credit">Ảnh: Frank Hurley / <a href="https://commons.wikimedia.org/wiki/File:Elephant_island_party.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Xuồng bảy mét vượt biển dữ nhất hành tinh
 

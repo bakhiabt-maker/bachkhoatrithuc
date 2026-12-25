@@ -1,20 +1,42 @@
 ---
-title: "Vì sao hóa đơn siêu thị in không cần mực, và để vài tháng là mờ trắng?"
+title: Vì sao hóa đơn siêu thị in không cần mực, và để vài tháng là mờ trắng?
 description: "Máy in hóa đơn không hề có mực: tờ giấy tự đổi màu khi gặp nóng. Đó cũng là lý do hóa đơn bảo hành để vài tháng là bay hết chữ."
 date: 2027-01-18
 category: cong-nghe
-imageQuery: "Thermal paper"
+imageQuery: Thermal paper
 tags:
-  - "hỏi đáp vì sao"
-  - "hóa học"
-  - "phát minh"
+  - hỏi đáp vì sao
+  - hóa học
+  - phát minh
 sources:
-  - name: "Wikipedia (English) – Thermal paper"
-    url: "https://en.wikipedia.org/wiki/Thermal_paper"
-  - name: "Wikipedia (English) – Thermal printing"
-    url: "https://en.wikipedia.org/wiki/Thermal_printing"
-  - name: "Wikipedia (English) – Bisphenol A"
-    url: "https://en.wikipedia.org/wiki/Bisphenol_A"
+  - name: Wikipedia (English) – Thermal paper
+    url: https://en.wikipedia.org/wiki/Thermal_paper
+  - name: Wikipedia (English) – Thermal printing
+    url: https://en.wikipedia.org/wiki/Thermal_printing
+  - name: Wikipedia (English) – Bisphenol A
+    url: https://en.wikipedia.org/wiki/Bisphenol_A
+images:
+  - src: /images/vi-sao-hoa-don-sieu-thi-in-khong-can-muc-va-de-vai-thang-la-mo-trang/1.jpg
+    alt: Hơ lửa gần tờ hóa đơn in nhiệt, phần giấy bị nóng lập tức chuyển sẫm màu
+    author: IIVQ - Tijmen Stam
+    license: CC BY-SA 3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Thermal_paper.jpg
+    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
+  - src: /images/vi-sao-hoa-don-sieu-thi-in-khong-can-muc-va-de-vai-thang-la-mo-trang/2.jpg
+    alt: "Cận cảnh đầu in nhiệt: vạch đen ở giữa là dãy điện trở tí hon"
+    author: Gravis
+    license: CC BY-SA 4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Thermal_printhead_macro.jpg
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  - src: /images/vi-sao-hoa-don-sieu-thi-in-khong-can-muc-va-de-vai-thang-la-mo-trang/3.jpg
+    alt: Cuộn giấy in nhiệt dùng cho máy in hóa đơn
+    author: Acheolg
+    license: CC BY-SA 4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Thermal_paper_rolls_with_red_alert_line.jpg
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
 ---
 
 Hãy lấy móng tay cào mạnh lên mặt bóng của một tờ hóa đơn siêu thị. Bạn sẽ thấy một **vệt đen** hiện ra, dù móng tay chẳng có mực. Tờ hóa đơn được in theo đúng cách ấy: mực đã nằm sẵn trong giấy và chỉ chờ **hơi nóng** đánh thức.
@@ -30,6 +52,11 @@ Hãy lấy móng tay cào mạnh lên mặt bóng của một tờ hóa đơn si
 
 Vết móng tay hiện đen vì **ma sát sinh nhiệt** đủ để kích hoạt phản ứng ngay tại chỗ cào.
 
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-hoa-don-sieu-thi-in-khong-can-muc-va-de-vai-thang-la-mo-trang/2.jpg" alt="Cận cảnh đầu in nhiệt: vạch đen ở giữa là dãy điện trở tí hon" loading="lazy" /><figcaption>Cận cảnh đầu in nhiệt: vạch đen ở giữa là dãy điện trở tí hon. <span class="credit">Ảnh: Gravis / <a href="https://commons.wikimedia.org/wiki/File:Thermal_printhead_macro.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Máy in chỉ có một hàng "bếp" tí hon
 
 Bên trong máy in hóa đơn không có hộp mực hay kim gõ. Nó có một **đầu in nhiệt**: một hàng điện trở siêu nhỏ, thường **8 điểm trên mỗi milimet**. Giấy chạy qua, điểm nào cần in thì điện trở ở đó nóng lên trong khoảng một phần nghìn giây.
@@ -41,6 +68,11 @@ Cách làm này có nhiều ưu điểm với cửa hàng:
 - **Không bao giờ hết mực**, chỉ cần thay cuộn giấy.
 
 Vì vậy, giấy in nhiệt có ở khắp nơi: phiếu ATM, vé gửi xe, nhãn giao hàng, số thứ tự ở ngân hàng, kết quả điện tim. Máy fax ngày xưa cũng dùng loại giấy này.
+
+
+<!-- auto-img -->
+<figure><img src="/images/vi-sao-hoa-don-sieu-thi-in-khong-can-muc-va-de-vai-thang-la-mo-trang/3.jpg" alt="Cuộn giấy in nhiệt dùng cho máy in hóa đơn" loading="lazy" /><figcaption>Cuộn giấy in nhiệt dùng cho máy in hóa đơn. <span class="credit">Ảnh: Acheolg / <a href="https://commons.wikimedia.org/wiki/File:Thermal_paper_rolls_with_red_alert_line.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Vì sao chữ bay mất?
 

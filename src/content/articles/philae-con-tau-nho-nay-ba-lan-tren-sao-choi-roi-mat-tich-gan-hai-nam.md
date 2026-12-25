@@ -1,20 +1,35 @@
 ---
 title: "Philae: con tàu nhỏ nảy ba lần trên sao chổi rồi mất tích gần hai năm"
-description: "Năm 2014, tàu Philae đáp xuống sao chổi 67P sau hành trình 10 năm. Lao neo không bắn, nó nảy lên cao cả cây số rồi rơi vào một khe tối."
+description: Năm 2014, tàu Philae đáp xuống sao chổi 67P sau hành trình 10 năm. Lao neo không bắn, nó nảy lên cao cả cây số rồi rơi vào một khe tối.
 date: 2027-01-15
 category: vu-tru
-imageQuery: "Rosetta (spacecraft)"
+imageQuery: Rosetta (spacecraft)
 tags:
-  - "Hệ Mặt Trời"
-  - "kỷ lục"
-  - "hỏi đáp vì sao"
+  - Hệ Mặt Trời
+  - kỷ lục
+  - hỏi đáp vì sao
 sources:
-  - name: "Wikipedia (English) – Philae (spacecraft)"
-    url: "https://en.wikipedia.org/wiki/Philae_(spacecraft)"
-  - name: "Wikipedia (English) – Rosetta (spacecraft)"
-    url: "https://en.wikipedia.org/wiki/Rosetta_(spacecraft)"
-  - name: "Wikipedia (English) – 67P/Churyumov–Gerasimenko"
-    url: "https://en.wikipedia.org/wiki/67P/Churyumov%E2%80%93Gerasimenko"
+  - name: Wikipedia (English) – Philae (spacecraft)
+    url: https://en.wikipedia.org/wiki/Philae_(spacecraft)
+  - name: Wikipedia (English) – Rosetta (spacecraft)
+    url: https://en.wikipedia.org/wiki/Rosetta_(spacecraft)
+  - name: Wikipedia (English) – 67P/Churyumov–Gerasimenko
+    url: https://en.wikipedia.org/wiki/67P/Churyumov%E2%80%93Gerasimenko
+images:
+  - src: /images/philae-con-tau-nho-nay-ba-lan-tren-sao-choi-roi-mat-tich-gan-hai-nam/1.jpg
+    alt: Hình minh họa tàu đáp Philae với ba chân và thân phủ pin mặt trời
+    author: ESA/ATG medialab
+    license: CC BY-SA 2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Philae_lander_(black_bg).png
+    licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+  - src: /images/philae-con-tau-nho-nay-ba-lan-tren-sao-choi-roi-mat-tich-gan-hai-nam/2.jpg
+    alt: Chuỗi ảnh Philae trôi trên bề mặt sao chổi 67P trước và sau cú chạm đất đầu tiên, 12/11/2014
+    author: ESA/Rosetta/MPS for OSIRIS Team
+    license: CC BY-SA 4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:OSIRIS_spots_Philae_drifting_across_the_comet_-_Flickr_-_europeanspaceagency.jpg
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
 ---
 
 Ngày **12/11/2014**, một chiếc hộp to bằng máy giặt rời tàu mẹ và rơi chầm chậm xuống một sao chổi cách Trái Đất khoảng **510 triệu km**. Nó tên là **Philae**. Đó là lần đầu tiên con người hạ cánh nhẹ nhàng xuống một sao chổi, và mọi chuyện gần như không theo kế hoạch.
@@ -26,6 +41,11 @@ Tàu mẹ **Rosetta** của Cơ quan Vũ trụ châu Âu (ESA) phóng ngày **2/
 Trên đoạn đường xa Mặt Trời nhất, tàu **ngủ đông 31 tháng** để tiết kiệm điện. Tháng 8/2014, Rosetta bắt kịp sao chổi **67P/Churyumov–Gerasimenko** và bắt đầu bay kèm nó. Chưa con tàu nào làm được điều này trước đó.
 
 Những bức ảnh gần đầu tiên gây ngạc nhiên. Sao chổi không tròn như củ khoai mà có hai thùy dính nhau, trông giống **con vịt cao su**. Thùy lớn dài khoảng **4 km**.
+
+
+<!-- auto-img -->
+<figure><img src="/images/philae-con-tau-nho-nay-ba-lan-tren-sao-choi-roi-mat-tich-gan-hai-nam/2.jpg" alt="Chuỗi ảnh Philae trôi trên bề mặt sao chổi 67P trước và sau cú chạm đất đầu tiên, 12/11/2014" loading="lazy" /><figcaption>Chuỗi ảnh Philae trôi trên bề mặt sao chổi 67P trước và sau cú chạm đất đầu tiên, 12/11/2014. <span class="credit">Ảnh: ESA/Rosetta/MPS for OSIRIS Team / <a href="https://commons.wikimedia.org/wiki/File:OSIRIS_spots_Philae_drifting_across_the_comet_-_Flickr_-_europeanspaceagency.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Hạ cánh ở nơi gần như không có trọng lực
 

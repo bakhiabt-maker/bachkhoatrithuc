@@ -1,20 +1,42 @@
 ---
-title: "Bức ảnh lỗ đen đầu tiên: chụp \"bóng tối\" cách ta 55 triệu năm ánh sáng thế nào?"
-description: "Tám đài quan sát ghép thành một kính to bằng Trái Đất, dữ liệu phải chở bằng máy bay. Đây là cách nhân loại chụp được bóng của lỗ đen M87."
+title: 'Bức ảnh lỗ đen đầu tiên: chụp "bóng tối" cách ta 55 triệu năm ánh sáng thế nào?'
+description: Tám đài quan sát ghép thành một kính to bằng Trái Đất, dữ liệu phải chở bằng máy bay. Đây là cách nhân loại chụp được bóng của lỗ đen M87.
 date: 2027-01-17
 category: vu-tru
-imageQuery: "Event Horizon Telescope"
+imageQuery: Event Horizon Telescope
 tags:
-  - "kỷ lục"
-  - "vật lý"
-  - "hỏi đáp vì sao"
+  - kỷ lục
+  - vật lý
+  - hỏi đáp vì sao
 sources:
-  - name: "Wikipedia (English) – Event Horizon Telescope"
-    url: "https://en.wikipedia.org/wiki/Event_Horizon_Telescope"
-  - name: "Wikipedia (English) – Messier 87"
-    url: "https://en.wikipedia.org/wiki/Messier_87"
-  - name: "Wikipedia (English) – Sagittarius A*"
-    url: "https://en.wikipedia.org/wiki/Sagittarius_A*"
+  - name: Wikipedia (English) – Event Horizon Telescope
+    url: https://en.wikipedia.org/wiki/Event_Horizon_Telescope
+  - name: Wikipedia (English) – Messier 87
+    url: https://en.wikipedia.org/wiki/Messier_87
+  - name: Wikipedia (English) – Sagittarius A*
+    url: https://en.wikipedia.org/wiki/Sagittarius_A*
+images:
+  - src: /images/buc-anh-lo-den-dau-tien-chup-bong-toi-cach-ta-55-trieu-nam-anh-sang-the-nao/1.jpg
+    alt: Bức ảnh đầu tiên về lỗ đen, ở tâm thiên hà Messier 87
+    author: Event Horizon Telescope
+    license: CC BY 4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+  - src: /images/buc-anh-lo-den-dau-tien-chup-bong-toi-cach-ta-55-trieu-nam-anh-sang-the-nao/2.jpg
+    alt: Ảnh ghép các đài quan sát tạo nên kính Event Horizon
+    author: ESO/M. Kornmesser và cộng sự
+    license: CC BY 4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Montage_of_the_Event_Horizon_Telescope_observatories_(day)_(eso2208-eht-mwf).jpg
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+  - src: /images/buc-anh-lo-den-dau-tien-chup-bong-toi-cach-ta-55-trieu-nam-anh-sang-the-nao/3.jpg
+    alt: Hai lỗ đen M87* và Sagittarius A* chụp dưới ánh sáng phân cực
+    author: EHT Collaboration
+    license: CC BY 4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:M87*_and_Sgr_A*_side-by-side_in_polarised_light_(eso2406b).jpg
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
 ---
 
 Ngày **10/4/2019**, sáu cuộc họp báo diễn ra cùng lúc ở nhiều nơi trên thế giới để công bố một bức ảnh hơi mờ: chiếc **nhẫn màu cam** quanh một khoảng đen. Đó là lần đầu tiên con người nhìn thấy hình bóng của một **lỗ đen**. Để có nó, hơn 200 nhà khoa học đã phải biến cả Trái Đất thành một chiếc kính thiên văn.
@@ -25,11 +47,21 @@ Lỗ đen hút cả ánh sáng, vậy ảnh chụp cái gì? Thứ phát sáng l
 
 Nửa dưới của chiếc nhẫn sáng hơn, vì ở đó khí đang lao **về phía chúng ta** với tốc độ gần bằng ánh sáng.
 
+
+<!-- auto-img -->
+<figure><img src="/images/buc-anh-lo-den-dau-tien-chup-bong-toi-cach-ta-55-trieu-nam-anh-sang-the-nao/2.jpg" alt="Ảnh ghép các đài quan sát tạo nên kính Event Horizon" loading="lazy" /><figcaption>Ảnh ghép các đài quan sát tạo nên kính Event Horizon. <span class="credit">Ảnh: ESO/M. Kornmesser và cộng sự / <a href="https://commons.wikimedia.org/wiki/File:Montage_of_the_Event_Horizon_Telescope_observatories_(day)_(eso2208-eht-mwf).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Mục tiêu: M87*
 
 Lỗ đen này nằm ở tâm thiên hà **Messier 87**, cách ta khoảng **55 triệu năm ánh sáng**. Nó nặng bằng **6,5 tỷ Mặt Trời**. Cái bóng của nó rộng hơn cả quỹ đạo Sao Diêm Vương.
 
 Vì ở quá xa, trên bầu trời nó chỉ bé như **quả cam đặt trên Mặt Trăng**. Muốn thấy chi tiết nhỏ như vậy bằng sóng vô tuyến, cần một chiếc chảo thu to bằng cả hành tinh.
+
+
+<!-- auto-img -->
+<figure><img src="/images/buc-anh-lo-den-dau-tien-chup-bong-toi-cach-ta-55-trieu-nam-anh-sang-the-nao/3.jpg" alt="Hai lỗ đen M87* và Sagittarius A* chụp dưới ánh sáng phân cực" loading="lazy" /><figcaption>Hai lỗ đen M87* và Sagittarius A* chụp dưới ánh sáng phân cực. <span class="credit">Ảnh: EHT Collaboration / <a href="https://commons.wikimedia.org/wiki/File:M87*_and_Sgr_A*_side-by-side_in_polarised_light_(eso2406b).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Biến Trái Đất thành kính thiên văn
 

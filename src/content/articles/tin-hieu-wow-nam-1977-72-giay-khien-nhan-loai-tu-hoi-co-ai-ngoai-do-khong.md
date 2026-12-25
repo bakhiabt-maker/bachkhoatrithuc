@@ -1,20 +1,41 @@
 ---
-title: "Tín hiệu Wow! năm 1977: 72 giây khiến nhân loại tự hỏi \"có ai ngoài đó không?\""
-description: "Một đêm tháng 8/1977, kính vô tuyến ở Mỹ nhận tín hiệu mạnh gấp 30 lần nền trời. Nó không bao giờ lặp lại, và lời giải mới nằm ở đám mây hydro."
+title: 'Tín hiệu Wow! năm 1977: 72 giây khiến nhân loại tự hỏi "có ai ngoài đó không?"'
+description: Một đêm tháng 8/1977, kính vô tuyến ở Mỹ nhận tín hiệu mạnh gấp 30 lần nền trời. Nó không bao giờ lặp lại, và lời giải mới nằm ở đám mây hydro.
 date: 2027-01-20
 category: vu-tru
-imageQuery: "Big Ear radio telescope"
+imageQuery: Big Ear radio telescope
 tags:
-  - "hỏi đáp vì sao"
-  - "vật lý"
-  - "kỷ lục"
+  - hỏi đáp vì sao
+  - vật lý
+  - kỷ lục
 sources:
-  - name: "Wikipedia (English) – Wow! signal"
-    url: "https://en.wikipedia.org/wiki/Wow!_signal"
-  - name: "Wikipedia (English) – Ohio State University Radio Observatory"
-    url: "https://en.wikipedia.org/wiki/Ohio_State_University_Radio_Observatory"
-  - name: "Wikipedia (English) – Search for extraterrestrial intelligence"
-    url: "https://en.wikipedia.org/wiki/Search_for_extraterrestrial_intelligence"
+  - name: Wikipedia (English) – Wow! signal
+    url: https://en.wikipedia.org/wiki/Wow!_signal
+  - name: Wikipedia (English) – Ohio State University Radio Observatory
+    url: https://en.wikipedia.org/wiki/Ohio_State_University_Radio_Observatory
+  - name: Wikipedia (English) – Search for extraterrestrial intelligence
+    url: https://en.wikipedia.org/wiki/Search_for_extraterrestrial_intelligence
+images:
+  - src: /images/tin-hieu-wow-nam-1977-72-giay-khien-nhan-loai-tu-hoi-co-ai-ngoai-do-khong/1.jpg
+    alt: Bản in năm 1977 với chữ "Wow!" viết tay cạnh dãy 6EQUJ5
+    author: Big Ear Radio Observatory/NAAPO
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Wow_signal.jpg
+  - src: /images/tin-hieu-wow-nam-1977-72-giay-khien-nhan-loai-tu-hoi-co-ai-ngoai-do-khong/2.jpg
+    alt: Vị trí khả dĩ của tín hiệu Wow! trên bản đồ sao, hai vạch đỏ ứng với hai "tai" của kính
+    author: Benjamin Crowell
+    license: CC BY-SA 3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Wow_signal_location.jpg
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+  - src: /images/tin-hieu-wow-nam-1977-72-giay-khien-nhan-loai-tu-hoi-co-ai-ngoai-do-khong/3.jpg
+    alt: Kính Arecibo ở Puerto Rico, nơi có dữ liệu giúp đưa ra giả thuyết đám mây hydro
+    author: H. Schweiker/WIYN and NOAO/AURA/NSF
+    license: CC BY 4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Aerial_View.jpg
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
 ---
 
 Vài ngày sau **15/8/1977**, nhà thiên văn **Jerry Ehman** ngồi ở bàn bếp, lật xấp giấy in từ kính thiên văn vô tuyến. Giữa những hàng số 1, 2, 3 nhàm chán, ông thấy một cột ký tự lạ: **6EQUJ5**. Ông khoanh bút đỏ và viết bên lề một chữ: **"Wow!"**. Gần 50 năm sau, chưa ai chắc chắn nó là gì.
@@ -27,11 +48,21 @@ Phần lớn trang giấy chỉ có số 1 và 2. Chữ **U** nghĩa là mạnh 
 
 Con số 72 giây rất có ý nghĩa. Kính **Big Ear** ở bang Ohio không xoay theo bầu trời mà để Trái Đất quay đưa nó quét qua. Một điểm cố định giữa các vì sao sẽ nằm trong tầm nhìn đúng **72 giây**, và mạnh lên rồi yếu đi đúng theo hình dạng này. Một chiếc máy phát ở gần mặt đất khó tạo ra được như vậy.
 
+
+<!-- auto-img -->
+<figure><img src="/images/tin-hieu-wow-nam-1977-72-giay-khien-nhan-loai-tu-hoi-co-ai-ngoai-do-khong/2.jpg" alt="Vị trí khả dĩ của tín hiệu Wow! trên bản đồ sao, hai vạch đỏ ứng với hai &quot;tai&quot; của kính" loading="lazy" /><figcaption>Vị trí khả dĩ của tín hiệu Wow! trên bản đồ sao, hai vạch đỏ ứng với hai &quot;tai&quot; của kính. <span class="credit">Ảnh: Benjamin Crowell / <a href="https://commons.wikimedia.org/wiki/File:Wow_signal_location.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="nofollow noopener" target="_blank">CC BY-SA 3.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Đúng tần số được mong đợi
 
 Tín hiệu nằm sát **1.420 MHz**, tần số mà nguyên tử **hydro** tự nhiên phát ra. Hydro có nhiều nhất trong vũ trụ. Từ năm **1959**, hai nhà vật lý Cocconi và Morrison đã lập luận rằng nền văn minh nào biết thiên văn cũng biết tần số này, nên đó là "kênh" hợp lý để gọi nhau.
 
 Tín hiệu lại rất **hẹp**, giống sóng nhân tạo hơn phần lớn nguồn tự nhiên. Các đài phát trên Trái Đất cũng bị cấm dùng dải tần này để dành cho thiên văn.
+
+
+<!-- auto-img -->
+<figure><img src="/images/tin-hieu-wow-nam-1977-72-giay-khien-nhan-loai-tu-hoi-co-ai-ngoai-do-khong/3.jpg" alt="Kính Arecibo ở Puerto Rico, nơi có dữ liệu giúp đưa ra giả thuyết đám mây hydro" loading="lazy" /><figcaption>Kính Arecibo ở Puerto Rico, nơi có dữ liệu giúp đưa ra giả thuyết đám mây hydro. <span class="credit">Ảnh: H. Schweiker/WIYN and NOAO/AURA/NSF / <a href="https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Aerial_View.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Gọi lại, không ai trả lời
 

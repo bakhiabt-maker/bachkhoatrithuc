@@ -1,20 +1,35 @@
 ---
 title: "Thí nghiệm lâu nhất thế giới: gần 100 năm chờ chín giọt nhựa rơi"
-description: "Khối nhựa đen giòn tan khi bị đập, nhưng thật ra đang chảy. Từ năm 1930 mới rơi chín giọt, và người trông nó 52 năm chưa từng thấy giọt nào rơi."
+description: Khối nhựa đen giòn tan khi bị đập, nhưng thật ra đang chảy. Từ năm 1930 mới rơi chín giọt, và người trông nó 52 năm chưa từng thấy giọt nào rơi.
 date: 2027-01-16
 category: khoa-hoc
-imageQuery: "Pitch drop experiment"
+imageQuery: Pitch drop experiment
 tags:
-  - "vật lý"
-  - "kỷ lục"
-  - "hỏi đáp vì sao"
+  - vật lý
+  - kỷ lục
+  - hỏi đáp vì sao
 sources:
-  - name: "Wikipedia (English) – Pitch drop experiment"
-    url: "https://en.wikipedia.org/wiki/Pitch_drop_experiment"
-  - name: "Wikipedia (English) – Viscosity"
-    url: "https://en.wikipedia.org/wiki/Viscosity"
-  - name: "Wikipedia (English) – John Mainstone"
-    url: "https://en.wikipedia.org/wiki/John_Mainstone"
+  - name: Wikipedia (English) – Pitch drop experiment
+    url: https://en.wikipedia.org/wiki/Pitch_drop_experiment
+  - name: Wikipedia (English) – Viscosity
+    url: https://en.wikipedia.org/wiki/Viscosity
+  - name: Wikipedia (English) – John Mainstone
+    url: https://en.wikipedia.org/wiki/John_Mainstone
+images:
+  - src: /images/thi-nghiem-lau-nhat-the-gioi-gan-100-nam-cho-chin-giot-nhua-roi/1.jpg
+    alt: Thí nghiệm nhỏ giọt hắc ín ở Đại học Queensland, đặt cạnh viên pin 9V để so kích thước (ảnh đã thêm nền)
+    author: John Mainstone / University of Queensland
+    license: CC BY-SA 3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:University_of_Queensland_Pitch_drop_experiment-white_bg.jpg
+    licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
+  - src: /images/thi-nghiem-lau-nhat-the-gioi-gan-100-nam-cho-chin-giot-nhua-roi/2.jpg
+    alt: Phiên bản thí nghiệm ở Trinity College Dublin, nơi lần đầu quay được cảnh giọt rơi
+    author: Patrick Keegan
+    license: CC BY 4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Pitch_Drop_Experiment_in_Trinity_College_Dublin.jpg
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
 ---
 
 Ở sảnh khoa Vật lý, Đại học **Queensland** (Úc), có một chiếc phễu thủy tinh đựng chất đen bóng đặt dưới chuông kính. Nhìn cả ngày cũng chẳng thấy gì xảy ra. Vậy mà đây là **thí nghiệm trong phòng lab kéo dài nhất thế giới** theo Guinness, và nó vẫn đang chạy.
@@ -26,6 +41,11 @@ Chất trong phễu là **hắc ín** (pitch), loại nhựa đen từng dùng �
 Năm **1927**, giáo sư **Thomas Parnell** muốn cho sinh viên thấy rằng vẻ ngoài dễ đánh lừa. Ông đun chảy hắc ín, đổ vào chiếc phễu bịt kín đáy và để yên **ba năm** cho lắng xuống. Năm **1930**, ông cắt cuống phễu. Từ đó, hắc ín bắt đầu chảy.
 
 Giọt đầu tiên mất khoảng **tám năm** mới rơi, vào năm 1938.
+
+
+<!-- auto-img -->
+<figure><img src="/images/thi-nghiem-lau-nhat-the-gioi-gan-100-nam-cho-chin-giot-nhua-roi/2.jpg" alt="Phiên bản thí nghiệm ở Trinity College Dublin, nơi lần đầu quay được cảnh giọt rơi" loading="lazy" /><figcaption>Phiên bản thí nghiệm ở Trinity College Dublin, nơi lần đầu quay được cảnh giọt rơi. <span class="credit">Ảnh: Patrick Keegan / <a href="https://commons.wikimedia.org/wiki/File:Pitch_Drop_Experiment_in_Trinity_College_Dublin.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Nhớt gấp hàng trăm tỷ lần nước
 

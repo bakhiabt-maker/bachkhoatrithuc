@@ -1,20 +1,40 @@
 ---
 title: "Hố thiên thạch Barringer: 50.000 năm trước, một khối sắt khoét thủng sa mạc"
-description: "Miệng hố rộng 1,2 km ở Arizona từng bị nhầm là núi lửa. Một người đã đào 27 năm tìm kho sắt bên dưới mà không biết nó đã bốc hơi gần hết."
+description: Miệng hố rộng 1,2 km ở Arizona từng bị nhầm là núi lửa. Một người đã đào 27 năm tìm kho sắt bên dưới mà không biết nó đã bốc hơi gần hết.
 date: 2027-01-20
 category: trai-dat
-imageQuery: "Meteor Crater"
+imageQuery: Meteor Crater
 tags:
-  - "địa chất"
-  - "lịch sử thế giới"
-  - "hỏi đáp vì sao"
+  - địa chất
+  - lịch sử thế giới
+  - hỏi đáp vì sao
 sources:
-  - name: "Wikipedia (English) – Meteor Crater"
-    url: "https://en.wikipedia.org/wiki/Meteor_Crater"
-  - name: "Wikipedia (English) – Daniel Barringer (geologist)"
-    url: "https://en.wikipedia.org/wiki/Daniel_Barringer_(geologist)"
-  - name: "Wikipedia (English) – Eugene Merle Shoemaker"
-    url: "https://en.wikipedia.org/wiki/Eugene_Merle_Shoemaker"
+  - name: Wikipedia (English) – Meteor Crater
+    url: https://en.wikipedia.org/wiki/Meteor_Crater
+  - name: Wikipedia (English) – Daniel Barringer (geologist)
+    url: https://en.wikipedia.org/wiki/Daniel_Barringer_(geologist)
+  - name: Wikipedia (English) – Eugene Merle Shoemaker
+    url: https://en.wikipedia.org/wiki/Eugene_Merle_Shoemaker
+images:
+  - src: /images/ho-thien-thach-barringer-50-000-nam-truoc-mot-khoi-sat-khoet-thung-sa-mac/1.jpg
+    alt: Hố thiên thạch Barringer ở Arizona nhìn từ trên không
+    author: USGS/D. Roddy
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Barringer_Crater_aerial_photo_by_USGS.jpg
+  - src: /images/ho-thien-thach-barringer-50-000-nam-truoc-mot-khoi-sat-khoet-thung-sa-mac/2.jpg
+    alt: Ảnh chụp thẳng từ trên xuống cho thấy miệng hố hơi vuông
+    author: National Map Seamless Server
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Meteor_Crater_-_Arizona.jpg
+  - src: /images/ho-thien-thach-barringer-50-000-nam-truoc-mot-khoi-sat-khoet-thung-sa-mac/3.jpg
+    alt: Vùng đồng bằng khô cằn quanh hố Barringer
+    author: Mike Peel (www.mikepeel.net)
+    license: CC BY-SA 4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Barringer_Crater_2015_001.jpg
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
 ---
 
 Giữa đồng bằng khô cằn ở **Arizona** (Mỹ), mặt đất bỗng sụt xuống thành một cái hố tròn rộng gần **1,2 km** và sâu khoảng **170 m**. Đặt vừa khoảng hai chục sân bóng đá dưới đáy. Đây là **Hố Thiên thạch**, còn gọi là hố **Barringer**, một trong những hố va chạm được giữ nguyên vẹn nhất trên Trái Đất.
@@ -25,9 +45,19 @@ Khoảng **50.000 năm** trước, nơi này là đồng cỏ mát mẻ có voi 
 
 Vụ va chạm giải phóng năng lượng ước tính từ vài triệu tới khoảng **10 triệu tấn TNT**, gấp hàng trăm lần quả bom ở Hiroshima. Khoảng **175 triệu tấn đá** bị hất tung. Các lớp đá quanh miệng hố bị **lật ngược** như ta lật trang sách, lớp già nằm trên lớp trẻ. Gió mạnh như bão quét sạch mọi thứ trong vòng nhiều kilomet.
 
+
+<!-- auto-img -->
+<figure><img src="/images/ho-thien-thach-barringer-50-000-nam-truoc-mot-khoi-sat-khoet-thung-sa-mac/2.jpg" alt="Ảnh chụp thẳng từ trên xuống cho thấy miệng hố hơi vuông" loading="lazy" /><figcaption>Ảnh chụp thẳng từ trên xuống cho thấy miệng hố hơi vuông. <span class="credit">Ảnh: National Map Seamless Server / <a href="https://commons.wikimedia.org/wiki/File:Meteor_Crater_-_Arizona.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Bị nhầm với núi lửa
 
 Cuối thế kỷ 19, người ta nhặt được nhiều mảnh sắt quanh hố. Năm **1891**, nhà địa chất hàng đầu nước Mỹ **Grove Karl Gilbert** tới khảo sát. Ông tính rằng nếu có thiên thạch, nó phải còn nằm bên dưới và làm lệch la bàn. Không thấy gì, ông kết luận hố do **hơi nước núi lửa** phun nổ. Vì ông rất có uy tín, giới khoa học tin theo suốt nhiều chục năm.
+
+
+<!-- auto-img -->
+<figure><img src="/images/ho-thien-thach-barringer-50-000-nam-truoc-mot-khoi-sat-khoet-thung-sa-mac/3.jpg" alt="Vùng đồng bằng khô cằn quanh hố Barringer" loading="lazy" /><figcaption>Vùng đồng bằng khô cằn quanh hố Barringer. <span class="credit">Ảnh: Mike Peel (www.mikepeel.net) / <a href="https://commons.wikimedia.org/wiki/File:Barringer_Crater_2015_001.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Người đào kho báu không tồn tại
 

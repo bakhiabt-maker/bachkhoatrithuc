@@ -1,20 +1,42 @@
 ---
 title: "Cá hề: sống giữa xúc tu có độc và có thể đổi từ đực sang cái"
-description: "Cá hề sinh ra đều là đực. Khi con cái đầu đàn chết, bạn đời của nó sẽ đổi giới tính để thay thế. Vì sao chúng không bị hải quỳ chích?"
+description: Cá hề sinh ra đều là đực. Khi con cái đầu đàn chết, bạn đời của nó sẽ đổi giới tính để thay thế. Vì sao chúng không bị hải quỳ chích?
 date: 2027-01-15
 category: sinh-hoc
-imageQuery: "Amphiprion ocellaris"
+imageQuery: Amphiprion ocellaris
 tags:
-  - "động vật"
-  - "đại dương"
-  - "hỏi đáp vì sao"
+  - động vật
+  - đại dương
+  - hỏi đáp vì sao
 sources:
-  - name: "Wikipedia (English) – Amphiprioninae"
-    url: "https://en.wikipedia.org/wiki/Amphiprioninae"
-  - name: "Wikipedia (English) – Ocellaris clownfish"
-    url: "https://en.wikipedia.org/wiki/Ocellaris_clownfish"
-  - name: "Wikipedia (English) – Sea anemone"
-    url: "https://en.wikipedia.org/wiki/Sea_anemone"
+  - name: Wikipedia (English) – Amphiprioninae
+    url: https://en.wikipedia.org/wiki/Amphiprioninae
+  - name: Wikipedia (English) – Ocellaris clownfish
+    url: https://en.wikipedia.org/wiki/Ocellaris_clownfish
+  - name: Wikipedia (English) – Sea anemone
+    url: https://en.wikipedia.org/wiki/Sea_anemone
+images:
+  - src: /images/ca-he-song-giua-xuc-tu-co-doc-va-co-the-doi-tu-duc-sang-cai/1.jpg
+    alt: Đôi cá hề giữa đám xúc tu hải quỳ ở Papua New Guinea
+    author: Nick Hobgood
+    license: CC BY-SA 3.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_(Clown_anemonefish)_by_Nick_Hobgood.jpg
+    licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+  - src: /images/ca-he-song-giua-xuc-tu-co-doc-va-co-the-doi-tu-duc-sang-cai/2.jpg
+    alt: Cá hề nằm gọn trong hải quỳ, nơi trú ẩn an toàn của nó
+    author: Dmitry Domrin
+    license: CC BY 4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Clownfish_among_anemone_tentacles.jpg
+    licenseUrl: https://creativecommons.org/licenses/by/4.0
+  - src: /images/ca-he-song-giua-xuc-tu-co-doc-va-co-the-doi-tu-duc-sang-cai/3.jpg
+    alt: Cặp cá hề percula bên rạn đá, nơi chúng chăm ổ trứng
+    author: Haplochromis
+    license: CC BY 2.5
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Gelege_pflegende_perculas.jpg
+    licenseUrl: https://creativecommons.org/licenses/by/2.5
 ---
 
 Nhờ bộ phim *Đi tìm Nemo* (2003), con cá nhỏ màu cam sọc trắng trở thành một trong những loài cá nổi tiếng nhất hành tinh. Nhưng đời thật của **cá hề** còn lạ hơn phim: chúng ngủ trong chiếc giường đầy nọc độc, sống theo thứ bậc nghiêm ngặt và có thể **đổi giới tính**.
@@ -25,11 +47,21 @@ Có khoảng **30 loài** cá hề, sống ở vùng nước ấm Ấn Độ Dư
 
 Xúc tu hải quỳ chứa vô số tế bào chích. Chỉ cần chạm nhẹ, mỗi tế bào phóng ra một sợi tơ nhỏ mang nọc, đủ làm tê liệt cá con. Trong hơn một nghìn loài hải quỳ, cá hề chỉ chung sống với khoảng **mười loài**.
 
+
+<!-- auto-img -->
+<figure><img src="/images/ca-he-song-giua-xuc-tu-co-doc-va-co-the-doi-tu-duc-sang-cai/2.jpg" alt="Cá hề nằm gọn trong hải quỳ, nơi trú ẩn an toàn của nó" loading="lazy" /><figcaption>Cá hề nằm gọn trong hải quỳ, nơi trú ẩn an toàn của nó. <span class="credit">Ảnh: Dmitry Domrin / <a href="https://commons.wikimedia.org/wiki/File:Clownfish_among_anemone_tentacles.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Vì sao cá hề không bị chích?
 
 Bí quyết nằm ở lớp **chất nhầy** bọc ngoài da. Các nhà khoa học nhận thấy chất nhầy của cá hề có rất ít **axit sialic**, một loại đường thường kích hoạt tế bào chích của hải quỳ. Thiếu tín hiệu ấy, hải quỳ không nhận ra đó là con mồi.
 
 Cá còn nhỏ hoặc cá mới chuyển nhà thường không lao vào ngay. Nhiều con **làm quen từ từ**: chạm nhẹ bằng đuôi, rồi bằng bụng, cho tới khi nằm gọn trong đám xúc tu.
+
+
+<!-- auto-img -->
+<figure><img src="/images/ca-he-song-giua-xuc-tu-co-doc-va-co-the-doi-tu-duc-sang-cai/3.jpg" alt="Cặp cá hề percula bên rạn đá, nơi chúng chăm ổ trứng" loading="lazy" /><figcaption>Cặp cá hề percula bên rạn đá, nơi chúng chăm ổ trứng. <span class="credit">Ảnh: Haplochromis / <a href="https://commons.wikimedia.org/wiki/File:Gelege_pflegende_perculas.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5" rel="nofollow noopener" target="_blank">CC BY 2.5</a></span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Đôi bên cùng có lợi
 

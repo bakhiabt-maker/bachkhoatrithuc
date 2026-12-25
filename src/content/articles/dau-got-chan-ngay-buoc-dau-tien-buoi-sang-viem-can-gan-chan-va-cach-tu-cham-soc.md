@@ -1,19 +1,33 @@
 ---
 title: "Đau gót chân ngay bước đầu tiên buổi sáng: viêm cân gan chân và cách tự chăm sóc"
-description: "Vừa đặt chân xuống giường đã đau nhói ở gót? Rất có thể là viêm cân gan chân. Cách nhận biết, bài tập giãn đơn giản và lúc nào cần đi khám."
+description: Vừa đặt chân xuống giường đã đau nhói ở gót? Rất có thể là viêm cân gan chân. Cách nhận biết, bài tập giãn đơn giản và lúc nào cần đi khám.
 date: 2027-01-17
 category: suc-khoe
-imageQuery: "Human heels"
+imageQuery: Human heels
 tags:
-  - "cơ thể người"
-  - "hỏi đáp vì sao"
+  - cơ thể người
+  - hỏi đáp vì sao
 sources:
-  - name: "Wikipedia (English) – Plantar fasciitis"
-    url: "https://en.wikipedia.org/wiki/Plantar_fasciitis"
-  - name: "Wikipedia (English) – Plantar fascia"
-    url: "https://en.wikipedia.org/wiki/Plantar_fascia"
-  - name: "Wikipedia (English) – Calcaneal spur"
-    url: "https://en.wikipedia.org/wiki/Calcaneal_spur"
+  - name: Wikipedia (English) – Plantar fasciitis
+    url: https://en.wikipedia.org/wiki/Plantar_fasciitis
+  - name: Wikipedia (English) – Plantar fascia
+    url: https://en.wikipedia.org/wiki/Plantar_fascia
+  - name: Wikipedia (English) – Calcaneal spur
+    url: https://en.wikipedia.org/wiki/Calcaneal_spur
+images:
+  - src: /images/dau-got-chan-ngay-buoc-dau-tien-buoi-sang-viem-can-gan-chan-va-cach-tu-cham-soc/1.jpg
+    alt: Xoa bóp bàn chân giúp thư giãn sau một ngày đứng nhiều
+    author: Kolobetsoo
+    license: CC BY-SA 4.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Foot_massage_at_a_spa.jpg
+    licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+  - src: /images/dau-got-chan-ngay-buoc-dau-tien-buoi-sang-viem-can-gan-chan-va-cach-tu-cham-soc/2.jpg
+    alt: "Sơ đồ cân gan chân: dải mô bám từ xương gót (dưới) tới gốc các ngón chân"
+    author: Không rõ
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:PF-PlantarDesign.jpg
 ---
 
 Chuông báo thức kêu, bạn đặt chân xuống sàn và thấy **đau nhói ở gót** như giẫm phải đinh. Đi vài bước thì dịu dần. Đến chiều, sau khi đứng lâu, cơn đau quay lại. Kiểu đau này là dấu hiệu điển hình của **viêm cân gan chân**, nguyên nhân gây đau gót chân thường gặp nhất. Ước tính cứ mười người thì có một người bị ít nhất một lần trong đời.
@@ -23,6 +37,11 @@ Chuông báo thức kêu, bạn đặt chân xuống sàn và thấy **đau nhó
 **Cân gan chân** là dải mô dày, dai, chạy từ xương gót tới gốc các ngón chân. Nó giống **dây cung** giữ cho vòm bàn chân không bị sập, đồng thời giảm chấn mỗi khi bạn bước.
 
 Khi phải chịu tải quá nhiều, chỗ bám của dải mô vào xương gót xuất hiện những tổn thương rất nhỏ. Nếu chưa kịp lành đã bị kéo căng tiếp, vùng đó sẽ đau kéo dài. Tên bệnh có chữ "viêm", nhưng ở người bị lâu, bác sĩ thường thấy mô bị **thoái hóa** nhiều hơn là viêm.
+
+
+<!-- auto-img -->
+<figure><img src="/images/dau-got-chan-ngay-buoc-dau-tien-buoi-sang-viem-can-gan-chan-va-cach-tu-cham-soc/2.jpg" alt="Sơ đồ cân gan chân: dải mô bám từ xương gót (dưới) tới gốc các ngón chân" loading="lazy" /><figcaption>Sơ đồ cân gan chân: dải mô bám từ xương gót (dưới) tới gốc các ngón chân. <span class="credit">Ảnh: Không rõ / <a href="https://commons.wikimedia.org/wiki/File:PF-PlantarDesign.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Vì sao đau nhất vào buổi sáng?
 

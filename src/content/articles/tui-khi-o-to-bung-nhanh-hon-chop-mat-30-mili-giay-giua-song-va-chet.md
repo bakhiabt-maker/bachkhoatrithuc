@@ -1,21 +1,29 @@
 ---
 title: "Túi khí ô tô bung nhanh hơn chớp mắt: 30 mili giây giữa sống và chết"
-description: "Túi khí đầy hơi trong khoảng 30 mili giây rồi xẹp ngay. Vì sao phải nhanh thế, khí từ đâu ra, và vì sao không cài dây an toàn thì nó lại nguy hiểm?"
+description: Túi khí đầy hơi trong khoảng 30 mili giây rồi xẹp ngay. Vì sao phải nhanh thế, khí từ đâu ra, và vì sao không cài dây an toàn thì nó lại nguy hiểm?
 date: 2027-01-16
 category: cong-nghe
-imageQuery: "Airbags"
+imageQuery: Airbags
 tags:
-  - "phát minh"
-  - "hỏi đáp vì sao"
-  - "vật lý"
-  - "hóa học"
+  - phát minh
+  - hỏi đáp vì sao
+  - vật lý
+  - hóa học
 sources:
-  - name: "Wikipedia (English) – Airbag"
-    url: "https://en.wikipedia.org/wiki/Airbag"
-  - name: "Wikipedia (English) – Sodium azide"
-    url: "https://en.wikipedia.org/wiki/Sodium_azide"
-  - name: "Wikipedia (English) – Seat belt"
-    url: "https://en.wikipedia.org/wiki/Seat_belt"
+  - name: Wikipedia (English) – Airbag
+    url: https://en.wikipedia.org/wiki/Airbag
+  - name: Wikipedia (English) – Sodium azide
+    url: https://en.wikipedia.org/wiki/Sodium_azide
+  - name: Wikipedia (English) – Seat belt
+    url: https://en.wikipedia.org/wiki/Seat_belt
+images:
+  - src: /images/tui-khi-o-to-bung-nhanh-hon-chop-mat-30-mili-giay-giua-song-va-chet/1.jpg
+    alt: Túi khí đã bung và xẹp xuống sau một vụ va chạm
+    author: Shixart1985
+    license: CC BY 2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:The_car_interior_shows_severe_damage_from_a_crash.jpg
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
 ---
 
 Một cái chớp mắt mất khoảng 100 đến 400 mili giây. Khi ô tô đâm trực diện, từ lúc cảm biến nhận ra va chạm đến lúc **túi khí** căng phồng chỉ mất khoảng **30 đến 50 mili giây**. Bạn chưa kịp nhận ra điều gì thì nó đã bung xong và bắt đầu xẹp xuống.

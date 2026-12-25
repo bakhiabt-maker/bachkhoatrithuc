@@ -1,21 +1,41 @@
 ---
 title: "Thác Máu ở Nam Cực: dòng nước đỏ chảy ra từ hồ bị nhốt hơn một triệu năm"
-description: "Giữa vùng băng trắng Nam Cực có một dòng \"máu\" cao bằng tòa nhà năm tầng. Nước chảy ra trong vắt rồi mới hóa đỏ, và bên trong có sự sống."
+description: Giữa vùng băng trắng Nam Cực có một dòng "máu" cao bằng tòa nhà năm tầng. Nước chảy ra trong vắt rồi mới hóa đỏ, và bên trong có sự sống.
 date: 2027-01-17
 category: trai-dat
-imageQuery: "Blood Falls"
+imageQuery: Blood Falls
 tags:
-  - "địa chất"
-  - "hóa học"
-  - "hỏi đáp vì sao"
-  - "kỷ lục"
+  - địa chất
+  - hóa học
+  - hỏi đáp vì sao
+  - kỷ lục
 sources:
-  - name: "Wikipedia (English) – Blood Falls"
-    url: "https://en.wikipedia.org/wiki/Blood_Falls"
-  - name: "Wikipedia (English) – Taylor Glacier"
-    url: "https://en.wikipedia.org/wiki/Taylor_Glacier"
-  - name: "Wikipedia (English) – McMurdo Dry Valleys"
-    url: "https://en.wikipedia.org/wiki/McMurdo_Dry_Valleys"
+  - name: Wikipedia (English) – Blood Falls
+    url: https://en.wikipedia.org/wiki/Blood_Falls
+  - name: Wikipedia (English) – Taylor Glacier
+    url: https://en.wikipedia.org/wiki/Taylor_Glacier
+  - name: Wikipedia (English) – McMurdo Dry Valleys
+    url: https://en.wikipedia.org/wiki/McMurdo_Dry_Valleys
+images:
+  - src: /images/thac-mau-o-nam-cuc-dong-nuoc-do-chay-ra-tu-ho-bi-nhot-hon-mot-trieu-nam/1.jpg
+    alt: Thác Máu chảy từ sông băng Taylor xuống hồ Bonney, chiếc lều bên trái cho thấy độ lớn của thác
+    author: National Science Foundation/Peter Rejcek
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Blood_Falls_by_Peter_Rejcek.jpg
+  - src: /images/thac-mau-o-nam-cuc-dong-nuoc-do-chay-ra-tu-ho-bi-nhot-hon-mot-trieu-nam/2.jpg
+    alt: Toàn cảnh Thác Máu ở rìa sông băng Taylor, Nam Cực
+    author: Gero Francke/FH Aachen
+    license: CC BY 2.0
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Helikopter_vor_den_Blood_Falls_(16481405085).jpg
+    licenseUrl: https://creativecommons.org/licenses/by/2.0
+  - src: /images/thac-mau-o-nam-cuc-dong-nuoc-do-chay-ra-tu-ho-bi-nhot-hon-mot-trieu-nam/3.jpg
+    alt: Sơ đồ nước mặn chứa vi khuẩn từ dưới sông băng chảy ra Thác Máu
+    author: Zina Deretsky / US National Science foundation (NSF)
+    license: Public domain
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Blood_falls1_f_Low_Res_nsf.gov.jpg
 ---
 
 Năm **1911**, nhà địa chất **Thomas Griffith Taylor** đi vào một thung lũng khô ở Nam Cực và thấy cảnh rợn người: từ đầu sông băng trắng xóa, một vệt **đỏ như máu** chảy tràn xuống mặt hồ. Nơi đó nay mang tên **Thác Máu** (Blood Falls), còn sông băng được đặt theo tên ông. Phải hơn một trăm năm, khoa học mới giải thích trọn vẹn màu đỏ ấy.
@@ -28,11 +48,21 @@ Nước chảy ra khỏi khe băng thực ra **trong suốt**. Nó chứa nhiề
 
 Tuy vậy vẫn còn một điều khó hiểu: máy phân tích không tìm thấy các khoáng gỉ sắt quen thuộc với lượng đáng kể. Gần đây, các nhà khoa học dùng **kính hiển vi điện tử** và phát hiện vô số **hạt cầu nano** giàu sắt, nhỏ hơn hồng cầu khoảng một trăm lần. Chúng không có cấu trúc tinh thể, nên những phương pháp cũ vốn chuyên tìm tinh thể đã bỏ sót.
 
+
+<!-- auto-img -->
+<figure><img src="/images/thac-mau-o-nam-cuc-dong-nuoc-do-chay-ra-tu-ho-bi-nhot-hon-mot-trieu-nam/2.jpg" alt="Toàn cảnh Thác Máu ở rìa sông băng Taylor, Nam Cực" loading="lazy" /><figcaption>Toàn cảnh Thác Máu ở rìa sông băng Taylor, Nam Cực. <span class="credit">Ảnh: Gero Francke/FH Aachen / <a href="https://commons.wikimedia.org/wiki/File:Helikopter_vor_den_Blood_Falls_(16481405085).jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></span></figcaption></figure>
+<!-- /auto-img -->
+
 ## Hồ nước bị nhốt dưới băng
 
 Nguồn của dòng nước nằm sâu dưới **sông băng Taylor**, con sông băng dài khoảng 54 km. Người ta cho rằng hơn **một triệu năm** trước, nước biển mặn từng tràn vào thung lũng. Khi băng phủ lên, nước bị nhốt lại, tách khỏi ánh sáng và không khí.
 
 Nước đóng băng dần và đẩy muối ra ngoài, nên phần còn lỏng ngày càng mặn, đến mức **mặn hơn nước biển ít nhất hai lần**.
+
+
+<!-- auto-img -->
+<figure><img src="/images/thac-mau-o-nam-cuc-dong-nuoc-do-chay-ra-tu-ho-bi-nhot-hon-mot-trieu-nam/3.jpg" alt="Sơ đồ nước mặn chứa vi khuẩn từ dưới sông băng chảy ra Thác Máu" loading="lazy" /><figcaption>Sơ đồ nước mặn chứa vi khuẩn từ dưới sông băng chảy ra Thác Máu. <span class="credit">Ảnh: Zina Deretsky / US National Science foundation (NSF) / <a href="https://commons.wikimedia.org/wiki/File:Blood_falls1_f_Low_Res_nsf.gov.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, Public domain</span></figcaption></figure>
+<!-- /auto-img -->
 
 ## Vì sao nước không đóng băng?
 
