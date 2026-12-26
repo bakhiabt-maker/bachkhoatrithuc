@@ -735,5 +735,41 @@
  ],
  "sphinx": [
   "Great Sphinx of Giza"
+ ],
+ "nap": [
+  "napping",
+  "siesta nap"
+ ],
+ "dog-tilt": [
+  "dog head tilt",
+  "dog tilting head"
+ ],
+ "dog-toy": [
+  "dog with toy",
+  "dog ball"
+ ],
+ "milky-way": [
+  "Milky Way night sky",
+  "Milky Way panorama"
+ ],
+ "night-sky": [
+  "starry night sky",
+  "star field"
+ ],
+ "deep-field": [
+  "Hubble Ultra Deep Field",
+  "Hubble eXtreme Deep Field"
+ ],
+ "suez": [
+  "Suez Canal",
+  "Suez Canal aerial"
+ ],
+ "ever-given": [
+  "Ever Given",
+  "Ever Given Suez"
+ ],
+ "suez-1869": [
+  "Suez Canal opening 1869",
+  "Suez Canal 19th century"
  ]
 }
