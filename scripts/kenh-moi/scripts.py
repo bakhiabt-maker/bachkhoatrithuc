@@ -506,6 +506,58 @@ add(id="mm-l1228", ch="mo-mang", kind="long", date="2026-12-28", time="21:00", s
   ("BIỂU TƯỢNG", "Ngày nay, mỗi năm có khoảng 6 đến 7 triệu lượt khách lên tháp. Công trình từng bị ghét nhất Paris đã thành biểu tượng của cả nước Pháp. Bạn muốn Mở Mang kể về công trình nào tiếp theo? Hãy để lại bình luận nhé.", "Ngày nay, mỗi năm có khoảng sáu đến bảy triệu lượt khách lên tháp. Công trình từng bị ghét nhất Pa-ri đã thành biểu tượng của cả nước Pháp. Bạn muốn Mở Mang kể về công trình nào tiếp theo? Hãy để lại bình luận nhé."),
  ])
 
+add(id="hd-s1229", ch="hieu-doi", kind="short", date="2026-12-29", time="06:30", slug="ngu-trua-26-phut",
+ hook="Ngủ trưa\nbao lâu là đủ?",
+ ytitle="Ngủ trưa bao lâu là vừa? NASA từng thử và ra con số bất ngờ 😴 #shorts",
+ ydesc="Một giấc ngủ ngắn chừng 20 đến 30 phút giúp tỉnh táo hơn, còn ngủ quá lâu dễ làm bạn dậy mệt. Nghiên cứu của NASA với phi công cho thấy giấc ngủ 26 phút giúp tăng độ tỉnh táo rõ rệt.\nNguồn tham khảo: Rosekind và cộng sự, NASA Ames (1995); Sleep Foundation.",
+ items=[
+  ("26 PHÚT", "Ngủ trưa bao lâu là vừa? NASA từng thử với phi công và ra con số 26 phút.", "Ngủ trưa bao lâu là vừa? Na-sa từng thử với phi công và ra con số hai mươi sáu phút."),
+  ("PHI CÔNG", "Trong nghiên cứu năm 1995, phi công được chợp mắt khoảng 26 phút giữa chuyến bay dài, khi phi công phụ cầm lái.", "Trong nghiên cứu năm một nghìn chín trăm chín mươi lăm, phi công được chợp mắt khoảng hai mươi sáu phút giữa chuyến bay dài, khi phi công phụ cầm lái."),
+  ("TỈNH HƠN 54%", "Sau giấc ngủ ngắn, độ tỉnh táo của họ tăng khoảng 54% và hiệu suất tăng khoảng 34%.", "Sau giấc ngủ ngắn, độ tỉnh táo của họ tăng khoảng năm mươi bốn phần trăm và hiệu suất tăng khoảng ba mươi bốn phần trăm."),
+  ("ĐỪNG QUÁ LÂU", "Ngủ quá 30 phút dễ rơi vào giấc sâu, tỉnh dậy sẽ thấy nặng đầu, uể oải hơn.", "Ngủ quá ba mươi phút dễ rơi vào giấc sâu, tỉnh dậy sẽ thấy nặng đầu, uể oải hơn."),
+  ("ĐẦU GIỜ CHIỀU", "Thời điểm hợp nhất là đầu giờ chiều. Ngủ trưa quá muộn có thể làm tối khó ngủ.", None),
+  ("ĐẶT BÁO THỨC", "Lần tới, hãy đặt báo thức chừng 20 đến 30 phút. Ngắn thôi, nhưng đủ để buổi chiều tỉnh táo.", "Lần tới, hãy đặt báo thức chừng hai mươi đến ba mươi phút. Ngắn thôi, nhưng đủ để buổi chiều tỉnh táo."),
+ ])
+
+add(id="dtv-s1229", ch="doi-co-gi-hay", kind="short", date="2026-12-29", time="07:30", slug="vi-sao-cho-nghieng-dau",
+ hook="Vì sao chó\nnghiêng đầu?",
+ ytitle="Vì sao chó hay nghiêng đầu khi bạn nói chuyện với nó? 🐶 #shorts",
+ ydesc="Chó hay nghiêng đầu khi nghe chủ nói. Một nghiên cứu năm 2021 cho thấy những chú chó thuộc nhiều tên đồ chơi nghiêng đầu nhiều hơn hẳn khi nghe tên món quen.\nNguồn tham khảo: Sommese và cộng sự, Animal Cognition (2021).",
+ items=[
+  ("NGHIÊNG ĐẦU", "Bạn gọi tên chú chó, nó nghiêng đầu nhìn bạn. Đáng yêu, nhưng vì sao nó làm vậy?", None),
+  ("THÍ NGHIỆM 2021", "Năm 2021, các nhà khoa học ở Hungary thử với những chú chó thuộc tên rất nhiều món đồ chơi.", "Năm hai nghìn không trăm hai mươi mốt, các nhà khoa học ở Hung-ga-ri thử với những chú chó thuộc tên rất nhiều món đồ chơi."),
+  ("43% SO VỚI 2%", "Khi nghe chủ gọi tên món đồ quen, nhóm chó này nghiêng đầu 43% số lần. Chó thường chỉ khoảng 2%.", "Khi nghe chủ gọi tên món đồ quen, nhóm chó này nghiêng đầu bốn mươi ba phần trăm số lần. Chó thường chỉ khoảng hai phần trăm."),
+  ("ĐANG NGHĨ", "Các nhà khoa học cho rằng chó nghiêng đầu có thể là lúc nó đang tập trung nghe và nhớ lại điều quen thuộc.", None),
+  ("MỘT PHÍA", "Thú vị hơn, mỗi chú chó thường luôn nghiêng về cùng một phía, như người thuận tay trái hay phải.", None),
+  ("CHƯA CÓ LỜI GIẢI", "Lý do chính xác vẫn đang được nghiên cứu. Nhưng lần tới chó nghiêng đầu, có thể nó đang cố hiểu bạn đấy.", None),
+ ])
+
+add(id="mct-s1229", ch="mot-chut-tri-thuc", kind="short", date="2026-12-29", time="08:00", slug="vi-sao-dem-toi",
+ hook="Hàng tỉ ngôi sao\nsao đêm vẫn tối?",
+ ytitle="Vũ trụ có hàng tỉ tỉ ngôi sao, sao bầu trời đêm vẫn tối? 🌌 #shorts",
+ ydesc="Nếu vũ trụ vô tận và đầy sao, mọi hướng nhìn lên đều phải gặp một ngôi sao, và bầu trời đêm sẽ sáng rực. Câu đố này gọi là nghịch lý Olbers. Lời giải nằm ở tuổi của vũ trụ.\nNguồn tham khảo: NASA; Edward Harrison, Darkness at Night (1987).",
+ items=[
+  ("NGHỊCH LÝ", "Vũ trụ có hàng tỉ tỉ ngôi sao. Vậy sao bầu trời đêm lại tối đen?", None),
+  ("MỌI HƯỚNG", "Nếu vũ trụ vô tận và đầy sao, nhìn hướng nào ta cũng phải gặp một ngôi sao. Bầu trời sẽ sáng rực cả đêm.", None),
+  ("OLBERS", "Câu đố này mang tên nhà thiên văn Đức Heinrich Olbers, người nêu nó vào năm 1823.", "Câu đố này mang tên nhà thiên văn Đức Hai-rích Ôn-bơ, người nêu nó vào năm một nghìn tám trăm hai mươi ba."),
+  ("13,8 TỈ NĂM", "Lời giải: vũ trụ có tuổi, khoảng 13,8 tỉ năm. Ánh sáng từ những nơi quá xa chưa kịp đến chỗ chúng ta.", "Lời giải: vũ trụ có tuổi, khoảng mười ba phẩy tám tỉ năm. Ánh sáng từ những nơi quá xa chưa kịp đến chỗ chúng ta."),
+  ("GIÃN NỞ", "Vũ trụ còn đang giãn nở, kéo dài ánh sáng từ các thiên hà xa ra khỏi vùng mắt ta nhìn thấy.", None),
+  ("BÓNG TỐI KỂ CHUYỆN", "Vậy mỗi đêm tối là một bằng chứng: vũ trụ đã có khởi đầu.", None),
+ ])
+
+add(id="mm-s1229", ch="mo-mang", kind="short", date="2026-12-29", time="09:00", slug="kenh-suez-khong-au-tau",
+ hook="Kênh đào dài\n193 km không cần âu",
+ ytitle="Kênh Suez dài 193 km mà không cần một âu tàu nào: vì sao? 🚢 #shorts",
+ ydesc="Kênh đào Suez nối Địa Trung Hải với Biển Đỏ, mở cửa năm 1869. Khác với kênh Panama, Suez không cần âu tàu vì hai đầu kênh có mực nước biển gần như bằng nhau.\nNguồn tham khảo: Suez Canal Authority; Encyclopaedia Britannica.",
+ items=[
+  ("193 KM", "Kênh đào Suez ở Ai Cập dài khoảng 193 km, nối Địa Trung Hải với Biển Đỏ.", "Kênh đào Xuy-ê ở Ai Cập dài khoảng một trăm chín mươi ba ki-lô-mét, nối Địa Trung Hải với Biển Đỏ."),
+  ("KHÔNG ÂU TÀU", "Khác kênh Panama, Suez không có một âu tàu nào. Vì sao vậy?", "Khác kênh Pa-na-ma, Xuy-ê không có một âu tàu nào. Vì sao vậy?"),
+  ("NGANG MẶT BIỂN", "Vì hai đầu kênh có mực nước biển gần như bằng nhau, và vùng đất ở giữa thấp, bằng phẳng.", None),
+  ("NĂM 1869", "Kênh do công ty của người Pháp Ferdinand de Lesseps xây trong 10 năm và mở cửa năm 1869.", "Kênh do công ty của người Pháp Phéc-đi-năng đơ Lét-xép xây trong mười năm và mở cửa năm một nghìn tám trăm sáu mươi chín."),
+  ("BỚT 7.000 KM", "Tàu đi từ châu Âu sang châu Á không phải vòng qua châu Phi, rút ngắn khoảng 7.000 km.", "Tàu đi từ châu Âu sang châu Á không phải vòng qua châu Phi, rút ngắn khoảng bảy nghìn ki-lô-mét."),
+  ("EVER GIVEN", "Năm 2021, tàu Ever Given mắc cạn chắn ngang kênh 6 ngày, hàng trăm tàu phải xếp hàng chờ.", "Năm hai nghìn không trăm hai mươi mốt, tàu Ê-vơ Ghi-vần mắc cạn chắn ngang kênh sáu ngày, hàng trăm tàu phải xếp hàng chờ."),
+ ])
+
 BY_ID = {v["id"]: v for v in V}
 # Ảnh thật cho từng cảnh (khóa ảnh trong media/kenh-moi/img, "_1" = ảnh chọn); phần tử đầu = thẻ tiêu đề
 
@@ -600,4 +652,17 @@ THUMB2.update({
  'mm-s1228':('mo-mang',dict(bg='sphinx_1',lines=['AI ĐÃ LÀM MẤT','MŨI TƯỢNG','NHÂN SƯ?'],hl=1,insets=['giza_2'],ring_inset=True,sticker='TIN\nĐỒN?')),
  'hd-l1228':('hieu-doi',dict(bg='cpr_2',big='6',side=['TÌNH HUỐNG','SƠ CỨU'],lines=['LÀM ĐÚNG CỨU 1 MẠNG!'],hl=0,vlines=['6 TÌNH HUỐNG','SƠ CỨU','AI CŨNG CẦN BIẾT'],vhl=2,insets=['heimlich_1'],ring_inset=True,sticker='LƯU\nLẠI')),
  'mm-l1228':('mo-mang',dict(bg='eiffel_2',lines=['TỪNG BỊ','CẢ PARIS GHÉT','SUÝT BỊ THÁO DỠ!'],hl=1,insets=['eiffel-build_1','eiffel-paint_2'],ring_inset=True,sticker='ÍT AI\nBIẾT')),
+})
+
+IMGS.update({
+ "hd-s1229": ["nap_1", "nap_3", "clock_2", "desk-work_1", "sleep_3", "clock_1", "smartphone_1", "nap_1"],
+ "dtv-s1229": ["dog-tilt_3", "dog-tilt_1", "dog-toy_2", "dog-tilt_2", "dog-toy_1", "dog-tilt_3", "dog-toy_3", "dog-tilt_1"],
+ "mct-s1229": ["milky-way_3", "night-sky_2", "milky-way_2", "night-sky_1", "deep-field_3", "deep-field_1", "deep-field_2", "milky-way_3"],
+ "mm-s1229": ["suez_3", "suez_2", "container-ship_1", "suez_1", "suez-1869_3", "container-ship_2", "ever-given_3", "suez_3"],
+})
+THUMB2.update({
+ 'hd-s1229':('hieu-doi',dict(bg='nap_1',lines=['NGỦ TRƯA','BAO LÂU LÀ ĐỦ?','NASA: 26 PHÚT'],hl=2,insets=['clock_1'],ring_inset=True,sticker='THỬ\nNGAY')),
+ 'dtv-s1229':('doi-co-gi-hay',dict(bg='dog-tilt_3',lines=['VÌ SAO CHÓ','NGHIÊNG ĐẦU','KHI BẠN NÓI?'],hl=1,insets=['dog-tilt_1'],ring_inset=True,sticker='ÍT AI\nBIẾT')),
+ 'mct-s1229':('mot-chut-tri-thuc',dict(bg='milky-way_3',lines=['TỈ TỈ NGÔI SAO','SAO ĐÊM','VẪN TỐI?'],hl=2,insets=['deep-field_3'],ring_inset=True,sticker='BÍ\nẨN')),
+ 'mm-s1229':('mo-mang',dict(bg='suez_3',lines=['DÀI 193 KM','KHÔNG CẦN','ÂU TÀU NÀO?'],hl=0,insets=['ever-given_3'],ring_inset=True,sticker='VÌ\nSAO?')),
 })
