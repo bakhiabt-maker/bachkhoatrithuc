@@ -558,6 +558,58 @@ add(id="mm-s1229", ch="mo-mang", kind="short", date="2026-12-29", time="09:00", 
   ("EVER GIVEN", "Năm 2021, tàu Ever Given mắc cạn chắn ngang kênh 6 ngày, hàng trăm tàu phải xếp hàng chờ.", "Năm hai nghìn không trăm hai mươi mốt, tàu Ê-vơ Ghi-vần mắc cạn chắn ngang kênh sáu ngày, hàng trăm tàu phải xếp hàng chờ."),
  ])
 
+add(id="hd-s1230", ch="hieu-doi", kind="short", date="2026-12-30", time="06:30", slug="hieu-ung-viec-do-dang",
+ hook="Việc dở dang\nnhớ dai hơn?",
+ ytitle="Vì sao việc làm dở cứ lởn vởn trong đầu? Hiệu ứng Zeigarnik 🧠 #shorts",
+ ydesc="Việc còn dang dở thường được nhớ lâu hơn việc đã xong. Hiện tượng này gắn với tên nhà tâm lý học Bluma Zeigarnik. Biết điều này, bạn có thể dùng nó để bắt đầu những việc mình hay trì hoãn.\nNguồn tham khảo: Bluma Zeigarnik (1927); Baumeister & Masicampo (2011).",
+ items=[
+  ("VIỆC DỞ DANG", "Có bao giờ một việc làm dở cứ lởn vởn trong đầu bạn cả ngày không?", None),
+  ("NGƯỜI BỒI BÀN", "Chuyện kể rằng nhà tâm lý học Bluma Zeigarnik để ý người bồi bàn nhớ rõ các món chưa thanh toán, trả tiền xong là quên.", "Chuyện kể rằng nhà tâm lý học Blu-ma Dây-ga-ních để ý người bồi bàn nhớ rõ các món chưa thanh toán, trả tiền xong là quên."),
+  ("NĂM 1927", "Năm 1927, bà làm thí nghiệm: người tham gia nhớ các việc bị ngắt giữa chừng tốt hơn các việc đã làm xong.", "Năm một nghìn chín trăm hai mươi bảy, bà làm thí nghiệm: người tham gia nhớ các việc bị ngắt giữa chừng tốt hơn các việc đã làm xong."),
+  ("CÁI ĐẦU NHẮC VIỆC", "Có vẻ bộ não giữ việc dở dang ở trạng thái chờ, nên nó cứ nhắc mãi.", None),
+  ("VIẾT RA GIẤY", "Mẹo nhỏ: ghi việc dở và bước tiếp theo ra giấy. Có kế hoạch rõ ràng, đầu óc sẽ nhẹ hơn.", None),
+  ("CỨ BẮT ĐẦU", "Ngại một việc lớn? Hãy bắt đầu làm một chút. Việc đã dở dang sẽ tự kéo bạn quay lại làm tiếp.", None),
+ ])
+
+add(id="dtv-s1230", ch="doi-co-gi-hay", kind="short", date="2026-12-30", time="07:30", slug="vi-sao-ngon-tay-nhan",
+ hook="Ngâm nước lâu\nsao tay nhăn?",
+ ytitle="Ngâm nước lâu ngón tay nhăn nheo: không phải do da hút nước! 🖐️ #shorts",
+ ydesc="Ngón tay nhăn khi ngâm nước không đơn giản là do da hút nước. Đó là phản ứng do hệ thần kinh điều khiển, và có thể giúp ta cầm nắm đồ ướt chắc hơn.\nNguồn tham khảo: Kareklas và cộng sự, Biology Letters (2013); Wilder-Smith & Chow (2003).",
+ items=[
+  ("TAY NHĂN", "Ngâm nước chừng năm phút, đầu ngón tay bắt đầu nhăn nheo. Nhiều người nghĩ đó là do da hút nước.", None),
+  ("DO THẦN KINH", "Thật ra, đây là phản ứng do thần kinh điều khiển: mạch máu dưới da co lại, làm bề mặt da nhăn xuống.", None),
+  ("BẰNG CHỨNG", "Bằng chứng: người bị tổn thương dây thần kinh ở ngón tay thì ngâm nước lâu, ngón tay đó vẫn không nhăn.", None),
+  ("NĂM 2013", "Năm 2013, các nhà khoa học Anh thử cho người tham gia nhặt viên bi ướt bằng tay nhăn và tay khô.", "Năm hai nghìn không trăm mười ba, các nhà khoa học Anh thử cho người tham gia nhặt viên bi ướt bằng tay nhăn và tay khô."),
+  ("BÁM CHẮC HƠN", "Tay nhăn nhặt đồ ướt nhanh hơn, như lốp xe có rãnh giúp bám đường lúc trời mưa.", None),
+  ("CHƯA CHẮC CHẮN", "Giả thuyết này vẫn đang được tranh luận, nhưng rõ ràng ngón tay nhăn không phải chỉ vì ngấm nước.", None),
+ ])
+
+add(id="mct-s1230", ch="mot-chut-tri-thuc", kind="short", date="2026-12-30", time="08:00", slug="vi-sao-chop-truoc-sam",
+ hook="Vì sao thấy chớp\nrồi mới nghe sấm?",
+ ytitle="Thấy chớp rồi mới nghe sấm: mẹo đếm giây biết cơn giông xa bao nhiêu ⚡ #shorts",
+ ydesc="Chớp và sấm xảy ra cùng lúc, nhưng ánh sáng đi nhanh hơn âm thanh gần một triệu lần. Đếm số giây từ lúc thấy chớp đến lúc nghe sấm, chia cho 3, bạn biết cơn giông cách mình bao nhiêu km.\nNguồn tham khảo: NOAA National Weather Service.",
+ items=[
+  ("CÙNG LÚC", "Chớp và sấm thật ra xảy ra cùng một lúc. Vậy sao ta luôn thấy chớp trước?", None),
+  ("ÁNH SÁNG", "Ánh sáng đi khoảng 300.000 km mỗi giây, gần như đến mắt ta ngay lập tức.", "Ánh sáng đi khoảng ba trăm nghìn ki-lô-mét mỗi giây, gần như đến mắt ta ngay lập tức."),
+  ("ÂM THANH", "Còn âm thanh chỉ đi khoảng 343 mét mỗi giây trong không khí, chậm hơn gần một triệu lần.", "Còn âm thanh chỉ đi khoảng ba trăm bốn mươi ba mét mỗi giây trong không khí, chậm hơn gần một triệu lần."),
+  ("ĐẾM GIÂY", "Mẹo: thấy chớp thì bắt đầu đếm giây đến khi nghe sấm. Chia số giây cho 3, ra khoảng cách tính bằng km.", "Mẹo: thấy chớp thì bắt đầu đếm giây đến khi nghe sấm. Chia số giây cho ba, ra khoảng cách tính bằng ki-lô-mét."),
+  ("9 GIÂY = 3 KM", "Ví dụ đếm được 9 giây, cơn giông cách bạn khoảng 3 km.", "Ví dụ đếm được chín giây, cơn giông cách bạn khoảng ba ki-lô-mét."),
+  ("VÀO NHÀ NGAY", "Nghe được sấm là đã ở trong tầm sét đánh. Hãy vào nhà và chờ khoảng 30 phút sau tiếng sấm cuối cùng.", "Nghe được sấm là đã ở trong tầm sét đánh. Hãy vào nhà và chờ khoảng ba mươi phút sau tiếng sấm cuối cùng."),
+ ])
+
+add(id="mm-s1230", ch="mo-mang", kind="short", date="2026-12-30", time="09:00", slug="big-ben-khong-phai-thap",
+ hook="Big Ben không phải\ntên cái tháp?",
+ ytitle="Big Ben không phải tên tòa tháp đồng hồ nổi tiếng ở London! 🔔 #shorts",
+ ydesc="Nhiều người gọi tòa tháp đồng hồ cạnh sông Thames là Big Ben. Thật ra Big Ben là tên chiếc chuông lớn bên trong. Tòa tháp được đổi tên thành Tháp Elizabeth vào năm 2012.\nNguồn tham khảo: UK Parliament, The Great Bell; Encyclopaedia Britannica.",
+ items=[
+  ("BIG BEN?", "Nhắc đến London, ai cũng nghĩ ngay tới tháp đồng hồ Big Ben. Nhưng Big Ben không phải tên tòa tháp.", "Nhắc đến Luân Đôn, ai cũng nghĩ ngay tới tháp đồng hồ Bích Ben. Nhưng Bích Ben không phải tên tòa tháp."),
+  ("LÀ CHIẾC CHUÔNG", "Big Ben là biệt danh của chiếc chuông lớn nhất treo bên trong tháp, tên chính thức là Đại Chuông.", "Bích Ben là biệt danh của chiếc chuông lớn nhất treo bên trong tháp, tên chính thức là Đại Chuông."),
+  ("13,7 TẤN", "Chuông nặng khoảng 13,7 tấn, được đúc năm 1858 và vang tiếng lần đầu năm 1859.", "Chuông nặng khoảng mười ba phẩy bảy tấn, được đúc năm một nghìn tám trăm năm mươi tám và vang tiếng lần đầu năm một nghìn tám trăm năm mươi chín."),
+  ("VẾT NỨT", "Chỉ vài tháng sau, chuông bị nứt. Người ta xoay chuông và dùng búa nhẹ hơn, nên tiếng chuông đến nay vẫn hơi khác.", None),
+  ("THÁP ELIZABETH", "Còn tòa tháp, năm 2012 được đặt tên là Tháp Elizabeth, mừng 60 năm trị vì của Nữ hoàng Elizabeth Đệ Nhị.", "Còn tòa tháp, năm hai nghìn không trăm mười hai được đặt tên là Tháp Ê-li-da-bét, mừng sáu mươi năm trị vì của Nữ hoàng Ê-li-da-bét Đệ Nhị."),
+  ("GỌI ĐÚNG TÊN", "Lần tới nhìn ảnh London, bạn đã biết: tòa tháp là Tháp Elizabeth, còn Big Ben là chiếc chuông bên trong.", "Lần tới nhìn ảnh Luân Đôn, bạn đã biết: tòa tháp là Tháp Ê-li-da-bét, còn Bích Ben là chiếc chuông bên trong."),
+ ])
+
 BY_ID = {v["id"]: v for v in V}
 # Ảnh thật cho từng cảnh (khóa ảnh trong media/kenh-moi/img, "_1" = ảnh chọn); phần tử đầu = thẻ tiêu đề
 
@@ -665,4 +717,17 @@ THUMB2.update({
  'dtv-s1229':('doi-co-gi-hay',dict(bg='dog-tilt_3',lines=['VÌ SAO CHÓ','NGHIÊNG ĐẦU','KHI BẠN NÓI?'],hl=1,insets=['dog-tilt_1'],ring_inset=True,sticker='ÍT AI\nBIẾT')),
  'mct-s1229':('mot-chut-tri-thuc',dict(bg='milky-way_3',lines=['TỈ TỈ NGÔI SAO','SAO ĐÊM','VẪN TỐI?'],hl=2,insets=['deep-field_3'],ring_inset=True,sticker='BÍ\nẨN')),
  'mm-s1229':('mo-mang',dict(bg='suez_3',lines=['DÀI 193 KM','KHÔNG CẦN','ÂU TÀU NÀO?'],hl=0,insets=['ever-given_3'],ring_inset=True,sticker='VÌ\nSAO?')),
+})
+
+IMGS.update({
+ "hd-s1230": ["desk-work_1", "zeigarnik_2", "waiter_2", "zeigarnik_1", "thinking_1", "notebook_1", "todo-list_1", "waiter_3"],
+ "dtv-s1230": ["wrinkled-fingers_1", "wrinkled-fingers_1", "brain-mri_1", "wrinkled-fingers_2", "bathtub_2", "rain_1", "thinking-man_1", "bathtub_1"],
+ "mct-s1230": ["lightning_3", "lightning_1", "lightning_2", "thunderstorm_2", "stopwatch_1", "thunderstorm_3", "rain_1", "lightning_3"],
+ "mm-s1230": ["big-ben_2", "big-ben_2", "big-ben_3", "elizabeth-tower_1", "elizabeth-tower_2", "elizabeth-tower_3", "big-ben_1", "big-ben_1"],
+})
+THUMB2.update({
+ 'hd-s1230':('hieu-doi',dict(bg='desk-work_1',lines=['VIỆC LÀM DỞ','CỨ ÁM ẢNH?','BÍ MẬT TỪ 1927'],hl=1,insets=['zeigarnik_2'],ring_inset=True,sticker='ÍT AI\nBIẾT')),
+ 'dtv-s1230':('doi-co-gi-hay',dict(bg='wrinkled-fingers_1',focus=(.68,.45),lines=['NGÂM NƯỚC','TAY NHĂN?','KHÔNG PHẢI DO NƯỚC'],hl=1,insets=['bathtub_2'],ring_inset=True,sticker='BẤT\nNGỜ')),
+ 'mct-s1230':('mot-chut-tri-thuc',dict(bg='lightning_3',lines=['CHỚP TRƯỚC','SẤM SAU?','ĐẾM GIÂY BIẾT XA GẦN'],hl=1,insets=['lightning_2'],ring_inset=True,sticker='MẸO\nHAY')),
+ 'mm-s1230':('mo-mang',dict(bg='elizabeth-tower_2',focus=(.5,.3),lines=['ĐÂY KHÔNG','PHẢI BIG BEN!','VẬY TÊN LÀ GÌ?'],hl=1,insets=['big-ben_2'],ring_inset=True,sticker='SỐC')),
 })
