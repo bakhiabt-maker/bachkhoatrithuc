@@ -610,6 +610,58 @@ add(id="mm-s1230", ch="mo-mang", kind="short", date="2026-12-30", time="09:00", 
   ("GỌI ĐÚNG TÊN", "Lần tới nhìn ảnh London, bạn đã biết: tòa tháp là Tháp Elizabeth, còn Big Ben là chiếc chuông bên trong.", "Lần tới nhìn ảnh Luân Đôn, bạn đã biết: tòa tháp là Tháp Ê-li-da-bét, còn Bích Ben là chiếc chuông bên trong."),
  ])
 
+add(id="hd-s1231", ch="hieu-doi", kind="short", date="2026-12-31", time="06:30", slug="muc-tieu-nam-moi-neu-thi",
+ hook="Mục tiêu năm mới\nhay bỏ dở? Thử cách này",
+ ytitle="Mục tiêu năm mới hay bỏ giữa chừng? Thử mẹo \"Nếu... thì...\" 🎯 #shorts",
+ ydesc="Nhiều mục tiêu năm mới bị bỏ dở vì quá chung chung. Mẹo \"Nếu... thì...\" (ý định thực hiện) giúp biến mục tiêu thành hành động cụ thể: lúc nào, ở đâu, làm gì.\nNguồn tham khảo: Gollwitzer (1999), Gollwitzer & Sheeran (2006).",
+ items=[
+  ("NĂM MỚI", "Năm mới, ai cũng hứa: tập thể dục, đọc sách, tiết kiệm. Vài tuần sau, nhiều lời hứa đã bị bỏ dở.", None),
+  ("QUÁ CHUNG CHUNG", "Lý do thường gặp: mục tiêu quá chung chung, không nói rõ lúc nào và làm gì.", None),
+  ("NẾU... THÌ...", "Nhà tâm lý học Peter Gollwitzer đề xuất cách viết: Nếu gặp tình huống X, thì tôi sẽ làm Y.", "Nhà tâm lý học Pi tơ Gôn vít dơ đề xuất cách viết: Nếu gặp tình huống ích, thì tôi sẽ làm y."),
+  ("VÍ DỤ", "Ví dụ: Nếu ăn tối xong, thì tôi đi bộ mười lăm phút. Nếu lên giường, thì tôi đọc năm trang sách.", None),
+  ("CÓ HIỆU QUẢ", "Tổng hợp gần một trăm nghiên cứu cho thấy cách này giúp người ta làm được nhiều hơn so với chỉ đặt mục tiêu.", None),
+  ("VIẾT NGAY", "Hãy chọn một mục tiêu năm mới và viết ngay một câu Nếu... thì... cho nó.", "Hãy chọn một mục tiêu năm mới và viết ngay một câu nếu, thì, cho nó."),
+ ])
+
+add(id="dtv-s1231", ch="doi-co-gi-hay", kind="short", date="2026-12-31", time="07:30", slug="vi-sao-phao-hoa-nhieu-mau",
+ hook="Pháo hoa lấy màu\ntừ đâu?",
+ ytitle="Pháo hoa có màu đỏ, xanh, vàng là nhờ... kim loại! 🎆 #shorts",
+ ydesc="Màu của pháo hoa đến từ muối kim loại: stronti cho màu đỏ, bari cho màu xanh lá, đồng cho màu xanh dương, natri cho màu vàng.\nNguồn tham khảo: American Chemical Society; Royal Society of Chemistry.",
+ items=[
+  ("ĐÊM GIAO THỪA", "Đêm giao thừa, pháo hoa rực đỏ, xanh, vàng trên bầu trời. Nhưng màu ấy từ đâu ra?", None),
+  ("NHỜ KIM LOẠI", "Bí mật nằm ở các muối kim loại trộn trong thuốc pháo. Mỗi kim loại cháy cho một màu riêng.", None),
+  ("ĐỎ VÀ XANH LÁ", "Stronti cho màu đỏ, bari cho màu xanh lá.", "Sờ tron ti cho màu đỏ, ba ri cho màu xanh lá."),
+  ("VÀNG VÀ XANH DƯƠNG", "Natri cho màu vàng cam, còn đồng cho màu xanh dương, loại màu khó làm nhất.", "Na tri cho màu vàng cam, còn đồng cho màu xanh dương, loại màu khó làm nhất."),
+  ("VÌ SAO PHÁT SÁNG", "Khi bị nung nóng, các nguyên tử nhận năng lượng rồi nhả ra dưới dạng ánh sáng có màu đặc trưng.", None),
+  ("THÍ NGHIỆM NGỌN LỬA", "Đây cũng là cách các nhà hóa học nhận biết kim loại: đưa vào ngọn lửa và nhìn màu.", None),
+ ])
+
+add(id="mct-s1231", ch="mot-chut-tri-thuc", kind="short", date="2026-12-31", time="08:00", slug="vi-sao-co-nam-nhuan",
+ hook="Vì sao có\nnăm nhuận?",
+ ytitle="Một năm không phải đúng 365 ngày: vì sao có năm nhuận? 📅 #shorts",
+ ydesc="Trái Đất quay quanh Mặt Trời mất khoảng 365,2422 ngày. Năm nhuận thêm ngày 29 tháng 2 để lịch không bị lệch mùa. Lịch Gregory năm 1582 còn bỏ bớt 3 năm nhuận mỗi 400 năm.\nNguồn tham khảo: Royal Museums Greenwich; Encyclopaedia Britannica.",
+ items=[
+  ("365 NGÀY?", "Ta quen nói một năm có 365 ngày. Nhưng Trái Đất cần khoảng 365 ngày và gần 6 giờ để đi hết một vòng quanh Mặt Trời.", "Ta quen nói một năm có ba trăm sáu mươi lăm ngày. Nhưng Trái Đất cần khoảng ba trăm sáu mươi lăm ngày và gần sáu giờ để đi hết một vòng quanh Mặt Trời."),
+  ("LỆCH DẦN", "Nếu bỏ qua 6 giờ đó, sau một trăm năm lịch sẽ lệch khoảng 24 ngày so với mùa.", "Nếu bỏ qua sáu giờ đó, sau một trăm năm lịch sẽ lệch khoảng hai mươi tư ngày so với mùa."),
+  ("JULIUS CAESAR", "Năm 46 trước Công nguyên, Julius Caesar cho thêm một ngày mỗi bốn năm: đó là năm nhuận.", "Năm bốn mươi sáu trước Công nguyên, Giu li út Xê da cho thêm một ngày mỗi bốn năm: đó là năm nhuận."),
+  ("VẪN CHƯA ĐÚNG", "Nhưng thêm vậy lại hơi thừa, vì phần lẻ thật ra chỉ khoảng 5 giờ 49 phút.", "Nhưng thêm vậy lại hơi thừa, vì phần lẻ thật ra chỉ khoảng năm giờ bốn mươi chín phút."),
+  ("NĂM 1582", "Năm 1582, Giáo hoàng Gregory XIII sửa lịch: năm chia hết cho 100 không nhuận, trừ khi chia hết cho 400.", "Năm một nghìn năm trăm tám mươi hai, Giáo hoàng Grê gô ri mười ba sửa lịch: năm chia hết cho một trăm không nhuận, trừ khi chia hết cho bốn trăm."),
+  ("2000 VÀ 2100", "Vì vậy năm 2000 là năm nhuận, còn năm 2100 sẽ không nhuận.", "Vì vậy năm hai nghìn là năm nhuận, còn năm hai nghìn một trăm sẽ không nhuận."),
+ ])
+
+add(id="mm-s1231", ch="mo-mang", kind="short", date="2026-12-31", time="09:00", slug="noi-don-nam-moi-dau-tien",
+ hook="Nơi nào đón\nnăm mới đầu tiên?",
+ ytitle="Nơi đón năm mới đầu tiên trên Trái Đất sớm hơn Việt Nam 7 tiếng! 🌏 #shorts",
+ ydesc="Quần đảo Line của Kiribati dùng múi giờ UTC+14, nên là nơi có người ở đón năm mới sớm nhất, sớm hơn Việt Nam 7 tiếng. Nơi đón muộn nhất là Samoa thuộc Mỹ (UTC-11).\nNguồn tham khảo: timeanddate.com; Encyclopaedia Britannica.",
+ items=[
+  ("ĐẦU TIÊN?", "Khi Việt Nam còn đang ăn sáng ngày 31 tháng 12, ở một nơi người ta đã bắn pháo hoa mừng năm mới.", "Khi Việt Nam còn đang ăn sáng ngày ba mươi mốt tháng mười hai, ở một nơi người ta đã bắn pháo hoa mừng năm mới."),
+  ("KIRIBATI", "Đó là đảo Kiritimati, thuộc quốc đảo Kiribati giữa Thái Bình Dương.", "Đó là đảo Ki ri xi mát, thuộc quốc đảo Ki ri ba ti giữa Thái Bình Dương."),
+  ("UTC+14", "Nơi đây dùng múi giờ UTC cộng 14, sớm hơn Việt Nam 7 tiếng.", "Nơi đây dùng múi giờ u tê xê cộng mười bốn, sớm hơn Việt Nam bảy tiếng."),
+  ("NĂM 1995", "Trước 1995, đường đổi ngày chia đôi Kiribati, hai đầu lệch nhau cả ngày. Kiribati đã dời đường này về phía đông.", "Trước năm một nghìn chín trăm chín mươi lăm, đường đổi ngày chia đôi Ki ri ba ti, hai đầu đất nước lệch nhau cả một ngày. Ki ri ba ti đã dời đường này về phía đông."),
+  ("CUỐI CÙNG", "Còn nơi có người ở đón năm mới muộn nhất là Samoa thuộc Mỹ, cách Kiribati chỉ vài nghìn cây số.", "Còn nơi có người ở đón năm mới muộn nhất là Xa moa thuộc Mỹ, cách Ki ri ba ti chỉ vài nghìn cây số."),
+  ("25 TIẾNG", "Từ nơi đầu tiên đến nơi cuối cùng, thế giới mất khoảng 25 tiếng mới đón trọn năm mới.", "Từ nơi đầu tiên đến nơi cuối cùng, thế giới mất khoảng hai mươi lăm tiếng mới đón trọn năm mới."),
+ ])
+
 BY_ID = {v["id"]: v for v in V}
 # Ảnh thật cho từng cảnh (khóa ảnh trong media/kenh-moi/img, "_1" = ảnh chọn); phần tử đầu = thẻ tiêu đề
 
@@ -730,4 +782,17 @@ THUMB2.update({
  'dtv-s1230':('doi-co-gi-hay',dict(bg='wrinkled-fingers_1',focus=(.68,.45),lines=['NGÂM NƯỚC','TAY NHĂN?','KHÔNG PHẢI DO NƯỚC'],hl=1,insets=['bathtub_2'],ring_inset=True,sticker='BẤT\nNGỜ')),
  'mct-s1230':('mot-chut-tri-thuc',dict(bg='lightning_3',lines=['CHỚP TRƯỚC','SẤM SAU?','ĐẾM GIÂY BIẾT XA GẦN'],hl=1,insets=['lightning_2'],ring_inset=True,sticker='MẸO\nHAY')),
  'mm-s1230':('mo-mang',dict(bg='elizabeth-tower_2',focus=(.5,.3),lines=['ĐÂY KHÔNG','PHẢI BIG BEN!','VẬY TÊN LÀ GÌ?'],hl=1,insets=['big-ben_2'],ring_inset=True,sticker='SỐC')),
+})
+
+IMGS.update({
+ "hd-s1231": ["fireworks_3", "new-year_2", "thinking-man_1", "notebook_1", "jogging_1", "todo-list_1", "desk-work_1", "fireworks_1"],
+ "dtv-s1231": ["fireworks-color_1", "fireworks_1", "fireworks-color_3", "fireworks-color_1", "fireworks_3", "flame-test_3", "flame-test_1", "fireworks_2"],
+ "mct-s1231": ["julius-caesar_2", "earth-night_1", "calendar2_1", "julius-caesar_1", "wall-clock_1", "gregory-xiii_2", "gregory-xiii_1", "calendar2_1"],
+ "mm-s1231": ["kiritimati_1", "sunrise_1", "kiritimati_1", "world-clock_1", "kiribati_2", "american-samoa_3", "fireworks_1", "kiritimati_3"],
+})
+THUMB2.update({
+ 'hd-s1231':('hieu-doi',dict(bg='new-year_1',lines=['MỤC TIÊU NĂM MỚI','LẠI BỎ DỞ?','THỬ MẸO NẾU-THÌ'],hl=1,insets=['notebook_1'],ring_inset=True,sticker='MẸO\nHAY')),
+ 'dtv-s1231':('doi-co-gi-hay',dict(bg='fireworks-color_1',lines=['PHÁO HOA','LẤY MÀU','TỪ ĐÂU?'],hl=1,insets=['flame-test_1'],ring_inset=True,sticker='BẤT\nNGỜ')),
+ 'mct-s1231':('mot-chut-tri-thuc',dict(bg='julius-caesar_1',lines=['1 NĂM KHÔNG PHẢI','365 NGÀY!','VÌ SAO CÓ NĂM NHUẬN?'],hl=1,insets=['calendar2_1'],ring_inset=True,sticker='ÍT AI\nBIẾT')),
+ 'mm-s1231':('mo-mang',dict(bg='kiritimati_1',lines=['NƠI ĐẦU TIÊN','ĐÓN NĂM MỚI','SỚM HƠN VN 7 TIẾNG'],hl=1,insets=['fireworks_1'],ring_inset=True,sticker='BẠN\nĐOÁN?')),
 })
