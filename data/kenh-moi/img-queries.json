@@ -806,5 +806,45 @@
  "westminster": [
   "Palace of Westminster",
   "Westminster Thames"
+ ],
+ "fireworks": [
+  "fireworks",
+  "fireworks night"
+ ],
+ "fireworks-color": [
+  "colorful fireworks",
+  "fireworks display"
+ ],
+ "flame-test": [
+  "flame test",
+  "flame test copper"
+ ],
+ "new-year": [
+  "New Year fireworks",
+  "New Year celebration"
+ ],
+ "julius-caesar": [
+  "Julius Caesar bust",
+  "Caesar bust"
+ ],
+ "gregory-xiii": [
+  "Pope Gregory XIII",
+  "Gregory XIII portrait"
+ ],
+ "kiritimati": [
+  "Kiritimati",
+  "Christmas Island Kiribati"
+ ],
+ "kiribati": [
+  "Kiribati",
+  "Tarawa"
+ ],
+ "american-samoa": [
+  "American Samoa",
+  "Pago Pago"
+ ],
+ "world-clock": [
+  "world clock",
+  "time zones map"
  ]
 }
