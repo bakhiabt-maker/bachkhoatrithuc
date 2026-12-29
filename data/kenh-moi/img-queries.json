@@ -846,5 +846,37 @@
  "world-clock": [
   "world clock",
   "time zones map"
+ ],
+ "popcorn-kernel": [
+  "popcorn kernels",
+  "popping corn kernels"
+ ],
+ "corn-cob": [
+  "corn cob",
+  "maize ear"
+ ],
+ "janus": [
+  "Janus bust",
+  "Janus coin"
+ ],
+ "roman-forum": [
+  "Roman Forum",
+  "Forum Romanum"
+ ],
+ "times-square-ball": [
+  "Times Square Ball",
+  "Times Square ball drop"
+ ],
+ "times-square": [
+  "Times Square New Year",
+  "Times Square night"
+ ],
+ "greenwich-ball": [
+  "Greenwich time ball",
+  "time ball Royal Observatory"
+ ],
+ "royal-observatory": [
+  "Royal Observatory Greenwich",
+  "Flamsteed House"
  ]
 }
