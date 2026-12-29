@@ -662,6 +662,58 @@ add(id="mm-s1231", ch="mo-mang", kind="short", date="2026-12-31", time="09:00", 
   ("25 TIẾNG", "Từ nơi đầu tiên đến nơi cuối cùng, thế giới mất khoảng 25 tiếng mới đón trọn năm mới.", "Từ nơi đầu tiên đến nơi cuối cùng, thế giới mất khoảng hai mươi lăm tiếng mới đón trọn năm mới."),
  ])
 
+add(id="hd-s0101", ch="hieu-doi", kind="short", date="2027-01-01", time="06:30", slug="tot-hon-1-phan-tram-moi-ngay",
+ hook="Mỗi ngày giỏi hơn 1%\nsau 1 năm ra sao?",
+ ytitle="Mỗi ngày tiến bộ 1%, sau 1 năm bạn giỏi gấp 37 lần? 📈 #shorts",
+ ydesc="Phép tính lãi kép của thói quen: 1,01 mũ 365 xấp xỉ 37,8, còn 0,99 mũ 365 chỉ khoảng 0,03. Đây là hình ảnh minh họa cho sức mạnh của những thay đổi nhỏ đều đặn, không phải một phép đo chính xác.\nNguồn tham khảo: James Clear, Atomic Habits (2018).",
+ items=[
+  ("NGÀY ĐẦU NĂM", "Ngày đầu năm, nhiều người muốn thay đổi thật lớn. Nhưng có một cách nhẹ nhàng hơn: mỗi ngày tốt hơn một chút.", None),
+  ("CHỈ 1%", "Giả sử mỗi ngày bạn tiến bộ chỉ 1%, nhỏ đến mức gần như không nhận ra.", "Giả sử mỗi ngày bạn tiến bộ chỉ một phần trăm, nhỏ đến mức gần như không nhận ra."),
+  ("GẤP 37 LẦN", "Tính theo kiểu lãi kép: 1,01 nhân với chính nó 365 lần ra khoảng 37,8.", "Tính theo kiểu lãi kép: một phẩy không một nhân với chính nó ba trăm sáu mươi lăm lần ra khoảng ba mươi bảy phẩy tám."),
+  ("CHIỀU NGƯỢC LẠI", "Còn nếu mỗi ngày kém đi 1%, sau một năm chỉ còn khoảng 0,03, gần như về không.", "Còn nếu mỗi ngày kém đi một phần trăm, sau một năm chỉ còn khoảng không phẩy không ba, gần như về không."),
+  ("Ý NGHĨA", "Con số chỉ là minh họa. Điều đáng nhớ là: thói quen nhỏ, lặp lại đều, cộng dồn thành khác biệt lớn.", None),
+  ("BẮT ĐẦU NHỎ", "Hôm nay, hãy chọn một việc thật nhỏ: đọc hai trang sách, đi bộ năm phút. Và làm lại vào ngày mai.", None),
+ ])
+
+add(id="dtv-s0101", ch="doi-co-gi-hay", kind="short", date="2027-01-01", time="07:30", slug="vi-sao-bap-rang-no",
+ hook="Vì sao hạt bắp\nnổ bung?",
+ ytitle="Hạt bắp nổ \"bụp\" là nhờ một giọt nước bên trong! 🍿 #shorts",
+ ydesc="Bên trong mỗi hạt bắp nổ có khoảng 14% nước. Khi nóng tới khoảng 180 độ C, nước hóa hơi, áp suất tăng gấp nhiều lần khí quyển, vỏ vỡ và tinh bột phồng ra thành bắp rang.\nNguồn tham khảo: Virot & Ponomarenko, Journal of the Royal Society Interface (2015); Byrd & Perona (2005).",
+ items=[
+  ("BỤP!", "Cho hạt bắp vào chảo nóng, vài phút sau nghe bụp bụp. Nhưng điều gì làm nó nổ?", None),
+  ("GIỌT NƯỚC", "Bên trong mỗi hạt có một ít nước, khoảng 14% khối lượng, nằm trong lớp tinh bột.", "Bên trong mỗi hạt có một ít nước, khoảng mười bốn phần trăm khối lượng, nằm trong lớp tinh bột."),
+  ("VỎ KÍN", "Vỏ hạt bắp nổ rất cứng và kín. Khi đun nóng, hơi nước bị nhốt lại bên trong.", None),
+  ("180 ĐỘ", "Khoảng 180 độ C, áp suất trong hạt lên gấp nhiều lần khí quyển, và vỏ vỡ tung.", "Khoảng một trăm tám mươi độ xê, áp suất trong hạt lên gấp nhiều lần khí quyển, và vỏ vỡ tung."),
+  ("TIẾNG BỤP", "Nghiên cứu năm 2015 cho thấy tiếng bụp đến từ hơi nước thoát ra, chứ không phải tiếng vỏ nứt.", "Nghiên cứu năm hai nghìn không trăm mười lăm cho thấy tiếng bụp đến từ hơi nước thoát ra, chứ không phải tiếng vỏ nứt."),
+  ("BẮP THƯỜNG?", "Vì vậy bắp thường khó nổ: vỏ mỏng, hơi nước thoát dần ra ngoài trước khi đủ áp suất.", None),
+ ])
+
+add(id="mct-s0101", ch="mot-chut-tri-thuc", kind="short", date="2027-01-01", time="08:00", slug="vi-sao-nam-moi-ngay-1-1",
+ hook="Vì sao năm mới\nlà ngày 1/1?",
+ ytitle="Vì sao năm mới bắt đầu ngày 1 tháng 1? Do người La Mã! 🎉 #shorts",
+ ydesc="Từ năm 153 trước Công nguyên, các quan chấp chính La Mã nhậm chức vào ngày 1 tháng 1. Lịch Julius năm 46 trước Công nguyên giữ mốc này. Tháng 1 (January) mang tên thần Janus, vị thần hai mặt của sự khởi đầu.\nNguồn tham khảo: Encyclopaedia Britannica; History.com.",
+ items=[
+  ("1 THÁNG 1", "Cả thế giới đếm ngược đón năm mới vào ngày 1 tháng 1. Nhưng vì sao lại là ngày này?", "Cả thế giới đếm ngược đón năm mới vào ngày một tháng một. Nhưng vì sao lại là ngày này?"),
+  ("LA MÃ", "Câu trả lời đến từ La Mã cổ đại. Lịch La Mã xưa từng bắt đầu năm vào tháng 3.", "Câu trả lời đến từ La Mã cổ đại. Lịch La Mã xưa từng bắt đầu năm vào tháng ba."),
+  ("NĂM 153 TCN", "Từ năm 153 trước Công nguyên, các quan chấp chính nhậm chức vào ngày 1 tháng 1.", "Từ năm một trăm năm mươi ba trước Công nguyên, các quan chấp chính nhậm chức vào ngày một tháng một."),
+  ("THẦN JANUS", "Tháng 1, tiếng Anh là January, mang tên thần Janus, vị thần hai mặt: một nhìn quá khứ, một nhìn tương lai.", "Tháng một, tiếng Anh là Gia nu a ri, mang tên thần Gia nút, vị thần hai mặt: một nhìn quá khứ, một nhìn tương lai."),
+  ("LỊCH JULIUS", "Năm 46 trước Công nguyên, Julius Caesar cải cách lịch và giữ ngày 1 tháng 1 làm đầu năm.", "Năm bốn mươi sáu trước Công nguyên, Giu li út Xê da cải cách lịch và giữ ngày một tháng một làm đầu năm."),
+  ("VIỆT NAM", "Còn ở Việt Nam, ta đón hai cái Tết: Tết Dương lịch hôm nay, và Tết Nguyên Đán theo âm lịch.", None),
+ ])
+
+add(id="mm-s0101", ch="mo-mang", kind="short", date="2027-01-01", time="09:00", slug="qua-cau-times-square",
+ hook="Vì sao thả quả cầu\nđón năm mới?",
+ ytitle="Quả cầu pha lê nặng hơn 5 tấn ở Times Square có nguồn gốc từ... tàu biển! ⏱️ #shorts",
+ ydesc="Quả cầu đêm giao thừa ở Times Square (New York) được thả lần đầu năm 1907. Ý tưởng bắt nguồn từ \"quả cầu thời gian\" ở Đài thiên văn Greenwich từ năm 1833, giúp tàu biển chỉnh đồng hồ.\nNguồn tham khảo: Times Square Alliance; Royal Museums Greenwich.",
+ items=[
+  ("10, 9, 8...", "Đêm giao thừa ở New York, hàng triệu người nhìn một quả cầu pha lê từ từ hạ xuống.", None),
+  ("NĂM 1907", "Quả cầu ở Times Square được thả lần đầu vào đêm 31 tháng 12 năm 1907.", "Quả cầu ở Tham Squê được thả lần đầu vào đêm ba mươi mốt tháng mười hai năm một nghìn chín trăm lẻ bảy."),
+  ("HƠN 5 TẤN", "Quả cầu ngày nay rộng khoảng 3,7 mét, nặng hơn 5 tấn, gắn 2.688 miếng pha lê.", "Quả cầu ngày nay rộng khoảng ba phẩy bảy mét, nặng hơn năm tấn, gắn hai nghìn sáu trăm tám mươi tám miếng pha lê."),
+  ("GREENWICH 1833", "Ý tưởng có từ năm 1833 ở Đài thiên văn Greenwich, nước Anh: một quả cầu thời gian trên nóc nhà.", "Ý tưởng có từ năm một nghìn tám trăm ba mươi ba ở Đài thiên văn Grin uých, nước Anh: một quả cầu thời gian trên nóc nhà."),
+  ("CHO TÀU BIỂN", "Đúng 1 giờ chiều mỗi ngày, quả cầu rơi xuống để thủy thủ trên sông nhìn thấy và chỉnh đồng hồ.", "Đúng một giờ chiều mỗi ngày, quả cầu rơi xuống để thủy thủ trên sông nhìn thấy và chỉnh đồng hồ."),
+  ("VẪN CÒN ĐÓ", "Quả cầu đỏ ở Greenwich ngày nay vẫn được thả mỗi ngày, gần 200 năm sau.", "Quả cầu đỏ ở Grin uých ngày nay vẫn được thả mỗi ngày, gần hai trăm năm sau."),
+ ])
+
 BY_ID = {v["id"]: v for v in V}
 # Ảnh thật cho từng cảnh (khóa ảnh trong media/kenh-moi/img, "_1" = ảnh chọn); phần tử đầu = thẻ tiêu đề
 
@@ -795,4 +847,17 @@ THUMB2.update({
  'dtv-s1231':('doi-co-gi-hay',dict(bg='fireworks-color_1',lines=['PHÁO HOA','LẤY MÀU','TỪ ĐÂU?'],hl=1,insets=['flame-test_1'],ring_inset=True,sticker='BẤT\nNGỜ')),
  'mct-s1231':('mot-chut-tri-thuc',dict(bg='julius-caesar_1',lines=['1 NĂM KHÔNG PHẢI','365 NGÀY!','VÌ SAO CÓ NĂM NHUẬN?'],hl=1,insets=['calendar2_1'],ring_inset=True,sticker='ÍT AI\nBIẾT')),
  'mm-s1231':('mo-mang',dict(bg='kiritimati_1',lines=['NƠI ĐẦU TIÊN','ĐÓN NĂM MỚI','SỚM HƠN VN 7 TIẾNG'],hl=1,insets=['fireworks_1'],ring_inset=True,sticker='BẠN\nĐOÁN?')),
+})
+
+IMGS.update({
+ "hd-s0101": ["new-year_2", "sunrise_1", "jogging_1", "calculator_1", "phone-notif_1", "notebook_1", "reading_1", "todo-list_1"],
+ "dtv-s0101": ["popcorn-kernel_1", "popcorn_2", "popcorn-kernel_2", "corn-cob_3", "popcorn_3", "popcorn-kernel_3", "corn-cob_2", "cinema_1"],
+ "mct-s0101": ["fireworks_2", "new-year_1", "roman-forum_1", "roman-forum_2", "calendar2_1", "julius-caesar_1", "red-envelope_1", "fireworks_1"],
+ "mm-s0101": ["times-square_3", "times-square_1", "times-square-ball_3", "times-square-ball_1", "royal-observatory_1", "greenwich-ball_2", "greenwich-ball_1", "times-square_3"],
+})
+THUMB2.update({
+ 'hd-s0101':('hieu-doi',dict(bg='jogging_1',lines=['MỖI NGÀY 1%','SAU 1 NĂM','GẤP 37 LẦN?'],hl=2,insets=['reading_1'],ring_inset=True,sticker='BẤT\nNGỜ')),
+ 'dtv-s0101':('doi-co-gi-hay',dict(bg='popcorn-kernel_2',lines=['HẠT BẮP NỔ','LÀ NHỜ','GIỌT NƯỚC?'],hl=2,insets=['popcorn_3'],ring_inset=True,sticker='ÍT AI\nBIẾT')),
+ 'mct-s0101':('mot-chut-tri-thuc',dict(bg='roman-forum_2',lines=['VÌ SAO NĂM MỚI','LÀ NGÀY 1/1?','DO NGƯỜI LA MÃ!'],hl=1,insets=['fireworks_1'],ring_inset=True,sticker='BẠN\nBIẾT?')),
+ 'mm-s0101':('mo-mang',dict(bg='times-square_3',lines=['QUẢ CẦU 5 TẤN','ĐÓN NĂM MỚI','GỐC TỪ TÀU BIỂN?'],hl=0,insets=['greenwich-ball_2'],ring_inset=True,sticker='SỐC')),
 })
