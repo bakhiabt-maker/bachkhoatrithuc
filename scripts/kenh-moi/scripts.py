@@ -714,6 +714,58 @@ add(id="mm-s0101", ch="mo-mang", kind="short", date="2027-01-01", time="09:00", 
   ("VẪN CÒN ĐÓ", "Quả cầu đỏ ở Greenwich ngày nay vẫn được thả mỗi ngày, gần 200 năm sau.", "Quả cầu đỏ ở Grin uých ngày nay vẫn được thả mỗi ngày, gần hai trăm năm sau."),
  ])
 
+add(id="hd-s0102", ch="hieu-doi", kind="short", date="2027-01-02", time="06:30", slug="uong-8-ly-nuoc-moi-ngay",
+ hook="Mỗi ngày phải uống\n8 ly nước?",
+ ytitle="Mỗi ngày phải uống đủ 8 ly nước? Sự thật không đơn giản vậy 💧 #shorts",
+ ydesc="Lời khuyên \"8 ly nước mỗi ngày\" không có cơ sở khoa học rõ ràng. Cơ quan An toàn Thực phẩm châu Âu (EFSA) khuyến nghị tổng lượng nước khoảng 2 lít/ngày cho nữ và 2,5 lít cho nam, tính cả nước từ thức ăn (khoảng 20–30%).\nNguồn tham khảo: EFSA (2010); Valtin, American Journal of Physiology (2002).",
+ items=[
+  ("8 LY NƯỚC", "Ai cũng từng nghe: mỗi ngày phải uống đủ 8 ly nước. Nhưng con số này từ đâu ra?", "Ai cũng từng nghe: mỗi ngày phải uống đủ tám ly nước. Nhưng con số này từ đâu ra?"),
+  ("KHÔNG RÕ GỐC", "Một bài tổng quan năm 2002 không tìm thấy nghiên cứu khoa học nào ủng hộ đúng con số 8 ly.", "Một bài tổng quan năm hai nghìn không trăm lẻ hai không tìm thấy nghiên cứu khoa học nào ủng hộ đúng con số tám ly."),
+  ("TÍNH CẢ THỨC ĂN", "Thực tế, khoảng 20 đến 30% lượng nước ta cần đến từ thức ăn: canh, rau, trái cây.", "Thực tế, khoảng hai mươi đến ba mươi phần trăm lượng nước ta cần đến từ thức ăn: canh, rau, trái cây."),
+  ("BAO NHIÊU LÀ ĐỦ", "Châu Âu khuyến nghị tổng khoảng 2 lít mỗi ngày cho nữ, 2,5 lít cho nam, kể cả nước trong món ăn.", "Châu Âu khuyến nghị tổng khoảng hai lít mỗi ngày cho nữ, hai lít rưỡi cho nam, kể cả nước trong món ăn."),
+  ("TÙY NGƯỜI", "Trời nóng, vận động nhiều hay đang cho con bú thì cần uống nhiều hơn.", None),
+  ("MẸO ĐƠN GIẢN", "Mẹo dễ nhớ: khát thì uống, và nhìn màu nước tiểu. Vàng nhạt là ổn, vàng sậm là nên uống thêm.", None),
+ ])
+
+add(id="dtv-s0102", ch="doi-co-gi-hay", kind="short", date="2027-01-02", time="07:30", slug="nhin-nang-bi-hat-hoi",
+ hook="Nhìn nắng là\nhắt hơi?",
+ ytitle="Cứ nhìn ra nắng là hắt xì? Bạn có thể thuộc nhóm 1/4 dân số này! 🤧 #shorts",
+ ydesc="Phản xạ hắt hơi khi gặp ánh sáng mạnh (photic sneeze reflex) gặp ở khoảng 18–35% số người và có tính di truyền. Giả thuyết phổ biến: tín hiệu từ dây thần kinh thị giác \"lan\" sang dây thần kinh sinh ba gây hắt hơi.\nNguồn tham khảo: MedlinePlus Genetics (NIH); Breitenbach et al. (1993).",
+ items=[
+  ("HẮT XÌ!", "Bước ra nắng, chói mắt, và hắt xì một cái. Bạn có bị vậy không?", None),
+  ("KHÔNG HIẾM", "Hiện tượng này có thật, gọi là phản xạ hắt hơi do ánh sáng. Khoảng 18 đến 35% người có nó.", "Hiện tượng này có thật, gọi là phản xạ hắt hơi do ánh sáng. Khoảng mười tám đến ba mươi lăm phần trăm người có nó."),
+  ("DI TRUYỀN", "Nó thường di truyền trong gia đình: bố mẹ bị thì con cũng dễ bị.", None),
+  ("NHẦM DÂY", "Giả thuyết phổ biến: tín hiệu ánh sáng từ mắt lan nhầm sang dây thần kinh điều khiển cảm giác ở mũi.", None),
+  ("ARISTOTLE", "Từ hơn 2.000 năm trước, Aristotle đã thắc mắc vì sao hơi nóng của mặt trời làm người ta hắt hơi.", "Từ hơn hai nghìn năm trước, A ri xtốt đã thắc mắc vì sao hơi nóng của mặt trời làm người ta hắt hơi."),
+  ("VÔ HẠI", "Phản xạ này vô hại. Chỉ cần cẩn thận khi lái xe ra khỏi hầm, đeo kính râm sẽ đỡ hơn.", None),
+ ])
+
+add(id="mct-s0102", ch="mot-chut-tri-thuc", kind="short", date="2027-01-02", time="08:00", slug="vi-sao-co-thuy-trieu",
+ hook="Vì sao nước biển\nlên xuống mỗi ngày?",
+ ytitle="Mặt Trăng kéo cả đại dương: vì sao mỗi ngày có 2 lần nước lớn? 🌊 #shorts",
+ ydesc="Thủy triều sinh ra chủ yếu do lực hấp dẫn của Mặt Trăng, phần nhỏ hơn do Mặt Trời. Trái Đất có hai chỗ nước phình ra ở hai phía đối diện, nên nhiều nơi có hai lần nước lớn mỗi khoảng 24 giờ 50 phút.\nNguồn tham khảo: NOAA Ocean Service; NASA Science.",
+ items=[
+  ("NƯỚC LỚN, NƯỚC RÒNG", "Ra biển, sáng thấy nước ngập bãi, chiều nước rút xa. Ai đã kéo cả đại dương như vậy?", None),
+  ("MẶT TRĂNG", "Thủ phạm chính là Mặt Trăng. Lực hấp dẫn của nó kéo nước biển phồng lên về phía nó.", None),
+  ("HAI BÊN PHÌNH", "Lạ hơn, phía bên kia Trái Đất nước cũng phình ra. Vì vậy có hai chỗ nước lớn cùng lúc.", None),
+  ("HAI LẦN MỖI NGÀY", "Trái Đất xoay qua hai chỗ phình đó, nên nhiều nơi có hai lần nước lớn trong khoảng 24 giờ 50 phút.", "Trái Đất xoay qua hai chỗ phình đó, nên nhiều nơi có hai lần nước lớn trong khoảng hai mươi tư giờ năm mươi phút."),
+  ("MẶT TRỜI GÓP SỨC", "Mặt Trời cũng kéo, nhưng yếu hơn. Khi trăng tròn hoặc không trăng, hai lực cộng lại thành triều cường.", None),
+  ("VIỆT NAM", "Ở Việt Nam, có nơi mỗi ngày chỉ một lần nước lớn, như vùng biển Hòn Dáu, Hải Phòng.", "Ở Việt Nam, có nơi mỗi ngày chỉ một lần nước lớn, như vùng biển Hòn Dáu, Hải Phòng."),
+ ])
+
+add(id="mm-s0102", ch="mo-mang", kind="short", date="2027-01-02", time="09:00", slug="cau-cong-vang-mau-cam",
+ hook="Cầu Cổng Vàng\nsao lại màu cam?",
+ ytitle="Cầu Cổng Vàng không màu vàng, suýt bị sơn sọc đen vàng! 🌉 #shorts",
+ ydesc="Cầu Cổng Vàng (San Francisco, khánh thành 1937) sơn màu \"International Orange\" do kiến trúc sư Irving Morrow chọn để hợp cảnh và dễ thấy trong sương mù. Hải quân Mỹ từng đề nghị sơn sọc đen vàng. Tên \"Cổng Vàng\" là tên eo biển.\nNguồn tham khảo: Golden Gate Bridge, Highway and Transportation District.",
+ items=[
+  ("CỔNG VÀNG?", "Cây cầu nổi tiếng nhất San Francisco tên là Cầu Cổng Vàng, nhưng nó lại màu cam đỏ.", "Cây cầu nổi tiếng nhất Xan Phran xít cô tên là Cầu Cổng Vàng, nhưng nó lại màu cam đỏ."),
+  ("TÊN EO BIỂN", "Thật ra Cổng Vàng là tên eo biển nơi cầu bắc qua, có từ trước khi xây cầu.", None),
+  ("NĂM 1937", "Cầu khánh thành năm 1937, nhịp chính dài 1.280 mét, từng là cầu treo dài nhất thế giới.", "Cầu khánh thành năm một nghìn chín trăm ba mươi bảy, nhịp chính dài một nghìn hai trăm tám mươi mét, từng là cầu treo dài nhất thế giới."),
+  ("SUÝT SỌC VẰN", "Hải quân Mỹ từng muốn sơn cầu sọc đen vàng cho tàu dễ thấy.", None),
+  ("MÀU CAM QUỐC TẾ", "Kiến trúc sư Irving Morrow chọn màu cam quốc tế: hợp với đồi núi và nổi bật trong sương mù.", "Kiến trúc sư Ơ vinh Mo rô chọn màu cam quốc tế: hợp với đồi núi và nổi bật trong sương mù."),
+  ("SƠN MÃI", "Ngày nay, một đội thợ vẫn sơn dặm cây cầu quanh năm để chống gỉ vì gió biển.", None),
+ ])
+
 BY_ID = {v["id"]: v for v in V}
 # Ảnh thật cho từng cảnh (khóa ảnh trong media/kenh-moi/img, "_1" = ảnh chọn); phần tử đầu = thẻ tiêu đề
 
@@ -860,4 +912,17 @@ THUMB2.update({
  'dtv-s0101':('doi-co-gi-hay',dict(bg='popcorn-kernel_2',lines=['HẠT BẮP NỔ','LÀ NHỜ','GIỌT NƯỚC?'],hl=2,insets=['popcorn_3'],ring_inset=True,sticker='ÍT AI\nBIẾT')),
  'mct-s0101':('mot-chut-tri-thuc',dict(bg='roman-forum_2',lines=['VÌ SAO NĂM MỚI','LÀ NGÀY 1/1?','DO NGƯỜI LA MÃ!'],hl=1,insets=['fireworks_1'],ring_inset=True,sticker='BẠN\nBIẾT?')),
  'mm-s0101':('mo-mang',dict(bg='times-square_3',lines=['QUẢ CẦU 5 TẤN','ĐÓN NĂM MỚI','GỐC TỪ TÀU BIỂN?'],hl=0,insets=['greenwich-ball_2'],ring_inset=True,sticker='SỐC')),
+})
+
+IMGS.update({
+ "hd-s0102": ["glass-water_2", "glass-water_1", "drinking-water_2", "watermelon_1", "glass-water_3", "jogging_1", "drinking-water_1", "watermelon_3"],
+ "dtv-s0102": ["sneeze_1", "sunlight_1", "sneeze_1", "b-family_1", "human-eye_1", "sunrise_1", "window-view_1", "sunlight_1"],
+ "mct-s0102": ["tide-low_2", "sunlight_3", "sunset_2", "ocean_1", "tide-low_3", "sunset_1", "ocean_1", "tide-low_2"],
+ "mm-s0102": ["golden-gate-fog_2", "golden-gate-fog_1", "golden-gate-build_3", "golden-gate-build_1", "golden-gate-build_2", "golden-gate-fog_3", "golden-gate-fog_1", "golden-gate-fog_2"],
+})
+THUMB2.update({
+ 'hd-s0102':('hieu-doi',dict(bg='drinking-water_2',lines=['NGÀY NÀO CŨNG','PHẢI 8 LY NƯỚC?','SỰ THẬT LÀ...'],hl=1,insets=['watermelon_3'],ring_inset=True,sticker='SAI\nRỒI?')),
+ 'dtv-s0102':('doi-co-gi-hay',dict(bg='sneeze_1',lines=['NHÌN NẮNG','LÀ HẮT XÌ?','1/4 DÂN SỐ BỊ'],hl=1,insets=['sunlight_1'],ring_inset=True,sticker='BẠN\nCÓ?')),
+ 'mct-s0102':('mot-chut-tri-thuc',dict(bg='tide-low_2',lines=['AI KÉO CẢ','ĐẠI DƯƠNG','MỖI NGÀY?'],hl=1,insets=['sunlight_3'],ring_inset=True,sticker='BÍ\nẨN')),
+ 'mm-s0102':('mo-mang',dict(bg='golden-gate-fog_2',lines=['CẦU CỔNG VÀNG','SAO LẠI','MÀU CAM?'],hl=0,insets=['golden-gate-build_2'],ring_inset=True,sticker='VÌ\nSAO?')),
 })
