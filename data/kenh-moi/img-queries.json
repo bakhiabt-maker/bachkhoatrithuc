@@ -878,5 +878,49 @@
  "royal-observatory": [
   "Royal Observatory Greenwich",
   "Flamsteed House"
+ ],
+ "glass-water": [
+  "glass of water",
+  "drinking glass water"
+ ],
+ "drinking-water": [
+  "drinking water",
+  "woman drinking water"
+ ],
+ "watermelon": [
+  "watermelon slice",
+  "watermelon"
+ ],
+ "sneeze": [
+  "sneeze",
+  "sneezing"
+ ],
+ "sunlight": [
+  "sunlight through clouds",
+  "sun rays"
+ ],
+ "tide-low": [
+  "low tide",
+  "low tide boats"
+ ],
+ "tide-high": [
+  "high tide",
+  "Mont Saint-Michel tide"
+ ],
+ "moon": [
+  "full moon",
+  "Moon"
+ ],
+ "golden-gate": [
+  "Golden Gate Bridge",
+  "Golden Gate Bridge sunset"
+ ],
+ "golden-gate-build": [
+  "Golden Gate Bridge construction",
+  "Golden Gate Bridge 1936"
+ ],
+ "golden-gate-fog": [
+  "Golden Gate Bridge fog",
+  "Golden Gate fog"
  ]
 }
