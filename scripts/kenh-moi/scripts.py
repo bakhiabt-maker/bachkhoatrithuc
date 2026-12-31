@@ -766,6 +766,58 @@ add(id="mm-s0102", ch="mo-mang", kind="short", date="2027-01-02", time="09:00", 
   ("SƠN MÃI", "Ngày nay, một đội thợ vẫn sơn dặm cây cầu quanh năm để chống gỉ vì gió biển.", None),
  ])
 
+add(id="hd-s0103", ch="hieu-doi", kind="short", date="2027-01-03", time="06:30", slug="hoc-bang-tu-kiem-tra",
+ hook="Đọc đi đọc lại\nvẫn quên?",
+ ytitle="Đọc đi đọc lại vẫn quên? Mẹo học nhớ lâu gấp đôi mà ít ai làm 🧠 #shorts",
+ ydesc="\"Hiệu ứng kiểm tra\" (testing effect): tự nhớ lại kiến thức giúp nhớ lâu hơn nhiều so với đọc lại. Trong thí nghiệm của Roediger và Karpicke, nhóm tự kiểm tra nhớ khoảng 61% sau một tuần, nhóm chỉ đọc lại nhớ khoảng 40%.\nNguồn tham khảo: Roediger & Karpicke, Psychological Science (2006).",
+ items=[
+  ("ĐỌC LẠI 5 LẦN", "Bạn đọc bài 5 lần, thấy quen hết rồi. Vậy mà vào thi lại quên sạch. Vì sao?", "Bạn đọc bài năm lần, thấy quen hết rồi. Vậy mà vào thi lại quên sạch. Vì sao?"),
+  ("QUEN KHÁC NHỚ", "Đọc lại tạo cảm giác quen mắt, nhưng quen không có nghĩa là nhớ được.", None),
+  ("THÍ NGHIỆM 2006", "Hai nhà tâm lý học cho sinh viên học cùng một bài: nhóm đọc lại, nhóm tự kiểm tra.", "Hai nhà tâm lý học cho sinh viên học cùng một bài: nhóm đọc lại, nhóm tự kiểm tra."),
+  ("61% SO VỚI 40%", "Một tuần sau, nhóm tự kiểm tra nhớ khoảng 61%, nhóm đọc lại chỉ khoảng 40%.", "Một tuần sau, nhóm tự kiểm tra nhớ khoảng sáu mươi mốt phần trăm, nhóm đọc lại chỉ khoảng bốn mươi phần trăm."),
+  ("CÁCH LÀM", "Đọc xong, gấp sách lại, tự hỏi: mình vừa học được gì? Viết ra hoặc nói to.", None),
+  ("THẺ GHI NHỚ", "Hoặc làm thẻ: mặt trước câu hỏi, mặt sau đáp án. Nhớ khó một chút mới là học thật.", None),
+ ])
+
+add(id="dtv-s0103", ch="doi-co-gi-hay", kind="short", date="2027-01-03", time="07:30", slug="vi-sao-kien-di-thanh-hang",
+ hook="Vì sao kiến\nđi thành hàng?",
+ ytitle="Kiến không có bản đồ mà vẫn đi thẳng hàng tới đồ ăn? Bí mật nằm ở mùi 🐜 #shorts",
+ ydesc="Nhiều loài kiến đánh dấu đường đi bằng pheromone (chất hóa học có mùi). Kiến tìm thấy thức ăn để lại vệt mùi khi về tổ, các con khác lần theo và làm vệt đậm hơn, nên hàng kiến hình thành. Vệt mùi bay hơi dần, đường ngắn được tăng cường nhanh hơn.\nNguồn tham khảo: Hölldobler & Wilson, The Ants (1990); Goss et al. (1989).",
+ items=[
+  ("HÀNG DÀI", "Rơi một mẩu bánh, vài phút sau đã có cả hàng kiến nối đuôi nhau. Ai chỉ đường cho chúng?", None),
+  ("CON TRINH SÁT", "Đầu tiên, một con kiến đi lang thang tìm thức ăn. Khi thấy mồi, nó quay về tổ.", None),
+  ("VỆT MÙI", "Trên đường về, nó để lại một vệt chất có mùi gọi là pheromone, như vẽ một con đường vô hình.", "Trên đường về, nó để lại một vệt chất có mùi gọi là phê rô môn, như vẽ một con đường vô hình."),
+  ("CÀNG ĐI CÀNG ĐẬM", "Các con khác lần theo mùi, lấy mồi rồi cũng để lại mùi. Vệt càng đậm thì càng nhiều kiến theo.", None),
+  ("ĐƯỜNG NGẮN THẮNG", "Mùi bay hơi dần. Đường ngắn được đi lại nhanh hơn nên mùi đậm hơn, cả đàn tự chọn đường ngắn.", None),
+  ("MẸO NHỎ", "Lau sạch vệt kiến bằng nước xà phòng sẽ xóa mùi, làm cả hàng bị lạc đường.", None),
+ ])
+
+add(id="mct-s0103", ch="mot-chut-tri-thuc", kind="short", date="2027-01-03", time="08:00", slug="vi-sao-bang-noi",
+ hook="Đá là nước đặc,\nsao lại nổi?",
+ ytitle="Đá cũng là nước, sao lại nổi trên nước? Nếu đá chìm, cá đã chết hết 🧊 #shorts",
+ ydesc="Khi đóng băng, các phân tử nước xếp thành mạng tinh thể có nhiều khoảng trống nhờ liên kết hydro, nên băng nhẹ hơn nước lỏng khoảng 9% và nổi. Nhờ vậy hồ đóng băng từ mặt xuống, lớp băng giữ ấm cho nước bên dưới.\nNguồn tham khảo: USGS Water Science School; Encyclopaedia Britannica.",
+ items=[
+  ("ĐÁ NỔI", "Thả viên đá vào ly nước, nó nổi lên. Nhưng đá cũng chỉ là nước, sao lại nhẹ hơn nước?", None),
+  ("HẦU HẾT CHÌM", "Với đa số chất, dạng rắn nặng hơn dạng lỏng nên sẽ chìm. Nước là ngoại lệ hiếm hoi.", None),
+  ("XẾP CÓ KHE HỞ", "Khi đông lại, các phân tử nước nắm tay nhau thành mạng lưới lục giác, chừa nhiều khoảng trống.", None),
+  ("NHẸ HƠN 9%", "Vì vậy băng nhẹ hơn nước lỏng khoảng 9%, và khoảng chín phần mười tảng băng nằm dưới mặt nước.", "Vì vậy băng nhẹ hơn nước lỏng khoảng chín phần trăm, và khoảng chín phần mười tảng băng nằm dưới mặt nước."),
+  ("CỨU SỰ SỐNG", "Hồ đóng băng từ mặt xuống. Lớp băng như tấm chăn, giữ nước bên dưới không đông cứng.", None),
+  ("NẾU BĂNG CHÌM", "Nếu băng chìm, hồ sẽ đông từ đáy lên, cá và nhiều sinh vật khó sống sót qua mùa đông.", None),
+ ])
+
+add(id="mm-s0103", ch="mo-mang", kind="short", date="2027-01-03", time="09:00", slug="tuong-nu-than-tu-do-mau-xanh",
+ hook="Tượng Nữ thần\nTự do từng màu nâu?",
+ ytitle="Tượng Nữ thần Tự do từng sáng bóng màu đồng, vì sao giờ lại xanh lá? 🗽 #shorts",
+ ydesc="Tượng Nữ thần Tự do (New York, khánh thành 1886) làm bằng các tấm đồng dày khoảng 2,4 mm, ban đầu màu nâu đồng. Đồng phản ứng với không khí và hơi nước biển, tạo lớp gỉ xanh (patina) khoảng 20–30 năm. Lớp gỉ này lại bảo vệ đồng bên dưới.\nNguồn tham khảo: National Park Service (Statue of Liberty); American Chemical Society.",
+ items=[
+  ("MÀU XANH", "Ai cũng nhớ Tượng Nữ thần Tự do màu xanh lá. Nhưng khi mới dựng, tượng có màu nâu đồng sáng bóng.", None),
+  ("QUÀ CỦA PHÁP", "Tượng là quà của nước Pháp, khánh thành ở New York năm 1886.", "Tượng là quà của nước Pháp, khánh thành ở Niu Oóc năm một nghìn tám trăm tám mươi sáu."),
+  ("VỎ ĐỒNG MỎNG", "Lớp vỏ làm bằng tấm đồng chỉ dày khoảng 2,4 mm, mỏng cỡ hai đồng xu chồng lên nhau.", "Lớp vỏ làm bằng tấm đồng chỉ dày khoảng hai phẩy bốn mi li mét, mỏng cỡ hai đồng xu chồng lên nhau."),
+  ("GỈ XANH", "Đồng gặp không khí và hơi muối biển thì dần phủ một lớp gỉ màu xanh lục.", None),
+  ("20 ĐẾN 30 NĂM", "Phải mất khoảng 20 đến 30 năm, tượng mới chuyển hẳn sang màu xanh như ngày nay.", "Phải mất khoảng hai mươi đến ba mươi năm, tượng mới chuyển hẳn sang màu xanh như ngày nay."),
+  ("GỈ BẢO VỆ", "Từng có ý định sơn lại tượng, nhưng lớp gỉ xanh này lại giúp bảo vệ đồng bên dưới, nên được giữ nguyên.", None),
+ ])
+
 BY_ID = {v["id"]: v for v in V}
 # Ảnh thật cho từng cảnh (khóa ảnh trong media/kenh-moi/img, "_1" = ảnh chọn); phần tử đầu = thẻ tiêu đề
 
@@ -925,4 +977,17 @@ THUMB2.update({
  'dtv-s0102':('doi-co-gi-hay',dict(bg='sneeze_1',lines=['NHÌN NẮNG','LÀ HẮT XÌ?','1/4 DÂN SỐ BỊ'],hl=1,insets=['sunlight_1'],ring_inset=True,sticker='BẠN\nCÓ?')),
  'mct-s0102':('mot-chut-tri-thuc',dict(bg='tide-low_2',lines=['AI KÉO CẢ','ĐẠI DƯƠNG','MỖI NGÀY?'],hl=1,insets=['sunlight_3'],ring_inset=True,sticker='BÍ\nẨN')),
  'mm-s0102':('mo-mang',dict(bg='golden-gate-fog_2',lines=['CẦU CỔNG VÀNG','SAO LẠI','MÀU CAM?'],hl=0,insets=['golden-gate-build_2'],ring_inset=True,sticker='VÌ\nSAO?')),
+})
+
+IMGS.update({
+ "hd-s0103": ["student-study_2", "reading_1", "thinking_1", "student-study_1", "library_2", "notebook_1", "student-study_3", "library_1"],
+ "dtv-s0103": ["ant-food_3", "ant-food_2", "ant_3", "ant-food_2", "ant-food_1", "ant_2", "ant_1", "ant-food_3"],
+ "mct-s0103": ["ice-cubes_2", "glass-water_1", "ice-cubes_2", "frozen-lake_1", "iceberg_1", "frozen-lake_1", "ocean_1", "iceberg_2"],
+ "mm-s0103": ["statue-liberty_1", "statue-liberty_3", "liberty-build_3", "liberty-copper_2", "statue-liberty_2", "liberty-build_1", "statue-liberty_1", "statue-liberty_3"],
+})
+THUMB2.update({
+ 'hd-s0103':('hieu-doi',dict(bg='library_1',lines=['ĐỌC 5 LẦN','VẪN QUÊN?','MẸO NHỚ GẤP ĐÔI'],hl=1,insets=['notebook_1'],ring_inset=True,sticker='MẸO\nHAY')),
+ 'dtv-s0103':('doi-co-gi-hay',dict(bg='ant-food_3',lines=['KIẾN KHÔNG BẢN ĐỒ','MÀ VẪN','ĐI THẲNG HÀNG?'],hl=2,insets=['ant-food_2'],ring_inset=True,sticker='BÍ\nMẬT')),
+ 'mct-s0103':('mot-chut-tri-thuc',dict(bg='iceberg_1',lines=['ĐÁ CŨNG LÀ NƯỚC','SAO LẠI NỔI?','NẾU CHÌM THÌ...'],hl=1,insets=['ice-cubes_2'],ring_inset=True,sticker='ÍT AI\nBIẾT')),
+ 'mm-s0103':('mo-mang',dict(bg='statue-liberty_1',lines=['TƯỢNG NỮ THẦN','TỪNG MÀU NÂU?','VÌ SAO GIỜ XANH'],hl=1,insets=['liberty-copper_2'],ring_inset=True,sticker='SỐC')),
 })
