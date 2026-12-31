@@ -922,5 +922,53 @@
  "golden-gate-fog": [
   "Golden Gate Bridge fog",
   "Golden Gate fog"
+ ],
+ "flashcards": [
+  "flashcards",
+  "flash cards study"
+ ],
+ "student-study": [
+  "student studying",
+  "students library"
+ ],
+ "library": [
+  "library reading room",
+  "library"
+ ],
+ "ant-trail": [
+  "ant trail",
+  "ants column"
+ ],
+ "ant": [
+  "ant macro",
+  "ant"
+ ],
+ "ant-food": [
+  "ants carrying food",
+  "ants food"
+ ],
+ "ice-cubes": [
+  "ice cubes",
+  "ice cube"
+ ],
+ "frozen-lake": [
+  "frozen lake",
+  "frozen lake winter"
+ ],
+ "ice-glass": [
+  "ice in glass",
+  "iced water glass"
+ ],
+ "statue-liberty": [
+  "Statue of Liberty",
+  "Statue of Liberty New York"
+ ],
+ "liberty-build": [
+  "Statue of Liberty construction",
+  "Statue of Liberty Paris 1884"
+ ],
+ "liberty-copper": [
+  "Statue of Liberty face",
+  "Statue of Liberty torch"
  ]
 }
