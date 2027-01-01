@@ -5115,5 +5115,68 @@
   "license": "CC BY-SA 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Andes_mountains_(Huamachuco).jpg",
   "q": "Andes mountains Peru"
+ },
+ "tomato_1": {
+  "title": "File:Tomato je.jpg",
+  "artist": "Softeis",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
+  "q": "Tomato"
+ },
+ "tomato_2": {
+  "title": "File:Organic home-grown tomatoes - unripe to ripe.jpg",
+  "artist": "Michal Klajban",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Organic_home-grown_tomatoes_-_unripe_to_ripe.jpg",
+  "q": "Tomato"
+ },
+ "tomato_3": {
+  "title": "File:Tomato plant 2026 G2.jpg",
+  "artist": "George Chernilevsky",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tomato_plant_2026_G2.jpg",
+  "q": "Tomato"
+ },
+ "cat-purr_1": {
+  "title": "File:Cat playing with a lizard.jpg",
+  "artist": "Basile Morin",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cat_playing_with_a_lizard.jpg",
+  "q": "Cat petting"
+ },
+ "cat-purr_2": {
+  "title": "File:Tabby cat with blue eyes-3336579.jpg",
+  "artist": "AdinaVoicu",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tabby_cat_with_blue_eyes-3336579.jpg",
+  "q": "Cat petting"
+ },
+ "cat-purr_3": {
+  "title": "File:Cat petted.jpg",
+  "artist": "Josephguy15 2.0",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cat_petted.jpg",
+  "q": "Cat petting"
+ },
+ "machu-picchu_1": {
+  "title": "File:Machu Picchu, Perú, 2015-07-30, DD 47.JPG",
+  "artist": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_47.JPG",
+  "q": "Machu Picchu Peru"
+ },
+ "machu-picchu_2": {
+  "title": "File:Peru Machu Picchu Sunrise.jpg",
+  "artist": "Allard Schmidt (The Netherlands)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Peru_Machu_Picchu_Sunrise.jpg",
+  "q": "Machu Picchu Peru"
+ },
+ "machu-picchu_3": {
+  "title": "File:Machu Picchu, Perú, 2015-07-30, DD 60.JPG",
+  "artist": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_60.JPG",
+  "q": "Machu Picchu Peru"
  }
 }
