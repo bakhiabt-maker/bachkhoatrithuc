@@ -970,5 +970,33 @@
  "liberty-copper": [
   "Statue of Liberty face",
   "Statue of Liberty torch"
+ ],
+ "kitchen-timer": [
+  "Kitchen timer",
+  "Egg timer"
+ ],
+ "tomato": [
+  "Tomato",
+  "Tomatoes"
+ ],
+ "cat-purr": [
+  "Cat lap",
+  "Cat being petted"
+ ],
+ "kitten": [
+  "Kitten",
+  "Mother cat kittens"
+ ],
+ "machu-picchu": [
+  "Machu Picchu",
+  "Machu Picchu panorama"
+ ],
+ "inca-wall": [
+  "Inca wall",
+  "Inca stonework Cusco"
+ ],
+ "andes": [
+  "Andes mountains Peru",
+  "Urubamba valley"
  ]
 }
