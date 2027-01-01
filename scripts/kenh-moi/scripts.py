@@ -818,6 +818,58 @@ add(id="mm-s0103", ch="mo-mang", kind="short", date="2027-01-03", time="09:00", 
   ("GỈ BẢO VỆ", "Từng có ý định sơn lại tượng, nhưng lớp gỉ xanh này lại giúp bảo vệ đồng bên dưới, nên được giữ nguyên.", None),
  ])
 
+add(id="hd-s0104", ch="hieu-doi", kind="short", date="2027-01-04", time="06:30", slug="phuong-phap-pomodoro",
+ hook="Ngồi cả ngày\nmà chẳng xong việc?",
+ ytitle="Ngồi cả ngày mà chẳng xong việc? Bí quyết 25 phút mang tên quả cà chua 🍅 #shorts",
+ ydesc="Phương pháp Pomodoro do Francesco Cirillo nghĩ ra cuối thập niên 1980: làm tập trung 25 phút, nghỉ 5 phút, sau 4 lượt thì nghỉ dài 15–30 phút. Tên gọi lấy từ chiếc đồng hồ hẹn giờ hình quả cà chua (pomodoro trong tiếng Ý).\nNguồn tham khảo: Francesco Cirillo, The Pomodoro Technique.",
+ items=[
+  ("NGỒI CẢ NGÀY", "Ngồi vào bàn từ sáng, lướt điện thoại, trả lời tin nhắn... tối nhìn lại chẳng xong việc gì.", None),
+  ("QUẢ CÀ CHUA", "Cuối những năm 1980, sinh viên Ý Francesco Cirillo dùng một đồng hồ hẹn giờ hình quả cà chua để học.", "Cuối những năm một nghìn chín trăm tám mươi, sinh viên Ý Phran xét cô Chi rí lô dùng một đồng hồ hẹn giờ hình quả cà chua để học."),
+  ("25 PHÚT", "Cách làm: hẹn giờ 25 phút, chỉ làm đúng một việc, không điện thoại, không xen ngang.", "Cách làm: hẹn giờ hai mươi lăm phút, chỉ làm đúng một việc, không điện thoại, không xen ngang."),
+  ("NGHỈ 5 PHÚT", "Chuông reo thì nghỉ 5 phút: đứng dậy, uống nước, nhìn ra xa.", "Chuông reo thì nghỉ năm phút: đứng dậy, uống nước, nhìn ra xa."),
+  ("SAU 4 LƯỢT", "Làm đủ 4 lượt như vậy thì nghỉ dài hơn, khoảng 15 đến 30 phút.", "Làm đủ bốn lượt như vậy thì nghỉ dài hơn, khoảng mười lăm đến ba mươi phút."),
+  ("VÌ SAO HIỆU QUẢ", "25 phút đủ ngắn để bắt đầu không ngại, và quãng nghỉ giúp đầu óc không bị đuối.", "Hai mươi lăm phút đủ ngắn để bắt đầu không ngại, và quãng nghỉ giúp đầu óc không bị đuối."),
+ ])
+
+add(id="dtv-s0104", ch="doi-co-gi-hay", kind="short", date="2027-01-04", time="07:30", slug="vi-sao-meo-keu-gu-gu",
+ hook="Mèo kêu gừ gừ\nlà đang vui?",
+ ytitle="Mèo kêu gừ gừ chưa chắc là đang vui! Sự thật ít người biết 🐱 #shorts",
+ ydesc="Tiếng gừ gừ của mèo được tạo ra khi các cơ thanh quản co giãn rất nhanh lúc mèo hít vào và thở ra, tần số khoảng 25–150 Hz. Mèo gừ gừ khi thoải mái, nhưng cũng khi đói, căng thẳng, bị đau hay sắp sinh. Mèo con biết gừ gừ từ vài ngày tuổi để báo hiệu với mẹ.\nNguồn tham khảo: Smithsonian Magazine; Remmers & Gautier (1972); McComb et al., Current Biology (2009).",
+ items=[
+  ("GỪ GỪ", "Vuốt ve con mèo, nó nằm im kêu gừ gừ. Ai cũng nghĩ mèo đang rất vui. Chưa chắc đâu!", None),
+  ("TIẾNG TỪ ĐÂU", "Tiếng gừ gừ đến từ cơ thanh quản co giãn rất nhanh, cả khi mèo hít vào lẫn thở ra.", None),
+  ("KHÔNG CHỈ KHI VUI", "Mèo còn gừ gừ khi đói, khi căng thẳng, khi bị đau, thậm chí lúc sắp sinh con.", None),
+  ("MÈO CON", "Mèo con mới vài ngày tuổi đã biết gừ gừ, để báo cho mẹ biết: con vẫn ổn, con đang bú.", None),
+  ("GỪ GỪ ĐÒI ĂN", "Có kiểu gừ gừ lẫn tiếng kêu cao, nghe khó chịu như tiếng em bé khóc. Đó là mèo đang đòi ăn.", None),
+  ("CÁCH PHÂN BIỆT", "Muốn biết mèo vui hay không, hãy nhìn thêm: mắt lim dim, thân thả lỏng là mèo đang thoải mái.", None),
+ ])
+
+add(id="mct-s0104", ch="mot-chut-tri-thuc", kind="short", date="2027-01-04", time="08:00", slug="dem-giay-biet-set-xa",
+ hook="Đếm giây là biết\nsét cách bao xa",
+ ytitle="Thấy chớp, đếm đến mấy thì nghe sấm? Mẹo biết sét đánh cách bạn bao xa ⚡ #shorts",
+ ydesc="Ánh sáng đi gần như tức thì, còn âm thanh trong không khí chỉ đi khoảng 343 m mỗi giây, tức khoảng 3 giây cho mỗi km. Đếm số giây từ lúc thấy chớp đến lúc nghe sấm rồi chia 3 là ra khoảng cách (km). Nếu dưới 30 giây, hãy vào nơi trú ẩn an toàn.\nNguồn tham khảo: NOAA National Weather Service.",
+ items=[
+  ("CHỚP RỒI MỚI SẤM", "Trời giông, bạn luôn thấy tia chớp trước, vài giây sau mới nghe tiếng sấm. Vì sao vậy?", None),
+  ("CÙNG MỘT LÚC", "Thật ra chớp và sấm sinh ra cùng lúc. Sấm là tiếng không khí giãn nở đột ngột vì bị sét đốt nóng.", None),
+  ("ÁNH SÁNG NHANH HƠN", "Ánh sáng đến mắt bạn gần như ngay lập tức, còn âm thanh chỉ đi khoảng 343 m mỗi giây.", "Ánh sáng đến mắt bạn gần như ngay lập tức, còn âm thanh chỉ đi khoảng ba trăm bốn mươi ba mét mỗi giây."),
+  ("CHIA CHO 3", "Vậy cứ khoảng 3 giây là 1 km. Đếm số giây giữa chớp và sấm, chia cho 3.", "Vậy cứ khoảng ba giây là một ki lô mét. Đếm số giây giữa chớp và sấm, chia cho ba."),
+  ("VÍ DỤ", "Đếm được 9 giây, sét đang cách bạn khoảng 3 km.", "Đếm được chín giây, sét đang cách bạn khoảng ba ki lô mét."),
+  ("DƯỚI 30 GIÂY", "Nếu dưới 30 giây, sét đã rất gần. Hãy vào nhà, tránh đứng dưới cây cao hay giữa bãi trống.", "Nếu dưới ba mươi giây, sét đã rất gần. Hãy vào nhà, tránh đứng dưới cây cao hay giữa bãi trống."),
+ ])
+
+add(id="mm-s0104", ch="mo-mang", kind="short", date="2027-01-04", time="09:00", slug="machu-picchu-khong-vua",
+ hook="Xây thành trên núi\nmà không cần vữa?",
+ ytitle="Thành cổ trên đỉnh núi, xây không cần vữa mà đứng vững hơn 500 năm 🏔️ #shorts",
+ ydesc="Machu Picchu (Peru) được người Inca xây vào khoảng giữa thế kỷ 15, ở độ cao gần 2.430 m trên dãy Andes. Nhiều bức tường dùng đá đẽo khít nhau mà không cần vữa, giúp công trình chịu được động đất. Năm 1911, Hiram Bingham giới thiệu nơi này với thế giới; năm 1983 UNESCO công nhận là Di sản Thế giới.\nNguồn tham khảo: UNESCO World Heritage Centre; Encyclopaedia Britannica.",
+ items=[
+  ("TRÊN MÂY", "Giữa dãy núi Andes ở Peru, có một thành phố đá nằm cao gần 2.430 m: Machu Picchu.", "Giữa dãy núi An đét ở Pê ru, có một thành phố đá nằm cao gần hai nghìn bốn trăm ba mươi mét: Ma chu Pích chu."),
+  ("NGƯỜI INCA", "Thành được người Inca xây vào khoảng giữa thế kỷ 15, hơn 500 năm trước.", "Thành được người In ca xây vào khoảng giữa thế kỷ mười lăm, hơn năm trăm năm trước."),
+  ("KHÔNG VỮA", "Nhiều bức tường không dùng vữa. Đá được đẽo khít đến mức khó lách nổi một lưỡi dao.", None),
+  ("CHỐNG ĐỘNG ĐẤT", "Vùng này hay có động đất. Khi rung, các khối đá nhảy nhẹ rồi khớp lại chỗ cũ.", None),
+  ("BỊ LÃNG QUÊN", "Người Inca bỏ thành đi. Mãi đến năm 1911, nhà thám hiểm Hiram Bingham mới đưa nơi này ra thế giới.", "Người In ca bỏ thành đi. Mãi đến năm một nghìn chín trăm mười một, nhà thám hiểm Hai răm Binh ham mới đưa nơi này ra thế giới."),
+  ("DI SẢN", "Năm 1983, UNESCO công nhận Machu Picchu là Di sản Thế giới.", "Năm một nghìn chín trăm tám mươi ba, U nét xcô công nhận Ma chu Pích chu là Di sản Thế giới."),
+ ])
+
 BY_ID = {v["id"]: v for v in V}
 # Ảnh thật cho từng cảnh (khóa ảnh trong media/kenh-moi/img, "_1" = ảnh chọn); phần tử đầu = thẻ tiêu đề
 
@@ -990,4 +1042,17 @@ THUMB2.update({
  'dtv-s0103':('doi-co-gi-hay',dict(bg='ant-food_3',lines=['KIẾN KHÔNG BẢN ĐỒ','MÀ VẪN','ĐI THẲNG HÀNG?'],hl=2,insets=['ant-food_2'],ring_inset=True,sticker='BÍ\nMẬT')),
  'mct-s0103':('mot-chut-tri-thuc',dict(bg='iceberg_1',lines=['ĐÁ CŨNG LÀ NƯỚC','SAO LẠI NỔI?','NẾU CHÌM THÌ...'],hl=1,insets=['ice-cubes_2'],ring_inset=True,sticker='ÍT AI\nBIẾT')),
  'mm-s0103':('mo-mang',dict(bg='statue-liberty_1',lines=['TƯỢNG NỮ THẦN','TỪNG MÀU NÂU?','VÌ SAO GIỜ XANH'],hl=1,insets=['liberty-copper_2'],ring_inset=True,sticker='SỐC')),
+})
+
+IMGS.update({
+ "hd-s0104": ["kitchen-timer_3", "smartphone_2", "tomato_1", "kitchen-timer_3", "hourglass_3", "stopwatch_1", "student-study_1", "kitchen-timer_1"],
+ "dtv-s0104": ["cat-purr_2", "cat-purr_3", "cat-sleep_2", "cat-sleep_3", "kitten_3", "kitten_1", "cat-sleep_1", "cat-purr_2"],
+ "mct-s0104": ["lightning_1", "lightning_3", "lightning_2", "lightning_1", "stopwatch_3", "thunderstorm_2", "lightning_3", "lightning_1"],
+ "mm-s0104": ["machu-picchu_1", "machu-picchu_2", "machu-picchu_3", "inca-wall_2", "inca-wall_2", "andes_3", "machu-picchu_1", "machu-picchu_2"],
+})
+THUMB2.update({
+ 'hd-s0104':('hieu-doi',dict(bg='smartphone_1',lines=['NGỒI CẢ NGÀY','CHẲNG XONG VIỆC?','MẸO 25 PHÚT'],hl=2,insets=['kitchen-timer_3'],ring_inset=True,sticker='MẸO\nHAY')),
+ 'dtv-s0104':('doi-co-gi-hay',dict(bg='cat-purr_2',lines=['MÈO GỪ GỪ','CHƯA CHẮC','LÀ ĐANG VUI!'],hl=2,insets=['cat-sleep_2'],ring_inset=True,sticker='SỰ\nTHẬT')),
+ 'mct-s0104':('mot-chut-tri-thuc',dict(bg='lightning_1',lines=['ĐẾM ĐẾN MẤY','LÀ SÉT','ĐANG RẤT GẦN?'],hl=2,insets=['stopwatch_1'],ring_inset=True,sticker='CỨU\nMẠNG')),
+ 'mm-s0104':('mo-mang',dict(bg='machu-picchu_1',lines=['XÂY KHÔNG VỮA','MÀ ĐỨNG VỮNG','500 NĂM?'],hl=0,insets=['inca-wall_2'],ring_inset=True,sticker='KỲ\nLẠ')),
 })
