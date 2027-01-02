@@ -17,3 +17,12 @@ SP={'s1225a':('a3',["SAO BẮC CỰC","ĐỨNG YÊN THẬT?"]),'s1225b':('a3',["
 's0105a':('a2',["GƯƠNG","ĐẢO TRÁI PHẢI?"]),'s0105b':('a2',["BỊ NGHI","LÀ HÀNG GIẢ!"]),
 's0106a':('a2',["HÁT PHÒNG TẮM","HAY HƠN?"]),'s0106b':('a1',["SỪNG 3 MÉT","LÀ CÁI RĂNG!"]),
 's0107a':('a1',["ĐI TRÊN","MẶT NƯỚC?"]),'s0107b':('a2',["TẮC KÈ HOA","ĐỔI MÀU ĐỂ LÀM GÌ?"])}
+LP.update({'l0108':('a3',['b1','c3']),'l0109':('b3',['a2','c1']),'l0110':('c2',['a3','b1']),'l0111':('c2',['a2','b2']),
+'l0112':('a1',['b1','c1']),'l0113':('c1',['a2','b1']),'l0114':('c1',['b1','a1'])})
+SP.update({'s0108a':('a1',["ĂN KEM NHANH","SAO BUỐT ÓC?"]),'s0108b':('a1',["RẮN LỘT DA","ĐỂ LÀM GÌ?"]),
+'s0109a':('a2',["GIỌNG MÌNH","LẠ VẬY SAO?"]),'s0109b':('a1',["THỢ SĂN 95%","LÀ CON NÀY!"]),
+'s0110a':('a2',["LỐP XE TỪNG","MÀU TRẮNG!"]),'s0110b':('a1',["CỔ DÀI 2 MÉT","ĐỂ LÀM GÌ?"]),
+'s0111a':('a1',["BỤNG KÊU","ỌC ỌC VÌ ĐÂU?"]),'s0111b':('a1',["GẤU TRẮNG","KHÔNG HỀ TRẮNG!"]),
+'s0112a':('a2',["TIẾNG MƯA","RU NGỦ THẬT?"]),'s0112b':('a2',["CON VẬT NÀY","KHÔNG BIẾT GIÀ!"]),
+'s0113a':('a1',["VÌ SAO ĐẬP","RUỒI KHÓ THẾ?"]),'s0113b':('a1',["HÀ MÃ ĐỔ","MỒ HÔI MÁU?"]),
+'s0114a':('a2',["TÀU THÉP","SAO KHÔNG CHÌM?"]),'s0114b':('a1',["MỌC LẠI","CẢ TIM VÀ NÃO!"])})

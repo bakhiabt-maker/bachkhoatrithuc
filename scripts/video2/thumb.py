@@ -1,11 +1,11 @@
 import sys, json
 sys.path.insert(0,'/tmp/work')
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps
-import videos_w2512 as A, videos as B
+import videos_w2512 as A, videos_w0101 as B0, videos as B
 sys.path.insert(0,'/tmp/thumb')
 from picks import LP, SP
 F='/tmp/fonts/BVP800.ttf'
-V={v['id']:v for v in A.V+B.V}
+V={v['id']:v for v in A.V+B0.V+B.V}
 LONG={
  'l1225':('BÍ ẨN',['MẶT TRĂNG','TỪ ĐÂU MÀ CÓ?']),
  'l1226':('KHẢO CỔ',['3 PHÁT HIỆN','CHẤN ĐỘNG','THẾ GIỚI']),
@@ -21,6 +21,13 @@ LONG={
  'l0105':('SỨC KHỎE',['UỐNG KHÁNG SINH','CHỮA CÚM?','SAI RỒI!']),
  'l0106':('THIÊN NHIÊN',['CÂY','ĂN THỊT','CÓ THẬT?']),
  'l0107':('BÍ ẨN',['AI ĐÃ XÂY','KIM TỰ','THÁP?']),
+ 'l0108':('VŨ TRỤ',['CƠN BÃO','TO HƠN','TRÁI ĐẤT!']),
+ 'l0109':('SƠ CỨU',['LÀM SAI','CÓ THỂ','MẤT MẠNG!']),
+ 'l0110':('LỊCH SỬ',['ĐẾ CHẾ','SỤP ĐỔ','VÌ ĐÂU?']),
+ 'l0111':('KỲ QUAN',['THÁC NƯỚC','BIẾT','ĐI LÙI?']),
+ 'l0112':('CÔNG NGHỆ',['BẾP TỪ','SAO KHÔNG','NÓNG TAY?']),
+ 'l0113':('BÍ ẨN',['CUỐN SÁCH','KHÔNG AI','ĐỌC ĐƯỢC']),
+ 'l0114':('ĐẠI DƯƠNG',['CÚ ĐẤM','NHANH','NHƯ ĐẠN!']),
 }
 def cover(im,w,h):
     return ImageOps.fit(im.convert('RGB'),(w,h),Image.LANCZOS,centering=(0.5,0.45))

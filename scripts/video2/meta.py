@@ -2,12 +2,15 @@ import sys, json
 sys.path.insert(0, "/tmp/work")
 from videos import V
 TAG = {"vu-tru":"#VuTru","sinh-hoc":"#SinhHoc","kham-pha":"#KhamPha","khoa-hoc":"#KhoaHoc","lich-su":"#LichSu","trai-dat":"#TraiDat","cong-nghe":"#CongNghe","suc-khoe":"#SucKhoe"}
-NAMES = {"s0101a":"thang-hai-28-ngay","s0101b":"phao-hoa","s0102a":"nuoc-da-noi","s0102b":"te-te","s0103a":"ga-trong-gay","s0103b":"banh-mi-bo","s0104a":"luon-dien","s0104b":"nac-cut","s0105a":"guong-trai-phai","s0105b":"thu-mo-vit","s0106a":"hat-phong-tam","s0106b":"ky-lan-bien","s0107a":"gong-vo","s0107b":"tac-ke-hoa","l0101":"vu-tru","l0102":"thang-long","l0103":"thien-tai","l0104":"tri-tue-nhan-tao","l0105":"cam-cum","l0106":"the-gioi-xanh","l0107":"ky-quan-co-dai"}
+NAMES = {"s0108a":"an-kem-buot-oc","s0108b":"ran-lot-da","s0109a":"giong-ghi-am","s0109b":"chuon-chuon","s0110a":"lop-xe-den","s0110b":"co-huou-cao-co","s0111a":"bung-keu","s0111b":"gau-trang","s0112a":"tieng-mua","s0112b":"chuot-chui-trui-long","s0113a":"dap-ruoi","s0113b":"ha-ma","s0114a":"tau-thep-noi","s0114b":"axolotl","l0108":"he-mat-troi","l0109":"so-cuu","l0110":"de-che-sup-do","l0111":"ky-quan-nuoc","l0112":"can-bep","l0113":"bi-an","l0114":"dai-duong"}
 URL = "https://bachkhoatrithuc.com/bai-viet/%s/"
 def ts(s): s=int(s); return f"{s//60:02d}:{s%60:02d}"
 meta = {}; plan = []
 for v in V:
-    vid = v["id"]; items = json.load(open(f"/tmp/work/v/{vid}.json"))
+    vid = v["id"]
+    import os
+    if not os.path.exists(f"/tmp/work/v/{vid}.json") or not os.path.exists(f"/tmp/out/{vid}.mp4"): continue
+    items = json.load(open(f"/tmp/work/v/{vid}.json"))
     credits = []
     for k,(p,c,m) in v["images"].items():
         if c not in credits: credits.append(c)
@@ -36,4 +39,4 @@ for v in V:
     plan.append(dict(key=vid, yt="", date=v["date"], time=v["time"], slugs=v["slugs"], kind=v["kind"], label=label, file=fn))
 json.dump(meta, open("/tmp/work/meta_new.json","w"), ensure_ascii=False, indent=1)
 json.dump(plan, open("/tmp/work/plan_new.json","w"), ensure_ascii=False, indent=1)
-print(len(meta)); print(meta["l0101"]["desc"]); print(meta["s0101a"]["desc"])
+print(len(meta), list(meta)); print(meta["s0108a"]["desc"])
